@@ -1134,3 +1134,28 @@ that per-page walks lose about half the words relative to the mask quad, with se
 **3. One of the zero pages is a source defect.** `IMG_20260506_224218` OCRs to `30 AM3T2I2 NAñO 30
 OIGUA 3109` at every rotation (180° gives only 3 characters). The sheet is printed **mirrored**, as an
 earlier page review noted for this poster family, and no rotation recovers mirrored print.
+
+## The gutter reconstruction, three ways, all measured negative
+
+The locator produces a gutter line; stitching it back into the two page walks was attempted three
+ways, and every one loses content.
+
+| reconstruction | result |
+|---|---|
+| concatenate outer points + gutter | blank pages, **0 characters** on a test spread, 13 of 27 spreads stopped splitting |
+| convex hull of (own points + gutter endpoints) | valid geometry, but 340 characters against 2981 — the hull replaces the true outer edge with its convex approximation |
+| replace only the contiguous gutter-side run | best of the three and still negative: **3 spreads improved (+317 chars), 22 worsened (−12,101), net −11,784** |
+
+The third version is the one that *should* work — it leaves the annotated outer boundary untouched and
+changes only the shared edge — so the loss says something about the problem rather than the code. The
+refined gutter differed from the coarse one by only 1–3 px, which means the model's shared edge was
+already close to the fold; forcing a straight line through the same band rewrites a boundary that was
+already approximately right, and the control-point warp is sensitive enough to the reference spacing
+that this rewrites the page's geometry rather than refining it.
+
+So the reconstruction code is removed rather than shipped: the locator, the grid overlay and the band
+plumbing remain (`pageflat/gutter.py`), and the working per-page walks stay as they were. The
+conclusion to draw is that **the gutter was not the defect** — replacing it is a change larger than the
+error it corrects — and the diagonal shared edges seen in some annotations are better fixed at
+annotation time, by asking for the fold first and the page outlines second, rather than by post-editing
+the polygon.
