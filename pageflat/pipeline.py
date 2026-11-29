@@ -822,6 +822,23 @@ def process_batch_gpu(paths, out_dir: str | Path, detector,
 
         # --- orientation needs the numpy page (one download per image)
         for s in live:
+            if s.get("edge_pages"):
+                # Per-page walks arrive already warped into pages, so each page is
+                # oriented on its own and the state is made "ready" by exposing the
+                # first one; the gates loop consumes the whole list.
+                pages = []
+                first = 0
+                for i, pg in enumerate(s["edge_pages"]):
+                    a = orientation.detect_rotation_fast(pg, device=str(detector.device))
+                    if a in _ROTATE:
+                        pg = cv2.rotate(pg, _ROTATE[a])
+                    if i == 0:
+                        first = a
+                    pages.append(pg)
+                s["edge_pages"] = pages
+                s["rect"] = pages[0]
+                s["res"].rotation = first
+                continue
             if s["rect_t"] is None and s.get("edge_warped") is None:
                 continue
             if s.get("edge_warped") is not None and s.get("quad_warp"):

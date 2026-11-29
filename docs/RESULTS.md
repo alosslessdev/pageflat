@@ -1050,3 +1050,33 @@ times during this work, so the per-page annotators could not be run. The code pa
 annotation format is defined, and the concept is supported by the numbers above; what has not happened
 is the full 100-source run with per-page walks, which is the next thing to do when the photographs are
 mounted.
+
+## Per-page walks, measured: the split is fixed, the content still is not
+
+Twenty-seven spreads were annotated page by page (two walks each) and the whole benchmark rerun.
+
+| configuration | sources | outputs | band med | band > 0.5 | cut | recall vs quad |
+|---|---|---|---|---|---|---|
+| baseline quad | 100 | 127 | 0.39 | 47 | **35** | 1.000 |
+| one walk per spread | 100 | 117 | 0.37 | 30 | 53 | 0.271 |
+| **one walk per page** | 100 | **133** | **0.37** | **44** | 54 | **0.465** |
+
+**The split is fixed.** Per-page walks produce 133 outputs against the quad path's 127 and the
+single-walk path's 117, so the spreads that were collapsing into one wide image now separate. Band
+failure count 44 is still better than the quad's 47, and the mean recall nearly doubled from 0.271 to
+0.465 -- the largest single improvement any change in this session made to preserved text.
+
+**Two things stop it being a win.**
+
+1. **0.465 is still under the OCR noise floor of 0.69–0.86**, so content is still being lost relative to
+   the quad. The remainder is not the split: several pages come out rotated. `IMG_20260506_224218`
+   returns `30 AM3T2I2 NAñO 30 OIGUA 3109`, a 180° turn of `2019 OIGUA 03 OÑAN 2IT23MA 03`, and the
+   orientation detector reports 0 for it. Walk-warped pages are evidently harder for the detector than
+   quad-warped ones, and the page-level orientation pass does not recover them.
+2. **Cut pages rose to 54** against the quad's 35, which by the earlier finding is partly the metric
+   scoring full-bleed printing, and partly real: a walk that traces the true page edge leaves the print
+   against the frame.
+
+So the ordering stands as it was, with one part fixed: **the mask quad is still the best deliverable**,
+and the control-point route has moved from "loses most of the text" to "loses about half of it, because
+the split now works and the orientation does not".
