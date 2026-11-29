@@ -1020,3 +1020,33 @@ split, 317 when not, with visibly garbled text in the unsplit case).
 mask quad is the best pipeline available here, and the annotation route cannot beat it until pages are
 annotated **singly** rather than per spread, so that each page carries its own outline and its own
 warp.
+
+## Per-page walks: the plumbing, and the measurement that motivated it
+
+The content metric said the control-point route loses text because a spread is outlined as a single
+sheet. The fix is to annotate **each printed page** of a spread with its own walk, so nothing needs
+splitting afterwards. The pipeline now accepts that:
+
+```json
+{"IMG_20251229_122504": {"pages": [<walk for the left page>, <walk for the right page>]}}
+```
+
+Each walk is warped on its own and the outputs become the pages, with `pick.outline =
+control_points_per_page` recorded in the report.
+
+**Motivating measurement** — the same unsplit spread, warped whole against warped in two halves:
+
+| render | words |
+|---|---|
+| spread as one image | 482 |
+| left half + right half | 456 + 179 = **635** |
+
+Splitting recovers about a third more recognised text, which matches the earlier split/unsplit figures
+(285 + 127 against 317) and is the strongest evidence in this document that the loss was the missing
+split rather than the outline itself.
+
+**Status: unmeasured end to end.** The source volume holding the benchmark originals unmounted three
+times during this work, so the per-page annotators could not be run. The code path is in, the
+annotation format is defined, and the concept is supported by the numbers above; what has not happened
+is the full 100-source run with per-page walks, which is the next thing to do when the photographs are
+mounted.

@@ -174,6 +174,17 @@ def _load_trim(path: str) -> dict:
     return _TRIM
 
 
+_EDGE_GEOM = {}
+
+
+def edge_geom_pre():
+    if not _EDGE_GEOM:
+        from . import edges as _e
+
+        _EDGE_GEOM["dewarp_with_control_points"] = _e.dewarp_with_control_points
+    return _EDGE_GEOM
+
+
 def _cut_lines(page: np.ndarray, edge: int = 6) -> int:
     """Text lines touching the frame -- the content-loss signal used for arbitration."""
     from .charlines import detect_lines
@@ -755,6 +766,22 @@ def process_batch_gpu(paths, out_dir: str | Path, detector,
                     from . import edges as edge_geom
 
                     ih, iw = s["img"].shape[:2]
+                    per_page = edge_entry.get("pages")
+                    if per_page and len(per_page) > 1:
+                        # A spread carries one walk per printed page. Outlining it as a
+                        # single sheet is what stopped the split and cost the most
+                        # content measured this session, so each page is warped on its
+                        # own outline and no splitting is needed at all.
+                        warped_pages = []
+                        for walk in per_page:
+                            pts = np.asarray(walk, np.float64) * np.array([iw, ih], np.float64)
+                            pg = edge_geom_pre()["dewarp_with_control_points"](
+                                s["img"], pts, max_side=settings.max_intermediate)
+                            if pg.size:
+                                warped_pages.append(pg)
+                        if warped_pages:
+                            s["edge_pages"] = warped_pages
+                            continue
                     cp = edge_entry.get("control_points")
                     if cp and len(cp) >= 8:
                         pts = np.asarray(cp, np.float64) * np.array([iw, ih], np.float64)
@@ -921,34 +948,43 @@ def process_batch_gpu(paths, out_dir: str | Path, detector,
                 if settings.trim_background:
                     rect = trim_background(rect)
 
-                # Choose the outline here, not before the split: the two warps cover a
-                # spread differently, so arbitrating earlier compared pipelines on
-                # different page sets (127 outputs against 122). Both candidates are
-                # split first, then the one whose pages cut no text is kept.
-                candidates = [(rect, res.pick.get("outline", "single"))]
-                alt = s.get("alt_rect")
-                if alt is not None and settings.cp_arbitrate:
-                    candidates.append((alt, s.get("alt_label", "quad")))
-                chosen, chosen_pages, best = None, None, None
-                for cand, label in candidates:
-                    cpages = [cand]
+                # Per-page walks: a spread annotated page by page arrives already warped
+                # into its pages, so there is nothing left to split or arbitrate.
+                if s.get("edge_pages"):
+                    pages = list(s["edge_pages"])
+                    s["edge_pages"] = None
+                    s["alt_rect"] = None
+                    res.pick["outline"] = "control_points_per_page"
+                    res.pick["split"] = len(pages)
+                else:
+                    # Otherwise choose the outline here rather than before the split:
+                    # the two warps cover a spread differently, so arbitrating earlier
+                    # compared pipelines on different page sets. Both candidates are
+                    # split first, then the better one is kept.
+                    candidates = [(rect, res.pick.get("outline", "single"))]
+                    alt = s.get("alt_rect")
+                    if alt is not None and settings.cp_arbitrate:
+                        candidates.append((alt, s.get("alt_label", "quad")))
+                    chosen, chosen_pages, best = None, None, None
+                    for cand, label in candidates:
+                        cpages = [cand]
+                        if settings.split_spreads:
+                            cpages, _ = spine.split_without_losing_text(cand)
+                        cuts = sum(1 for pg in cpages if _cut_lines(pg) > 0)
+                        # Pages first: a candidate that failed to split has one page and
+                        # looks better on a raw cut count, which quietly threw the split
+                        # away. Keep the most pages, then the fewest cut pages, then the
+                        # lighter crop.
+                        score = (-len(cpages), cuts, max(_band_score(pg) for pg in cpages))
+                        if best is None or score < best:
+                            best, chosen, chosen_pages = score, label, cpages
+                    s["alt_rect"] = None
+                    pages = chosen_pages
+                    if len(candidates) > 1:
+                        res.pick["outline"] = chosen
+                        res.pick["outline_cuts"] = best[0]
                     if settings.split_spreads:
-                        cpages, _ = spine.split_without_losing_text(cand)
-                    cuts = sum(1 for pg in cpages if _cut_lines(pg) > 0)
-                    # Pages first: a candidate that failed to split has one page and
-                    # therefore looks better on a raw cut count, which quietly threw
-                    # the split away (108 outputs instead of 127). Keep the most
-                    # pages, then the fewest cut pages, then the lighter crop.
-                    score = (-len(cpages), cuts, max(_band_score(pg) for pg in cpages))
-                    if best is None or score < best:
-                        best, chosen, chosen_pages = score, label, cpages
-                s["alt_rect"] = None
-                pages = chosen_pages
-                if len(candidates) > 1:
-                    res.pick["outline"] = chosen
-                    res.pick["outline_cuts"] = best[0]
-                if settings.split_spreads:
-                    res.pick.setdefault("split", len(pages))
+                        res.pick.setdefault("split", len(pages))
                 kept = []
                 for page in pages:
                     surface_ok, m_surface = quality.surface_checks(
