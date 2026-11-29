@@ -1080,3 +1080,33 @@ failure count 44 is still better than the quad's 47, and the mean recall nearly 
 So the ordering stands as it was, with one part fixed: **the mask quad is still the best deliverable**,
 and the control-point route has moved from "loses most of the text" to "loses about half of it, because
 the split now works and the orientation does not".
+
+## Nested-grid gutter location: the locator works, the walk reconstruction does not
+
+The failure this addresses is real: on several spreads the two walks shared an edge that ran
+**diagonally to the actual fold**, because a model reading a whole spread at once traces a colour
+seam or a column gap instead of the crease, and both pages inherit the error since it is their shared
+side.
+
+`pageflat/gutter.py` implements the two-stage locator the failure asks for:
+
+1. **Coarse** — the spread is drawn with a labelled 4×4 orange grid and the model reports the cells the
+   gutter crosses plus two endpoints. It also reports the orientation correctly, which mattered:
+   several of these spreads are photographed with the fold **horizontal** (pages stacked, print
+   rotated), and the gridded view let the model say so rather than assume left/right.
+2. **Fine** — a band centred on that line is cut and upscaled, and the model finds the crease's centre
+   inside it, in band coordinates that map straight back.
+
+**25 of 25 spreads got a gutter line**, all with `confidence: high`, and one was correctly reported as
+having **no fold at all** (`IMG_20260506_225038`, a flat poster). The refinement moved the coarse line
+by only 1–3 px, which says the coarse stage was already the accurate part.
+
+**What does not work yet is stitching it back into the walks.** `replace_shared_edge` rebuilds each
+page walk from the side points plus the gutter, and the result warps to a blank page: on
+`IMG_20260506_225300` both pages come back with **0 characters**, and 13 of 27 spreads stopped splitting
+(133 outputs fell to 95). The polygon it produces is not in a consistent rotational order, and the
+control-point warp is order-sensitive by construction. So the working configuration remains the earlier
+per-page walks, and the gutter line is located but not yet used.
+
+**Status: the locator is done and verified; the reconstruction needs the walk ordering fixed before it
+can be measured.**
