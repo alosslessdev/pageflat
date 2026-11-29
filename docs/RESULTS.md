@@ -977,3 +977,46 @@ edge printing**, and it cannot distinguish that from a sliced column.
 The two metrics have therefore reached their limit at the same time: band scores saturated page
 printing as background, and cut scores full-bleed printing as loss. Neither can be fixed by cropping
 better or annotating closer — both need a comparison against the content that should be there.
+
+## The content metric, and the noise floor it had to clear
+
+`pageflat/score.py` measures content directly: OCR a reference render, OCR the candidate, and count
+how much of the reference's word bag survived. It exposes what the two proxies could not, and it also
+exposed how noisy everything I had measured was.
+
+**First, the noise floor.** The same page, re-rendered four ways that preserve every pixel of content:
+
+| perturbation | words (from 80) | recall vs original |
+|---|---|---|
+| resize to 97 % | 45 | **0.487** |
+| resize to 103 % | 89 | 0.900 |
+| rotate 0.3° | 81 | 0.875 |
+| JPEG q60 | 80 | 0.850 |
+
+A 4 % resize changes **half the tokens with nothing lost**. Tesseract's word segmentation is
+scale-sensitive, so any word-count comparison between two differently sized renders is dominated by
+that. **Every word count reported earlier in this document (2619 → 2653 and the like) is inside that
+noise and should be read as such.**
+
+Normalising the OCR input to a fixed text-line height helps the mild cases (0.487 → 0.847 at 97 %) but
+does not remove it: at 80 % it made things worse (0.111), because the line detector used to measure the
+scale is itself scale-sensitive. The floor stands at roughly **0.69–0.86**.
+
+**Second, the control-point route is below that floor.** Measured on the twelve tiled pages:
+
+| comparison | mean recall |
+|---|---|
+| baseline quad vs itself | 1.000 |
+| tiled walk vs quad | **0.308** |
+| coarse walk vs quad | **0.271** |
+
+0.27–0.31 is far below the 0.69–0.86 noise band, so this is not measurement scatter: **the
+control-point renders really do lose content** relative to the mask quad. The cause is structural, not
+subtle — the walk outlines a spread as a single sheet, so the spread is never split, and one 3508-wide
+image OCRs far worse than the two pages it contains (`IMG_20251229_122504`: 285 + 127 words when
+split, 317 when not, with visibly garbled text in the unsplit case).
+
+**So the honest ordering is settled by this metric where the old two could not settle it:** the plain
+mask quad is the best pipeline available here, and the annotation route cannot beat it until pages are
+annotated **singly** rather than per spread, so that each page carries its own outline and its own
+warp.
