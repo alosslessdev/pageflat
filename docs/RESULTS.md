@@ -1187,3 +1187,37 @@ moves the number.
 
 **The deliverable is unchanged: the mask quad.** The control-point machinery is kept because it is
 correct, measured, and documented — including the conditions under which it loses.
+
+## Nested grids with model-chosen depth
+
+The remaining obstacle is annotation precision, so the annotation is now a zoom the model drives.
+`pageflat/nested.py` provides a render command the agent itself runs:
+
+```bash
+python -m pageflat.nested render <photo> out.jpg --box "x0,y0,x1,y1" --cells 3 --side 1200
+```
+
+It crops that box from the original, magnifies it, draws a fresh 3×3 grid, and prints the box of each
+child cell **in original-image pixels**. The coordinates never leave the original's frame, so a model
+can descend as far as it judges useful and still report everything in one space.
+
+Twelve pages were annotated this way. The models chose their own depth, and chose differently: **3 to
+18 renders per page**, finest boxes between **2.5 % and 9.7 % of the page's long side** — roughly 170 to
+670 original pixels on a 6944 × 9248 photograph, against the ~1100-pixel view every earlier annotation
+was estimated from. All twelve merged into valid walks (`merge_marks`, which maps each render's points
+back through its recorded box).
+
+| on these 12 pages | pages | band med | band > 0.5 | cut | recall |
+|---|---|---|---|---|---|
+| baseline quad | 16 | 0.33 | 0 | — | 1.000 |
+| nested-grid walks | 12 | 0.34 | 2 | 9 | **0.376** |
+
+**This measurement is confounded and should not be read as a verdict on precision.** The nested walks
+were submitted one per *source*, so the four spreads among the twelve never split —
+12 outputs against the baseline's 16 — and the missing page is counted as lost text. That is the same
+mistake that made the first control-point run look catastrophic, and it has to be avoided here too: the
+nested annotation must be collected **per page** before its precision can be compared at all.
+
+What the run does establish: the machinery works end to end (model-chosen depth, arbitrary recursion,
+exact coordinate mapping back to the original), and agents will descend to a twentieth of the page when
+allowed to, which is the precision the warp has been asking for.
