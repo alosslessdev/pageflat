@@ -1110,3 +1110,27 @@ per-page walks, and the gutter line is located but not yet used.
 
 **Status: the locator is done and verified; the reconstruction needs the walk ordering fixed before it
 can be measured.**
+
+## Two measurement bugs found while chasing the gutter
+
+Both were in the measuring, not the pipeline, and both had been distorting results.
+
+**1. Automatic page segmentation returns nothing on photo-heavy spreads.** `ocr_text` ran
+`tesseract --psm 3`; on a two-page layout with a large photograph it returns **0 characters**, and the
+same image under `--psm 11` (sparse text) returns **3068**. That penalised exactly the unsplit spread
+images the per-page comparison was about, and it is why several pages reported zero words while looking
+perfectly readable. `ocr_text` now retries with `--psm 11` whenever the first pass yields almost
+nothing, and keeps the longer result.
+
+**2. The root filesystem filled up.** `/` reached **100 % (1.1 MB free)**, so `cv2.imwrite` inside
+`ocr_text` failed and returned empty text with only a `libpng error: Write Error` on stderr. Ad-hoc OCR
+checks during that window were meaningless. 20 GB were freed by deleting superseded run directories.
+
+With both fixed, the per-page comparison is **0.473** mean recall against the quad — barely different
+from the 0.465 measured before, so that particular number was not an artefact. What is still true is
+that per-page walks lose about half the words relative to the mask quad, with several pages at 0.00
+(`IMG_20260506_224508`, `IMG_20260506_225246`).
+
+**3. One of the zero pages is a source defect.** `IMG_20260506_224218` OCRs to `30 AM3T2I2 NAñO 30
+OIGUA 3109` at every rotation (180° gives only 3 characters). The sheet is printed **mirrored**, as an
+earlier page review noted for this poster family, and no rotation recovers mirrored print.

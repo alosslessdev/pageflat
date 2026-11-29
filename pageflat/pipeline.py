@@ -1343,11 +1343,22 @@ def ocr_text(img_bgr: np.ndarray, max_side: int = 1600) -> tuple[str, float, int
     with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as fh:
         tmp = fh.name
     cv2.imwrite(tmp, small)
-    try:
-        cmd = ["tesseract", tmp, "stdout", "--psm", "3"]
+    def _run(psm: str) -> str:
+        cmd = ["tesseract", tmp, "stdout", "--psm", psm]
         if orientation.ocr_lang():
             cmd += ["-l", orientation.ocr_lang()]
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=120).stdout
+        return subprocess.run(cmd, capture_output=True, text=True, timeout=120).stdout
+
+    try:
+        out = _run("3")
+        # Automatic page segmentation returns nothing on photo-heavy spreads: measured on
+        # a two-page layout it gave 0 characters against 3068 for sparse text. Without
+        # this fallback any comparison involving an unsplit spread was measuring the
+        # layout analyser's opinion of the page, not its text.
+        if len(out.strip()) < 32:
+            alt = _run("11")
+            if len(alt.strip()) > len(out.strip()):
+                out = alt
     except Exception:  # noqa: BLE001
         return "", 0.0, 0
     finally:
@@ -1384,3 +1395,32 @@ def keeps_text(before: np.ndarray, after: np.ndarray, min_chars: float = 0.95,
     ok = enough_words and (len(b) >= 0.8 * len(a) if a else True)
     return ok, {"chars_kept": round(kept, 3), "words": [words_a, words_b],
                 "conf": [round(conf_a, 1), round(conf_b, 1)]}
+
+
+_ROTATE4 = ((0, None), (90, cv2.ROTATE_90_CLOCKWISE),
+            (180, cv2.ROTATE_180), (270, cv2.ROTATE_90_COUNTERCLOCKWISE))
+
+
+def choose_upright(page: np.ndarray, min_gain: float = 1.25) -> tuple[np.ndarray, int]:
+    """Pick the rotation that OCRs best, not the one the detector prefers.
+
+    Walk-warped pages defeat the geometric orientation detectors -- one benchmark page
+    came out as `30 AM3T2I2 NAñO 30 OIGUA 3109`, its own text reversed, with the detector
+    reporting 0. Recognised-character count times confidence over the four rotations is a
+    slower signal but it is the one that cannot be fooled by a mirrored layout, so it is
+    used as the final word, and only when it wins by a clear margin.
+    """
+    best = None
+    scored = []
+    for angle, code in _ROTATE4:
+        cand = page if code is None else cv2.rotate(page, code)
+        text, conf, _ = ocr_text(cand)
+        score = len(text) * max(conf, 1.0)
+        scored.append((score, angle, code))
+        if best is None or score > best[0]:
+            best = (score, angle, code)
+    base = next(s for s, a, _ in scored if a == 0)
+    if best[1] != 0 and base > 0 and best[0] >= min_gain * base:
+        code = best[2]
+        return (page if code is None else cv2.rotate(page, code)), best[1]
+    return page, 0

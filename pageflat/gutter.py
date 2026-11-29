@@ -81,11 +81,10 @@ def band_to_image(points, mapping) -> np.ndarray:
 def replace_shared_edge(walk_left, walk_right, gutter_p0, gutter_p1):
     """Rebuild two page walks so their shared edge is exactly the gutter line.
 
-    Works for either orientation: these spreads are sometimes photographed with the fold
-    vertical (pages side by side) and sometimes horizontal (pages stacked), and a model
-    given the grid reports whichever it actually sees. Points are split by which side of
-    the gutter's normal they fall on, so the mistaken seam, being on the shared side, is
-    the only thing replaced.
+    The walks must come out in a consistent rotational order or the control-point warp is
+    meaningless -- an earlier version concatenated the outer points and the gutter and
+    produced blank pages. Since these pages are near-rectangular, the hull of (a page's own
+    points plus the two gutter endpoints) is a valid, ordered outline, and cheap.
     """
     left = np.asarray(walk_left, np.float64)
     right = np.asarray(walk_right, np.float64)
@@ -102,15 +101,15 @@ def replace_shared_edge(walk_left, walk_right, gutter_p0, gutter_p1):
     def side(points):
         return (points - mid) @ normal
 
-    keep_l = left[side(left) <= 0]
-    keep_r = right[side(right) >= 0]
-    if len(keep_l) < 4 or len(keep_r) < 4:
+    own_l = left[side(left) <= 0]
+    own_r = right[side(right) >= 0]
+    if len(own_l) < 4 or len(own_r) < 4:
         return left.tolist(), right.tolist()
-    t = np.linspace(0.0, 1.0, 12)[:, None]
-    gutter = g0[None, :] * (1 - t) + g1[None, :] * t
-    # order the gutter so each walk stays continuous with its own side
-    if side(np.array([keep_l[-1]]))[0] > side(np.array([keep_r[0]]))[0]:
-        gutter = gutter[::-1]
-    new_left = np.vstack([keep_l, gutter])
-    new_right = np.vstack([gutter[::-1], keep_r])
+
+    def hull_walk(points):
+        hull = cv2.convexHull(points.astype(np.float32).reshape(-1, 1, 2))
+        return hull.reshape(-1, 2).astype(np.float64)
+
+    new_left = hull_walk(np.vstack([own_l, g0, g1]))
+    new_right = hull_walk(np.vstack([own_r, g0, g1]))
     return new_left.tolist(), new_right.tolist()
