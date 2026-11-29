@@ -1159,3 +1159,31 @@ conclusion to draw is that **the gutter was not the defect** — replacing it is
 error it corrects — and the diagonal shared edges seen in some annotations are better fixed at
 annotation time, by asking for the fold first and the page outlines second, rather than by post-editing
 the polygon.
+
+## Fold-first annotation: neutral, so the gutter was not the cause
+
+The rebuild-from-gutter was negative because it post-edited a polygon. The alternative is to ask for
+the fold *first* and the page outlines *second*, so the shared edge is right by construction and there
+is nothing to edit. That was implemented (`pageflat/gutter.py: quad_to_walk`) and run over the 27
+spreads: one request per spread returning the fold line plus two four-corner page quadrilaterals whose
+gutter-side corners must lie on that line, sampled into 24-point walks.
+
+| configuration | sources | outputs | band med | band > 0.5 | cut | recall |
+|---|---|---|---|---|---|---|
+| baseline quad | 100 | 127 | 0.39 | 47 | **35** | 1.000 |
+| per-page freehand walks | 100 | 133 | 0.37 | 44 | 54 | **0.473** |
+| **fold-first quadrilaterals** | 100 | 133 | 0.37 | 44 | 58 | **0.460** |
+
+**Neutral to within noise.** Same outputs, same band, one more cut page, recall 0.460 against 0.473.
+Annotating the fold first produces cleaner geometry — the two pages share the fold exactly — and it
+buys nothing measurable, because the diagonal shared edges were not what was costing content.
+
+That closes the line of enquiry. The content loss in the control-point route has now survived every
+annotation improvement tried: single walk 0.271, freehand per-page walks 0.473, fold-first
+quadrilaterals 0.460, against a quad baseline of 1.000 and an OCR noise floor of 0.69–0.86. **The
+remaining loss is in the warp's sensitivity to annotation precision, not in the split, the gutter, or
+the walk construction** — an outline accurate to a few pixels is needed, and nothing short of that
+moves the number.
+
+**The deliverable is unchanged: the mask quad.** The control-point machinery is kept because it is
+correct, measured, and documented — including the conditions under which it loses.

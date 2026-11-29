@@ -76,3 +76,24 @@ def band_to_image(points, mapping) -> np.ndarray:
     xs = (mapping["x0"] + pts[:, 0] * (mapping["x1"] - mapping["x0"])) / w
     ys = (mapping["y0"] + pts[:, 1] * (mapping["y1"] - mapping["y0"])) / h
     return np.stack([xs, ys], axis=1)
+
+
+def quad_to_walk(corners, n: int = 24) -> np.ndarray:
+    """Sample a closed walk around a quadrilateral, evenly by perimeter length.
+
+    Four corners constrained to a known gutter are a cleaner annotation than a freehand
+    walk: the shared edge is exact by construction, the rotational order is unambiguous,
+    and there is nothing to post-edit. `dewarp_with_control_points` builds its reference
+    from the point count, so sampling the same corner set at `n` points along the
+    perimeter is all the density it needs.
+    """
+    pts = np.asarray(corners, np.float64).reshape(4, 2)
+    closed = np.vstack([pts, pts[:1]])
+    seg = np.linalg.norm(np.diff(closed, axis=0), axis=1)
+    total = float(seg.sum())
+    if total <= 0:
+        return pts
+    cum = np.concatenate([[0.0], np.cumsum(seg)]) / total
+    want = np.linspace(0.0, 1.0, n, endpoint=False)
+    return np.stack([np.interp(want, cum, closed[:, 0]),
+                     np.interp(want, cum, closed[:, 1])], axis=1)
