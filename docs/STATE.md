@@ -118,8 +118,15 @@ Unsplitted spreads are -34.4 %, so splitting is the whole difference.
 on individual pages -- on 122528 it cut 4.5 % in and severed a headline. So `pageflat.lattice` splits at 0.5
 by default; `--detect-fold` is opt-in, `--split-at` takes an annotated fold.
 
-Next: annotate the fold with a 4 x 5 lattice (middle column on the gutter) so the split is measured by a
-human and the crease is straightened by the warp. Band is worse by construction: the lattice frame is the whole page
+**Fold annotation done (VLM on zoomed renders, `work/gutter_all.json`): 26 folds, median 1.1 % off centre,
+max 3.7 %.** Splitting at the annotated fold scores 47198 against 47335 at 0.5 (-137, wins 12/26) -- so 0.5
+is correct and the brightness heuristic's 8.8 % error was the entire problem. Its earlier +1058 was noise.
+`IMG_20260506_225343` is a single page the quad wrongly split.
+
+Totals, split at centre: 71 single pages +0.5 %, 26 spreads +6.4 %, **97 pages +2.5 %** (136447 vs 133149).
+
+Next: 4 x 5 lattice with the middle column on the fold, so the crease (which bows 10-40 px) is straightened
+by the warp rather than only cut. Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 

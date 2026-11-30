@@ -1642,3 +1642,58 @@ failure this whole effort is about.
 The right fix for the fold is not detection but annotation: a **4 x 5 lattice whose middle column lies on
 the gutter**, which both straightens the crease in the warp and makes the split position measured by a
 human rather than guessed by a brightness profile.
+
+## The fold must be annotated by a VLM, not measured by brightness
+
+`find_gutter` (column-brightness minimum) is the wrong tool and the agents showed why on 26 sheets:
+
+- it locked onto **text columns and printed rules**: on 224210 it chose the red Panasonic bar at 0.67; on
+  225358 a printed vertical rule 0.9 % inside the page; on 225311 a product column at 0.565.
+- on G4's four sheets it returned **0.531, 0.438, 0.409, 0.565 -- every one wrong**, while the true folds
+  sit at 0.496-0.502. The crease is a *bright* specular seam with a hairline shadow, so a mean-brightness
+  minimum misses it by construction.
+
+Annotated instead by VLM agents on zoomed renders of the rectified sheet, the same way the page edges were
+annotated, with every line drawn on the sheet and checked for severed text:
+
+- **26 folds, range 0.463-0.518, median 0.499, max 3.7 % off centre.**
+- Against a heuristic median error of **8.8 %**, the true fold is essentially centred. Splitting at 0.5 was
+  nearly right; the heuristic was badly wrong, and it severed a headline on 122528 (true fold 0.490, it
+  chose 0.455).
+- **`IMG_20260506_225343` has no fold**: it is a single page (2827 x 3600 portrait) that the mask quad
+  split into two halves anyway -- a quad detection error, and the lattice's ring covered only one page.
+
+Every agent independently reported that the crease **bows** by 10-40 px over the sheet height. A straight
+vertical cut still lands inside the crease band, but the crease itself is not straightened -- which is what
+a 4 x 5 lattice with its middle column on the fold would fix.
+
+### Annotated folds confirm the centre: no gain, but the heuristic is dead
+
+26 folds measured by VLM on zoomed renders, then used as the split position:
+
+| 26 spreads | characters |
+|---|---|
+| split at 0.5 | 47 335 |
+| split at annotated fold | 47 198 (**-137**, fold wins 12 of 26) |
+| quad (p1+p2) | 44 486 |
+
+The true folds are a **median 1.1 % off centre, maximum 3.7 %**. So splitting at 0.5 was right, and the
+brightness heuristic's 8.8 % median error was the whole problem: its earlier +1058 was coincidence on a set
+of wrong detections, not signal. Annotation did its job -- it proved the assumption instead of assuming it.
+
+The value of the annotation is content safety, not characters: every fold was drawn on the sheet and
+checked against the nearest ink (gaps of 24-90 px), whereas the heuristic severed a headline.
+
+**A programmatic severance check does not work** and should not be built: a strip at the cut is *the crease*,
+which is dark by nature, so an ink-fraction there measures the fold, not the text. Visual inspection of
+zoomed crops is the check.
+
+### Totals, split at the centre
+
+| subset | lattice | quad | delta |
+|---|---|---|---|
+| 71 single pages | 89 112 | 88 663 | +0.5 % |
+| 26 spreads, split at 0.5 | 47 335 | 44 486 | +6.4 % |
+| **97 pages** | **136 447** | 133 149 | **+2.5 %** |
+
+`IMG_20260506_225343` is excluded: it is a single page that the quad split into two halves.
