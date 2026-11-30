@@ -1742,3 +1742,18 @@ Two lessons, both about my own constructions:
    report it.
 2. **Constraining a feature to a convenient place is not the same as constraining it.** The fold is at 0.46
    or 0.52, not 0.50; forcing it to the middle trades text for a straight line.
+
+### The 2 % inset survives accurate annotation
+
+L3 pre-expanded its lattice by 2 % because the default inset would clip lead-ins, which raised the question
+of whether the inset was only compensating for annotations that sat outside the paper. On 14 verified
+lattices, same pages, same fold handling:
+
+| | characters |
+|---|---|
+| inset 0 | 20 405 |
+| **inset 2 %** | **22 029 (+1 624, +7.9 %)** |
+
+Inset 0 was better on only 3 of 14. So the crop earns its keep even when the ring is on the measured paper
+edge -- the frame still carries the page's shadow and the curl at its border. `inset=0.02` stays the default,
+and the agent that pre-expanded its lattice is the outlier, not the rule.
