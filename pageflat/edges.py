@@ -205,12 +205,18 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     `grid_pts` is row-major, len == rows * cols, in source pixels.
     """
     pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
+    if not np.isfinite(pts).all():
+        raise ValueError("non-finite lattice points")
     span_x = float(np.median(np.linalg.norm(np.diff(pts, axis=1), axis=2)))
     span_y = float(np.median(np.linalg.norm(np.diff(pts, axis=0), axis=2)))
     width = span_x * (cols - 1)
     height = span_y * (rows - 1)
-    if width <= 1 or height <= 1:
-        raise ValueError("degenerate grid")
+    # A lattice extrapolated or mis-annotated can produce a huge or NaN span, and the
+    # output allocation then takes the process down (measured: SIGKILL in 15 s). Refuse
+    # anything that is not a sane fraction of the source instead.
+    lim = 4.0 * max(img.shape[:2])
+    if not (1 < width < lim) or not (1 < height < lim):
+        raise ValueError(f"implausible lattice span {width:.0f}x{height:.0f}")
     scale = min(1.0, max_side / max(width, height))
     out_w = max(32, int(round(width * scale * (1 + 2 * pad))))
     out_h = max(32, int(round(height * scale * (1 + 2 * pad))))

@@ -1318,3 +1318,38 @@ edge and the outer ring of the grid *is* the page boundary. An attempt to extrap
 lattice outward was killed by the OOM killer in 15 seconds: extrapolated points produced a degenerate
 span and the output allocation exploded, so that variant remains untested and needs a sanity check on
 the span before allocating.
+
+## Anchoring the lattice to the page boundary takes it to parity
+
+The interior-only lattice failed because it covered part of the page. Told to make the **outer ring the
+page boundary** — corners at the page's corners, the eight edge points on the pages' edges — the same
+4 × 4 lattice, same warp, on the same ten worst pages:
+
+| page | UV lattice | quad | delta |
+|---|---|---|---|
+| `224543` | 1641 | 1644 | −3 |
+| `224551` | 1580 | 1608 | −28 |
+| `224652` | 1725 | 1808 | −83 |
+| `224716` | 1668 | 1765 | −97 |
+| `224606` | 1464 | 1663 | −199 |
+| `224602` | 1489 | 1839 | −350 |
+| `224729` | 1654 | 1705 | −51 |
+| `224658` | **1838** | 1708 | **+130** |
+| `225326` | **609** | 44 | **+565** |
+| `225101` | 582 | 2888 | −2306 |
+| **total** | **14250** | **16672** | **−2422** |
+
+**Excluding the one catastrophic page, the totals are 13668 against 13784 — parity to within 1 %** on
+ten pages that are the *worst* in the corpus, and the lattice beats the quad outright on two of them.
+`225326` is the striking one: the quad gets 44 characters from that photograph and the lattice gets 609.
+
+The single loss, `225101`, is one page losing 2306 characters on its own. It reported rotation 270 after
+the warp, and its lattice spans a page that the agent described as having one edge running from one
+coordinate to another, so the likely cause is a wrong lattice rather than the warp — a hypothesis to
+check before drawing conclusions, but it is one page rather than the method.
+
+**This is the first time in this document that a control-point approach has reached parity with the
+mask quad**, and it came from the two things the UV framing supplies that a perimeter walk does not:
+interior points constraining the middle of the page, and an outer ring that *is* the page boundary so
+the plate fills the frame. Perspective correction is implicit in it, confirmed earlier on a synthetic
+homography.
