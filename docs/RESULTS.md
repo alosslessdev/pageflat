@@ -1221,3 +1221,33 @@ nested annotation must be collected **per page** before its precision can be com
 What the run does establish: the machinery works end to end (model-chosen depth, arbitrary recursion,
 exact coordinate mapping back to the original), and agents will descend to a twentieth of the page when
 allowed to, which is the precision the warp has been asking for.
+
+## Precision is not the lever: the most precise annotation scores worst
+
+With nested grids, model-chosen depth, and **per-page** collection, the annotation is finally as
+precise as the warp could want. It was run over all 100 sources: 27 spreads annotated page by page,
+each page zoomed by the model until it judged another level unnecessary — between 3 and 18 renders per
+page, boxes down to **2.5 % of the page's long side**.
+
+| annotation strategy | outputs | band med | band > 0.5 | cut | recall |
+|---|---|---|---|---|---|
+| mask quad (baseline) | 127 | 0.39 | 47 | **35** | **1.000** |
+| freehand walk per page | 133 | 0.37 | 44 | 54 | 0.473 |
+| fold-first quadrilaterals | 133 | 0.37 | 44 | 58 | 0.460 |
+| **nested grids, model depth, per page** | 133 | **0.36** | **41** | 51 | **0.405** |
+
+**The most precise annotation produced the worst recall of the three per-page strategies.** Nested
+grids do win on the appearance metrics — best median band 0.36 and fewest pages over 0.5 at 41 — and
+they lose on content, 0.405 against 0.473 for the rougher freehand walks.
+
+That reverses the hypothesis this whole line of work rested on. If precision were the lever, the
+deepest zoom would win; it does not, so **the limiting factor is the control-point warp itself, not the
+outline it is given**. All four annotation strategies sit far below the mask quad's 1.000 and below the
+OCR noise floor of 0.69–0.86, while differing from each other by amounts consistent with noise — the
+one robust statement across every run in this document.
+
+**Conclusion: the mask quad is the deliverable, and the control-point route is closed.** The reasonable
+next step, if this is picked up again, is not better annotation but a different warp — one that takes
+control points as *interior* constraints (a thin-plate spline through them) instead of reconstructing a
+rectangle from a perimeter walk, which is the formulation the ACPR and DocReal papers actually use and
+the one `edges.tps_dewarp` already contains but has never been evaluated end to end.
