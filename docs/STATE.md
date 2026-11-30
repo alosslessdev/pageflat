@@ -104,7 +104,16 @@ downscaled OCR then scores once at full size, and records the pick distribution.
 single-output pages it is +0.5 % (parity). The lattices are homographies -- median residual 0.078 % of
 the page diagonal -- so they carry no interior information and parity is the only possible outcome.
 
-**The lattice does not beat the quad.** Band is worse by construction: the lattice frame is the whole page
+With `split_spread` (cut the rectified sheet at the gutter into two pages):
+
+| subset | lattice | quad | delta |
+|---|---|---|---|
+| 71 single pages | 89 112 | 88 663 | +0.5 % (parity), wins 31 |
+| 27 spreads, split | 47 680 | 45 361 | +5.1 %, wins 14 |
+| **98 pages** | **136 792** | 134 024 | **+2.1 %**, wins 45 |
+
+Unsplitted spreads are -34.4 %, so splitting is the whole difference. Next: annotate the fold with a
+4 x 5 lattice (middle column on the gutter) so the split position is measured, not assumed. Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 

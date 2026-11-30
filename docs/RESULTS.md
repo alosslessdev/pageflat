@@ -1579,3 +1579,40 @@ quality.
    point at all (columns sit at the thirds). The fold is therefore never straightened.
 3. **Split at the gutter**: `split_spread` cuts the rectified sheet into its two pages, which is what the
    quad produces as p1/p2 and doubles the pixels behind each page's text.
+
+## Splitting the sheet at the gutter is what makes the lattice work
+
+`split_spread` cuts the rectified sheet into its two pages. On the 27 spreads:
+
+| 27 spreads | lattice | quad (p1+p2) | delta |
+|---|---|---|---|
+| whole sheet as one image | 29 749 | 45 361 | **-34.4 %** |
+| **split at the gutter** | **47 680** | 45 361 | **+5.1 %**, wins 14 of 27 |
+
+So the entire spread deficit was resolution and page separation, not warp quality: one wide image gives
+each page half the pixels and one OCR pass over two columns of text.
+
+### The corrected totals
+
+| subset | lattice | quad | delta |
+|---|---|---|---|
+| 71 single pages | 89 112 | 88 663 | +449 (**+0.5 %**), wins 31 |
+| 27 spreads, split | 47 680 | 45 361 | +2 319 (**+5.1 %**), wins 14 |
+| **98 pages** | **136 792** | 134 024 | **+2 768 (+2.1 %)**, wins 45 |
+
+A real but modest lead, and the mechanism is understood: parity on single pages because the lattice is a
+homography there, and a gain on spreads because splitting recovers the resolution the quad gets by
+detecting and cutting the fold.
+
+### The 22.9/255 pixel difference between the TPS and a corner homography is the inset
+
+A coordinate-coded warp shows the displacement between the lattice warp and a plain homography of its own
+four corners: medians of 65, 131 and 254 source pixels on three pages. 2 % of a 6944 px width is 139 px,
+so this is the inset, not a deformation. The lattice warp *is* a homography plus a small zoom.
+
+### What is still missing: the fold is never sampled
+
+The fold sits at the middle of the sheet. A 4 x 4 lattice has columns at the thirds, so no point lies on
+the fold and the warp cannot straighten it. The next annotation contract must be **4 rows x 5 columns
+with the middle column on the fold**, which both straightens the gutter and makes the split position a
+measured quantity rather than an assumed 0.5.
