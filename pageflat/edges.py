@@ -238,6 +238,9 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     mx, my = out_w * pad, out_h * pad
     xs = np.linspace(mx, out_w - 1 - mx, cols)
     ys = np.linspace(my, out_h - 1 - my, rows)
-    dst = np.stack([np.repeat(xs, rows), np.tile(ys, cols)], axis=1)
+    # row-major lattice: point k is at (row k // cols, column k % cols), so x must
+    # advance fastest. Building it the other way round transposes and mirrors the
+    # page -- caught by an annotator who ran the warp and saw mirrored text.
+    dst = np.stack([np.tile(xs, rows), np.repeat(ys, cols)], axis=1)
     src = pts.reshape(-1, 2)
     return tps_dewarp(img, src, dst, (out_w, out_h))

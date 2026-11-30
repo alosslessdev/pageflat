@@ -1394,3 +1394,16 @@ recorded beside it.
 
 Neither was visible until the lattice was scored end to end, which is the argument for scoring it on
 real pages rather than trusting the synthetic check that only verified geometry.
+
+## The lattice warp was transposed, and the annotator caught it
+
+`tps_from_grid` built its destination grid **column-major** while the lattices are **row-major**, so
+`dst` paired each source point with the wrong corner of the target: every lattice output produced so far
+was **transposed and mirrored**. An annotation agent found it by running the warp itself and noticing
+mirrored text (`IMG_20260104_124233`: "it returns a transposed, mirrored page — fix is
+`dst = (xs[c], ys[r])`"). The fix is in; the diagnostic in `work/uv_final.py` now also normalises
+entries that arrived in pixels rather than fractions, and flattens 4 x 4 x 2 versus 16 x 2 shapes.
+
+**Every lattice number recorded above predates this fix and must be re-measured.** The mirrored warp
+also explains why the lattice route kept losing to the mask quad on characters while its geometry
+looked plausible: mirrored text OCRs badly, so the loss was the transpose, not the method.

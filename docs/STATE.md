@@ -1,0 +1,72 @@
+# pagedewarp — working state
+
+Last updated after the UV-lattice session. Read this first to resume.
+
+## Goal and corpus
+
+Photographs of printed pages in `/home/asdf/pagedewarp/work/pages100/` (100 files, symlinks into
+`/run/media/asdf/94d5d3c6-83b3-4220-acb2-7dfd199fe2af/poco again/DCIM/Camera/` — a USB volume that
+drops out; if the links are dead, the volume needs remounting).
+
+Repo: `/home/asdf/pagedewarp/repo`, remote `github.com/alosslessdev/pageflat`, branch `master`.
+Push needs `gh auth switch --user alosslessdev` first (the CLI often has another account active and
+returns 403).
+
+## Where the pipeline stands
+
+| configuration | sources | outputs | band med | band >0.5 | cut | recall |
+|---|---|---|---|---|---|---|
+| **mask quad (best deliverable)** | 100 | 127 | 0.39 | 47 | 35 | 1.000 |
+| per-page freehand walk | 100 | 133 | 0.37 | 44 | 54 | 0.473 |
+| fold-first quads | 100 | 133 | 0.37 | 44 | 58 | 0.460 |
+| nested grids, model depth | 100 | 133 | 0.36 | 41 | 51 | 0.405 |
+| UV lattice (edge-to-edge, 10 worst) | 10 | — | 0.57 | 13/18 | — | ≈parity |
+
+Reference outputs live in `work/final_mask` (mask quad, the baseline for every comparison).
+
+## The UV/control-point route (current work)
+
+Idea: a 4×4 lattice of interior points on the page, outer ring = page boundary; warp with TPS.
+
+Key files:
+- `pageflat/edges.py`: `tps_dewarp` (rewritten), `tps_from_grid` (lattice warp), `dewarp_with_control_points`
+  (perimeter walk — this one is the older, weaker route).
+- `work/uv_all.json`: 97/100 lattices, `{stem: {printed, points}}`. Points are row-major 4×4, usually
+  fractions, **some entries in pixels** — normalise with `if max>1.5: /=[w,h]`, and flatten with
+  `reshape(-1,2)` because some entries are 4×4×2 and some 16×2.
+- `work/collect_uv.py`: tolerant parser (structured JSON, `(x,y)` prose, `[x,y]` arrays, markdown
+  label tables). `work/extract_from_session.py`: recovers agent results from the session JSONL when
+  the eval registry has expired (`/home/asdf/.omp/agent/sessions/-Downloads/2026-10-27T05-48-01-686Z_
+  01a17be6-bd16-7692-8f01-42f5d7a045f1.jsonl`).
+- `work/uv_final.py`: scorer (band + OCR chars vs `final_mask`), handles `printed` label rotation and
+  an OCR fallback for `unknown`.
+
+### Bugs found and fixed (all recorded in docs/RESULTS.md)
+
+1. `tps_dewarp` assigned a 2-column target into a 1-column RHS — could never run; rewritten to fit
+   the inverse map.
+2. `tps_from_grid` padded 2 % and filled the margin with flat colour: band 0.91 → 0.57 and >0.5
+   18/18 → 13/18 when pad=0. Default is now 0.
+3. **Just fixed, not yet measured**: `tps_from_grid` built its destination grid column-major while
+   lattices are row-major, so every lattice output so far was **transposed and mirrored**. Fixed to
+   `dst = np.stack([np.tile(xs, rows), np.repeat(ys, cols)], axis=1)`. Found by the N04 annotator,
+   who ran the warp and saw mirrored text. **Every lattice number above predates this fix and must be
+   re-measured.**
+4. `choose_upright` (OCR rotation) is unreliable: on `IMG_20260506_224729` the four rotations score
+   49138/69892/65318/53284, all similar, and the top score is wrong. Prefer the annotated `printed`
+   label.
+
+## Open threads
+
+- Re-score the 97 lattices with the transposed-grid fix (job `bg_53` was running, killed).
+- 4 pages still have no lattice: `IMG_20260506_224404`, `224512`, `224611`, `224735`.
+- 60 of the 97 have `printed: unknown` (agents often omitted the label).
+- 14 agents (`N01,N02,N06..N14,N17,N19,N20`) were still running when this was written; their results
+  can be recovered from the session JSONL with `extract_from_session.py`.
+
+## Fair comparison rule learned the hard way
+
+Never compare a control-point run to the quad on different page sets: the quad path splits spreads and
+produces 127 outputs, the walk/lattice paths produce 133 or fewer. Recall numbers are only meaningful
+between runs that cover the same pages, and the OCR noise floor is 0.69–0.86 (a 4 % resize changes half
+the tokens).
