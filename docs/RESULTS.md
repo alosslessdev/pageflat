@@ -1919,3 +1919,24 @@ So `warp_from_curves` was removed rather than shipped, and the architecture stay
 - **adaptive density**: *placement* of the grid lines, not the removal of the grid -- the VLM puts a column
   where the crease kinks and rows where an edge notches, and `dst_cols` / `dst_rows` carry their arc-length
   positions so the extra lines do not distort the rest.
+
+## Adaptive density: the design that survives, and the baseline
+
+Density cannot be made free by dropping the grid -- boundary-only TPS swirls the interior (above). What can be
+free is **where the grid lines are**:
+
+- `dst_fracs_from_ring` computes each column's destination fraction from its arc-length position along the top
+  and bottom edges (rows likewise), so bunched points stay bunched and nothing else is stretched. A uniform
+  lattice reproduces even spacing exactly, which is the sanity check.
+- `tps_from_grid` already accepts `dst_cols` / `dst_rows`, so this needed no new warp.
+
+Baseline for the 8-page comparison, `work/lat99_start.json` (81 points derived by homography from the verified
+4 x 5 ring, evenly spaced), warped uniformly:
+
+| | |
+|---|---|
+| characters | 13 412 |
+| median frame-edge gradient | top 8.7, bottom 12.5, left 15.0, right 14.9 |
+
+The isolating experiment, once the adaptive lattices land, is **the same 81 points warped twice** -- evenly and
+by arc length -- so the spacing effect is measured without the ring improvements mixed in.

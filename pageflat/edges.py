@@ -507,3 +507,32 @@ def catmull_rom(points: np.ndarray, per_segment: int = 24) -> np.ndarray:
     curve = np.vstack(out)
     curve[0], curve[-1] = p[0], p[-1]
     return curve
+
+
+def _arclen_frac(p: np.ndarray) -> np.ndarray:
+    seg = np.linalg.norm(np.diff(p, axis=0), axis=1)
+    total = float(seg.sum())
+    if total <= 0:
+        return np.linspace(0.0, 1.0, len(p))
+    return np.concatenate([[0.0], np.cumsum(seg)]) / total
+
+
+def dst_fracs_from_ring(grid_pts, rows: int, cols: int):
+    """Destination column and row fractions for a lattice whose spacing is *not* uniform.
+
+    `tps_from_grid` normally spreads columns evenly. That is only correct when the annotated columns are
+    evenly spaced along the paper. Once density is adaptive -- a column at the fold notch, spare rows over a
+    straight run -- even spacing would stretch the dense region, so each column's destination is taken from
+    its arc-length position along the top and bottom edges, and each row's from the left and right edges.
+
+    Returns (cols_frac, rows_frac), both monotonic in [0, 1].
+    """
+    p = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
+    top = _arclen_frac(p[0, :])
+    bottom = _arclen_frac(p[-1, :])
+    cf = np.clip(0.5 * (top + bottom), 0.0, 1.0)
+    left = _arclen_frac(p[:, 0])
+    right = _arclen_frac(p[:, -1])
+    rf = np.clip(0.5 * (left + right), 0.0, 1.0)
+    cf[0], cf[-1], rf[0], rf[-1] = 0.0, 1.0, 0.0, 1.0
+    return np.maximum.accumulate(cf), np.maximum.accumulate(rf)
