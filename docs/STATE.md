@@ -99,7 +99,12 @@ downscaled OCR then scores once at full size, and records the pick distribution.
 | pages where lattice wins | **48 of 98** | 50 |
 | band median | 0.61 | 0.39 |
 
-**The lattice beats the quad on text.** Band is worse by construction: the lattice frame is the whole page
+**CORRECTION (see docs/RESULTS.md): that number was an artifact.** Counting the quad's full output
+(p1+p2 for spreads) the lattice is 120720 against 134024, **-9.9 %**, winning 33 of 98. On the 71
+single-output pages it is +0.5 % (parity). The lattices are homographies -- median residual 0.078 % of
+the page diagonal -- so they carry no interior information and parity is the only possible outcome.
+
+**The lattice does not beat the quad.** Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 

@@ -1536,3 +1536,46 @@ image is unreadable.
 
 So the lattice is ahead on text by 5.7 % with a near-even page split, and behind on the band by
 construction -- its frame is the whole page including the white margin, while the quad is inset.
+
+## CORRECTION: the +5.7 % was a scoring artifact, and the lattice is a homography
+
+Two defects found after the "final" number, both fatal to it.
+
+### 1. The quad was scored on half its output
+
+The quad pipeline splits a spread into `<stem>_p1.png` and `<stem>_p2.png` (127 outputs for 100 sources).
+The scorer took `sorted(glob(...))[0]`, i.e. **p1 only**, and compared it against the lattice's whole
+spread. Counting every quad output:
+
+| comparison | lattice | quad | delta |
+|---|---|---|---|
+| 98 pages, quad's full output | 120 720 | **134 024** | **-13 304 (-9.9 %)**, lattice wins 33 |
+| 71 single-output pages (already fair) | 89 112 | 88 663 | +449 (+0.5 %) |
+
+So the lattice is **at parity on single pages and behind on spreads**. The earlier +5.7 % is withdrawn.
+
+### 2. The lattices are homographies: they carry no interior information
+
+Fitting one homography to the 16 points and measuring the residual:
+
+- **median residual 0.078 % of the page diagonal**
+- 63 of 100 pages under 0.2 %, 97 of 100 under 1 %
+
+The annotators placed the interior points by projecting the (i/3, j/3) grid through the corner homography
+-- most of them say so in their reports. So the "UV unwrap" is a **perspective rectification**, which is
+exactly what the mask quad already is. Parity on single pages is the only possible outcome; the lattice
+adds nothing because nothing about the page's interior was ever recorded.
+
+This also explains the per-page variation: it comes entirely from the two paths using different
+quadrilaterals (a hand-placed ring with 2 % inset against a detected page mask) and different output
+sizes, on a metric where a 4 % resize flips half the tokens. It measures annotation agreement, not warp
+quality.
+
+### What would make the lattice worth its keep
+
+1. **Points on the page, not on a projection**: interior points must sit on printed features -- a text
+   baseline, a box corner, a rule, the fold -- so the lattice records the page's actual surface.
+2. **Annotate the gutter**: a spread's fold is at the middle of the sheet, where the 4 x 4 lattice has no
+   point at all (columns sit at the thirds). The fold is therefore never straightened.
+3. **Split at the gutter**: `split_spread` cuts the rectified sheet into its two pages, which is what the
+   quad produces as p1/p2 and doubles the pixels behind each page's text.

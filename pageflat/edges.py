@@ -306,3 +306,22 @@ def dewarp_with_control_points(img: np.ndarray, control_points, out_size=None,
     src_x = np.nan_to_num(src_x, nan=float(np.median(ctrl[:, 0])))
     src_y = np.nan_to_num(src_y, nan=float(np.median(ctrl[:, 1])))
     return cv2.remap(img, src_x, src_y, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+
+
+def split_spread(sheet: np.ndarray, at: float = 0.5) -> tuple[np.ndarray, np.ndarray]:
+    """Cut a rectified two-page sheet into its two pages at the gutter.
+
+    A spread is one sheet of paper carrying two pages, so the lattice's outer ring is the whole
+    sheet and the warp returns the whole sheet -- half the width per page. Cutting at the gutter
+    gives each page its own image, which is what the mask quad produces as `_p1`/`_p2`, and it
+    doubles the pixels behind each page's text.
+
+    `at` is the gutter's position as a fraction of the width. It is 0.5 by construction when the
+    lattice's middle column sits on the fold; the default assumes the fold is centred, which holds
+    for a sheet whose outer ring is the paper edge.
+    """
+    w = sheet.shape[1]
+    cut = int(round(w * at))
+    if cut < 16 or w - cut < 16:
+        raise ValueError(f"gutter at {at:.2f} leaves no page ({w} px wide)")
+    return sheet[:, :cut], sheet[:, cut:]
