@@ -349,3 +349,31 @@ def find_gutter(sheet: np.ndarray, search: tuple[float, float] = (0.35, 0.65),
     lo, hi = int(w * search[0]), int(w * search[1])
     idx = lo + int(np.argmin(profile[lo:hi]))
     return float(idx) / w
+
+
+def lattice_with_fold(frac16: np.ndarray, fold: float, size: tuple[int, int]) -> np.ndarray:
+    """Expand a 4 x 4 lattice into 4 x 5 with its middle column on the measured fold.
+
+    The fold is the one feature a lattice has never sampled: a 4 x 4 grid puts its columns at the
+    thirds, so the crease at the middle of the sheet is interpolated, never constrained. Adding a
+    column there -- and only there -- is what lets the warp straighten a crease that bows 10-40 px.
+
+    The existing lattice is the image of a regular grid under (very nearly) one homography, so the
+    homography fitted from the 16 points to their grid positions is inverted to place the new columns
+    at sheet fractions 0, 1/4, `fold`, 3/4, 1. The fold column therefore lands at 1/2 of the output.
+
+    `frac16` holds 16 points as fractions of the image, `size` is (width, height) in pixels.
+    """
+    w, h = size
+    pts = np.asarray(frac16, np.float64).reshape(-1, 2)
+    if pts.max() <= 1.5:
+        pts = pts * np.array([w, h], np.float64)
+    ideal = np.stack([np.tile(np.arange(4) / 3, 4), np.repeat(np.arange(4) / 3, 4)], axis=1)
+    Hm, _ = cv2.findHomography(pts, ideal, 0)
+    if Hm is None:
+        raise ValueError("the 16 points do not admit a homography")
+    cols = np.array([0.0, 0.25, float(fold), 0.75, 1.0])
+    rows = np.arange(4) / 3
+    grid = np.array([[c, r] for r in rows for c in cols], np.float64)
+    src = cv2.perspectiveTransform(grid.reshape(-1, 1, 2), np.linalg.inv(Hm)).reshape(-1, 2)
+    return src / np.array([w, h], np.float64)

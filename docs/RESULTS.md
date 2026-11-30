@@ -1697,3 +1697,22 @@ zoomed crops is the check.
 | **97 pages** | **136 447** | 133 149 | **+2.5 %** |
 
 `IMG_20260506_225343` is excluded: it is a single page that the quad split into two halves.
+
+## The fold column is worth +2.1 % on spreads
+
+`lattice_with_fold` turns a 4 x 4 lattice into a 4 x 5 whose middle column sits on the measured crease, by
+inverting the homography fitted from the 16 points to their grid positions. Only the fold column is new:
+columns 2 and 4 go to the quarter positions, which the original lattice never sampled either.
+
+Paired comparison, same pages, same split at 0.5, same render size:
+
+| 26 spreads, max_side 3000 | characters |
+|---|---|
+| 4 x 4 lattice, split at centre | 45 581 |
+| **4 x 5 with the fold column** | **46 546 (+965, +2.1 %)** |
+
+**4 x 5 wins on 17 of 26 spreads.** The fold is a real deformation that the 4 x 4 lattice interpolates
+across; constraining it straightens the crease and recovers text near it.
+
+Caveat kept out of the claim: the quad's 44 486 was OCR'd at full resolution while these runs are at 3000,
+so 4 x 5 against the quad is not a clean comparison. Only the paired 4 x 4 -> 4 x 5 delta is.
