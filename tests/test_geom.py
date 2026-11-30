@@ -61,3 +61,22 @@ def test_spread_is_split_at_the_gutter():
     pages = spine.split_spread(page)
     assert len(pages) == 2
     assert pages[0].shape[1] < 420 and pages[1].shape[1] < 420
+
+
+def test_tps_eval_chunking_matches_single_block():
+    """Blocking the TPS evaluation must not change a single value.
+
+    The split exists only to bound memory at 81 points and 3600 px (10 GB -> 1.6 GB), and a mis-set
+    block boundary would silently shift part of the warp rather than fail loudly.
+    """
+    from pageflat.edges import _tps_eval, _tps_fit
+
+    rng = np.random.RandomState(1)
+    src = rng.rand(81, 2)
+    dst = np.stack([np.tile(np.linspace(0, 1, 9), 9), np.repeat(np.linspace(0, 1, 9), 9)], 1)
+    cx, cy = _tps_fit(dst, src[:, 0], src[:, 1], reg=0.0)
+    query = np.stack([np.tile(np.linspace(0, 1, 200), 150), np.repeat(np.linspace(0, 1, 150), 200)], 1)
+    one = _tps_eval(dst, query, cx, cy, budget_mb=1e9)
+    many = _tps_eval(dst, query, cx, cy, budget_mb=64)
+    assert np.array_equal(one[0], many[0])
+    assert np.array_equal(one[1], many[1])

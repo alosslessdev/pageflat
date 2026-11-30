@@ -156,14 +156,29 @@ def _tps_fit(points: np.ndarray, values_x: np.ndarray, values_y: np.ndarray,
     return cx, cy
 
 
-def _tps_eval(points: np.ndarray, query: np.ndarray, cx, cy):
+def _tps_eval(points: np.ndarray, query: np.ndarray, cx, cy, budget_mb: float = 64.0):
+    """Evaluate the spline at `query`, in blocks.
+
+    The kernel is dense -- one row per query point, one column per control point -- so evaluating the
+    whole output grid at once costs `pixels * points * 2 * 8` bytes just to form the differences. At
+    3600 x 2400 with 81 points that is 11 GB and the process is killed (measured: ~10 GB in one call on a
+    19 GB box). Blocking the query keeps the working set near `budget_mb` with identical arithmetic.
+    """
     n = len(points)
-    d2 = ((query[:, None, :] - points[None, :, :]) ** 2).sum(-1)
-    with np.errstate(divide="ignore", invalid="ignore"):
-        K = np.where(d2 > 0, d2 * np.log(np.maximum(d2, 1e-12)), 0.0)
-    P = np.hstack([np.ones((len(query), 1)), query])
-    x = K @ cx[:n] + P @ cx[n:]
-    y = K @ cy[:n] + P @ cy[n:]
+    qn = len(query)
+    block = max(1024, int(budget_mb * 1e6 / max(n, 1) / 24.0))
+    x = np.empty(qn, np.float64)
+    y = np.empty(qn, np.float64)
+    for s in range(0, qn, block):
+        e = min(qn, s + block)
+        q = query[s:e]
+        diff = q[:, None, :] - points[None, :, :]
+        d2 = np.einsum("ijk,ijk->ij", diff, diff)
+        with np.errstate(divide="ignore", invalid="ignore"):
+            K = np.where(d2 > 0, d2 * np.log(np.maximum(d2, 1e-12)), 0.0)
+        P = np.hstack([np.ones((len(q), 1)), q])
+        x[s:e] = K @ cx[:n] + P @ cx[n:]
+        y[s:e] = K @ cy[:n] + P @ cy[n:]
     return x, y
 
 

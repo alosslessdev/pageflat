@@ -1883,3 +1883,20 @@ sparse and curvature is high -- which is the fold and the corners, not these 9-p
 
 That is the argument for the VLM's adaptive density: spend points on the fold and the four corners, where a
 kink cannot be interpolated at all, and leave the straight runs to the polyline.
+
+## The 81-point OOM is fixed: 10 GB to 1.65 GB, identical output
+
+`_tps_eval` formed the whole kernel at once: `pixels x points x 2` float64 differences before it even built
+`d2`. At 3600 x 2400 with 81 points that is **11 GB**, and D0 measured the process dying at ~10 GB on a 19 GB
+box -- it had to ship a chunked workaround to finish its page.
+
+The query is now evaluated in blocks sized to a memory budget (64 MB of working set by default). Measured:
+
+| | before | after |
+|---|---|---|
+| peak RSS, 81 points at max_side 3600 | ~10 GB, killed | **1.65 GB** |
+| time | -- | 21.7 s |
+
+The arithmetic is unchanged: block boundaries only slice the query, and the chunked result is **bit-identical**
+to a single-block evaluation (`np.array_equal`, max absolute difference 0.0e+00). A test pins that, because a
+mis-set boundary would shift part of a warp silently rather than fail.
