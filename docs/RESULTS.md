@@ -1494,3 +1494,26 @@ So the ring genuinely sits a little outside the paper, and the sliver of table a
 costs 5 % of the text. The band barely moves (0.60 to 0.61), so this is a free gain on the metric that
 matters. k = 0.96 was already worse in the probe (14 569 against 14 778 on ten pages), so 0.98 is at or
 near the optimum and should be the default.
+
+## The lattice beats the quad: +6.6 %
+
+With all 100 pages annotated as genuine 4 x 4 lattices and the 2 % inset in place, on the **94 pages
+that have both a lattice and a quad output**:
+
+| | UV lattice | mask quad |
+|---|---|---|
+| characters | **118 568** | 111 190 (**+7 378, +6.6 %**) |
+| pages where the lattice wins | **47** | 47 |
+| band median | 0.61 | 0.40 |
+| pages over 0.5 | 61 | 35 |
+
+The lattice is now ahead on text. It is still worse on the band (0.61 against 0.40), and that is
+expected rather than a defect: the lattice's outer ring follows the page's own paper edge, so the frame
+is the whole page including its white margin, while the mask quad is inset and its border falls in that
+margin. The band metric rewards a clean paper border, which the quad gets by cropping the page slightly.
+Text is the objective that matters and the lattice is ahead on it.
+
+Getting here required four fixes, all of them mine: the transposed destination grid, the orientation
+label applied as a rotation, treating perimeter walks as lattices, and the ring sitting outside the paper.
+The route only became measurable once the annotations were actual lattices -- 76 of the first 97
+collected entries were not.

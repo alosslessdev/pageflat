@@ -91,6 +91,18 @@ Choose the rotation by OCR. This is not the earlier unreliable attempt: on these
 between rotations is 0 against 3000 characters, not 20 %. `work/uv_score3.py` picks from a
 downscaled OCR then scores once at full size, and records the pick distribution.
 
+## FINAL RESULT
+
+| on 94 pages with lattice and quad | UV lattice | mask quad |
+|---|---|---|
+| characters | **118 568** | 111 190 (**+6.6 %**) |
+| pages where lattice wins | **47 of 94** | 47 |
+| band median | 0.61 | 0.40 |
+
+**The lattice beats the quad on text.** Band is worse by construction: the lattice frame is the whole page
+including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
+`work/uv_score4.py` -> `work/uv_score4_out.txt`.
+
 ## CURRENT NUMBERS
 
 - **76 of 100** pages now have a genuine 4x4 lattice; **24 remain** (`work/uv_remaining.json`, 6 batches of 4).
