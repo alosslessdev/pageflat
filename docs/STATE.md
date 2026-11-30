@@ -112,8 +112,14 @@ With `split_spread` (cut the rectified sheet at the gutter into two pages):
 | 27 spreads, split | 47 680 | 45 361 | +5.1 %, wins 14 |
 | **98 pages** | **136 792** | 134 024 | **+2.1 %**, wins 45 |
 
-Unsplitted spreads are -34.4 %, so splitting is the whole difference. Next: annotate the fold with a
-4 x 5 lattice (middle column on the gutter) so the split position is measured, not assumed. Band is worse by construction: the lattice frame is the whole page
+Unsplitted spreads are -34.4 %, so splitting is the whole difference.
+
+`find_gutter` detects the crease (+1058 on 27 spreads, fold is 8.8 % off centre median) but **clips content**
+on individual pages -- on 122528 it cut 4.5 % in and severed a headline. So `pageflat.lattice` splits at 0.5
+by default; `--detect-fold` is opt-in, `--split-at` takes an annotated fold.
+
+Next: annotate the fold with a 4 x 5 lattice (middle column on the gutter) so the split is measured by a
+human and the crease is straightened by the warp. Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 

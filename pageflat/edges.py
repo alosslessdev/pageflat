@@ -325,3 +325,27 @@ def split_spread(sheet: np.ndarray, at: float = 0.5) -> tuple[np.ndarray, np.nda
     if cut < 16 or w - cut < 16:
         raise ValueError(f"gutter at {at:.2f} leaves no page ({w} px wide)")
     return sheet[:, :cut], sheet[:, cut:]
+
+
+def find_gutter(sheet: np.ndarray, search: tuple[float, float] = (0.35, 0.65),
+                band: float = 0.6) -> float:
+    """Locate the fold of a rectified two-page sheet, as a fraction of its width.
+
+    The fold is a vertical crease: a dark line of shadow running the height of the sheet, with
+    brighter paper either side. Averaging brightness down the middle `band` of the height suppresses
+    text (which is sparse per row) and leaves the crease, which is present in every row.
+
+    The search window is wide enough to hold a fold that the annotator's ring put off-centre, and
+    narrow enough to exclude the sheet's own edges, which are also dark.
+    """
+    h, w = sheet.shape[:2]
+    if h < 8 or w < 32:
+        raise ValueError(f"sheet too small to locate a gutter ({w}x{h})")
+    y0, y1 = int(h * (0.5 - band / 2)), int(h * (0.5 + band / 2))
+    grey = cv2.cvtColor(sheet[y0:y1], cv2.COLOR_BGR2GRAY).astype(np.float32)
+    profile = grey.mean(axis=0)
+    k = max(3, w // 200) | 1
+    profile = cv2.GaussianBlur(profile.reshape(1, -1), (k, 1), 0).ravel()
+    lo, hi = int(w * search[0]), int(w * search[1])
+    idx = lo + int(np.argmin(profile[lo:hi]))
+    return float(idx) / w

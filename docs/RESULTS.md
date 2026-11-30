@@ -1616,3 +1616,29 @@ The fold sits at the middle of the sheet. A 4 x 4 lattice has columns at the thi
 the fold and the warp cannot straighten it. The next annotation contract must be **4 rows x 5 columns
 with the middle column on the fold**, which both straightens the gutter and makes the split position a
 measured quantity rather than an assumed 0.5.
+
+### The detected fold gains characters but severs content, so the centre is the default
+
+`find_gutter` locates the crease by column brightness and is accurate to 2 px on a synthetic sheet. On the
+27 spreads, splitting at the detected fold scores **48 738 against 47 680 at the centre (+1 058)**, and the
+fold is genuinely off-centre -- a median of **8.8 % of the width**, up to 15 %.
+
+But it is not trustworthy per page. On `IMG_20251229_122528` it chose 0.455, cutting 4.5 % into the left
+page: OCR then reads `cuando el cobr` and `se convierte e`, with the headline's last characters gone. At
+0.5 the same page reads `cuando el cobre` / `Se convierte en`, complete.
+
+So `pageflat.lattice` splits at 0.5 by default, with `--detect-fold` opt-in and `--split-at` for an
+annotated fold. A character count is not worth severing a headline -- that is the content-preservation
+failure this whole effort is about.
+
+### Totals with the split
+
+| subset | lattice | quad | delta |
+|---|---|---|---|
+| 71 single pages | 89 112 | 88 663 | +0.5 % |
+| 27 spreads, split at centre | 47 680 | 45 361 | +5.1 % |
+| **98 pages** | **136 792** | 134 024 | **+2.1 %** |
+
+The right fix for the fold is not detection but annotation: a **4 x 5 lattice whose middle column lies on
+the gutter**, which both straightens the crease in the warp and makes the split position measured by a
+human rather than guessed by a brightness profile.
