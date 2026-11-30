@@ -1451,3 +1451,30 @@ lattice of interior points whose outer ring is the page boundary**, with no peri
 
 That is the clean next step, and it is cheap now that the pipeline is right — the warp is at parity, the
 scorer handles units, shapes and orientation, and the only thing left is asking 56 pages again.
+
+## Parity confirmed at 53 pages, and the ring sits slightly outside the page
+
+With the annotators' corrections folded in, the usable-lattice set reached **53 pages with an image**
+(76 of 100 annotations are now genuine lattices; 24 pages remain unannotated):
+
+**65 972 characters against the quad's 66 002 — a difference of 30 in 66 000 (0.05 %). The lattice wins
+26 of 53 pages.**
+
+That is exact parity, not a win, and it is the honest ceiling of the current annotation quality.
+
+The remaining defect is the band: 0.61 against 0.40. Insetting the ring toward the centroid by scaling
+the lattice about its centre shows what it is:
+
+| inset | chars (10 pages) | band median |
+|---|---|---|
+| k = 1.00 | 13 353 | 0.53 |
+| k = 0.99 | 13 917 | 0.54 |
+| k = 0.98 | **14 778** | 0.56 |
+| k = 0.96 | 14 569 | 0.59 |
+
+Characters rise 10.7 % at k = 0.98 — the ring is slightly *outside* the paper, so the frame includes a
+sliver of table and neighbouring sheet, and OCR pays for it. The band rises with the inset because print
+then reaches the frame edge, so band and characters pull in opposite directions; characters are the
+objective that matters and the band is a crop-quality proxy.
+
+Ten pages is a small sample: this needs the full usable set before it is a decision.

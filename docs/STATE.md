@@ -91,6 +91,14 @@ Choose the rotation by OCR. This is not the earlier unreliable attempt: on these
 between rotations is 0 against 3000 characters, not 20 %. `work/uv_score3.py` picks from a
 downscaled OCR then scores once at full size, and records the pick distribution.
 
+## CURRENT NUMBERS
+
+- **76 of 100** pages now have a genuine 4x4 lattice; **24 remain** (`work/uv_remaining.json`, 6 batches of 4).
+- 53 pages with both a lattice and an image: **65 972 chars vs quad 66 002 (parity, -30)**, lattice wins 26/53.
+- Band 0.61 vs quad 0.40. Inset experiment (10 pages): k=0.98 gives +10.7 % chars (13353 -> 14778) but band
+  0.53 -> 0.56. Needs the full set before deciding.
+- Six agents died on a billing 402 (N02/N06/N07/N08/N10/N17) and were re-spawned as N02b/N06b/N07b/N08b/N10b/N17b.
+
 ## HEADLINE RESULT (lattice route)
 
 | on 41 genuine 4x4 lattices | UV lattice | mask quad |
