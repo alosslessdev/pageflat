@@ -1353,3 +1353,29 @@ mask quad**, and it came from the two things the UV framing supplies that a peri
 interior points constraining the middle of the page, and an outer ring that *is* the page boundary so
 the plate fills the frame. Perspective correction is implicit in it, confirmed earlier on a synthetic
 homography.
+
+## Aspect from the quad does not help, and orientation is now the dominant defect
+
+Two variants of the lattice warp, on the same ten pages, with the rotation heuristic removed so it
+cannot mask anything:
+
+| variant | characters | vs quad 16672 |
+|---|---|---|
+| lattice-derived aspect, no rotation step | 12708 | −3964 |
+| quad-derived aspect, no rotation step | 11451 | −5221 |
+| lattice aspect **with** the OCR rotation step | 14250 | −2422 |
+
+**Aspect from the mask quad is not better** — 11451 against 12708 for the lattice's own spacing, so the
+idea that the quad knows the page's shape better does not show up here in characters. What the table
+does show is that removing the rotation step costs 1500 characters (12708 against 14250), so **the
+lattices are being written in image orientation, not page orientation**, and the OCR heuristic has been
+repairing them.
+
+That heuristic cannot be relied on either: on `IMG_20260506_224729` the four rotations score
+**49138 / 69892 / 65318 / 53284** — all similar, because upside-down text OCRs to similar garbage in
+every orientation, and the top score is the *wrong* one.
+
+**So the real contract is missing from the annotation**: the lattice's first row must be the page's
+**readable** top. Every agent was asked for row-major from the page's top-left, and most read that as
+"top of the image". With that enforced, the warp needs no rotation guess at all, and the 1500 characters
+currently recovered by a heuristic become structural.

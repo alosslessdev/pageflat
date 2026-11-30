@@ -193,7 +193,8 @@ def tps_dewarp(img: np.ndarray, src_pts, dst_pts, out_size, regulariser: float =
 
 
 def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
-                  max_side: int = 2400, pad: float = 0.02) -> np.ndarray:
+                  max_side: int = 2400, pad: float = 0.02,
+                  aspect: float | None = None) -> np.ndarray:
     """Rectify by mapping annotated **interior** grid points to an even grid.
 
     This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
@@ -202,7 +203,8 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     interior point constrains the interior, so a bulge in the middle of the page is
     corrected rather than interpolated across.
 
-    `grid_pts` is row-major, len == rows * cols, in source pixels.
+    `grid_pts` is row-major, len == rows * cols, in source pixels. `aspect` (width/height
+    of the true page, e.g. from the mask quad) overrides the size the lattice implies.
     """
     pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
     if not np.isfinite(pts).all():
@@ -217,6 +219,15 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     lim = 4.0 * max(img.shape[:2])
     if not (1 < width < lim) or not (1 < height < lim):
         raise ValueError(f"implausible lattice span {width:.0f}x{height:.0f}")
+    if aspect:
+        # The lattice's own spacing is a poor estimate of the page's shape: annotators
+        # place points on features, not on a ruler, so the median spacing can be off by
+        # tens of percent and the output comes out stretched. The page mask gives a much
+        # better aspect ratio, so take the size from it and let the lattice supply only
+        # the deformation.
+        diag = float(np.hypot(width, height))
+        height = diag / float(np.hypot(aspect, 1.0))
+        width = aspect * height
     scale = min(1.0, max_side / max(width, height))
     out_w = max(32, int(round(width * scale * (1 + 2 * pad))))
     out_h = max(32, int(round(height * scale * (1 + 2 * pad))))
