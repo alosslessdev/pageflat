@@ -193,7 +193,7 @@ def tps_dewarp(img: np.ndarray, src_pts, dst_pts, out_size, regulariser: float =
 
 
 def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
-                  max_side: int = 2400, pad: float = 0.02,
+                  max_side: int = 2400, pad: float = 0.0,
                   aspect: float | None = None) -> np.ndarray:
     """Rectify by mapping annotated **interior** grid points to an even grid.
 
@@ -205,6 +205,10 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
 
     `grid_pts` is row-major, len == rows * cols, in source pixels. `aspect` (width/height
     of the true page, e.g. from the mask quad) overrides the size the lattice implies.
+
+    `pad` must be zero when the lattice's outer ring is the page boundary: a padded frame
+    is filled with flat colour, which measures as background (band median 0.91 with 2 %
+    padding against 0.57 without, on the same pages).
     """
     pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
     if not np.isfinite(pts).all():

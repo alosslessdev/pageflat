@@ -1379,3 +1379,18 @@ every orientation, and the top score is the *wrong* one.
 **readable** top. Every agent was asked for row-major from the page's top-left, and most read that as
 "top of the image". With that enforced, the warp needs no rotation guess at all, and the 1500 characters
 currently recovered by a heuristic become structural.
+
+## Two defects in the lattice warp, found by scoring it
+
+**1. `tps_dewarp` could never have run.** It assigned a two-column target array into a one-column
+right-hand side, so every call raised. Rewritten to fit the inverse map (destination -> source) and
+sample it, which is what a remap needs.
+
+**2. The padded frame measured as background.** `tps_from_grid` padded the output by 2 % and filled the
+margin with flat median colour. With the lattice's outer ring being the page boundary, that margin is
+not page at all, and it dominated the band metric: **median band 0.91 with padding against 0.57
+without**, and pages over 0.5 went **18 of 18 down to 13**. The default is now `pad=0`, with the reason
+recorded beside it.
+
+Neither was visible until the lattice was scored end to end, which is the argument for scoring it on
+real pages rather than trusting the synthetic check that only verified geometry.
