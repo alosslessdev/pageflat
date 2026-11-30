@@ -1251,3 +1251,36 @@ next step, if this is picked up again, is not better annotation but a different 
 control points as *interior* constraints (a thin-plate spline through them) instead of reconstructing a
 rectangle from a perimeter walk, which is the formulation the ACPR and DocReal papers actually use and
 the one `edges.tps_dewarp` already contains but has never been evaluated end to end.
+
+## Why the control-point warp fails: three candidates, all eliminated
+
+The skew is visible in the output, so the question is which part of the correspondence is wrong.
+`dewarp_with_control_points` pairs **by index**: reference point *i* sits at position *i/N* around the
+reference rectangle's perimeter, walk point *i* is wherever the model started. Three candidates follow,
+and each was measured.
+
+| candidate | test | result |
+|---|---|---|
+| walk runs the wrong way round | signed area of every walk | **eliminated** — all walks are clockwise, matching the reference |
+| walk does not start at the page's top-left corner | distance from walk[0] to the bbox top-left | **real but not decisive**: `224508` starts 586 px away on a 5249 px page; others start exactly on it |
+| walk points are unevenly spaced, so pairing drifts mid-edge | rotate each walk to start at its top-left, force clockwise, resample evenly by arc length | **negative**: on the 10 worst pages, 6532 → 3175 characters (−3357) |
+
+The spacing fix helped where it was aimed (2 of 4 sampled pages gained +345 and +436 characters) and
+then **destroyed pages that were already working** — 1517 → 233, 1434 → 488, 1395 → 156 — for a net
+loss of 3357 characters across the ten. Band was unchanged (7.49 → 7.52).
+
+So the index-correspondence theory is wrong, or at least not the dominant term, and it must not be
+shipped.
+
+**What is actually known:** the control-point path interpolates a **scattered field** from a perimeter
+walk with `griddata` (linear), so the interior is whatever linear interpolation across that walk
+produces. The quad path is an exact projective transform between four corner correspondences, which by
+construction maps straight lines to straight lines. A scattered linear field does not, so any bulge or
+irregularity in the walk becomes a shear inside the page — which is exactly the skew the photographs
+show, and would explain why more precise walks did not help: they are precise about *where the edge
+is*, not about the transformation the edge induces.
+
+That reframes the remaining work: the fix is not a better walk or a better ordering, but a different
+interpolation — a thin-plate spline through the points (`edges.tps_dewarp`, already present and never
+evaluated) or a Coons patch, both of which handle a perimeter properly where linear scattered
+interpolation does not.
