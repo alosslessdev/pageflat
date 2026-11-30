@@ -1757,3 +1757,36 @@ lattices, same pages, same fold handling:
 Inset 0 was better on only 3 of 14. So the crop earns its keep even when the ring is on the measured paper
 edge -- the frame still carries the page's shadow and the curl at its border. `inset=0.02` stays the default,
 and the agent that pre-expanded its lattice is the outlier, not the rule.
+
+## Verified 4 x 5 lattices: what the derived proposal was destroying
+
+Seven VLM agents verified a 20-point lattice per spread on zoomed renders, correcting the ring to the paper
+edge and column 3 to the measured crease. Every correction was a place where the proposal, inferred by
+inverting a homography, carried the homography's error into the page:
+
+| page | what the derived proposal did | found by |
+|---|---|---|
+| 224210 | cut ran through page 17's left badges | L1 |
+| 224351 | cut clipped page 49's left column | L1 |
+| 225300 | cut ran ~60 px inside the fold, clipping an `acer` logo and footer | L4 |
+| 225318 | curled corner dragged a sliver of the neighbouring page across the top | L5 |
+| 225038 / 225045 | fold column ~100 px off, with the opposite slope | L2 |
+| 122504 | right edge 150-310 px out on the tablecloth | L0 |
+| 225358 | proposal dots sat on the lower page's green border | L5 |
+
+Three agents independently reported the derived fold column had the **tilt reversed**. That is the signature
+of the method: the proposal was the homography's idea of where the fold must be, and the fold is a physical
+crease that bows.
+
+### The configuration that works
+
+4 x 5 lattice, column 3 on the measured crease, crease kept at its measured fraction (`fold_columns`), split
+at that fraction, 2 % inset. On the 22 spreads verified when this was measured:
+
+| 22 spreads, max_side 3000 | characters |
+|---|---|
+| 4 x 4, split at centre | 37 312 |
+| quad (p1 + p2) | 36 866 |
+| **4 x 5 with the fold column at its true fraction** | **40 030 (+7.3 % over 4 x 4, +8.6 % over the quad)** |
+
+Beats 4 x 4 on 18 of 22 and the quad on 13 of 22.
