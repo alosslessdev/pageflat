@@ -74,6 +74,17 @@ quad, 10 are within 80–100 %, and 50 produce less than half** (median 76 chara
 The failures are near-zero, which is the signature of a sideways page: annotators split on the
 orientation convention, so pages whose lattice was written in image orientation come out rotated.
 
+### The real defect: 55 of 97 "lattices" are not lattices
+
+Checked every entry for being a 4x4 grid (median spacing in x over y between 0.4 and 2.5):
+**only 42 of 97 are usable; 55 are degenerate strips.** Their first eight points share one
+coordinate -- e.g. `IMG_20260506_224629` has points 0–7 all at y≈0.196 with x running 0.14→0.83 --
+so the annotator returned a **perimeter walk**, not an interior lattice, and reshaping it to 4x4
+gives a 608x2400 strip. That is why the run looked catastrophic: 55 strips averaged in with 42
+good pages. Rotation was never the issue (best-of-four made it worse: 40367 against 48874).
+
+Scorer for the usable subset: `work/uv_score4.py` -> `work/uv_score4_out.txt`.
+
 ### The fix being measured
 
 Choose the rotation by OCR. This is not the earlier unreliable attempt: on these pages the spread
