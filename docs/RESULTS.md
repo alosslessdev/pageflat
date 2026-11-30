@@ -1478,3 +1478,19 @@ then reaches the frame edge, so band and characters pull in opposite directions;
 objective that matters and the band is a crop-quality proxy.
 
 Ten pages is a small sample: this needs the full usable set before it is a decision.
+
+### The inset holds at scale: +5.1 % characters
+
+The ten-page probe was not noise. On **all 76 usable lattices**:
+
+| | k = 1.00 | k = 0.98 |
+|---|---|---|
+| characters | 97 233 | **102 154 (+4 921, +5.1 %)** |
+| band median | 0.60 | 0.61 |
+| pages over 0.5 | 51 | 51 |
+| pages where k = 0.98 wins | — | **48 of 76** |
+
+So the ring genuinely sits a little outside the paper, and the sliver of table and neighbouring sheet
+costs 5 % of the text. The band barely moves (0.60 to 0.61), so this is a free gain on the metric that
+matters. k = 0.96 was already worse in the probe (14 569 against 14 778 on ten pages), so 0.98 is at or
+near the optimum and should be the default.

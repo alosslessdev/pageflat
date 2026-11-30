@@ -95,8 +95,8 @@ downscaled OCR then scores once at full size, and records the pick distribution.
 
 - **76 of 100** pages now have a genuine 4x4 lattice; **24 remain** (`work/uv_remaining.json`, 6 batches of 4).
 - 53 pages with both a lattice and an image: **65 972 chars vs quad 66 002 (parity, -30)**, lattice wins 26/53.
-- Band 0.61 vs quad 0.40. Inset experiment (10 pages): k=0.98 gives +10.7 % chars (13353 -> 14778) but band
-  0.53 -> 0.56. Needs the full set before deciding.
+- Inset **k=0.98 adopted**: full 76 pages, 97233 -> 102154 chars (+5.1 %), band 0.60 -> 0.61, wins 48/76.
+  k=0.96 is worse. Make 0.98 the default in the lattice warp.
 - Six agents died on a billing 402 (N02/N06/N07/N08/N10/N17) and were re-spawned as N02b/N06b/N07b/N08b/N10b/N17b.
 
 ## HEADLINE RESULT (lattice route)
