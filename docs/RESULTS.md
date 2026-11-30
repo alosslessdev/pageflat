@@ -1716,3 +1716,29 @@ across; constraining it straightens the crease and recovers text near it.
 
 Caveat kept out of the claim: the quad's 44 486 was OCR'd at full resolution while these runs are at 3000,
 so 4 x 5 against the quad is not a clean comparison. Only the paired 4 x 4 -> 4 x 5 delta is.
+
+## The fold column helps only if the fold keeps its own fraction
+
+Putting a column on the crease is not enough: `lattice_with_fold` mapped that column to 0.5 of the output,
+so a crease sitting at 0.46 widened the left page and squeezed the right, text included. It straightened the
+crease by distorting the pages.
+
+`fold_columns(fold)` gives the destination fractions that keep the crease at its measured position while
+making it vertical (0, f/2, f, (1+f)/2, 1), and the split happens at f.
+
+On the 10 pages verified so far, same source, same render size:
+
+| 10 pages | characters | vs 4 x 4 |
+|---|---|---|
+| 4 x 4, split at centre | 10 995 | -- |
+| 4 x 5 derived, fold forced to 0.5 | 11 486 | +491 |
+| 4 x 5 verified, fold forced to 0.5 | 11 327 | +332 |
+| **4 x 5 verified, fold at true fraction** | **11 635** | **+640 (+5.8 %)** |
+
+Two lessons, both about my own constructions:
+
+1. **More accurate annotation scored worse than a derived guess** (11 327 against 11 486) -- because accuracy
+   in the fold column exposes the distortion that the guessed column shared. The measurement was right to
+   report it.
+2. **Constraining a feature to a convenient place is not the same as constraining it.** The fold is at 0.46
+   or 0.52, not 0.50; forcing it to the middle trades text for a straight line.

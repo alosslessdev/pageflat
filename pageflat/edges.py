@@ -194,7 +194,8 @@ def tps_dewarp(img: np.ndarray, src_pts, dst_pts, out_size, regulariser: float =
 
 def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
                   max_side: int = 2400, pad: float = 0.0,
-                  aspect: float | None = None, inset: float = 0.02) -> np.ndarray:
+                  aspect: float | None = None, inset: float = 0.02,
+                  dst_cols=None, dst_rows=None) -> np.ndarray:
     """Rectify by mapping annotated **interior** grid points to an even grid.
 
     This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
@@ -209,6 +210,12 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     `pad` must be zero when the lattice's outer ring is the page boundary: a padded frame
     is filled with flat colour, which measures as background (band median 0.91 with 2 %
     padding against 0.57 without, on the same pages).
+
+    `dst_cols` / `dst_rows` place the lattice's columns and rows at explicit fractions of the
+    output instead of evenly. This matters when a column sits on a feature that is not centred --
+    a spread's fold, say: forcing the fold to 0.5 straightens the crease but widens one page and
+    squeezes the other, and the text with it. Giving the fold its true fraction keeps each page's
+    width and still makes the crease vertical.
 
     `inset` scales the lattice about its centroid before warping, i.e. crops that fraction
     from every side. Annotators put the ring on the paper edge, but the measured edge is
@@ -246,8 +253,21 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     out_w = max(32, int(round(width * scale * (1 + 2 * pad))))
     out_h = max(32, int(round(height * scale * (1 + 2 * pad))))
     mx, my = out_w * pad, out_h * pad
-    xs = np.linspace(mx, out_w - 1 - mx, cols)
-    ys = np.linspace(my, out_h - 1 - my, rows)
+    inner_w, inner_h = out_w - 1 - 2 * mx, out_h - 1 - 2 * my
+    if dst_cols is None:
+        xs = np.linspace(mx, out_w - 1 - mx, cols)
+    else:
+        cf = np.asarray(dst_cols, np.float64).reshape(-1)
+        if cf.size != cols:
+            raise ValueError(f"dst_cols has {cf.size} entries, lattice has {cols} columns")
+        xs = mx + inner_w * cf
+    if dst_rows is None:
+        ys = np.linspace(my, out_h - 1 - my, rows)
+    else:
+        rf = np.asarray(dst_rows, np.float64).reshape(-1)
+        if rf.size != rows:
+            raise ValueError(f"dst_rows has {rf.size} entries, lattice has {rows} rows")
+        ys = my + inner_h * rf
     # row-major lattice: point k is at (row k // cols, column k % cols), so x must
     # advance fastest. Building it the other way round transposes and mirrors the
     # page -- caught by an annotator who ran the warp and saw mirrored text.
@@ -372,8 +392,20 @@ def lattice_with_fold(frac16: np.ndarray, fold: float, size: tuple[int, int]) ->
     Hm, _ = cv2.findHomography(pts, ideal, 0)
     if Hm is None:
         raise ValueError("the 16 points do not admit a homography")
-    cols = np.array([0.0, 0.25, float(fold), 0.75, 1.0])
+    fold = float(np.clip(fold, 0.2, 0.8))
+    # source columns: each page split evenly between its edge and the fold
+    src_cols = np.array([0.0, fold / 2, fold, (1 + fold) / 2, 1.0])
     rows = np.arange(4) / 3
-    grid = np.array([[c, r] for r in rows for c in cols], np.float64)
+    grid = np.array([[c, r] for r in rows for c in src_cols], np.float64)
     src = cv2.perspectiveTransform(grid.reshape(-1, 1, 2), np.linalg.inv(Hm)).reshape(-1, 2)
     return src / np.array([w, h], np.float64)
+
+
+def fold_columns(fold: float) -> np.ndarray:
+    """Destination column fractions that keep a fold at `fold` of the sheet width.
+
+    Pair with `lattice_with_fold`: the source columns sit at the fold's true position, so the
+    destination must too, or the two pages are stretched to a 50/50 split they do not have.
+    """
+    f = float(np.clip(fold, 0.2, 0.8))
+    return np.array([0.0, f / 2, f, (1 + f) / 2, 1.0])

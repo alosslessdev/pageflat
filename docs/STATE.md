@@ -125,8 +125,10 @@ is correct and the brightness heuristic's 8.8 % error was the entire problem. It
 
 Totals, split at centre: 71 single pages +0.5 %, 26 spreads +6.4 %, **97 pages +2.5 %** (136447 vs 133149).
 
-Next: 4 x 5 lattice with the middle column on the fold, so the crease (which bows 10-40 px) is straightened
-by the warp rather than only cut. Band is worse by construction: the lattice frame is the whole page
+**4 x 5 with a column on the fold (done):** derived fold column +965 on 26 spreads (+2.1 %, 17 wins).
+On 10 verified pages: 4x4 10995, derived 11486, verified-forced-to-middle 11327, **verified at true fraction
+11635 (+5.8 %)**. Keeping the fold at its measured fraction (`fold_columns`) beats forcing it to 0.5 by +308;
+forcing it straightens the crease by stretching the pages. Waiting on L0-L3 to complete all 26 verified. Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 
