@@ -137,147 +137,86 @@ def sides_from_annotation(entry: dict, w: int, h: int) -> dict[str, np.ndarray]:
     return out
 
 
-def tps_dewarp(img: np.ndarray, src_pts: np.ndarray, dst_pts: np.ndarray,
-               out_size: tuple[int, int], regulariser: float = 0.0) -> np.ndarray:
-    """Thin-plate-spline dewarp through annotated control points.
+def _tps_fit(points: np.ndarray, values_x: np.ndarray, values_y: np.ndarray,
+             reg: float = 0.0):
+    """Thin-plate-spline coefficients for the two coordinate functions."""
+    n = len(points)
+    d2 = ((points[:, None, :] - points[None, :, :]) ** 2).sum(-1)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        K = np.where(d2 > 0, d2 * np.log(np.maximum(d2, 1e-12)), 0.0)
+    K = K + reg * np.eye(n)
+    P = np.hstack([np.ones((n, 1)), points])
+    A = np.zeros((n + 3, n + 3))
+    A[:n, :n] = K
+    A[:n, n:] = P
+    A[n:, :n] = P.T
+    zero = np.zeros(3)
+    cx = np.linalg.lstsq(A, np.concatenate([values_x, zero]), rcond=None)[0]
+    cy = np.linalg.lstsq(A, np.concatenate([values_y, zero]), rcond=None)[0]
+    return cx, cy
 
-    This is the control-point route the IEEE method (DocReal, WACV 2024) and the ACPR
-    paper it descends from share: a set of points identified on the page, each with the
-    position it should occupy, and a smooth interpolant between them. Unlike the Coons
-    patch it also fixes *interior* deformation, which is what a page resting on a curved
-    object actually needs -- boundary curves alone cannot straighten a text line that is
-    flat at both ends and bowed in the middle.
 
-    src_pts/dst_pts are (N, 2) in pixels; the spline is fitted on normalised
-    coordinates for conditioning.
+def _tps_eval(points: np.ndarray, query: np.ndarray, cx, cy):
+    n = len(points)
+    d2 = ((query[:, None, :] - points[None, :, :]) ** 2).sum(-1)
+    with np.errstate(divide="ignore", invalid="ignore"):
+        K = np.where(d2 > 0, d2 * np.log(np.maximum(d2, 1e-12)), 0.0)
+    P = np.hstack([np.ones((len(query), 1)), query])
+    x = K @ cx[:n] + P @ cx[n:]
+    y = K @ cy[:n] + P @ cy[n:]
+    return x, y
+
+
+def tps_dewarp(img: np.ndarray, src_pts, dst_pts, out_size, regulariser: float = 0.0):
+    """Thin-plate-spline dewarp through matched points.
+
+    The spline is fitted on the **inverse** correspondence (destination -> source) and then
+    sampled on the output grid, which is what a remap needs. An earlier version fitted the
+    forward map and then tried to invert it by sampling, and never ran at all: it assigned a
+    two-column target array into a one-column right-hand side.
     """
     src = np.asarray(src_pts, np.float64)
     dst = np.asarray(dst_pts, np.float64)
     if len(src) < 4 or len(src) != len(dst):
-        raise ValueError("thin-plate spline needs at least four matched control points")
-
-    def normalise(p, w, h):
-        return p / np.array([w, h], np.float64) * 2.0 - 1.0
-
+        raise ValueError("thin-plate spline needs at least four matched points")
     h, w = img.shape[:2]
-    s_n = normalise(src, w, h)
-    d_n = normalise(dst, w, h)
-
-    def kernel(r2):
-        with np.errstate(divide="ignore", invalid="ignore"):
-            return np.where(r2 > 0, r2 * np.log(r2), 0.0)
-
-    def fit(points):
-        n = len(points)
-        d2 = ((points[:, None, :] - points[None, :, :]) ** 2).sum(-1)
-        K = kernel(d2) + regulariser * np.eye(n)
-        P = np.hstack([np.ones((n, 1)), points])
-        A = np.zeros((n + 3, n + 3))
-        A[:n, :n] = K
-        A[:n, n:] = P
-        A[n:, :n] = P.T
-        return A, P
-
-    out_w, out_h = out_size
-    gx, gy = np.meshgrid(np.linspace(-1.0, 1.0, out_w), np.linspace(-1.0, 1.0, out_h))
-    grid = np.stack([gx.ravel(), gy.ravel()], axis=1)
-
-    maps = []
-    for target in (d_n, s_n):
-        A, P = fit(s_n)
-        b = np.zeros(len(s_n) + 3)
-        b[: len(s_n)] = target
-        # solve for the coefficients that map control points -> target, then evaluate
-        coeff = np.linalg.lstsq(A, b, rcond=None)[0]
-        d2 = ((grid[:, None, :] - s_n[None, :, :]) ** 2).sum(-1)
-        gk = kernel(d2)
-        vals = gk @ coeff[: len(s_n)] + np.hstack([np.ones((len(grid), 1)), grid]) @ coeff[len(s_n):]
-        maps.append(vals.reshape(out_h, out_w))
-
-    # forward spline (src -> dst) gives the target coordinates of each source pixel;
-    # invert by remapping from the forward grid to sample the source.
-    fx, fy = maps[0], maps[1]
-    xs = ((fx + 1.0) * 0.5 * out_w).astype(np.float32)
-    ys = ((fy + 1.0) * 0.5 * out_h).astype(np.float32)
-    return cv2.remap(img, xs, ys, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+    # condition the fit on normalised coordinates, both sides in their own frame
+    s_n = src / np.array([w, h], np.float64)
+    d_n = dst / np.array([out_size[0], out_size[1]], np.float64)
+    cx, cy = _tps_fit(d_n, s_n[:, 0], s_n[:, 1], reg=regulariser * len(src))
+    gx, gy = np.meshgrid(np.linspace(0, 1, out_size[0]), np.linspace(0, 1, out_size[1]))
+    q = np.stack([gx.ravel(), gy.ravel()], axis=1)
+    mx, my = _tps_eval(d_n, q, cx, cy)
+    map_x = (mx * w).reshape(out_size[1], out_size[0]).astype(np.float32)
+    map_y = (my * h).reshape(out_size[1], out_size[0]).astype(np.float32)
+    return cv2.remap(img, map_x, map_y, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 
 
-def dewarp_with_control_points(img: np.ndarray, control_points, out_size=None,
-                               max_side: int = 3200) -> np.ndarray:
-    """Faithful port of Xie et al., "Document Dewarping with Control Points" (ICDAR 2021,
-    github.com/gwxie/Document-Dewarping-with-Control-Points).
+def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
+                  max_side: int = 2400, pad: float = 0.02) -> np.ndarray:
+    """Rectify by mapping annotated **interior** grid points to an even grid.
 
-    That repository keeps only the *border* of its fiducial grid (`get_matric_edge`),
-    spaces the reference points evenly on a rectangle, scatters the control points at
-    those references with linear interpolation, and remaps. Two consequences matter
-    here: the annotation is a closed polygon walk around the page edge, and uneven
-    spacing between annotated points is harmless because the reference spacing is what
-    the remap is built on.
+    This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
+    on the page's own surface -- at printed features where possible -- and the page is then
+    stretched so those points land on a regular lattice. Unlike a perimeter walk, every
+    interior point constrains the interior, so a bulge in the middle of the page is
+    corrected rather than interpolated across.
 
-    `control_points` is that closed polygon, (N, 2) in source pixels, ordered around
-    the page; `out_size` is (w, h) of the reference rectangle.
+    `grid_pts` is row-major, len == rows * cols, in source pixels.
     """
-    from scipy.interpolate import griddata
-
-    ctrl = np.asarray(control_points, np.float64).reshape(-1, 2)
-    n = len(ctrl)
-    if n < 8:
-        raise ValueError("need at least eight control points around the page edge")
-
-    if out_size is None:
-        # the reference rectangle keeps the annotated polygon's aspect ratio
-        lo, hi = ctrl.min(axis=0), ctrl.max(axis=0)
-        bw, bh = max(hi[0] - lo[0], 1.0), max(hi[1] - lo[1], 1.0)
-        scale = min(1.0, max_side / max(bw, bh))
-        out_w, out_h = max(64, int(bw * scale)), max(64, int(bh * scale))
-    else:
-        out_w, out_h = out_size
-
-    # reference points: the same count, evenly spaced around the rectangle
-    perim = 2.0 * (out_w + out_h)
-    dist = np.linspace(0.0, perim, n, endpoint=False)
-    ref = np.zeros((n, 2))
-    for i, d in enumerate(dist):
-        d = d % perim
-        if d < out_w:                       ref[i] = (d, 0.0)
-        elif d < out_w + out_h:             ref[i] = (out_w, d - out_w)
-        elif d < 2 * out_w + out_h:         ref[i] = (out_w - (d - out_w - out_h), out_h)
-        else:                               ref[i] = (0.0, out_h - (d - 2 * out_w - out_h))
-
-    gy, gx = np.mgrid[0:out_h, 0:out_w]
-    # same construction as the repository: interpolate the source position at every
-    # reference (target) pixel, then remap
-    src_x = griddata(ref, ctrl[:, 0], (gx, gy), method="linear").astype(np.float32)
-    src_y = griddata(ref, ctrl[:, 1], (gx, gy), method="linear").astype(np.float32)
-    src_x = np.nan_to_num(src_x, nan=float(np.median(ctrl[:, 0])))
-    src_y = np.nan_to_num(src_y, nan=float(np.median(ctrl[:, 1])))
-    return cv2.remap(img, src_x, src_y, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-
-
-def control_points_from_mask(mask: np.ndarray, count: int = 24) -> np.ndarray | None:
-    """Sample `count` control points evenly around the page mask's outer contour.
-
-    The same construction the control-point paper uses after its network predicts the
-    fiducial grid: what actually drives the warp is the ordered walk around the page
-    border, so a binary mask is already enough to obtain it. Sampling by arc length
-    (rather than by polygon vertex index) keeps the spacing even, which matters because
-    the reference spacing is uniform.
-    """
-    m = (np.asarray(mask) > 0.5).astype(np.uint8)
-    if m.ndim == 3:
-        m = m[..., 0]
-    cont, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
-    if not cont:
-        return None
-    c = max(cont, key=cv2.contourArea).reshape(-1, 2).astype(np.float64)
-    if len(c) < 8:
-        return None
-    closed = np.vstack([c, c[:1]])
-    seg = np.linalg.norm(np.diff(closed, axis=0), axis=1)
-    total = float(seg.sum())
-    if total <= 0:
-        return None
-    cum = np.concatenate([[0.0], np.cumsum(seg)]) / total
-    want = np.linspace(0.0, 1.0, count, endpoint=False)
-    return np.stack([np.interp(want, cum, closed[:, 0]),
-                     np.interp(want, cum, closed[:, 1])], axis=1)
+    pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
+    span_x = float(np.median(np.linalg.norm(np.diff(pts, axis=1), axis=2)))
+    span_y = float(np.median(np.linalg.norm(np.diff(pts, axis=0), axis=2)))
+    width = span_x * (cols - 1)
+    height = span_y * (rows - 1)
+    if width <= 1 or height <= 1:
+        raise ValueError("degenerate grid")
+    scale = min(1.0, max_side / max(width, height))
+    out_w = max(32, int(round(width * scale * (1 + 2 * pad))))
+    out_h = max(32, int(round(height * scale * (1 + 2 * pad))))
+    mx, my = out_w * pad, out_h * pad
+    xs = np.linspace(mx, out_w - 1 - mx, cols)
+    ys = np.linspace(my, out_h - 1 - my, rows)
+    dst = np.stack([np.repeat(xs, rows), np.tile(ys, cols)], axis=1)
+    src = pts.reshape(-1, 2)
+    return tps_dewarp(img, src, dst, (out_w, out_h))

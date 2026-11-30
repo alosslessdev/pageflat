@@ -1284,3 +1284,37 @@ That reframes the remaining work: the fix is not a better walk or a better order
 interpolation — a thin-plate spline through the points (`edges.tps_dewarp`, already present and never
 evaluated) or a Coons patch, both of which handle a perimeter properly where linear scattered
 interpolation does not.
+
+## The UV-lattice warp: promising on one page, negative overall, and the reason is known
+
+Following the suggestion to treat the page like a UV-unwrapped surface: an agent places a 4 × 4
+lattice of **interior** points on the page, on printed features where possible, and the page is
+stretched so that lattice lands on a regular grid. `edges.tps_from_grid` implements it and
+`edges.tps_dewarp` had to be rewritten to do it at all — it previously assigned a two-column target
+into a one-column right-hand side and could never have run.
+
+**It does remove perspective, which was the claim worth testing.** On a synthetic page photographed
+through a strong homography, warping with the true lattice returns the printed grid at **uniform
+spacing** (120–124 px columns, 91–93 px rows), so no separate perspective step is needed — the mapping
+absorbs it. That part is confirmed.
+
+**On ten real pages it is negative, and for a mundane reason:**
+
+| | characters | band |
+|---|---|---|
+| mask quad | 16672 | — |
+| UV lattice (4 × 4 interior) | **11058** | 0.72–0.97, against 0.20–1.00 for the quad |
+
+The agents were told to keep points *inside* the page, and they obeyed — every point at least 450 px
+inside the edges. So the lattice spans only the page's interior, and the warp returns an interior patch
+rather than the page: content at the margins is outside the lattice and the frame around it is
+whatever the 2 % pad picked up, which is why the band moves from 0.20 to 0.96 on one page.
+
+One page did improve dramatically — `IMG_20260506_225326` went from 44 characters (quad) to 311 — so
+the mechanism is not useless, just under-specified.
+
+**The fix is to anchor the lattice at the page's four corners**, so the lattice spans the page edge to
+edge and the outer ring of the grid *is* the page boundary. An attempt to extrapolate the interior
+lattice outward was killed by the OOM killer in 15 seconds: extrapolated points produced a degenerate
+span and the output allocation exploded, so that variant remains untested and needs a sanity check on
+the span before allocating.
