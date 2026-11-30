@@ -38,9 +38,18 @@ def load_lattice(path: Path, stem: str) -> np.ndarray:
     return arr
 
 
+_SHAPES = {16: (4, 4), 20: (4, 5), 45: (5, 9), 81: (9, 9), 117: (9, 13)}
+
+
 def grid_shape(n: int) -> tuple[int, int]:
-    """Rows, columns for a lattice of n points: 16 is 4x4, 20 is 4x5."""
-    return (4, 4) if n == 16 else (4, 5)
+    """Rows, columns for a lattice of n points.
+
+    Density is what lets the warp follow a curved edge: with 4 points a side the edge between them is
+    a straight line, so a bowed paper edge wanders inside the frame. 9 points a side tracks it.
+    """
+    if n not in _SHAPES:
+        raise SystemExit(f"no lattice shape for {n} points (known: {sorted(_SHAPES)})")
+    return _SHAPES[n]
 
 
 def rectified_sheet(img: np.ndarray, frac: np.ndarray, max_side: int = 3600) -> np.ndarray:

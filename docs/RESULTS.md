@@ -1811,3 +1811,35 @@ Beats 4 x 4 on 18 of 22 and the quad on 13 of 22.
 
 The pattern is now explainable rather than incidental: a single page is a homography and the lattice ties the
 quad there; a spread has a fold, the lattice can sample it, and that is worth 9 %.
+
+## Measuring edge adherence: model for meaning, pixels for precision
+
+A pixel threshold cannot separate "the paper edge bows" from "the page has print to its edge" -- both are
+dark, and a global threshold reported 26-47 % "non-paper" on the frame sides, which is meaningless.
+
+A model judging the strip alone is better semantically but its numbers are guesses. The precise combination
+is:
+
+1. **The model says where the background is** -- one small box on it, from zoomed strips of each frame side
+   (`work/edge_strips.py` renders those strips).
+2. **Code measures how far that colour reaches in**, per row, from the frame (`work/measure_leak.py`).
+
+Validated on a synthetic page with a known bow of `30 + 18 sin(y/60)`: measured mean 29.7 px, max 47 px --
+accurate to about a pixel.
+
+### The measurement on a real spread
+
+`IMG_20260506_225045`, seeded on the board visible at the top-right of the sheet:
+
+| side | mean depth | max depth | columns/rows leaking |
+|---|---|---|---|
+| top | 6.7 px | **112 px** | 17.5 % |
+| right | 2.1 px | **279 px** | 2.5 % (of rows) |
+| bottom | 0 | 0 | 0 % |
+| left | 0 | 0 | 0 % |
+
+So the ring is inside the paper at the **top-right corner by up to 279 px, 12 % of the sheet width**, plus a
+112 px intrusion along the top edge. That is the "crop with no adjustment for the curves" defect, now
+quantified instead of argued about.
+
+This is the acceptance metric for the dense lattice: every side's `max_px` should fall to single digits.

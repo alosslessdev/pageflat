@@ -135,6 +135,16 @@ Data: `work/lat45_verified.json` (26x20), `work/gutter_all.json` (26 folds), `wo
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 
+## EDGE ADHERENCE (open work)
+
+The user's observation: the warp interpolates straight between ring points, so a bowed paper edge wanders
+inside the frame. Measured with model-seeded leak depth (`work/edge_strips.py`, `work/measure_leak.py`):
+on IMG_20260506_225045 the board leaks **112 px along the top edge (17.5% of columns) and 279 px at the
+top-right corner (2.5% of rows)**; bottom and left are clean. Target: single digits on every side.
+
+Pilot `D0`/`D1` are refining 81-point (9x9) lattices with >=3 zoom-and-adjust passes each; `grid_shape` now
+accepts 45/81/117-point lattices. Judge them by leak depth, not by a threshold.
+
 ## CURRENT NUMBERS
 
 - **76 of 100** pages now have a genuine 4x4 lattice; **24 remain** (`work/uv_remaining.json`, 6 batches of 4).
