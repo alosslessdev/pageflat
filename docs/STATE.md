@@ -56,6 +56,17 @@ Key files:
    49138/69892/65318/53284, all similar, and the top score is wrong. Prefer the annotated `printed`
    label.
 
+## BREAKTHROUGH (most recent)
+
+The lattice warp **works**. `IMG_20251229_122504` warped with the corrected destination grid comes out
+a clean, upright, complete page — and the `printed` label must **not** be applied as a rotation: the
+lattice is already in readable page orientation, so rotating by the label double-rotates (that page came
+out sideways with the label and perfect without).
+
+Scorer for this: `work/uv_score2.py` — no rotation, normalises units/shape, writes
+`work/uv_score2_out.txt`. The earlier negative numbers (−66164) were this double rotation plus the
+transposed grid; both are fixed.
+
 ## Open threads
 
 - Re-score the 97 lattices with the transposed-grid fix (job `bg_53` was running, killed).
