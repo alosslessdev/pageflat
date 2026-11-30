@@ -1790,3 +1790,24 @@ at that fraction, 2 % inset. On the 22 spreads verified when this was measured:
 | **4 x 5 with the fold column at its true fraction** | **40 030 (+7.3 % over 4 x 4, +8.6 % over the quad)** |
 
 Beats 4 x 4 on 18 of 22 and the quad on 13 of 22.
+
+### Final configuration on all 26 spreads
+
+| 26 spreads, max_side 3000 | characters |
+|---|---|
+| 4 x 4, split at centre | 45 581 |
+| quad (p1 + p2) | 44 486 |
+| **4 x 5, column 3 on the crease, crease at its measured fraction, split there, 2 % inset** | **48 529** |
+
+**+2 948 over 4 x 4 (+6.5 %), +4 043 over the quad (+9.1 %). Beats 4 x 4 on 20 of 26 and the quad on 14 of 26.**
+
+### The whole corpus
+
+| subset | lattice | quad | delta |
+|---|---|---|---|
+| 71 single pages (4 x 4) | 89 112 | 88 663 | +0.5 % |
+| 26 spreads (4 x 5, fold on the crease) | 48 529 | 44 486 | **+9.1 %** |
+| **97 pages** | **137 641** | 133 149 | **+4 492 (+3.4 %)** |
+
+The pattern is now explainable rather than incidental: a single page is a homography and the lattice ties the
+quad there; a spread has a fold, the lattice can sample it, and that is worth 9 %.
