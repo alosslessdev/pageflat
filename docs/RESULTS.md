@@ -1827,19 +1827,22 @@ is:
 Validated on a synthetic page with a known bow of `30 + 18 sin(y/60)`: measured mean 29.7 px, max 47 px --
 accurate to about a pixel.
 
-### The measurement on a real spread
+### The first real measurement was wrong, and the way it was wrong matters
 
-`IMG_20260506_225045`, seeded on the board visible at the top-right of the sheet:
+Seeded at the top-right corner of `IMG_20260506_225045`, the first run reported the board reaching 112 px
+along the top edge and 279 px at the corner. **That was printed ink, not board.** The seed colour came back as
+BGR (19, 169, 119) -- a saturated green -- and a probe of all four corners returned H≈28-40, S 166-254: the
+poster has a full-bleed colour border, so there is no background at the frame at all. Scanning the 140 px
+border for pixels that are both dark and desaturated found 1.1-8.5 %, all of it shadow.
 
-| side | mean depth | max depth | columns/rows leaking |
-|---|---|---|---|
-| top | 6.7 px | **112 px** | 17.5 % |
-| right | 2.1 px | **279 px** | 2.5 % (of rows) |
-| bottom | 0 | 0 | 0 % |
-| left | 0 | 0 | 0 % |
+So the method is sound but the seed has to be *verified* as background, and this page has none to seed on.
 
-So the ring is inside the paper at the **top-right corner by up to 279 px, 12 % of the sheet width**, plus a
-112 px intrusion along the top edge. That is the "crop with no adjustment for the curves" defect, now
-quantified instead of argued about.
+Worse for the simple story, the failure on `IMG_20260506_224210` is the **opposite**: the top edge cuts the
+SONY and Panasonic logos in half and the bottom cuts "BE MOVED" -- the ring lies *inside* the paper and
+clips content. Leak depth measures one direction only; a ring placed inside produces no leak and no warning.
+
+**Conclusion:** edge QA needs the model to say, per side, which of three things is true -- background inside
+the frame, content clipped at the frame, or the edge on the paper -- and only then can a pixel measurement
+be applied to the cases where it is meaningful. A single leak number is not a QA metric.
 
 This is the acceptance metric for the dense lattice: every side's `max_px` should fall to single digits.
