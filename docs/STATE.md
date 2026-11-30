@@ -135,6 +135,13 @@ Data: `work/lat45_verified.json` (26x20), `work/gutter_all.json` (26 folds), `wo
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
 
+## ADAPTIVE DENSITY (done, 8 pages)
+
+Non-uniform 81-point lattices + `dst_fracs_from_ring` arc-length destinations, inset 0, on 8 spreads:
+**13343 chars vs 13039 baseline (+2.3 %)** and every frame-edge gradient up (+18/+11/+19/+13 % for
+top/bottom/left/right). The two changes are inseparable: adaptive points with EVEN destinations score 11583,
+worse than baseline. Data `work/lat81_all.json`. Needs scaling to the other 18 spreads.
+
 ## EDGE ADHERENCE (open work)
 
 The user's observation: the warp interpolates straight between ring points, so a bowed paper edge wanders

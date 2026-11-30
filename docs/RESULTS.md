@@ -1940,3 +1940,33 @@ Baseline for the 8-page comparison, `work/lat99_start.json` (81 points derived b
 
 The isolating experiment, once the adaptive lattices land, is **the same 81 points warped twice** -- evenly and
 by arc length -- so the spacing effect is measured without the ring improvements mixed in.
+
+## Adaptive density: +2.3 % text and better edges on all four sides
+
+Two VLM agents allocated 81 points per page over 8 spreads, allowed to place rows and columns anywhere:
+224210 crammed two columns **0.048 apart** on the fold notch and left 0.17 gaps on the straight run; 225101
+put three columns within ±0.014 of the slanted crease; several pages bunched rows at curled sheet ends.
+
+All measurements at `inset=0` (the agents calibrated their points for a flush frame), same 8 pages:
+
+| configuration | characters | top | bottom | left | right |
+|---|---|---|---|---|---|
+| baseline: even points, even destinations | 13 039 | 8.7 | 12.5 | 15.0 | 14.9 |
+| adaptive points, **even** destinations | **11 583** | 9.5 | 13.1 | 15.4 | 15.5 |
+| **adaptive points + arc-length destinations** | **13 343** | **10.3** | **13.9** | **17.8** | **16.9** |
+
+- **Text: 13 343 against 13 039, +304 (+2.3 %).**
+- **Frame-edge gradient, every side:** top +18 %, bottom +11 %, left +19 %, right +13 % -- i.e. each frame side
+  sits further onto the paper's actual edge than before.
+- **The two changes are inseparable.** Non-uniform points with even destinations are *worse than the
+  baseline* (11 583), because even spacing stretches the dense regions and forces the crease to 0.5 of the
+  output. Arc-length destinations restore proportionality and the gain appears. A density round without them
+  would have looked like a regression.
+
+Per-page character changes: 225430 865 -> 1097, 224351 1181 -> 1312, 225300 1678 -> 1739, 225101 2988 -> 3066,
+225048 2547 -> 2573; 122528 2611 -> 2480 (the one regression, on the newspaper where the fold is a deep
+crease and the bottom-right keeps table).
+
+Remaining defects the agents reported, all localised: the top-edge fold notch is a ~120 px step that one knot
+can only ramp over ~60 px; a torn notch leaves a ~25 px out-of-focus table sliver on 225300; the fold shadow
+meanders ±15 px because the paper crease itself is wavy.
