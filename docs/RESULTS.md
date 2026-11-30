@@ -1900,3 +1900,22 @@ The query is now evaluated in blocks sized to a memory budget (64 MB of working 
 The arithmetic is unchanged: block boundaries only slice the query, and the chunked result is **bit-identical**
 to a single-block evaluation (`np.array_equal`, max absolute difference 0.0e+00). A test pins that, because a
 mis-set boundary would shift part of a warp silently rather than fail.
+
+## Boundary-only TPS is ill-posed in the interior, so the grid stays
+
+Trying to make annotation density fully free -- four boundary curves plus a fold curve, each point placed at
+its arc-length fraction -- produced a warp that **swirls the interior**: on `IMG_20260506_224210` the left page
+came out bent into a vortex and OCR fell from 699 to 340 characters. The cause is structural, not a tuning
+problem: a thin-plate spline with only boundary and fold constraints has nothing holding the inside of the
+page, so it extrapolates a smooth but wild surface through the middle.
+
+Boundary-only interpolation is what a **Coons patch** is for -- `dewarp_by_edges` already does it, and it is
+well behaved precisely because it is not extrapolating. TPS needs points spread through the interior.
+
+So `warp_from_curves` was removed rather than shipped, and the architecture stays:
+
+- **interior structure**: a grid, which is what keeps TPS well-posed;
+- **the fold**: a grid column, an interior constraint;
+- **adaptive density**: *placement* of the grid lines, not the removal of the grid -- the VLM puts a column
+  where the crease kinks and rows where an edge notches, and `dst_cols` / `dst_rows` carry their arc-length
+  positions so the extra lines do not distort the rest.
