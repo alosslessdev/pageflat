@@ -1436,3 +1436,18 @@ Three defects had to be fixed before this number meant anything, and all three w
 
 The earlier numbers for this route (−66164, −54885, −63392) were all measured with at least one of
 these bugs live and should be discarded.
+
+### The 56 truncated walks cannot be repaired
+
+The entries that are truncated perimeter walks (top 8 points, right 6, bottom 2, left absent) were
+closed by interpolating the missing left side from the bounding box and warped with
+`dewarp_with_control_points`, which is the function they were written for:
+
+**10 909 characters against the quad's 61 090 on those 54 pages (−50 181).**
+
+So a guessed left edge does not recover them. They are bad annotations, not a format to be repaired,
+and the only way they become usable is re-annotation with the contract stated plainly: **a 4 × 4
+lattice of interior points whose outer ring is the page boundary**, with no perimeter walk mixed in.
+
+That is the clean next step, and it is cheap now that the pipeline is right — the warp is at parity, the
+scorer handles units, shapes and orientation, and the only thing left is asking 56 pages again.

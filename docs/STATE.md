@@ -91,6 +91,20 @@ Choose the rotation by OCR. This is not the earlier unreliable attempt: on these
 between rotations is 0 against 3000 characters, not 20 %. `work/uv_score3.py` picks from a
 downscaled OCR then scores once at full size, and records the pick distribution.
 
+## HEADLINE RESULT (lattice route)
+
+| on 41 genuine 4x4 lattices | UV lattice | mask quad |
+|---|---|---|
+| characters | 47 258 | 49 538 (**-4.6 %**) |
+| pages where lattice wins | **18 of 41** | 23 |
+| band median | 0.62 | 0.40 |
+
+Parity on text. Worse on band because the ring includes the white paper margin.
+
+The other 56 collected entries are **truncated perimeter walks** (top 8 pts, right 6, bottom 2, left
+missing). Closing them by guess gives 10909 vs 61090 (-50181), so they are unusable and need
+re-annotation. Scorers: `work/uv_score4.py` (valid lattices), output `work/uv_score4_out.txt`.
+
 ## Open threads
 
 - Re-score the 97 lattices with the transposed-grid fix (job `bg_53` was running, killed).
