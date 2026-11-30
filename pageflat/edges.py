@@ -244,3 +244,55 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     dst = np.stack([np.tile(xs, rows), np.repeat(ys, cols)], axis=1)
     src = pts.reshape(-1, 2)
     return tps_dewarp(img, src, dst, (out_w, out_h))
+
+
+def dewarp_with_control_points(img: np.ndarray, control_points, out_size=None,
+                               max_side: int = 3200) -> np.ndarray:
+    """Faithful port of Xie et al., "Document Dewarping with Control Points" (ICDAR 2021,
+    github.com/gwxie/Document-Dewarping-with-Control-Points).
+
+    That repository keeps only the *border* of its fiducial grid (`get_matric_edge`),
+    spaces the reference points evenly on a rectangle, scatters the control points at
+    those references with linear interpolation, and remaps. Two consequences matter
+    here: the annotation is a closed polygon walk around the page edge, and uneven
+    spacing between annotated points is harmless because the reference spacing is what
+    the remap is built on.
+
+    `control_points` is that closed polygon, (N, 2) in source pixels, ordered around
+    the page; `out_size` is (w, h) of the reference rectangle.
+    """
+    from scipy.interpolate import griddata
+
+    ctrl = np.asarray(control_points, np.float64).reshape(-1, 2)
+    n = len(ctrl)
+    if n < 8:
+        raise ValueError("need at least eight control points around the page edge")
+
+    if out_size is None:
+        # the reference rectangle keeps the annotated polygon's aspect ratio
+        lo, hi = ctrl.min(axis=0), ctrl.max(axis=0)
+        bw, bh = max(hi[0] - lo[0], 1.0), max(hi[1] - lo[1], 1.0)
+        scale = min(1.0, max_side / max(bw, bh))
+        out_w, out_h = max(64, int(bw * scale)), max(64, int(bh * scale))
+    else:
+        out_w, out_h = out_size
+
+    # reference points: the same count, evenly spaced around the rectangle
+    perim = 2.0 * (out_w + out_h)
+    dist = np.linspace(0.0, perim, n, endpoint=False)
+    ref = np.zeros((n, 2))
+    for i, d in enumerate(dist):
+        d = d % perim
+        if d < out_w:                       ref[i] = (d, 0.0)
+        elif d < out_w + out_h:             ref[i] = (out_w, d - out_w)
+        elif d < 2 * out_w + out_h:         ref[i] = (out_w - (d - out_w - out_h), out_h)
+        else:                               ref[i] = (0.0, out_h - (d - 2 * out_w - out_h))
+
+    gy, gx = np.mgrid[0:out_h, 0:out_w]
+    # same construction as the repository: interpolate the source position at every
+    # reference (target) pixel, then remap
+    src_x = griddata(ref, ctrl[:, 0], (gx, gy), method="linear").astype(np.float32)
+    src_y = griddata(ref, ctrl[:, 1], (gx, gy), method="linear").astype(np.float32)
+    src_x = np.nan_to_num(src_x, nan=float(np.median(ctrl[:, 0])))
+    src_y = np.nan_to_num(src_y, nan=float(np.median(ctrl[:, 1])))
+    return cv2.remap(img, src_x, src_y, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)

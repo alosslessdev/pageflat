@@ -1407,3 +1407,32 @@ entries that arrived in pixels rather than fractions, and flattens 4 x 4 x 2 ver
 **Every lattice number recorded above predates this fix and must be re-measured.** The mirrored warp
 also explains why the lattice route kept losing to the mask quad on characters while its geometry
 looked plausible: mirrored text OCRs badly, so the loss was the transpose, not the method.
+
+## The lattice warp, measured honestly: parity with the quad
+
+Restricted to the **41 pages whose annotation is genuinely a 4 × 4 lattice** (the other 56 collected
+entries are truncated perimeter walks, not lattices), the UV warp finally gives a meaningful number:
+
+| on 41 usable lattices | UV lattice | mask quad |
+|---|---|---|
+| characters | 47 258 | 49 538 (**−4.6 %**) |
+| band median | 0.62 | 0.40 |
+| pages over 0.5 | 30 | 14 |
+| pages where the lattice wins | **18** | 23 |
+
+**Parity on text**, and the lattice wins outright on 18 of the 41 pages. It is **worse on the band**
+(0.62 against 0.40, 30 pages over 0.5 against 14), because the lattice's outer ring lands on the paper
+edge including the white margin, where the quad sits tighter.
+
+Three defects had to be fixed before this number meant anything, and all three were mine:
+
+1. **The destination grid was transposed** — row-major lattice points paired with a column-major
+   reference, so every output was mirrored. An annotator found it by running the warp.
+2. **The annotated orientation was applied as a rotation** — but the lattice is already in readable page
+   orientation, so that double-rotated every page.
+3. **56 of 97 "lattices" were not lattices** — truncated perimeter walks (top edge 8 points, right edge
+   6, bottom 2, left missing), which reshape to a 608 × 2400 strip. Averaging those in made the route
+   look catastrophic: 48874 against the quad's 103759.
+
+The earlier numbers for this route (−66164, −54885, −63392) were all measured with at least one of
+these bugs live and should be discarded.
