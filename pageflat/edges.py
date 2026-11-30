@@ -194,7 +194,7 @@ def tps_dewarp(img: np.ndarray, src_pts, dst_pts, out_size, regulariser: float =
 
 def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
                   max_side: int = 2400, pad: float = 0.0,
-                  aspect: float | None = None) -> np.ndarray:
+                  aspect: float | None = None, inset: float = 0.02) -> np.ndarray:
     """Rectify by mapping annotated **interior** grid points to an even grid.
 
     This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
@@ -209,10 +209,20 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     `pad` must be zero when the lattice's outer ring is the page boundary: a padded frame
     is filled with flat colour, which measures as background (band median 0.91 with 2 %
     padding against 0.57 without, on the same pages).
+
+    `inset` scales the lattice about its centroid before warping, i.e. crops that fraction
+    from every side. Annotators put the ring on the paper edge, but the measured edge is
+    usually a little outside it, so the frame carries a sliver of table and of the sheet
+    beneath, and OCR pays for it: 2 % inset scored 102154 characters against 97233 (+5.1 %)
+    on 76 pages, winning on 48 of them, with the band unchanged (0.61 against 0.60). 4 %
+    inset was already worse, so 2 % is at or near the optimum.
     """
     pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
     if not np.isfinite(pts).all():
         raise ValueError("non-finite lattice points")
+    if inset:
+        centre = pts.reshape(-1, 2).mean(axis=0)
+        pts = centre + (pts - centre) * (1.0 - inset)
     span_x = float(np.median(np.linalg.norm(np.diff(pts, axis=1), axis=2)))
     span_y = float(np.median(np.linalg.norm(np.diff(pts, axis=0), axis=2)))
     width = span_x * (cols - 1)
