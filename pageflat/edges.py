@@ -443,8 +443,13 @@ def _fit_side(points: np.ndarray, samples: int) -> np.ndarray:
 
 
 def smooth_ring_curves(sides: dict[str, np.ndarray], steps: int = 96) -> dict[str, np.ndarray]:
-    """Fit a cubic to each of the four sides instead of interpolating straight between points."""
-    return {k: _fit_side(v, steps) for k, v in sides.items()}
+    """Spline through each side's annotated points instead of interpolating straight between them.
+
+    Adaptive density is the point: the caller (or a VLM looking at zoomed crops) places more points where
+    the edge bends, and `catmull_rom` follows each bend through them. The result is resampled evenly by arc
+    length so the warp's parameterisation stays uniform.
+    """
+    return {k: _resample(catmull_rom(v, 24), steps) for k, v in sides.items()}
 
 
 def ring_from_lattice(grid_pts: np.ndarray, rows: int, cols: int,
@@ -460,3 +465,30 @@ def ring_from_lattice(grid_pts: np.ndarray, rows: int, cols: int,
         "bottom": p[-1, ::-1],      # br -> bl, the order `coons_grid` expects
         "left": p[::-1, 0],         # bl -> tl
     }
+
+
+def catmull_rom(points: np.ndarray, per_segment: int = 24) -> np.ndarray:
+    """Smooth curve through every annotated point, C1 continuous.
+
+    A single cubic per side can bend only once, so it cannot follow a crease that kinks sharply near the
+    fold. Catmull-Rom interpolates all the control points exactly -- nothing the annotator placed is
+    averaged away -- and each extra point buys another segment, which is what makes adaptive density
+    worthwhile: put points where the edge bends, and the curve follows it there.
+    """
+    p = np.asarray(points, np.float64).reshape(-1, 2)
+    if len(p) < 3:
+        return _resample(p, max(2, per_segment * max(1, len(p) - 1)))
+    padded = np.vstack([p[0] + (p[0] - p[1]), p, p[-1] + (p[-1] - p[-2])])
+    out = []
+    for i in range(1, len(padded) - 2):
+        p0, p1, p2, p3 = padded[i - 1], padded[i], padded[i + 1], padded[i + 2]
+        t = np.linspace(0.0, 1.0, per_segment, endpoint=i == len(padded) - 3)
+        t2, t3 = t * t, t * t * t
+        seg = (0.5 * ((2 * p1)[None, :]
+                      + (-p0 + p2)[None, :] * t[:, None]
+                      + (2 * p0 - 5 * p1 + 4 * p2 - p3)[None, :] * t2[:, None]
+                      + (-p0 + 3 * p1 - 3 * p2 + p3)[None, :] * t3[:, None]))
+        out.append(seg)
+    curve = np.vstack(out)
+    curve[0], curve[-1] = p[0], p[-1]
+    return curve

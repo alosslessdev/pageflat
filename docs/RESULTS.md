@@ -1846,3 +1846,40 @@ the frame, content clipped at the frame, or the edge on the paper -- and only th
 be applied to the cases where it is meaningful. A single leak number is not a QA metric.
 
 This is the acceptance metric for the dense lattice: every side's `max_px` should fall to single digits.
+
+## A metric that needs no background model: does the frame sample an edge?
+
+Every output pixel maps back to a source pixel. If the ring is on the paper boundary, the frame's samples sit
+on a strong gradient; if the ring is inside the paper or out on the table, they sit in flat paper or flat board
+and the gradient collapses. That measures exactly what the annotation claims, needs no colour model, and is
+not fooled by dark print the way a threshold is (`work/edge_gradient.py`).
+
+On `IMG_20260506_224210`, median gradient along each frame side:
+
+| side | median | p10 |
+|---|---|---|
+| **top** | **9.5** | 3.7 |
+| bottom | 16.6 | 6.5 |
+| left | 28.3 | 10.9 |
+| right | 18.6 | 8.8 |
+
+The top is the worst side, and it is the side whose warp visibly slices the SONY and Panasonic logos. The
+metric agrees with the eye.
+
+### Spline versus polyline: no difference at this point density
+
+`catmull_rom` interpolates every annotated point with C1 continuity, so more points where an edge bends buys
+tighter curvature -- and a single cubic per side cannot bend a kink at all, which is why it was replaced.
+Measured on the same page:
+
+| | top | bottom | left | right |
+|---|---|---|---|---|
+| polyline ring | 9.5 | 16.6 | 28.3 | 18.6 |
+| spline ring | 9.4 | 16.7 | 28.1 | 19.0 |
+
+**Identical.** So the remaining edge error is *placement*, not interpolation: the points are not on the paper
+edge, and no curve model fixes a point that is 30 px inside the page. Bezier work pays only where points are
+sparse and curvature is high -- which is the fold and the corners, not these 9-point sides.
+
+That is the argument for the VLM's adaptive density: spend points on the fold and the four corners, where a
+kink cannot be interpolated at all, and leave the straight runs to the polyline.
