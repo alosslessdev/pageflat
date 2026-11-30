@@ -67,6 +67,19 @@ Scorer for this: `work/uv_score2.py` — no rotation, normalises units/shape, wr
 `work/uv_score2_out.txt`. The earlier negative numbers (−66164) were this double rotation plus the
 transposed grid; both are fixed.
 
+### Distribution without any rotation (88 pages)
+
+`uv_score2_out.txt`: total 48874 vs quad 103759. But the mean hides the shape — **18 pages beat the
+quad, 10 are within 80–100 %, and 50 produce less than half** (median 76 characters against 827).
+The failures are near-zero, which is the signature of a sideways page: annotators split on the
+orientation convention, so pages whose lattice was written in image orientation come out rotated.
+
+### The fix being measured
+
+Choose the rotation by OCR. This is not the earlier unreliable attempt: on these pages the spread
+between rotations is 0 against 3000 characters, not 20 %. `work/uv_score3.py` picks from a
+downscaled OCR then scores once at full size, and records the pick distribution.
+
 ## Open threads
 
 - Re-score the 97 lattices with the transposed-grid fix (job `bg_53` was running, killed).
