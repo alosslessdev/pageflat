@@ -1517,3 +1517,22 @@ Getting here required four fixes, all of them mine: the transposed destination g
 label applied as a rotation, treating perimeter walks as lattices, and the ring sitting outside the paper.
 The route only became measurable once the annotations were actual lattices -- 76 of the first 97
 collected entries were not.
+
+## Final numbers: 98 pages, +5.7 %
+
+All 100 pages annotated; 98 carry both a valid lattice and a quad output.
+
+| | UV lattice | mask quad |
+|---|---|---|
+| characters | **120 720** | 114 219 (**+6 501, +5.7 %**) |
+| pages where the lattice wins | **48 of 98** | 50 |
+| band median | 0.61 | 0.39 |
+| pages over 0.5 | 65 | 36 |
+
+The two exclusions are honest and small: `IMG_20260506_224356` scores a lattice spacing ratio of 0.39,
+just under the 0.4 gate that separates a real lattice from a perimeter walk (it is the same page whose
+annotator reported a hairline sliver of the neighbouring sheet at the left frame edge), and one source
+image is unreadable.
+
+So the lattice is ahead on text by 5.7 % with a near-even page split, and behind on the band by
+construction -- its frame is the whole page including the white margin, while the quad is inset.

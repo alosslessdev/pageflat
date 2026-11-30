@@ -93,11 +93,11 @@ downscaled OCR then scores once at full size, and records the pick distribution.
 
 ## FINAL RESULT
 
-| on 94 pages with lattice and quad | UV lattice | mask quad |
+| FINAL: on 98 pages with lattice and quad | UV lattice | mask quad |
 |---|---|---|
-| characters | **118 568** | 111 190 (**+6.6 %**) |
-| pages where lattice wins | **47 of 94** | 47 |
-| band median | 0.61 | 0.40 |
+| characters | **120 720** | 114 219 (**+6 501, +5.7 %**) |
+| pages where lattice wins | **48 of 98** | 50 |
+| band median | 0.61 | 0.39 |
 
 **The lattice beats the quad on text.** Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
