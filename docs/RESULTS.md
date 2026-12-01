@@ -2053,3 +2053,37 @@ Effect on the refinement round -- same pages, same lattices, two render rules:
 The totals agree to about 1 %, but the **attribution flips**. R1 was reported as losing 3.5 % of its text; at fixed
 scale it *gains* 5.4 %. R0's +14 % was mostly the upscale. So: trust the totals only after fixing the scale, and
 never attribute a page-level change measured under a cap.
+
+## The adaptive round's shortfall is six bad lattices, not the idea
+
+At fixed source scale the adaptive 9 x 9 loses 6 020 characters to the 4 x 5 over 26 spreads (45 873 -> 39 853),
+winning on only 8. The per-page table shows the loss is **concentrated**:
+
+| page | 4 x 5 | 9 x 9 | delta | what is actually wrong |
+|---|---|---|---|---|
+| 225038 | 3 284 | 272 | **-3 012** | warp twisted: text curved, a sleeve inside the frame |
+| 225029 | 3 036 | 2 218 | -818 | distorted (anisotropy 4.7) |
+| 225025 | 1 387 | 617 | -770 | rows bunched: output aspect **1.95x** too wide |
+| 225311 | 1 937 | 1 392 | -545 | aspect 1.26x |
+| 225252 | 1 351 | 1 091 | -260 | distorted (anisotropy 2.1) |
+| 202806 | 1 279 | 1 043 | -236 | distorted (anisotropy 3.6) |
+
+Those six account for **5 641 of the 6 020** lost.
+
+### Three mechanical checks catch them, and the metric in use caught none
+
+The agents optimised the frame-edge gradient, which samples only the border and is blind to a page that was
+warped upside down, squashed, or twisted -- all of which still put the frame on the paper edge. Three cheap
+checks fix that:
+
+1. **Aspect** against a trusted reference (the 4 x 5 ring): deviating >25 % flagged 225025 (1.95x), 225311
+   (1.26x), 225419 (1.27x).
+2. **Warp anisotropy** from the map's Jacobian (`work/qa_distortion.py`): p95 max/min singular value >2 and
+   area varying >2.5x flagged 225038 (**25.1x**, area 64x), 225025 (9.8x), 225029 (4.7x), 202806 (3.6x),
+   225252 (2.1x), 224210 (2.3x, which nonetheless won -- the threshold is close there).
+3. **Orientation** by OCR of the output against its 180-degree turn. Reliable only at full resolution: at
+   1600 px it produced false positives on 225045 and 225430, both of which actually won.
+
+**So the adaptive idea is not refuted; the annotations are.** Six of 26 lattices were geometrically wrong in
+ways the acceptance metric could not see, and every one of them is detectable in under a second from the map
+alone. That is the gate that should have been in the brief.
