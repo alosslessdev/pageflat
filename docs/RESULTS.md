@@ -1970,3 +1970,33 @@ crease and the bottom-right keeps table).
 Remaining defects the agents reported, all localised: the top-edge fold notch is a ~120 px step that one knot
 can only ramp over ~60 px; a torn notch leaves a ~25 px out-of-focus table sliver on 225300; the fold shadow
 meanders ±15 px because the paper crease itself is wavy.
+
+## CORRECTION: the 4 x 5's +9.1 % was mostly the 2 % crop
+
+The 4 x 5 comparison at "final" used the default `inset=0.02`. Rendering the same 4 x 5 lattices flush
+(`inset=0`) over all 26 spreads:
+
+| all 26 spreads, inset 0 | characters |
+|---|---|
+| mask quad (p1 + p2) | 44 486 |
+| 4 x 5 ring, split at the fold | **44 453 (parity, -33)** |
+
+So at flush framing the fold-aware 4 x 5 does not beat the quad; the +9.1 % came from cropping 2 % inward,
+which trims the page margin and any table sliver. That is a crop, not a rectification gain, and it trades
+content for text count -- the trade this project exists to avoid.
+
+### The adaptive lattice, by contrast, wins flush
+
+On the 8 spreads with adaptive 81-point lattices, all at `inset=0` and the same `max_side`:
+
+| 8 pages, inset 0 | characters |
+|---|---|
+| mask quad | 12 718 |
+| 4 x 5 ring | 13 029 |
+| **adaptive 9 x 9** | **13 343** |
+
+**+314 over the 4 x 5 (+2.4 %), +625 over the quad (+4.9 %), with nothing cropped.** Per page it is 225300
+1394 -> 1739, 225430 925 -> 1097, 225101 3049 -> 3066; small losses elsewhere (-6 to -78).
+
+That is the first gain in this project that comes from the rectification itself rather than from trimming the
+frame.

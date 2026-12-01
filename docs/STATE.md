@@ -95,7 +95,7 @@ downscaled OCR then scores once at full size, and records the pick distribution.
 
 | FINAL: on 98 pages with lattice and quad | UV lattice | mask quad |
 |---|---|---|
-| characters | **120 720** | 114 219 (**+6 501, +5.7 %**) |
+| characters | **120 720** | 114 219 (**+6 501, +5.7 %**) -- WITHDRAWN, see below |
 | pages where lattice wins | **48 of 98** | 50 |
 | band median | 0.61 | 0.39 |
 
@@ -134,6 +134,12 @@ WHOLE CORPUS: 71 single pages +0.5 %, 26 spreads +9.1 %, **97 pages 137641 vs 13
 Data: `work/lat45_verified.json` (26x20), `work/gutter_all.json` (26 folds), `work/uv_final_out.txt`. Band is worse by construction: the lattice frame is the whole page
 including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
 `work/uv_score4.py` -> `work/uv_score4_out.txt`.
+
+## IMPORTANT CORRECTION
+
+At flush framing (inset=0) the 4x5 is at PARITY with the quad on all 26 spreads (44453 vs 44486). The earlier
++9.1 % / +5.7 % figures used inset=0.02 and were mostly the crop. The adaptive 9x9 at inset 0 on 8 pages is
+13343 vs quad 12718 (+4.9 %) and vs 4x5 13029 (+2.4 %) -- a genuine rectification gain.
 
 ## ADAPTIVE DENSITY (done, 8 pages)
 
