@@ -2031,3 +2031,25 @@ a graded side-wise offset with a verified optimum does not. What failed was naiv
 **And the metric has a blind spot in the other direction**: 225101's bottom scores 4.5 however it is placed,
 because the sheet's own edge lies against a duplicate of its own banner. A low gradient there means no contrast,
 not a wrong frame. Placement has to be judged by the page, with the metric as a check rather than an oracle.
+
+## The `max_side` cap biases text counts toward cropping, and it flipped two results
+
+`tps_from_grid` renders at `scale = min(1, max_side / span)`. A tighter ring shrinks the span, so at a fixed cap
+the page is rendered **larger** -- and larger text OCRs better. Every text comparison at a fixed cap therefore
+rewards cropping, which is the opposite of this project's goal.
+
+Magnitude: the same eight lattices score **13 343 capped against 13 634 at a fixed source scale** (5 px per
+10 source px), a 2.2 % difference from the cap alone.
+
+Effect on the refinement round -- same pages, same lattices, two render rules:
+
+| 8 pages | capped at 3000 | fixed source scale |
+|---|---|---|
+| before refinement | 13 343 | 13 634 |
+| after refinement | 13 732 (+389) | 14 056 (+422) |
+| R0's four | +684 | **-17** |
+| R1's four | **-295** | **+439** |
+
+The totals agree to about 1 %, but the **attribution flips**. R1 was reported as losing 3.5 % of its text; at fixed
+scale it *gains* 5.4 %. R0's +14 % was mostly the upscale. So: trust the totals only after fixing the scale, and
+never attribute a page-level change measured under a cap.
