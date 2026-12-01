@@ -2087,3 +2087,21 @@ checks fix that:
 **So the adaptive idea is not refuted; the annotations are.** Six of 26 lattices were geometrically wrong in
 ways the acceptance metric could not see, and every one of them is detectable in under a second from the map
 alone. That is the gate that should have been in the brief.
+
+### Reading the grids: three shapes, three distinct defects
+
+Drawing each lattice on its source (`grid_<stem>.png`) makes the failures legible, and they are not the same
+defect:
+
+- **225025** -- rows bunched into the top third with 0.17 gaps below, and the fold column running **diagonally**
+  across the page instead of down the crease. Result: output aspect **1.95x** too wide.
+- **225318** -- row lines crowded into the middle of the sheet while the 4 x 5's are evenly spread. Result:
+  the page is squashed and comes out rotated 180 degrees.
+- **225038** -- the mesh is strongly **sheared**: knots displaced along the edge so that column lines are far
+  from parallel. Result: local anisotropy p95 **25x**, area varying **64x**, and a page whose text is bent.
+
+**No lattice actually folds over itself**: checking the signed area of every cell found **0 inverted cells in
+all 26**. The apparent crossing in a drawing is thick lines over bunched knots, not a self-intersection. A
+"degenerate cell" flag is not usable either -- it fires on 18 of 26 because knots are legitimately bunched near
+the fold, so it does not discriminate. Recorded here so it is not re-invented: the shear is caught by the
+Jacobian, not by cell orientation.
