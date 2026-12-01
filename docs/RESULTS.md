@@ -2000,3 +2000,22 @@ On the 8 spreads with adaptive 81-point lattices, all at `inset=0` and the same 
 
 That is the first gain in this project that comes from the rectification itself rather than from trimming the
 frame.
+
+### How much to trust the edge-gradient numbers
+
+B4 measured the metric's sensitivity and reported it, which matters for numbers already in this file: **a 1 px
+global shift of the lattice moves a side median by ~10-15 %, and 2 px by ~25 %**, because the gradient peaks
+are only ~3 px wide.
+
+So the adaptive round's edge gains (top 8.7 -> 10.3, bottom 12.5 -> 13.9, left 15.0 -> 17.8, right 14.9 ->
+16.9, i.e. +11 % to +19 %) sit **at or just above the noise floor**. They are consistent in sign across all
+four sides and across eight pages, which is why I believe they are real, but individually they are marginal
+and should be read as ±10-15 %.
+
+The text counts are not affected: those compare identically sized renders of the same page, where OCR is
+deterministic.
+
+B4 also tried the obvious automation -- push every knot onto the strongest gradient step -- and **it regressed
+all four sides** (556: 14.2/73.6/31.6/53.2 against its 20.9/79.0/43.8/59.0). Traced paper seams plus
+physically checked offsets won; chasing the metric lost. Consistent with the rest of this project: the model
+looking at the page beats a local heuristic optimising a proxy.
