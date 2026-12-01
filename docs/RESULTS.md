@@ -2015,7 +2015,19 @@ and should be read as ±10-15 %.
 The text counts are not affected: those compare identically sized renders of the same page, where OCR is
 deterministic.
 
-B4 also tried the obvious automation -- push every knot onto the strongest gradient step -- and **it regressed
-all four sides** (556: 14.2/73.6/31.6/53.2 against its 20.9/79.0/43.8/59.0). Traced paper seams plus
-physically checked offsets won; chasing the metric lost. Consistent with the rest of this project: the model
-looking at the page beats a local heuristic optimising a proxy.
+B4 tried the obvious automation -- push every knot onto the strongest gradient step -- and **it regressed all
+four sides** (556: 14.2/73.6/31.6/53.2 against its 20.9/79.0/43.8/59.0).
+
+**But the opposite also worked**, so the lesson is not "never optimise the metric". R1 drove the same metric
+directly -- median gradient ridge measured along each ring normal over +-90 px, applied as *graded* offsets (full
+weight on the corrected side, zero on the opposite, linear between) over 10-15 passes, with a local sweep on
+every weak side to prove it sat at an optimum -- and improved **all 16 sides** (225101 left 15.2 -> 109.8,
+225048 right 7.6 -> 56.9).
+
+The distinguishing factor is the search's shape, not whether it uses the metric: a *single per-knot push* on a
+ring that is 30-200 px off changes internal spacing and, through `dst_fracs_from_ring`, tilts the whole output;
+a graded side-wise offset with a verified optimum does not. What failed was naive coupling, not measurement.
+
+**And the metric has a blind spot in the other direction**: 225101's bottom scores 4.5 however it is placed,
+because the sheet's own edge lies against a duplicate of its own banner. A low gradient there means no contrast,
+not a wrong frame. Placement has to be judged by the page, with the metric as a check rather than an oracle.
