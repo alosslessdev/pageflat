@@ -2204,3 +2204,36 @@ an orientation fault.
 (Their montage preparation annotated and then inpainted the left-half thumbnails in `work/orient/`; the
 orientation call was made from fresh native-resolution reads, but those thumbnails should be regenerated before
 reuse.)
+
+## Re-annotating the six sheared pages: +2 323 characters, parity with the quad, still behind the 4 x 5
+
+After the size fix, only **shear** remained as a real failure class (orientation did not exist; aspect was the
+arithmetic). Six pages were rebuilt from spline-smoothed edges resampled at 9 arc-length stations with a Coons
+interior, so no interior knot is placed independently and the lattice cannot shear. Gate results:
+
+| page | aniso before -> after | area before -> after | gate OCR |
+|---|---|---|---|
+| 225038 | 25.07 -> **1.27** | 64.4x -> **1.07x** | 3 617 |
+| 225025 | 9.75 -> **1.20** | 9.0x -> **1.05x** | 1 537 |
+| 225029 | 4.74 -> **1.30** | 7.0x -> **1.03x** | 3 542 |
+| 202806 | 3.64 -> **1.59** | 7.2x -> **1.19x** | 1 749 |
+| 225252 | 2.12 -> **1.39** | 3.1x -> **1.04x** | 1 352 |
+| 224210 | 2.26 -> **1.29** | 3.2x -> **1.03x** | 619 |
+
+Both agents independently reported the same rejection: an **image-gradient edge trace locks onto page shadows and
+the next sheet in the stack and tilts the text** (F0 measured 3 065/1 398/3 312 against 3 617/1 537/3 542 for the
+spline+Coons build), and F0 quantified a tradeoff rather than hiding it -- pulling 225038's right edge inward to
+clean a table strip cost **621 characters**, so the verified edge was kept.
+
+### The full picture on 26 spreads
+
+| 26 spreads, max_side 3000, inset 0 | characters | vs quad |
+|---|---|---|
+| **4 x 5 ring** | **45 504** | **+2.3 %** |
+| mask quad | 44 486 | -- |
+| adaptive 9 x 9, before re-annotation | 42 154 | -5.2 % |
+| **adaptive 9 x 9, re-annotated** | **44 477** | **-9 (parity)** |
+
+So the six pages were worth **+2 323 characters (+5.5 %)**, and the adaptive set now ties the quad but remains
+**2.3 % behind the 4 x 5**. Eighty-one points do not beat twenty, and the extra thirty-two knots are the ones
+that can be misplaced.
