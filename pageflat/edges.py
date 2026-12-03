@@ -211,11 +211,17 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
                   max_side: int = 2400, pad: float = 0.0,
                   aspect: float | None = None, inset: float = 0.02,
                   dst_cols=None, dst_rows=None) -> np.ndarray:
-    """Rectify by mapping annotated **interior** grid points to an even grid.
+    """UV-unwrap the page: map its annotated lattice onto the page's canonical rectangle.
 
-    This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
-    on the page's own surface -- at printed features where possible -- and the page is then
-    stretched so those points land on a regular lattice. Unlike a perimeter walk, every
+    The lattice *is* the page's pixels. Its outer ring is the paper boundary, so the ring becomes the
+    rectangle's edge; the interior points say how the page's surface bends between those edges. Warping
+    resamples the original image through that correspondence -- a UV unwrap at pixel level.
+
+    The destination rectangle's shape is the page's predicted shape: its size is the ring's true extent
+    (total length along each edge), and `aspect` may override its proportions with a known page format.
+    Computing that size from the *median* knot spacing instead is wrong as soon as the knots are not evenly
+    spaced, which is the whole point of adaptive density: it rendered IMG_20260506_225025 at 3.08:1 against a
+    true 1.5:1. Unlike a perimeter walk, every
     interior point constrains the interior, so a bulge in the middle of the page is
     corrected rather than interpolated across.
 
@@ -245,10 +251,14 @@ def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
     if inset:
         centre = pts.reshape(-1, 2).mean(axis=0)
         pts = centre + (pts - centre) * (1.0 - inset)
-    span_x = float(np.median(np.linalg.norm(np.diff(pts, axis=1), axis=2)))
-    span_y = float(np.median(np.linalg.norm(np.diff(pts, axis=0), axis=2)))
-    width = span_x * (cols - 1)
-    height = span_y * (rows - 1)
+    # The output's size must be the page's actual extent, i.e. the total length along an edge -- NOT the
+    # median knot spacing times the number of gaps. Those are equal only when the knots are evenly spaced;
+    # with adaptive knots they are not, and the difference is severe: on IMG_20260506_225025 bunched rows made
+    # the median spacing small, the height came out short, and the sheet rendered 3.08 wide against a true 1.5.
+    seg_cols = np.linalg.norm(np.diff(pts, axis=1), axis=2)     # (rows, cols-1)
+    seg_rows = np.linalg.norm(np.diff(pts, axis=0), axis=2)     # (rows-1, cols)
+    width = float(0.5 * (seg_cols[0].sum() + seg_cols[-1].sum()))
+    height = float(0.5 * (seg_rows[:, 0].sum() + seg_rows[:, -1].sum()))
     # A lattice extrapolated or mis-annotated can produce a huge or NaN span, and the
     # output allocation then takes the process down (measured: SIGKILL in 15 s). Refuse
     # anything that is not a sane fraction of the source instead.

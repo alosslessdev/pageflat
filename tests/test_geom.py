@@ -80,3 +80,31 @@ def test_tps_eval_chunking_matches_single_block():
     many = _tps_eval(dst, query, cx, cy, budget_mb=64)
     assert np.array_equal(one[0], many[0])
     assert np.array_equal(one[1], many[1])
+
+
+def test_tps_from_grid_output_shape_comes_from_edge_extent_not_knot_density():
+    """Two different lattices over one page must yield the same output shape.
+
+    The destination rectangle's size is the page's extent, so it cannot depend on how the knots happen to be
+    spaced: a bunched lattice used to compute `median spacing * gaps`, which shrank the height and rendered
+    the sheet at the wrong aspect (3.08:1 for a true 1.5:1 on IMG_20260506_225025).
+    """
+    from pageflat.edges import tps_from_grid
+
+    img = np.zeros((1000, 2000, 3), np.uint8)
+
+    def lattice(rows_y, cols_x):
+        return np.array([[x, y] for y in rows_y for x in cols_x], np.float64)
+
+    uniform_4x5 = lattice(np.linspace(20, 980, 4), np.linspace(20, 1980, 5))
+    bunched_9x9 = lattice(np.array([20, 60, 110, 200, 400, 600, 800, 940, 980]),
+                          np.linspace(20, 1980, 9))
+
+    a = tps_from_grid(img, uniform_4x5, 4, 5, max_side=400, inset=0.0)
+    b = tps_from_grid(img, bunched_9x9, 9, 9, max_side=400, inset=0.0)
+    aspect_a = a.shape[1] / a.shape[0]
+    aspect_b = b.shape[1] / b.shape[0]
+    true_aspect = (1980 - 20) / (980 - 20)
+    assert abs(aspect_a - true_aspect) / true_aspect < 0.05
+    assert abs(aspect_b - true_aspect) / true_aspect < 0.05
+    assert abs(aspect_a - aspect_b) / aspect_a < 0.05
