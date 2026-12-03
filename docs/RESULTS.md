@@ -2371,3 +2371,30 @@ third of this corpus. Where it disagrees with a ring traced on the paper, the ri
 
 So the page shape stays **measured from the ring's edge extent**. A prediction only earns its place when the
 document format is known per page (A4, letter, tabloid), which this corpus does not provide.
+
+## OCR counts are bistable on graphics-heavy pages, so they cannot decide anything per page
+
+While checking a curl fix, S1 reported the gate's OCR jumping under trivial framing changes. Measured directly on
+the same lattice and page (`225606`), changing only a 0.2 % inset -- less than the annotation error:
+
+| inset | OCR characters |
+|---|---|
+| 0.000 | 592 |
+| 0.002 | **828** |
+| 0.004 | 670 |
+
+A **+-20 %** swing from a change far below the measurement's own precision. The cause is the analyser, not the page:
+psm-3's layout analysis flips between different readings of a two-page layout dense with graphics.
+
+Consequences, all of which are now recorded rather than remembered:
+
+- **The gate no longer uses OCR.** It passes or fails on aspect, Jacobian anisotropy and area variation; the OCR
+  count is printed for information only. Orientation was already settled separately (all 26 upright by VLM).
+- **Per-page OCR deltas cannot be attributed.** The adaptive round's "median absolute delta 84.5 characters" is
+  inside this noise, as are several earlier page-level claims -- they were trends read off a signal that cannot
+  resolve them.
+- **Text comparisons are only meaningful at corpus level**, where the swings average out, and only between
+  configurations that differ by more than ~5 %.
+
+The geometric measures -- probe deviation from straight, anisotropy, area variation -- are deterministic functions
+of the lattice and do not have this problem, which is why the curl work is judged by them.
