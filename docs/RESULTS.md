@@ -2165,3 +2165,20 @@ shape by definition. The property that proves it: two different lattices of the 
 So on the corrected arithmetic the 4 x 5 is **+2.3 % over the quad** and the adaptive set is **-5.2 %**, and the
 adaptive deficit is still concentrated in the six geometrically wrong lattices documented above. Every
 comparison in this file made before the fix used a mis-shaped destination and should be read with that in mind.
+
+## Corrections to the failure analysis
+
+Two claims made from low-resolution comparison images were wrong, and the gate found them:
+
+1. **225318 is not upside down.** Rendered at 1500 px it is upright and legible -- "Indurama", "brother",
+   "199.00", "OFERTA 13.95", "RAENCO" all read normally. I had read a 1400 px side-by-side as inverted. Its low
+   OCR (95-386 chars) is **small text at that render size**, not wrong orientation; its split is at 0.484 into
+   two complete pages.
+2. **Character counts cannot detect a 180-degree rotation.** `IMG_20251229_122522` scores **2 525 glyphs upright
+   and 2 526 inverted** -- OCR reads text-like marks either way. The check only fires when a page reads as
+   nothing, so an "orientation" flag from OCR counts is meaningless. Orientation needs a model looking at the
+   page (`work/gate.py` no longer treats the count as decisive, and the orientation pass is a VLM task).
+
+Also, with the size fix in place, **aspect is 1.00-1.03 on every page**: the 9 x 9 and 4 x 5 rings always agreed
+on shape, and the "aspect 1.95x" class was entirely the median-spacing bug. `IMG_20260506_225311` passes the gate
+(aniso 1.43), so it never needed re-annotation; `IMG_20260506_224210` does (aniso 2.26).
