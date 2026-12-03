@@ -93,6 +93,35 @@ full resolution** — at 1600 px it false-positived on two pages that actually w
 Failure illustrations: `/home/asdf/Downloads/cmp_225025.png`, `cmp_225318.png`, `cmp_225038.png`,
 `cmp_225358.png`, and grids `grid_225025.png`, `grid_225318.png`, `grid_225038.png`.
 
+## CURRENT ROUND (in flight)
+
+1. **F0 / F1** re-annotating the six shear pages with the gate as acceptance:
+   F0 = 225038 (aniso 25), 225025 (9.8), 225029 (4.7); F1 = 202806 (3.6), 224210 (2.3), 225252 (2.1).
+   Outputs `work/lat81_f0.json`, `work/lat81_f1.json`. Prescription: rebuild from four traced edge curves with
+   proportional/Coons interior, not by nudging knots (nudging caused the shear).
+2. **O0 / O1** VLM orientation classification of all 26 warps (`work/orient/<STEM>_{l,r}.jpg`, 52 renders).
+
+Gate: `work/gate.py POINTS.json STEM...` -> aspect / aniso / area / ocr, PASS or FAIL. Aniso < 2 and area < 2.5x.
+
+### Corrections to earlier claims (important)
+
+- **225318 is upright**, not rotated: rendered at 1500 px it reads "Indurama / brother / 199.00 / RAENCO"
+  normally. I misread a 1400 px comparison. Its low OCR is small text at that size.
+- **OCR counts cannot detect 180-degree rotation**: 122522 scores 2525 upright vs 2526 inverted. Orientation
+  needs a VLM, hence O0/O1.
+- With the size fix, **aspect is 1.00-1.03 on all 26** — the "aspect 1.95x" class was the median-spacing bug.
+  225311 PASSES the gate (aniso 1.43) and never needed re-annotation; 224210 does (aniso 2.26).
+
+### Corrected totals (26 spreads, max_side 3000, inset 0, corrected size formula)
+
+| | chars | vs quad |
+|---|---|---|
+| 4x5 ring | **45 504** | **+2.3 %** |
+| mask quad | 44 486 | — |
+| adaptive 9x9 | 42 154 | -5.2 % |
+
+4x5 still leads the quad; the adaptive set's deficit is the six shear pages and should shrink once F0/F1 land.
+
 ## IN FLIGHT
 
 `work/aspect_eval.py` — the user's proposal: **stretch the sheet to its predicted page shape** (the grid is the
