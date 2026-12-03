@@ -2291,3 +2291,39 @@ characters.
 This is the sharpest statement of why 81 knots never helped: 16 of the 4 x 5's 20 points are on the boundary and
 4 are on the fold; the other 61 knots in the 9 x 9 had no information to add, only freedom to wander -- which is
 exactly what the failed annotation did (rows wandering 632 px median, spacing varying 28x).
+
+## Fixing a curled edge without cropping it: dense boundary, shadow-traced
+
+`IMG_20260506_225038` sits on a stack of copies and its paper edge curls away from the camera. With 5 boundary
+points the warp chords across the curl and the printed yellow footer comes out wavy; cropping the curl was
+measured to cost 621 characters, so it had to be followed instead.
+
+The fix is **boundary density**: 5 rows x 17 columns, with 17 points on the top and bottom paper edges, 5 on the
+sides (each side derived between its own two corners), column 9 on the fold, and a Coons interior. No interior
+knot placed by hand.
+
+| | 4 x 5 | 5 x 17 dense boundary |
+|---|---|---|
+| probe deviation from straight | median 5.9 px, max **20.9 px** | median 0.6 px, max **3.4 px** |
+| gate | PASS | PASS (aniso 1.26, area 1.04) |
+| text (max_side 3000) | 3 238 | 3 208 (-30) |
+
+So the band is straightened and the text is unchanged (the footer was already legible). Geometry improved, not
+character count.
+
+**Where colour cannot separate the page from the stack, the shadow can.** The poster and the copies beneath are
+the same yellow; colour segmentation cannot tell them apart. What works is tracing the **lower boundary of the
+shadow the lifted edge casts on the copy below** -- that shadow is the physical edge. The 17 heights were then
+refined by Gauss-Newton until the band's printed upper edge (yellow to white, sub-pixel by saturation)
+straightened.
+
+### Two bugs this found in our own tools
+
+1. **`probe_straightness.py` was inverted** -- it evaluated the destination->source TPS at *source* points, so it
+   measured a different map. A self-test exposed it: a perfectly straight source line scored 138 px. It now solves
+   the preimage by Newton. Every earlier straightness figure is void.
+2. **`gate.py` only accepted 9 x 9** -- `reshape(9,9)` crashed on 85 points. It now derives the shape (4x4, 4x5,
+   5x17, 9x9) and splits at the fold column `cf[cols // 2]` rather than a hardcoded index 4.
+
+And one correction to my own description: this page is rotated **180 degrees**, not 90, so the footer band runs
+across the image's **top**. The yellow seen down the image's right side is the *stack*, not the band.
