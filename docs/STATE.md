@@ -93,6 +93,41 @@ full resolution** — at 1600 px it false-positived on two pages that actually w
 Failure illustrations: `/home/asdf/Downloads/cmp_225025.png`, `cmp_225318.png`, `cmp_225038.png`,
 `cmp_225358.png`, and grids `grid_225025.png`, `grid_225318.png`, `grid_225038.png`.
 
+## DECIDED
+
+- **4x5 (boundary + fold) ships.** Adaptive 9x9 tied the quad and lost to the 4x5 (12/14, net -461, median
+  delta 84 chars = noise). 81 points add no information, only freedom to wander.
+- **Minimal sufficient annotation: 4 edge curves + 1 fold curve.** Boundary-only Coons scores 43980 against 45504
+  for boundary+fold, so the fold is the only useful interior constraint (a curvature discontinuity a smooth
+  extension cannot infer).
+- **Output size = the ring's edge extent**, never median knot spacing (that bug rendered 225025 at 3.08:1 for a
+  true 1.5:1). Test pins it.
+- **Orientation: all 26 upright** (VLM, two independent passes). OCR counts cannot detect 180 degrees.
+
+## CURL WORK (done for one page, in flight for others)
+
+225038: 5 rows x 17 cols, 17 points on the curled edge, Coons interior -> probe deviation 20.9 px -> **3.4 px**,
+gate PASS, text unchanged (-30). Technique that made it possible: where colour cannot separate poster from the
+stack (same yellow), trace the **shadow the lifted edge casts on the copy below**; refine the 17 heights by
+Gauss-Newton until the printed band edge straightens.
+
+In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 225606) applying the same method.
+
+### Tools fixed during this
+- `probe_straightness.py` evaluated the dst->source TPS at *source* points (a straight line scored 138 px). Now
+  solves the preimage by Newton. All earlier straightness numbers are void.
+- `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
+
+## USER'S NEXT IDEA (not yet implemented)
+
+A phone app they have (Xiaomi Poco F4) does freeform perspective by movable points along the page edges including
+curves, straightening "like a rubber band, one row of pixels at a time". That suggests a **per-row remap**: for
+each output row y, take the source row and resample it between that row's left and right boundary positions
+x_L(y)..x_R(y). No 2D spline at all -- a 1D warp per row, which is exactly what the boundary curves give us.
+Worth implementing and measuring against the current Coons/TPS: it may be simpler and follow curls better.
+APK search for that app was inconclusive (`/home/asdf/tmp-stock/dump` is a Samsung stock dump; no perspective app
+found on this machine yet).
+
 ## CURRENT ROUND (in flight)
 
 1. **F0 / F1** re-annotating the six shear pages with the gate as acceptance:
