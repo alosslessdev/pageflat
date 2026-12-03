@@ -1,196 +1,110 @@
-# pagedewarp — working state
+# pageflat — working state
 
-Last updated after the UV-lattice session. Read this first to resume.
+Last updated: after the adaptive-density round and the three-failure diagnosis. Repo
+`/home/asdf/pagedewarp/repo`, remote `github.com/alosslessdev/pageflat`, branch `master`, last push `573f5f1`.
+Always `gh auth switch --user alosslessdev` before pushing.
 
-## Goal and corpus
+## The pipeline
 
-Photographs of printed pages in `/home/asdf/pagedewarp/work/pages100/` (100 files, symlinks into
-`/run/media/asdf/94d5d3c6-83b3-4220-acb2-7dfd199fe2af/poco again/DCIM/Camera/` — a USB volume that
-drops out; if the links are dead, the volume needs remounting).
+Photographs of printed spreads (one sheet, two pages, a fold between them) in
+`/home/asdf/pagedewarp/work/pages100/` (100 sources). Task: rectify, crop, split into two page images.
 
-Repo: `/home/asdf/pagedewarp/repo`, remote `github.com/alosslessdev/pageflat`, branch `master`.
-Push needs `gh auth switch --user alosslessdev` first (the CLI often has another account active and
-returns 403).
+Subsystem: `pageflat/edges.py`
+- `tps_from_grid(img, grid_pts, rows, cols, max_side, pad, aspect, inset, dst_cols, dst_rows)` — the main
+  warp. `grid_pts` in source pixels or fractions; maps the lattice to a uniform destination.
+- `inset` (default 0.02) scales the lattice about its centroid = crops that fraction per side.
+- `dst_cols` / `dst_rows` — explicit destination fractions. Needed whenever knot spacing is non-uniform.
+- `aspect` — forces output width/height while preserving the diagonal. **This is the hook for "stretch to the
+  predicted page shape" and is the current experiment.**
+- `fold_columns(fold)` — destination columns 0, f/2, f, (1+f)/2, 1 that keep the crease at its true fraction.
+- `dst_fracs_from_ring(grid, rows, cols)` — destination fractions from arc length along the ring; makes
+  non-uniform knot spacing free without distortion.
+- `lattice_with_fold(frac16, fold, size)` — expand 4x4 to 4x5 with column 3 on the crease.
+- `split_spread(sheet, at)` — cut the rectified sheet into its two pages at the gutter.
+- `find_gutter(sheet)` — brightness-based fold locator. **Superseded, keep opt-in only**: it cut 4.5% into a
+  page and severed a headline on 122528. Splitting at 0.5 / the annotator's fold is correct.
+- `coons_grid` / `dewarp_by_edges` — dense boundary polylines (well-posed boundary-only warp).
+- `catmull_rom` / `smooth_ring_curves` — C1 spline through annotated points.
+- `_tps_eval` is **chunked** (64 MB budget); 81 points at max_side 3600 was 10 GB and got killed, now 1.65 GB
+  and bit-identical.
 
-## Where the pipeline stands
+CLI: `python -m pageflat.lattice IMG OUTDIR --lattice json [--fold f] [--split-at f] [--detect-fold]`.
+`pageflat/lattice.py::grid_shape` knows 16=4x4, 20=4x5, 45=5x9, 81=9x9, 117=9x13.
 
-| configuration | sources | outputs | band med | band >0.5 | cut | recall |
-|---|---|---|---|---|---|---|
-| **mask quad (best deliverable)** | 100 | 127 | 0.39 | 47 | 35 | 1.000 |
-| per-page freehand walk | 100 | 133 | 0.37 | 44 | 54 | 0.473 |
-| fold-first quads | 100 | 133 | 0.37 | 44 | 58 | 0.460 |
-| nested grids, model depth | 100 | 133 | 0.36 | 41 | 51 | 0.405 |
-| UV lattice (edge-to-edge, 10 worst) | 10 | — | 0.57 | 13/18 | — | ≈parity |
+Lattice data (work/, not in repo):
+- `lat45_verified.json` — 26 spreads x 20 points (4x5), VLM-verified. **The reliable baseline.**
+- `lat81_final.json` — 26 spreads x 81 points (9x9 adaptive), merged from r0/r1/b0..b4.
+- `gutter_all.json` — 26 annotated folds, median 1.1 % off centre, max 3.7 %.
+- `quad_aspect.json` — 100 page aspects from the mask quad, median 0.733. Predicted sheet = 2x that.
 
-Reference outputs live in `work/final_mask` (mask quad, the baseline for every comparison).
+QA tools (work/): `edge_gradient.py` (frame-on-edge gradient medians per side; ~3 s/page),
+`edge_strips.py` (zoomed per-side strips), `measure_leak.py` (model-seeded background leak),
+`qa_lattice.py` (aspect + orientation), `qa_distortion.py` (Jacobian anisotropy), `adaptive_eval.py`,
+`fair_eval.py` (fixed source scale), `compare_pages.py`, `final_compare.py`.
 
-## The UV/control-point route (current work)
+## Key numbers (all at inset=0, flush framing, "nothing cropped")
 
-Idea: a 4×4 lattice of interior points on the page, outer ring = page boundary; warp with TPS.
+| comparison | result |
+|---|---|
+| 4x5 ring vs mask quad, 26 spreads | 44 453 vs 44 486 — **parity** |
+| adaptive 9x9 vs 4x5, 26 spreads, fixed scale | 39 853 vs 45 873 — **worse, 9x9 wins 8 of 26** |
+| adaptive 9x9 vs 4x5, 8 refined pages, fixed scale | 14 056 vs 13 634 — **+3.1 %** |
+| mask quad on those 8 pages | 12 718 — so adaptive was +4.9 % there |
 
-Key files:
-- `pageflat/edges.py`: `tps_dewarp` (rewritten), `tps_from_grid` (lattice warp), `dewarp_with_control_points`
-  (perimeter walk — this one is the older, weaker route).
-- `work/uv_all.json`: 97/100 lattices, `{stem: {printed, points}}`. Points are row-major 4×4, usually
-  fractions, **some entries in pixels** — normalise with `if max>1.5: /=[w,h]`, and flatten with
-  `reshape(-1,2)` because some entries are 4×4×2 and some 16×2.
-- `work/collect_uv.py`: tolerant parser (structured JSON, `(x,y)` prose, `[x,y]` arrays, markdown
-  label tables). `work/extract_from_session.py`: recovers agent results from the session JSONL when
-  the eval registry has expired (`/home/asdf/.omp/agent/sessions/-Downloads/2026-10-27T05-48-01-686Z_
-  01a17be6-bd16-7692-8f01-42f5d7a045f1.jsonl`).
-- `work/uv_final.py`: scorer (band + OCR chars vs `final_mask`), handles `printed` label rotation and
-  an OCR fallback for `unknown`.
+## Corrections already made (do not re-litigate)
 
-### Bugs found and fixed (all recorded in docs/RESULTS.md)
+1. The 4x5's "+9.1 % over the quad" was the **2 % inset crop**, not rectification. At flush framing it is parity.
+2. `max_side` cap **biases text toward cropping**: at fixed cap a tighter ring upscales the page and OCR gains.
+   Same lattices: 13 343 capped vs 13 634 fixed scale. It flipped R0 (+684 → −17) and R1 (−295 → +439).
+   **Always compare at fixed source scale.**
+3. The lattices are **homographies** (median residual 0.078 % of the page diagonal) on single pages — parity
+   there is structural, not accidental.
+4. The 2 % inset survives verified rings (22 029 vs 20 405 on 14 pages), but see (1): it is a crop.
+5. Boundary-only TPS **swirls the interior** (699 → 340 chars on 224210); that is what Coons is for. No folds.
+6. **No lattice self-intersects** — 0 inverted cells in all 26. Degenerate-cell counts are useless (fire on 18
+   of 26). The real defect is **shear**, caught by Jacobian anisotropy.
 
-1. `tps_dewarp` assigned a 2-column target into a 1-column RHS — could never run; rewritten to fit
-   the inverse map.
-2. `tps_from_grid` padded 2 % and filled the margin with flat colour: band 0.91 → 0.57 and >0.5
-   18/18 → 13/18 when pad=0. Default is now 0.
-3. **Just fixed, not yet measured**: `tps_from_grid` built its destination grid column-major while
-   lattices are row-major, so every lattice output so far was **transposed and mirrored**. Fixed to
-   `dst = np.stack([np.tile(xs, rows), np.repeat(ys, cols)], axis=1)`. Found by the N04 annotator,
-   who ran the warp and saw mirrored text. **Every lattice number above predates this fix and must be
-   re-measured.**
-4. `choose_upright` (OCR rotation) is unreliable: on `IMG_20260506_224729` the four rotations score
-   49138/69892/65318/53284, all similar, and the top score is wrong. Prefer the annotated `printed`
-   label.
+## The adaptive shortfall is six bad lattices
 
-## BREAKTHROUGH (most recent)
+Fixed scale, 26 spreads: 9x9 loses 6 020 chars to the 4x5, and **5 641 of that is six pages**:
 
-The lattice warp **works**. `IMG_20251229_122504` warped with the corrected destination grid comes out
-a clean, upright, complete page — and the `printed` label must **not** be applied as a rotation: the
-lattice is already in readable page orientation, so rotating by the label double-rotates (that page came
-out sideways with the label and perfect without).
+| page | 4x5 | 9x9 | delta | defect |
+|---|---|---|---|---|
+| 225038 | 3 284 | 272 | −3 012 | shear: anisotropy p95 25x, area 64x |
+| 225029 | 3 036 | 2 218 | −818 | anisotropy 4.7 |
+| 225025 | 1 387 | 617 | −770 | rows bunched, fold column diagonal → aspect 1.95x |
+| 225311 | 1 937 | 1 392 | −545 | aspect 1.26x |
+| 225252 | 1 351 | 1 091 | −260 | anisotropy 2.1 |
+| 202806 | 1 279 | 1 043 | −236 | anisotropy 3.6 |
 
-Scorer for this: `work/uv_score2.py` — no rotation, normalises units/shape, writes
-`work/uv_score2_out.txt`. The earlier negative numbers (−66164) were this double rotation plus the
-transposed grid; both are fixed.
+Root cause: the agents' acceptance metric was the **frame-edge gradient**, which samples only the border. A page
+can be upside down, squashed or sheared and still score a perfect frame. Three mechanical gates fix it:
+aspect vs the 4x5 ring, Jacobian anisotropy/area, and orientation by OCR vs its 180° turn (**only reliable at
+full resolution** — at 1600 px it false-positived on two pages that actually won).
 
-### Distribution without any rotation (88 pages)
+Failure illustrations: `/home/asdf/Downloads/cmp_225025.png`, `cmp_225318.png`, `cmp_225038.png`,
+`cmp_225358.png`, and grids `grid_225025.png`, `grid_225318.png`, `grid_225038.png`.
 
-`uv_score2_out.txt`: total 48874 vs quad 103759. But the mean hides the shape — **18 pages beat the
-quad, 10 are within 80–100 %, and 50 produce less than half** (median 76 characters against 827).
-The failures are near-zero, which is the signature of a sideways page: annotators split on the
-orientation convention, so pages whose lattice was written in image orientation come out rotated.
+## IN FLIGHT
 
-### The real defect: 55 of 97 "lattices" are not lattices
+`work/aspect_eval.py` — the user's proposal: **stretch the sheet to its predicted page shape** (the grid is the
+page's pixels; the paper is a rectangle of known proportion) instead of to whatever the lattice's span implies.
+Predicted sheet aspect = 2 x the mask quad's page aspect (fallback: corpus median 0.733), passed as
+`tps_from_grid(aspect=...)`. Running both modes on all 26 pages (job `bg_643`), output
+`work/aspect_eval_on.txt` / `work/aspect_eval_off.txt`. This should fix the aspect-collapse class (225025,
+225311, 225419) without touching the shear or rotation classes.
 
-Checked every entry for being a 4x4 grid (median spacing in x over y between 0.4 and 2.5):
-**only 42 of 97 are usable; 55 are degenerate strips.** Their first eight points share one
-coordinate -- e.g. `IMG_20260506_224629` has points 0–7 all at y≈0.196 with x running 0.14→0.83 --
-so the annotator returned a **perimeter walk**, not an interior lattice, and reshaping it to 4x4
-gives a 608x2400 strip. That is why the run looked catastrophic: 55 strips averaged in with 42
-good pages. Rotation was never the issue (best-of-four made it worse: 40367 against 48874).
+## Next steps
 
-Scorer for the usable subset: `work/uv_score4.py` -> `work/uv_score4_out.txt`.
+1. Read `work/aspect_eval_on.txt` vs `_off.txt` (bg_643): does forcing the predicted shape recover the aspect
+   failures?
+2. Add the three gates to the annotation brief as hard requirements; re-annotate the six bad pages.
+3. Re-run the 26-page comparison at fixed source scale; report per-page, not just totals.
+4. Only then decide whether adaptive density ships, or only on the pages where edges genuinely bend.
 
-### The fix being measured
+## Environment traps
 
-Choose the rotation by OCR. This is not the earlier unreliable attempt: on these pages the spread
-between rotations is 0 against 3000 characters, not 20 %. `work/uv_score3.py` picks from a
-downscaled OCR then scores once at full size, and records the pick distribution.
-
-## FINAL RESULT
-
-| FINAL: on 98 pages with lattice and quad | UV lattice | mask quad |
-|---|---|---|
-| characters | **120 720** | 114 219 (**+6 501, +5.7 %**) -- WITHDRAWN, see below |
-| pages where lattice wins | **48 of 98** | 50 |
-| band median | 0.61 | 0.39 |
-
-**CORRECTION (see docs/RESULTS.md): that number was an artifact.** Counting the quad's full output
-(p1+p2 for spreads) the lattice is 120720 against 134024, **-9.9 %**, winning 33 of 98. On the 71
-single-output pages it is +0.5 % (parity). The lattices are homographies -- median residual 0.078 % of
-the page diagonal -- so they carry no interior information and parity is the only possible outcome.
-
-With `split_spread` (cut the rectified sheet at the gutter into two pages):
-
-| subset | lattice | quad | delta |
-|---|---|---|---|
-| 71 single pages | 89 112 | 88 663 | +0.5 % (parity), wins 31 |
-| 27 spreads, split | 47 680 | 45 361 | +5.1 %, wins 14 |
-| **98 pages** | **136 792** | 134 024 | **+2.1 %**, wins 45 |
-
-Unsplitted spreads are -34.4 %, so splitting is the whole difference.
-
-`find_gutter` detects the crease (+1058 on 27 spreads, fold is 8.8 % off centre median) but **clips content**
-on individual pages -- on 122528 it cut 4.5 % in and severed a headline. So `pageflat.lattice` splits at 0.5
-by default; `--detect-fold` is opt-in, `--split-at` takes an annotated fold.
-
-**Fold annotation done (VLM on zoomed renders, `work/gutter_all.json`): 26 folds, median 1.1 % off centre,
-max 3.7 %.** Splitting at the annotated fold scores 47198 against 47335 at 0.5 (-137, wins 12/26) -- so 0.5
-is correct and the brightness heuristic's 8.8 % error was the entire problem. Its earlier +1058 was noise.
-`IMG_20260506_225343` is a single page the quad wrongly split.
-
-Totals, split at centre: 71 single pages +0.5 %, 26 spreads +6.4 %, **97 pages +2.5 %** (136447 vs 133149).
-
-**4 x 5 with a column on the fold — FINAL, all 26 spreads verified by VLM:**
-26 spreads: 4x4 45581, quad 44486, **4x5 fold 48529 (+6.5 % over 4x4, +9.1 % over quad)**, beats 4x4 20/26,
-quad 14/26. Configuration: column 3 on the crease, crease kept at its measured fraction (`fold_columns`),
-split there, 2 % inset (still right: 22029 vs 20405 without, on 14 pages).
-
-WHOLE CORPUS: 71 single pages +0.5 %, 26 spreads +9.1 %, **97 pages 137641 vs 133149 = +3.4 %**.
-Data: `work/lat45_verified.json` (26x20), `work/gutter_all.json` (26 folds), `work/uv_final_out.txt`. Band is worse by construction: the lattice frame is the whole page
-including its white margin, the quad is inset. All 100 pages are annotated; 0 missing.
-`work/uv_score4.py` -> `work/uv_score4_out.txt`.
-
-## IMPORTANT CORRECTION
-
-At flush framing (inset=0) the 4x5 is at PARITY with the quad on all 26 spreads (44453 vs 44486). The earlier
-+9.1 % / +5.7 % figures used inset=0.02 and were mostly the crop. The adaptive 9x9 at inset 0 on 8 pages is
-13343 vs quad 12718 (+4.9 %) and vs 4x5 13029 (+2.4 %) -- a genuine rectification gain.
-
-## ADAPTIVE DENSITY (done, 8 pages)
-
-Non-uniform 81-point lattices + `dst_fracs_from_ring` arc-length destinations, inset 0, on 8 spreads:
-**13343 chars vs 13039 baseline (+2.3 %)** and every frame-edge gradient up (+18/+11/+19/+13 % for
-top/bottom/left/right). The two changes are inseparable: adaptive points with EVEN destinations score 11583,
-worse than baseline. Data `work/lat81_all.json`. Needs scaling to the other 18 spreads.
-
-## EDGE ADHERENCE (open work)
-
-The user's observation: the warp interpolates straight between ring points, so a bowed paper edge wanders
-inside the frame. Measured with model-seeded leak depth (`work/edge_strips.py`, `work/measure_leak.py`):
-on IMG_20260506_225045 the board leaks **112 px along the top edge (17.5% of columns) and 279 px at the
-top-right corner (2.5% of rows)**; bottom and left are clean. Target: single digits on every side.
-
-Pilot `D0`/`D1` are refining 81-point (9x9) lattices with >=3 zoom-and-adjust passes each; `grid_shape` now
-accepts 45/81/117-point lattices. Judge them by leak depth, not by a threshold.
-
-## CURRENT NUMBERS
-
-- **76 of 100** pages now have a genuine 4x4 lattice; **24 remain** (`work/uv_remaining.json`, 6 batches of 4).
-- 53 pages with both a lattice and an image: **65 972 chars vs quad 66 002 (parity, -30)**, lattice wins 26/53.
-- Inset **k=0.98 adopted**: full 76 pages, 97233 -> 102154 chars (+5.1 %), band 0.60 -> 0.61, wins 48/76.
-  k=0.96 is worse. Make 0.98 the default in the lattice warp.
-- Six agents died on a billing 402 (N02/N06/N07/N08/N10/N17) and were re-spawned as N02b/N06b/N07b/N08b/N10b/N17b.
-
-## HEADLINE RESULT (lattice route)
-
-| on 41 genuine 4x4 lattices | UV lattice | mask quad |
-|---|---|---|
-| characters | 47 258 | 49 538 (**-4.6 %**) |
-| pages where lattice wins | **18 of 41** | 23 |
-| band median | 0.62 | 0.40 |
-
-Parity on text. Worse on band because the ring includes the white paper margin.
-
-The other 56 collected entries are **truncated perimeter walks** (top 8 pts, right 6, bottom 2, left
-missing). Closing them by guess gives 10909 vs 61090 (-50181), so they are unusable and need
-re-annotation. Scorers: `work/uv_score4.py` (valid lattices), output `work/uv_score4_out.txt`.
-
-## Open threads
-
-- Re-score the 97 lattices with the transposed-grid fix (job `bg_53` was running, killed).
-- 4 pages still have no lattice: `IMG_20260506_224404`, `224512`, `224611`, `224735`.
-- 60 of the 97 have `printed: unknown` (agents often omitted the label).
-- 14 agents (`N01,N02,N06..N14,N17,N19,N20`) were still running when this was written; their results
-  can be recovered from the session JSONL with `extract_from_session.py`.
-
-## Fair comparison rule learned the hard way
-
-Never compare a control-point run to the quad on different page sets: the quad path splits spreads and
-produces 127 outputs, the walk/lattice paths produce 133 or fewer. Recall numbers are only meaningful
-between runs that cover the same pages, and the OCR noise floor is 0.69–0.86 (a 4 % resize changes half
-the tokens).
+- ALWAYS `TMPDIR=/home/asdf/pagedewarp/tmp3`; `/tmp` is full and `cv2.imwrite` fails silently.
+- Corpus is a USB disk (`94d5d3c6-...`); if `pages100/*.jpg` are unreadable it needs remounting.
+- OCR: `--psm 3` returns 0 chars on two-page layouts with a big photo; `ocr_text` falls back to psm 11.
+- Suite: `TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python -m pytest -q` → 30 passed, 6 skipped.
