@@ -2398,3 +2398,34 @@ Consequences, all of which are now recorded rather than remembered:
 
 The geometric measures -- probe deviation from straight, anisotropy, area variation -- are deterministic functions
 of the lattice and do not have this problem, which is why the curl work is judged by them.
+
+## Dense boundary on the eight curled pages: helps where the curl is a boundary feature, not elsewhere
+
+All eight rebuilt as 5 x 17 (17 points on the curled long edge, Coons interior, fold on column 9); every one passes
+the gate. Independent probe measurements (deviation from straight, px of a 3000-wide output, re-measured here,
+not taken from the agents):
+
+| page | 4 x 5 | 5 x 17 | verdict |
+|---|---|---|---|
+| 225038 | 20.9 | **3.4** | fixed -- long boundary curl |
+| 225358 | 4.1 | **3.7** | already at target, held |
+| 225606 | 8.4 | **7.0** | small gain |
+| 225556 | 3.1 | 2.9 | small gain |
+| 225048 | 50.1 | 46.4 | **not fixable this way** |
+| 225112 | 20.1 | 22.2 | no gain |
+| 225025 | 7.9 | 13.0 | no gain |
+| 202806 | 13.4 | 14.0 | no gain (flap is a separate leaf) |
+
+### Why 225048 does not improve, and what it teaches
+
+Its probe tracks a printed line 300-500 px **inside** the frame, and that line bows by 50 px where the sheet bends
+over the stack at the fold. That is a **surface deformation between the boundary and the fold** -- not a boundary
+displacement -- so no boundary-only warp can straighten it. The same will be true of anything with a bulge between
+the edge and the crease.
+
+The general rule this gives: **the number of interior constraints should match the number of surface features.** One
+edge-to-edge boundary pair handles a flat sheet; plus one fold curve handles a crease (43 980 -> 45 504); plus one
+intermediate curve is needed when the sheet bulges between the two, which is 225048's case and has not been built.
+
+Selective use is therefore the honest policy: dense boundary where a long edge curls (225038, 225358), the plain
+4 x 5 everywhere else.
