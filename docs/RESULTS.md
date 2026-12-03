@@ -2182,3 +2182,25 @@ Two claims made from low-resolution comparison images were wrong, and the gate f
 Also, with the size fix in place, **aspect is 1.00-1.03 on every page**: the 9 x 9 and 4 x 5 rings always agreed
 on shape, and the "aspect 1.95x" class was entirely the median-spacing bug. `IMG_20260506_225311` passes the gate
 (aniso 1.43), so it never needed re-annotation; `IMG_20260506_224210` does (aniso 2.26).
+
+## Orientation: settled by VLM, and there was never a problem
+
+Two agents classified both halves of all 26 warped sheets by looking at them, with a one-line evidence note each
+(page numbers, headlines, logos). **Result: 26 of 26 pages are upright.** OCR word confidence agrees -- 0 degrees
+roughly doubles 180 on every half, and 90/270 are far weaker.
+
+So the rotation failure reported earlier **did not exist**. It rested on two things that both failed:
+
+- a low-resolution comparison image I misread as inverted (225318, which reads "Indurama / brother / 199.00"
+  normally at native size);
+- an OCR-character-count test, which cannot see a 180-degree turn at all: 122522 scores 2 525 glyphs upright
+  against 2 526 inverted.
+
+A model looking at the page settles in minutes what two heuristics got wrong. Also noted by the classifiers, and
+worth knowing for any later QA pass: the rectifier leaves page-curl smear, and some right-hand halves carry a
+strip of the *neighbouring* page at the top edge -- that strip is not this page's content and can be mistaken for
+an orientation fault.
+
+(Their montage preparation annotated and then inpainted the left-half thumbnails in `work/orient/`; the
+orientation call was made from fresh native-resolution reads, but those thumbnails should be regenerated before
+reuse.)
