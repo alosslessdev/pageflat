@@ -2327,3 +2327,26 @@ straightened.
 
 And one correction to my own description: this page is rotated **180 degrees**, not 90, so the footer band runs
 across the image's **top**. The yellow seen down the image's right side is the *stack*, not the band.
+
+## The Xiaomi scanner app does 4-corner homography, not a rubber-band warp
+
+The Poco F4 system dump is at `/run/media/asdf/30620d0d-.../xiaomi poco f4 system/`. The image-warp app in it is
+**MiuiScanner** (`product/data-app/MiuiScanner/MiuiScanner.apk`, 17 MB), and its method is readable from the
+binaries:
+
+- `libscanner.so` contains **OpenCV** `findContours` and `approxPolyDP` -- the standard document-quad detector.
+- `classes.dex` contains **`Matrix.setPolyToPoly`**, and the native side contains `cv::perspectiveTransform` and
+  ZXing's `PerspectiveTransform` family.
+
+So it detects four corners and warps through them with a **4-point projective transform**. There is no mesh, no
+per-row displacement, and no curve following. `MIUIGalleryGlobal` has nothing either: its "freeform" strings are
+Android freeform *window* mode, and its only native libraries are an editor SDK and SQLite.
+
+That is exactly the model we started from -- the mask quad -- and it measures 44 486 characters against 45 504 for
+the 4 x 5 (boundary + fold) and 45 900 on the curled page with the 5 x 17 dense boundary. The phone app has the UI
+we lack, not the warp we lack.
+
+**Where the "one row of pixels at a time" behaviour actually lives in our code**: `coons_grid`. For a fixed output
+row `v` it samples a curve from the left boundary `L(v)` to the right boundary `R(v)`, blended with the top and
+bottom edges -- so each row is stretched between the page's own edge curves, which is the rubber-band behaviour
+described, evaluated per pixel by `cv2.remap`.
