@@ -2237,3 +2237,33 @@ clean a table strip cost **621 characters**, so the verified edge was kept.
 So the six pages were worth **+2 323 characters (+5.5 %)**, and the adaptive set now ties the quad but remains
 **2.3 % behind the 4 x 5**. Eighty-one points do not beat twenty, and the extra thirty-two knots are the ones
 that can be misplaced.
+
+## Decision: the adaptive lattice is not better, and the 4 x 5 ships
+
+Per page, at fixed source scale, the re-annotated 9 x 9 against the 4 x 5:
+
+| | value |
+|---|---|
+| wins / losses | **12 / 14** of 26 |
+| gross wins | +1 467 |
+| gross losses | -1 928 |
+| net | **-461 (-1.0 %)** |
+| median absolute delta | **84.5 characters** |
+
+The biggest win is +357 and the biggest loss -368 -- symmetric, with a median swing of 85 characters on renders
+of about 3 000, which is inside the OCR noise band established early in this work. **No page type or edge shape
+predicts a win**, and the net is within noise of zero.
+
+So: eighty-one points do not beat twenty. The adaptive lattice needs four times the annotation, admits knots
+that can be misplaced (six of 26 were, costing 2 323 characters before they were rebuilt), and buys nothing
+measurable. **The 4 x 5 ring is the deliverable**, and `pageflat.lattice` now builds it correctly.
+
+### Two defects found in the library while settling this
+
+1. **`pageflat/lattice.py` did not reproduce the best configuration.** `rectified_sheet` handed a 4 x 5 lattice to
+   `tps_from_grid` with no `dst_cols`, so the crease column was mapped to 0.5 regardless of where the crease
+   actually was -- the same stretch that `fold_columns` exists to prevent. It now passes `fold_columns(fold)` for
+   4 x 5 and `dst_fracs_from_ring` for 9 x 9, and returns the crease fraction so the split lands there.
+2. **Dead code removed**: `_fit_side` and `smooth_ring_curves` had zero references once `catmull_rom` replaced
+   them. `catmull_rom`, `ring_from_lattice`, `dst_fracs_from_ring` and `fold_columns` are all reached through
+   the CLI.

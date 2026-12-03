@@ -22,7 +22,8 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from .edges import find_gutter, lattice_with_fold, split_spread, tps_from_grid
+from .edges import (find_gutter, fold_columns, dst_fracs_from_ring, lattice_with_fold,
+                    split_spread, tps_from_grid)
 
 
 def load_lattice(path: Path, stem: str) -> np.ndarray:
@@ -33,8 +34,8 @@ def load_lattice(path: Path, stem: str) -> np.ndarray:
         raise SystemExit(f"no lattice for {stem} in {path}")
     pts = entry["points"] if isinstance(entry, dict) else entry
     arr = np.asarray(pts, np.float64).reshape(-1, 2)
-    if arr.size not in (32, 40):
-        raise SystemExit(f"{stem}: expected 16 or 20 points, got {arr.size // 2}")
+    if arr.size not in (32, 40, 90, 162):
+        raise SystemExit(f"{stem}: expected 16, 20, 45 or 81 points, got {arr.size // 2}")
     return arr
 
 
@@ -52,14 +53,33 @@ def grid_shape(n: int) -> tuple[int, int]:
     return _SHAPES[n]
 
 
-def rectified_sheet(img: np.ndarray, frac: np.ndarray, max_side: int = 3600) -> np.ndarray:
-    """Warp the sheet flat. `frac` holds 16 or 20 points as fractions of `img`."""
+def rectified_sheet(img: np.ndarray, frac: np.ndarray, max_side: int = 3600,
+                    fold: float | None = None) -> tuple[np.ndarray, float]:
+    """Warp the sheet flat. `frac` holds 16, 20 or 81 points as fractions of `img`.
+
+    Returns the sheet and the fraction of its width at which the crease sits, so the caller can split there.
+    The destination columns must follow the annotation: a 4x5 lattice puts column 3 on the crease, and if that
+    column is mapped to the middle of the output regardless, a crease at 0.49 is stretched to 0.5 and the pages
+    with it (`fold_columns`). A 9x9 lattice is handled by arc length (`dst_fracs_from_ring`), which also copes
+    with knots bunched at a fold notch.
+    """
     h, w = img.shape[:2]
     if frac.max() > 1.5:                       # pixels, not fractions
         frac = frac / np.array([w, h], np.float64)
     rows, cols = grid_shape(frac.shape[0] if frac.ndim > 1 else frac.size // 2)
     pts = frac.reshape(rows, cols, 2) * np.array([w, h], np.float64).reshape(1, 1, 2)
-    return tps_from_grid(img, pts, rows, cols, max_side=max_side)
+    kw = {}
+    if cols == 5:                              # 4 rows x 5 cols: crease is column 3
+        f = fold if fold is not None else float(np.median(np.linspace(0, 1, 5)[2:3]))
+        kw['dst_cols'] = fold_columns(f)
+        at = f
+    elif rows == 9:                            # 9x9: crease is column 5, placed by arc length
+        cf, rf = dst_fracs_from_ring(pts, rows, cols)
+        kw['dst_cols'], kw['dst_rows'] = cf, rf
+        at = float(cf[4])
+    else:
+        at = 0.5
+    return tps_from_grid(img, pts, rows, cols, max_side=max_side, **kw), float(at)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -90,7 +110,7 @@ def main(argv: list[str] | None = None) -> int:
         if pts.size != 32:
             raise SystemExit("--fold needs a 4x4 lattice to expand")
         pts = lattice_with_fold(pts.reshape(-1, 2), args.fold, (img.shape[1], img.shape[0]))
-    sheet = rectified_sheet(img, pts)
+    sheet, crease = rectified_sheet(img, pts, fold=args.fold)
     args.outdir.mkdir(parents=True, exist_ok=True)
     if args.no_split:
         out = args.outdir / f"{stem}_sheet.png"
@@ -102,7 +122,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.detect_fold:
         at = find_gutter(sheet)
     else:
-        at = 0.5
+        at = crease
     left, right = split_spread(sheet, at)
     for i, page in enumerate((left, right), start=1):
         out = args.outdir / f"{stem}_p{i}.png"

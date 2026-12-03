@@ -131,6 +131,16 @@ Predicted sheet aspect = 2 x the mask quad's page aspect (fallback: corpus media
 `work/aspect_eval_on.txt` / `work/aspect_eval_off.txt`. This should fix the aspect-collapse class (225025,
 225311, 225419) without touching the shear or rotation classes.
 
+## DECISION (settled)
+
+**The 4x5 ring ships.** Per page at fixed scale the re-annotated 9x9 vs 4x5 is 12 wins / 14 losses, net -461
+(-1.0 %), median absolute delta 84.5 chars -- inside the OCR noise band, with no page type predicting a win.
+81 points need 4x more annotation, admit knots that can be misplaced (6 of 26 were, worth 2323 chars to repair)
+and buy nothing measurable. Adaptive density is closed.
+
+`pageflat/lattice.py` now builds the shipped configuration correctly: 4x5 -> `fold_columns(fold)` for the
+destination columns, 9x9 -> `dst_fracs_from_ring`; returns the crease fraction for the split. Suite 31 passed.
+
 ## Next steps
 
 1. Read `work/aspect_eval_on.txt` vs `_off.txt` (bg_643): does forcing the predicted shape recover the aspect

@@ -436,45 +436,7 @@ def fold_columns(fold: float) -> np.ndarray:
     return np.array([0.0, f / 2, f, (1 + f) / 2, 1.0])
 
 
-def _fit_side(points: np.ndarray, samples: int) -> np.ndarray:
-    """Smooth a side's points with a cubic in its dominant direction, resampled evenly.
 
-    A side is a shallow curve, so `y = f(x)` (or `x = g(y)` for a near-vertical side) describes it
-    without parameterisation trouble. Fitting a cubic through the annotated points removes the
-    hand-placement noise that a polyline would carry straight into the warp, which is the difference
-    between a straight-looking edge and a visibly wobbly one.
-    """
-    p = np.asarray(points, np.float64).reshape(-1, 2)
-    if len(p) < 4:
-        return _resample(p, samples)
-    span_x = float(np.ptp(p[:, 0])); span_y = float(np.ptp(p[:, 1]))
-    major_y = span_y >= span_x
-    t = p[:, 1] if major_y else p[:, 0]
-    t = (t - t.min()) / max(float(np.ptp(t)), 1e-9)
-    try:
-        coef = np.polyfit(t, p[:, 0] if major_y else p[:, 1], 3)
-    except Exception:
-        return _resample(p, samples)
-    tt = np.linspace(0.0, 1.0, samples)
-    minor = np.polyval(coef, tt)
-    out = np.stack([minor, t.min() + tt * (p[:, 1].max() - p[:, 1].min())], axis=1) if major_y \
-        else np.stack([t.min() + tt * (p[:, 0].max() - p[:, 0].min()), minor], axis=1)
-    # keep the annotated ends so neighbouring sides still meet at the corners
-    order = np.argsort(np.linalg.norm(out - p[0], axis=1))
-    if order[0] > len(out) // 2:
-        out = out[::-1]
-    out[0], out[-1] = p[0], p[-1]
-    return out
-
-
-def smooth_ring_curves(sides: dict[str, np.ndarray], steps: int = 96) -> dict[str, np.ndarray]:
-    """Spline through each side's annotated points instead of interpolating straight between them.
-
-    Adaptive density is the point: the caller (or a VLM looking at zoomed crops) places more points where
-    the edge bends, and `catmull_rom` follows each bend through them. The result is resampled evenly by arc
-    length so the warp's parameterisation stays uniform.
-    """
-    return {k: _resample(catmull_rom(v, 24), steps) for k, v in sides.items()}
 
 
 def ring_from_lattice(grid_pts: np.ndarray, rows: int, cols: int,
