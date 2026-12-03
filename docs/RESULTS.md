@@ -2137,3 +2137,31 @@ So the honest reading is a division of labour: **page-dewarp corrects curvature 
 not find the page, crop it, or split a spread.** On this corpus those are the hard parts. A fair contest would
 give it our already-cropped single pages; that is worth running if the curvature model itself is ever in
 question, and it has not been.
+
+## The destination rectangle's size was wrong, and it explains several earlier results
+
+`tps_from_grid` sized the output as `median knot spacing x gaps`. That equals the page's extent only when knots
+are **evenly spaced**. Adaptive knots are not, so the unwrap was mapping onto a rectangle of the wrong shape:
+IMG_20260506_225025 rendered **3.08:1 against a true 1.5:1**, and I misread that as a missing prior and spent a
+round trying to supply a predicted page shape (which made things worse: 38 352 against 40 400).
+
+The size now comes from the **total length along each edge** -- the ring's actual extent, which is the page's
+shape by definition. The property that proves it: two different lattices of the same page must agree on aspect.
+
+| page | 9 x 9 lattice | 4 x 5 lattice | median formula (both) |
+|---|---|---|---|
+| 122504 | 1.14 | 1.14 | 0.99 / 0.85 |
+| 225101 | 1.17 | 1.17 | 1.32 / 0.86 |
+| 225300 | 1.31 | 1.32 | 1.50 / 0.99 |
+
+### Effect on the totals
+
+| 26 spreads, max_side 3000, inset 0 | before the fix | after |
+|---|---|---|
+| 4 x 5 ring | 44 453 | **45 504** |
+| adaptive 9 x 9 | 40 400 | **42 154** |
+| mask quad (unchanged) | 44 486 | 44 486 |
+
+So on the corrected arithmetic the 4 x 5 is **+2.3 % over the quad** and the adaptive set is **-5.2 %**, and the
+adaptive deficit is still concentrated in the six geometrically wrong lattices documented above. Every
+comparison in this file made before the fix used a mis-shaped destination and should be read with that in mind.

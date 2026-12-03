@@ -42,6 +42,14 @@ QA tools (work/): `edge_gradient.py` (frame-on-edge gradient medians per side; ~
 `qa_lattice.py` (aspect + orientation), `qa_distortion.py` (Jacobian anisotropy), `adaptive_eval.py`,
 `fair_eval.py` (fixed source scale), `compare_pages.py`, `final_compare.py`.
 
+## KEY BUG FIXED (do not regress)
+
+`tps_from_grid` sized the output as median knot spacing x gaps, which is the page's extent only for evenly
+spaced knots. Adaptive knots are not: 225025 rendered 3.08:1 against a true 1.5:1. Size now comes from the total
+length along each edge. Test: `tests/test_geom.py::test_tps_from_grid_output_shape_comes_from_edge_extent_not_knot_density`.
+Two lattices of the same page must agree on aspect (122504 1.14/1.14, 225101 1.17/1.17, 225300 1.31/1.32).
+Totals moved: 4x5 44453 -> 45504, adaptive 40400 -> 42154. All numbers below predate the fix.
+
 ## Key numbers (all at inset=0, flush framing, "nothing cropped")
 
 | comparison | result |
