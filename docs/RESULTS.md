@@ -2267,3 +2267,27 @@ measurable. **The 4 x 5 ring is the deliverable**, and `pageflat.lattice` now bu
 2. **Dead code removed**: `_fit_side` and `smooth_ring_curves` had zero references once `catmull_rom` replaced
    them. `catmull_rom`, `ring_from_lattice`, `dst_fracs_from_ring` and `fold_columns` are all reached through
    the CLI.
+
+## The source image is already a grid; only the boundary and the fold need estimating
+
+The pixel array *is* a regular lattice with known coordinates, so the task is never to invent a grid -- only to
+estimate a dense map from it to the page's canonical rectangle. What genuinely has to be estimated is on the
+**boundary** (where the paper's edge lies) plus **one interior curve** (the fold). Everything else follows from a
+smoothness assumption, evaluated at every pixel by `remap`.
+
+Tested directly on 26 spreads at max_side 3000:
+
+| | characters |
+|---|---|
+| boundary-only Coons (four edge curves, no interior constraints) | 43 980 |
+| **4 x 5 = boundary + fold column** | **45 504 (+3.5 %)** |
+| mask quad | 44 486 |
+
+So the interior contributes exactly one useful constraint. **The fold cannot be inferred from the boundary**: a
+spread's crease is a physical fold, a discontinuity in surface curvature, and a smooth extension has no reason to
+put it at 0.49 rather than 0.52. Guessing wrong moves the split through a text column, which is the 1 524
+characters.
+
+This is the sharpest statement of why 81 knots never helped: 16 of the 4 x 5's 20 points are on the boundary and
+4 are on the fold; the other 61 knots in the 9 x 9 had no information to add, only freedom to wander -- which is
+exactly what the failed annotation did (rows wandering 632 px median, spacing varying 28x).
