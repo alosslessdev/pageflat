@@ -2350,3 +2350,24 @@ we lack, not the warp we lack.
 row `v` it samples a curve from the left boundary `L(v)` to the right boundary `R(v)`, blended with the top and
 bottom edges -- so each row is stretched between the page's own edge curves, which is the rubber-band behaviour
 described, evaluated per pixel by `cv2.remap`.
+
+## The predicted page shape loses, and now for a clean reason
+
+Re-tested after the sizing fix, since the first attempt had measured a bug rather than the idea. The 4 x 5 sheet
+stretched to **edge extent** (current) against stretched to a **predicted page shape** (2 x the mask quad's
+measured page aspect, corpus median as fallback), on 26 spreads at max_side 3000:
+
+| | characters |
+|---|---|
+| edge extent (measured from the ring) | **45 504** |
+| predicted page shape | 42 608 (**-6.4 %**) |
+
+Per page it helps on 5 (+363 gross) and hurts on 21 (-3 259 gross), and the damage tracks how far the prediction
+disagrees with the measurement: `225358` forced from 1.94 to 1.44 (-401), `122522` from 1.44 to 1.29 (-468).
+
+**The principle is sound; the predictor is not.** Substituting a known page proportion is right when the format is
+known. Here the only available predictor is the mask quad's aspect, and the mask quad is known to be wrong on a
+third of this corpus. Where it disagrees with a ring traced on the paper, the ring is the better measurement.
+
+So the page shape stays **measured from the ring's edge extent**. A prediction only earns its place when the
+document format is known per page (A4, letter, tabloid), which this corpus does not provide.
