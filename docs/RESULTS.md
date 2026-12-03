@@ -2105,3 +2105,35 @@ all 26**. The apparent crossing in a drawing is thick lines over bunched knots, 
 "degenerate cell" flag is not usable either -- it fires on 18 of 26 because knots are legitimately bunched near
 the fold, so it does not discriminate. Recorded here so it is not re-invented: the shear is caught by the
 Jacobian, not by cell orientation.
+
+## External baseline: lmmx/page-dewarp
+
+`page-dewarp` (256 stars, PyPI, MIT) implements the classic **cubic sheet model**: sample text-contour spans, fit
+a camera (rotation, translation, cubic slopes) by minimising reprojection error, then remap and threshold. It is
+the strongest published baseline available for this problem, so it is worth measuring.
+
+Run on all 26 spreads: `pip install page-dewarp`, then
+`python -m page_dewarp IMG -o out -f png -nb 1` (no binarisation -- its default thresholding destroys these
+pages). Every output resized to 3000 px wide before OCR, the same width our own renders use, so neither side
+gains from being rendered larger.
+
+| on the 21 pages it completed | characters |
+|---|---|
+| `page-dewarp` | 3 802 |
+| our adaptive 9 x 9 | 35 123 (**9.2x**) |
+| our 4 x 5 ring | 40 654 (**10.7x**) |
+
+It also **produced no output at all for five pages** (202756, 225252, 225419, 225430, 225606).
+
+### Why the gap is so large, and what it does not say
+
+This is not evidence that the cubic sheet model is weak. It is built for **a single text page that already fills
+the frame**, and its job is to undo curvature within that page. Our inputs are spreads photographed on a table:
+there is no cropping, so the page is a minority of the frame, and photos and two-page layouts give its span
+detector almost nothing to fit. On 224210 it reported "only 2 text spans" and reached `final objective 0.000000`
+-- a degenerate fit -- and its default binarisation left large blank areas where the photographs were.
+
+So the honest reading is a division of labour: **page-dewarp corrects curvature on a page it is given; it does
+not find the page, crop it, or split a spread.** On this corpus those are the hard parts. A fair contest would
+give it our already-cropped single pages; that is worth running if the curvature model itself is ever in
+question, and it has not been.
