@@ -118,6 +118,26 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## BOUNDARY MODEL (current) — closed loop
+
+The page boundary is a **closed loop of points** (16-28), split at four corners into sides of arbitrary point
+counts, then stretched into the rectangle by `dewarp_by_edges` (Coons). No lattice structure is required.
+
+- The four corners define a **homography**; for four-sided boundary data the Coons patch *is* the Laplace
+  solution, and per-pixel two-triangle rendering is the same field rasterised. So the machinery is not the limit.
+- **Deviation from a rectangle measures the extra stretch**: on 225038, Coons vs the 4-corner homography is
+  **55 px median / 129 px max** in a 9248-px image. Near-rectangular polygon -> homography suffices, machinery inert.
+- A hand-rolled harmonic grid (`work/loop_dewarp.py`) was written and **rejected**: unseeded perimeter cells pinned
+  at zero corrupt the solve (interior 1.5 px beside 8227 px; output mean 8/255).
+
+Tool: `work/loop_warp.py STEM LOOP.json --fold F --out DIR` -> p1/p2/sheet + frame-edge gradient medians per side.
+Loop file: `{"points": [[x,y]...], "corners": [tl,tr,br,bl]}` in image fractions, clockwise in readable orientation.
+
+### In flight: the loop annotation round
+Six agents (P0-P5) tracing tight loops on all 26 spreads, paper edge only, acceptance = every frame-side gradient
+above 15 and no stack inside the frame. Outputs `work/loops_p*.json`. The loop used for the first test came from
+the lattice ring and **included the stack**, which is why its OCR (3757) was framing, not quality.
+
 ## SHIPPED CONFIGURATION (applied)
 
 `work/final_pages/<stem>_p1.png`, `_p2.png` for all 26 spreads (52 images), produced by `work/produce_final.py`:
