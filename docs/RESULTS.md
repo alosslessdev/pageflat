@@ -2488,3 +2488,33 @@ stays smooth. That is a different optimiser, not another arrangement of the same
 
 Status: the intermediate-curve rule stands as a diagnosis (225048's bulge is real and is 300-500 px inside the
 frame) but no working implementation exists. It should not be counted as a result.
+
+## The soft interior constraint works
+
+The cure for the bulge is a **soft** interior constraint on a smooth base warp, not a knot:
+
+    minimise  sum_i w_i ||f(p_i) - q_i||^2  +  lam * bending energy
+
+with weight 1e4 on the boundary ring and the fold (hard in practice) and 1 on the traced printed line, solved as
+the standard smoothing thin plate and evaluated per pixel. `work/soft_curve.py`.
+
+| 225048 | line residual | anisotropy | area | OCR |
+|---|---|---|---|---|
+| without the constraint | 3.2 med / **35.5 max** px | 1.22 | 1.05x | 2 546 |
+| **with the constraint** | **0.0 / 0.0 px** | **1.24** | **1.06x** | 2 456 |
+
+Same on the other bulge page, 225112: residual 3.9 / 19.4 px -> **0.0 / 0.0 px**, anisotropy 1.17 -> **1.19**,
+area 1.04x -> **1.06x**, OCR 1 918 -> 1 973.
+
+So the line is straightened exactly, the surface stays smooth, and the OCR change is inside the bistability band
+measured earlier. This is the first working implementation of the intermediate curve; the three hard-constraint
+attempts before it all produced vortices.
+
+### The bug that made it look impossible
+
+The line's position along the edge was computed by projecting onto the nearest **vertex** of the top edge, which
+collapses 76 traced points into at most 17 distinct stations. With so few stations the constraint barely described
+the line while dragging its neighbours: residual 37.2 -> 58.4 px, anisotropy 1.22 -> 1.40, OCR 2 546 -> 2 370.
+
+Projecting onto the edge's **segments** gives a continuous position and the residual drops to zero. Four separate
+failures, including a vortex that looked like a fundamental obstruction, were one quantisation error.
