@@ -133,6 +133,24 @@ counts, then stretched into the rectangle by `dewarp_by_edges` (Coons). No latti
 Tool: `work/loop_warp.py STEM LOOP.json --fold F --out DIR` -> p1/p2/sheet + frame-edge gradient medians per side.
 Loop file: `{"points": [[x,y]...], "corners": [tl,tr,br,bl]}` in image fractions, clockwise in readable orientation.
 
+### Loop round results (partial: P3, P4, P5 = 11 of 26 pages)
+
+Delivered: `work/loops_p3.json` (225128, 225252, 225300, 225304, 225311), `loops_p4.json` (225318, 225358, 225419,
+225430, 225556), `loops_p5.json` (225606). P0/P1/P2 still running (15 pages).
+
+**The gradient acceptance bar is wrong** (recorded): P5's loop scored 20.9/23.9/24.4/43.9 yet includes a background
+wedge at the left and cuts content the 4x5 keeps, corners agreeing to 0.09 deg. Frame-edge contrast measures "the
+frame is on some edge", not "on the paper" -- stack edges score high too.
+
+**The inverse is also true**: P3 and P4 both found correct edges scoring 4-11 where the paper lies against a light
+wooden table or on another copy (50-100 px soft luminance ramp). Both agents refused to move loops onto interior
+print lines to game the score, and P4 instead placed the line on the shadow ridge, leaving a ~1 % strip of the copy
+inside. So a low gradient is not evidence of a bad loop, and a high one is not evidence of a good one.
+
+**Adjudication must be content-based**: no background inside the frame, no page content cut. On 225304 and 225311
+(both all-sides-pass) the loop compares with the 4x5 as *different crop*, not better geometry; 225304's loop keeps
+border the 4x5 clips.
+
 ### In flight: the loop annotation round
 Six agents (P0-P5) tracing tight loops on all 26 spreads, paper edge only, acceptance = every frame-side gradient
 above 15 and no stack inside the frame. Outputs `work/loops_p*.json`. The loop used for the first test came from
