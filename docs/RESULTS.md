@@ -2429,3 +2429,38 @@ intermediate curve is needed when the sheet bulges between the two, which is 225
 
 Selective use is therefore the honest policy: dense boundary where a long edge curls (225038, 225358), the plain
 4 x 5 everywhere else.
+
+## The intermediate curve: three implementations, all rejected, and the reason
+
+The rule from the curl round said a sheet bulging between edge and crease needs one intermediate curve. Building it
+on `225048` failed three ways, and the failures are informative:
+
+| attempt | result |
+|---|---|
+| scattered TPS, all 76 traced points | anisotropy **20x**, area **49x** -- unregularised TPS oscillates between near-neighbours |
+| scattered TPS, 13 stations, units fixed | still **20x** anisotropy; the map is unusable |
+| **extra lattice row (6 x 17)** on the traced line | probe 28.4 -> 22.9 px median, but **OCR 2 566 -> 970** -- the page is damaged |
+
+### Why the row insert fails, which is a geometric bug rather than a tuning problem
+
+The inserted row's knots follow the traced line inside the line's u-range and the lattice's interpolation outside
+it. For that join to be smooth the line must actually *be* at the row's height. It is not: the base interpolation
+fits the traced line to **1 306 px**, so the row jumps from the lattice onto the line partway across the page. That
+kink is a discontinuity in the lattice, and the warp tears the text around it (2 566 -> 970 characters).
+
+The line's height (v = 0.328) came from an interior TPS fitted on the 85 lattice knots and evaluated at the probe.
+The 1 306 px disagreement is that estimate being wrong by roughly 0.2 in v -- the probe, on a page whose readable
+top is the image's bottom, is not where the extrapolation puts it.
+
+**The fix is not more iterations of the same thing.** The line's page-height has to come from the boundary itself:
+the perpendicular distance between the top and bottom edge curves at the probe's u, not from an interior TPS
+evaluated away from its knots. That is a bounded, testable change, and it has not been made.
+
+Recorded as a rejection rather than a result: the intermediate-curve idea is still untested, because none of the
+three constructions placed the constraint at the right height.
+
+### Environment note
+
+The corpus volume (UUID `94d5d3c6-...`, `/dev/sda4`) had unmounted between sessions, which silently broke every
+`work/pages100/*.jpg` symlink. `udisksctl mount -b /dev/sda4` restores it without sudo; any run that suddenly
+returns "cannot read" should check this first.
