@@ -2629,3 +2629,26 @@ edge or a background wedge scores **high**, because there is strong contrast the
 **Consequence:** a loop round cannot be accepted on gradients. It needs a content test -- no background inside the
 frame, and no page content cut -- which is a model judgement (as the orientation round was) or a comparison against
 a trusted crop. Recording it before the other five agents land so their numbers are not accepted on the same bar.
+
+## Loop round complete: the bulge was in the boundary
+
+All 26 spreads now have a closed loop (24-28 points, four corners) verified with `loop_warp.py`: 22 pages score
+above 15 on every frame side, and the two that do not (225045 top 9.0, 225112 left 13.3) are **correctly placed**
+on paper-on-copy or yellow-on-yellow steps, confirmed by +-200 px sweeps finding nothing higher.
+
+The round's most useful finding is P2's: on **225101 and 225112 the bulge was in the boundary all along**. The
+paper's bottom edge dips to y~0.93 near the fold and climbs to 0.845 at the corner; the lattice cut straight across
+it. Following it in the loop took the bottom side from **4 to 23-25** and the sheet's aspect from 1.61 to 1.46.
+
+So the soft interior constraint solved a problem the boundary could have addressed. Where a loop is available, trace
+the bulge; the interior constraint is the fallback when only four sides are given.
+
+### What the loop round did not deliver
+
+Better results than the 4 x 5. On every page compared side by side the difference was crop, not geometry, and on
+225606 the loop was worse (background wedge, content cut). The four corners set the geometry, both methods agree on
+them to 0.09 deg, and the sides only matter where they bow -- measured at 55 px median deviation from a rectangle.
+
+The honest summary of the round: the closed loop is the better *model* of a page boundary, and the corpus does not
+reward it, because the pages are near-rectangular. Its value shows up exactly where P2 found it -- on the two pages
+with a real bulge -- and there it is decisive.

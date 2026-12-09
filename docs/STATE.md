@@ -133,7 +133,23 @@ counts, then stretched into the rectangle by `dewarp_by_edges` (Coons). No latti
 Tool: `work/loop_warp.py STEM LOOP.json --fold F --out DIR` -> p1/p2/sheet + frame-edge gradient medians per side.
 Loop file: `{"points": [[x,y]...], "corners": [tl,tr,br,bl]}` in image fractions, clockwise in readable orientation.
 
-### Loop round results (21 of 26: P0, P1, P3, P4, P5; P2 still running)
+### Loop round COMPLETE: 26 of 26 pages
+
+`loops_p0..p5.json`. Every page has a loop (24-28 points, four corners) and was verified with `loop_warp.py`.
+Grades: 22 pages all four sides >15; 225045 top 9.0 and 225112 left 13.3 below target, both **correctly placed** on
+paper-on-copy or yellow-on-yellow steps where no position scores higher (P2 swept +-200 px to confirm).
+
+**The round's best finding (P2):** on 225101 and 225112 the bulge was **in the boundary all along** -- the paper's
+bottom edge dips to y~0.93 near the fold and climbs to 0.845 at the corner, and the straight lattice cut across it.
+Following it took the bottom side from **4 to 23-25** and the sheet aspect from 1.61 to 1.46. So the soft interior
+constraint solved a problem the boundary could address; where a loop is available, trace the bulge rather than add
+an interior curve.
+
+**Still open:** the three stale folds (122504/122517/122522) -- the crease lies between the stored value and P0's
+estimate, unadjudicated; and thin neighbouring-sheet strips at 225038's bottom and 225048's right, both kept because
+pulling them in drops the gradient to ~10.
+
+### Earlier loop results (P0, P1, P3, P4, P5)
 
 `loops_p0.json` adds 122504, 122517, 122522, 122528, 202756 -- all four sides >15 (top 30-66, bottom 30-93, left
 24-111, right 18-48). P0 also reports that **the stored fold values are stale for three Dec pages** (122522: says
