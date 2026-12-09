@@ -2464,3 +2464,27 @@ three constructions placed the constraint at the right height.
 The corpus volume (UUID `94d5d3c6-...`, `/dev/sda4`) had unmounted between sessions, which silently broke every
 `work/pages100/*.jpg` symlink. `udisksctl mount -b /dev/sda4` restores it without sudo; any run that suddenly
 returns "cannot read" should check this first.
+
+### Third construction: height from the boundary projection, still rejected
+
+Replacing the interior-TPS height estimate with the exact geometric one -- project each traced point onto the top
+edge for its u, then measure its fraction between the top edge `T(u)` and the bottom edge `B(u)` -- fixed the
+inconsistency: the base interpolation now fits the traced line to **115 px instead of 1 306 px**, and the probe
+improves from 28.4/50.1 px to **9.5/28.1 px**.
+
+It still destroys the page: **OCR 2 566 -> 514**, and the warp shows a vortex through the middle of the poster.
+Adding the row is therefore not the missing piece, however accurately the row is positioned.
+
+### What this rules out, and the formulation that remains
+
+Inserting a hard row into a TPS lattice is unstable here: three constructions (scattered 76 stations, scattered 13
+stations, one inserted row) each produce a vortex or 20:1 anisotropy. A hard constraint that must sit inside a
+region already spanned by widely spaced knots tears the surface between them.
+
+The untried formulation is **soft interior constraints on a smooth base**: keep the boundary + fold warp that
+measures 45 504, and add the traced line as a *regularised* term (thin-plate with a non-zero smoothing weight, or a
+bending-energy penalty) rather than a knot row, so the line is straightened to within a tolerance while the warp
+stays smooth. That is a different optimiser, not another arrangement of the same lattice.
+
+Status: the intermediate-curve rule stands as a diagnosis (225048's bulge is real and is 300-500 px inside the
+frame) but no working implementation exists. It should not be counted as a result.
