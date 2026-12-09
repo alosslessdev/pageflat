@@ -2612,3 +2612,20 @@ rather than row H-1 is what aligns them.
 
 So the representation is the same warp in 3D-program terms: vertices, faces, UVs, texture. What it adds is
 inspectability -- the mesh can be opened, subdivided, deformed or rendered elsewhere, which the map arrays cannot.
+
+## First loop results: the gradient bar is not a sufficient acceptance test
+
+P5's 28-point loop for `225606` scored **20.9 / 23.9 / 24.4 / 43.9** -- every side above the bar -- and I verified
+those numbers independently. Rendered against the 4 x 5, the loop is **worse**:
+
+- a **background wedge at the left** inside the frame, and a strip of the neighbouring page at the right;
+- the 4 x 5 keeps the full "CLASSIC BED PILLOW" box at the right and starts on the paper at the left;
+- yet the loop's corners agree with the 4 x 5's to **0.09 degrees** and within ~110 px, so the homography is fine.
+
+So the difference is in the *sides*, and the frame-edge gradient cannot see it: a frame side sitting on a stack
+edge or a background wedge scores **high**, because there is strong contrast there too. The metric measures
+"the frame is on some edge", not "the frame is on the paper".
+
+**Consequence:** a loop round cannot be accepted on gradients. It needs a content test -- no background inside the
+frame, and no page content cut -- which is a model judgement (as the orientation round was) or a comparison against
+a trusted crop. Recording it before the other five agents land so their numbers are not accepted on the same bar.
