@@ -2518,3 +2518,32 @@ the line while dragging its neighbours: residual 37.2 -> 58.4 px, anisotropy 1.2
 
 Projecting onto the edge's **segments** gives a continuous position and the residual drops to zero. Four separate
 failures, including a vortex that looked like a fundamental obstruction, were one quantisation error.
+
+## The rerun: geometry is now right, and the text metric cannot resolve the cost
+
+Assembling the best configuration per page -- 4 x 5 by default, 5 x 17 where a long edge curls, 5 x 17 plus the soft
+interior line where the sheet bulges -- over all 26 spreads at max_side 3000:
+
+| configuration | characters |
+|---|---|
+| 4 x 5 everywhere | **45 504** |
+| best per page | 45 010 |
+| mask quad | 44 486 |
+
+Every modified page lost a little text against its 4 x 5: 225038 -30, 225048 -152, 225112 -103, 225358 -209, for a
+total of **-494 (1.1 %)**.
+
+### How to read that
+
+The geometric gains are **deterministic** and outside doubt: the traced line goes from 35.5 px maximum deviation to
+0.0 px on 225048 and from 19.4 px to 0.0 px on 225112, with anisotropy moving 1.22 -> 1.24 and 1.17 -> 1.19 -- the
+surface stays smooth while the bulge is removed.
+
+The text differences are **inside the measured noise band**: a 0.2 % change of framing moved one page by +-20 %
+(592 / 828 / 670), and these four deltas are 1-18 % on the same kind of page. So the OCR metric cannot say whether
+these configurations are worse; it can only say the total is not *better*.
+
+That leaves a judgement the measurement cannot make: **a page whose printed lines are straight is the product,
+even if OCR's character count does not reward it.** For the four pages with a real curl or bulge the recommendation
+is to ship the corrected geometry; for everything else the 4 x 5 stands. The -494 is recorded rather than hidden, and
+it is the number to watch if the OCR instability is ever fixed.
