@@ -133,7 +133,17 @@ counts, then stretched into the rectangle by `dewarp_by_edges` (Coons). No latti
 Tool: `work/loop_warp.py STEM LOOP.json --fold F --out DIR` -> p1/p2/sheet + frame-edge gradient medians per side.
 Loop file: `{"points": [[x,y]...], "corners": [tl,tr,br,bl]}` in image fractions, clockwise in readable orientation.
 
-### Loop round results (partial: P3, P4, P5 = 11 of 26 pages)
+### Loop round results (16 of 26 pages: P1, P3, P4, P5; P0 and P2 still running)
+
+Delivered: `loops_p1.json` (202806, 224210, 224351, 225025, 225029), `loops_p3.json` (225128, 225252, 225300,
+225304, 225311), `loops_p4.json` (225318, 225358, 225419, 225430, 225556), `loops_p5.json` (225606).
+Verified spot checks reproduce the agents' gradients exactly.
+
+Content comparison against the 4x5 so far: **comparable on every checked page, as a different crop rather than
+better geometry** -- 202806 (loop keeps a little more margin), 225304 (loop keeps border the 4x5 clips), 225311 and
+225606 (shifted crop, and 225606's loop is worse: background wedge at the left, content cut at the right).
+
+### Original round notes (P3, P4, P5)
 
 Delivered: `work/loops_p3.json` (225128, 225252, 225300, 225304, 225311), `loops_p4.json` (225318, 225358, 225419,
 225430, 225556), `loops_p5.json` (225606). P0/P1/P2 still running (15 pages).
