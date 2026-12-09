@@ -2572,3 +2572,20 @@ score difference is framing, not quality.
 That is the useful result: **the loop is the right model and the trace is the real work.** A loop that follows the
 paper edge only -- traced at zoom, as the curl pages were -- gives both the crop and the arbitrary shape, and needs
 no grid, no Laplace and no renderer beyond `cv2.remap`.
+
+## `z` is not needed
+
+A 3D mesh -- vertices with heights, two triangles per pixel, projected through a camera -- is the same renderer we
+already use when the projection is orthographic and every vertex has `z = 0`. The only thing heights add is
+correction of local scale where the surface tilts, and that is second order here:
+
+- the deformation that matters is at the **boundary** (curvature, curl) and at the **fold** (a curvature
+  discontinuity), and both are measured directly;
+- where a printed line was measurably bowed by a surface bulge, the soft interior constraint drove its residual to
+  **0.0 px** (225048, 225112) without any height field;
+- a page's surface tilt cannot be recovered from a single boundary anyway -- many surfaces project to the same
+  outline -- so a height field would have to come from text-scale or shading cues, adding estimation error to a
+  warp that is already exact where it is constrained.
+
+Decision: **2D mesh only.** Pixel grid as the mesh, closed loop as the boundary, four corners for the homography,
+Coons for the deviation, fold as a straight constraint. No `z`.
