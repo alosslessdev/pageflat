@@ -118,6 +118,23 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## SHIPPED CONFIGURATION (applied)
+
+`work/final_pages/<stem>_p1.png`, `_p2.png` for all 26 spreads (52 images), produced by `work/produce_final.py`:
+- 4x5 ring (boundary + fold) by default;
+- 5x17 dense boundary on 225038 and 225358 (long edge curls);
+- 5x17 + soft interior line on 225048 and 225112 (sheet bulges between edge and crease).
+
+Soft interior constraint (`work/soft_curve.py`): weighted smoothing thin plate, boundary+fold hard (w=1e4), traced
+printed line soft (w=1). Line residual 35.5 -> 0.0 px (225048) and 19.4 -> 0.0 px (225112); anisotropy 1.22 -> 1.24
+and 1.17 -> 1.19. **The line's position must be projected onto the edge's SEGMENTS, not its vertices** -- nearest
+vertex collapses 76 traced points into 17 stations and was the cause of four earlier failures including the vortex.
+
+Totals at max_side 3000: 4x5 everywhere 45504, best-per-page 45010, mask quad 44486. The -494 is inside the measured
+OCR bistability (+-20 % from a 0.2 % framing change), so the geometry is the reason to ship the four fixes, not text.
+
+Side-by-sides: `/home/asdf/Downloads/fixed_{225038,225048,225112,225358}.png`.
+
 ## USER'S NEXT IDEA (not yet implemented)
 
 A phone app they have (Xiaomi Poco F4) does freeform perspective by movable points along the page edges including
