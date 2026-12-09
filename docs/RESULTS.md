@@ -2589,3 +2589,26 @@ correction of local scale where the surface tilts, and that is second order here
 
 Decision: **2D mesh only.** Pixel grid as the mesh, closed loop as the boundary, four corners for the homography,
 Coons for the deviation, fold as a straight constraint. No `z`.
+
+## The warp as a 3D-program mesh: OBJ + UVs, verified
+
+Using the concepts rather than the dimension, a page's warp exports as a textured mesh (`work/export_mesh.py`):
+the source photograph is the texture, every output grid cell is a quad split into **two triangles**, and each vertex
+carries a **UV** into the photograph. Rendering the mesh flat *is* the dewarp, so any rasteriser -- Blender, a GPU,
+or `work/render_obj.py` -- reproduces the page.
+
+Verified by rasterising the exported OBJ with per-triangle affine texture mapping and comparing against the `remap`
+output of the same Coons map:
+
+| mesh | coverage | mean abs difference vs remap |
+|---|---|---|
+| 24 x 24 (576 verts, 1 058 tris) | 100 % | 61.7 / 255 |
+| **64 x 64 (4 096 verts, 7 938 tris)** | **100 %** | **16.4 / 255** |
+
+The residual is per-triangle affine interpolation versus bicubic resampling plus mesh density, and it falls with
+density -- the 24 x 24 figure was density, not error. One bug of mine made the first comparison look like a 61/255
+failure when it was a **180-degree flip**: OBJ is y-up and image rows are y-down, so mapping the largest y to row 0
+rather than row H-1 is what aligns them.
+
+So the representation is the same warp in 3D-program terms: vertices, faces, UVs, texture. What it adds is
+inspectability -- the mesh can be opened, subdivided, deformed or rendered elsewhere, which the map arrays cannot.
