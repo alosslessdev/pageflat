@@ -133,7 +133,19 @@ counts, then stretched into the rectangle by `dewarp_by_edges` (Coons). No latti
 Tool: `work/loop_warp.py STEM LOOP.json --fold F --out DIR` -> p1/p2/sheet + frame-edge gradient medians per side.
 Loop file: `{"points": [[x,y]...], "corners": [tl,tr,br,bl]}` in image fractions, clockwise in readable orientation.
 
-### Loop round results (16 of 26 pages: P1, P3, P4, P5; P0 and P2 still running)
+### Loop round results (21 of 26: P0, P1, P3, P4, P5; P2 still running)
+
+`loops_p0.json` adds 122504, 122517, 122522, 122528, 202756 -- all four sides >15 (top 30-66, bottom 30-93, left
+24-111, right 18-48). P0 also reports that **the stored fold values are stale for three Dec pages** (122522: says
+0.489, P0 measures the visible gutter ~0.57). I rendered both lines on the rectified sheet: the crease sits
+**between** them, near the middle, so the stored value is likely stale AND P0's estimate is not exact -- **not
+adjudicated**, do not trust either number for those pages. A correct fold for 122522/122517/122504 needs measuring
+directly on the rectified sheet.
+
+Also recorded by P0: 122528's left side lands on a printed frame line just inside the paper edge (score 111 -- a
+print edge, not the cut edge), which is exactly the gaming failure mode, and it says so.
+
+### Earlier round results (P1, P3, P4, P5, 16 pages)
 
 Delivered: `loops_p1.json` (202806, 224210, 224351, 225025, 225029), `loops_p3.json` (225128, 225252, 225300,
 225304, 225311), `loops_p4.json` (225318, 225358, 225419, 225430, 225556), `loops_p5.json` (225606).
