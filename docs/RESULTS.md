@@ -2547,3 +2547,28 @@ That leaves a judgement the measurement cannot make: **a page whose printed line
 even if OCR's character count does not reward it.** For the four pages with a real curl or bulge the recommendation
 is to ship the corrected geometry; for everything else the 4 x 5 stands. The -494 is recorded rather than hidden, and
 it is the number to watch if the OCR instability is ever fixed.
+
+## The closed loop is the right boundary model, and it needs no Laplace solve
+
+Tried the free-form version: a **closed loop** of points around the page, split at four corners into four sides, then
+stretched into the rectangle. `dewarp_by_edges` already accepts sides of arbitrary point counts (17/5/18/5 here), so
+no lattice structure is required.
+
+**The Laplace/elliptic solve and the per-pixel triangle renderer converge to the same field for four-sided boundary
+data** -- the harmonic extension of four parameterised sides *is* the Coons patch, and rendering two triangles per
+pixel is piecewise-linear rasterisation of that same map. So the machinery is not what limits us; the boundary is.
+
+A hand-rolled harmonic grid was also written (`work/loop_dewarp.py`) and is **rejected**: seeding the loop into a
+92x92 grid leaves unseeded perimeter cells pinned at zero, which corrupts the solve (interior values 1.5 px beside
+8 227 px, output mean 8/255 -- effectively black). The Coons path needs none of it.
+
+### What the loop experiment actually showed
+
+On 225038 the closed loop scored **3 757** characters against the 5 x 17 lattice's **3 208**, but the two are not
+comparable: the loop's polygon was taken from the lattice's own ring and therefore **includes the stack of copies
+along the left and bottom**, so the rectified sheet contains cardboard (mean pixel 143 vs the tighter crop). The
+score difference is framing, not quality.
+
+That is the useful result: **the loop is the right model and the trace is the real work.** A loop that follows the
+paper edge only -- traced at zoom, as the curl pages were -- gives both the crop and the arbitrary shape, and needs
+no grid, no Laplace and no renderer beyond `cv2.remap`.
