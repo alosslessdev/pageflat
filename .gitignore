@@ -5,3 +5,4 @@ __pycache__/
 scans/
 out/
 *.json
+scripts/session/__pycache__/
