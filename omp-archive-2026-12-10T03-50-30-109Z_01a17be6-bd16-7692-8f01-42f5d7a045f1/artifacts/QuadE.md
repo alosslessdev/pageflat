@@ -1,0 +1,1 @@
+I'll read both images to determine the sheet corners.

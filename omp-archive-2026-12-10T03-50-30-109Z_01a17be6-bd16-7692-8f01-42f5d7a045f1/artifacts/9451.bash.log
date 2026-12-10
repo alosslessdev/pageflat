@@ -1,0 +1,49 @@
+import json, sys, glob, numpy as np, cv2
+from pathlib import Path
+sys.path.insert(0,'/home/asdf/pagedewarp/repo')
+from pageflat.edges import tps_from_grid
+from pageflat.pipeline import ocr_text
+from pageflat.perspective import _paper_like
+
+lat = json.load(open('/home/asdf/pagedewarp/work/uv_all.json'))
+rep = json.load(open('/home/asdf/pagedewarp/work/arb.json'))
+aspect = {}
+for r in rep:
+    if r.get('status') == 'ok' and r.get('quad'):
+        q = np.asarray(r['quad'], np.float64)
+        aspect.setdefault(Path(r.get('source', '')).stem,
+                          (np.linalg.norm(q[1]-q[0]) + np.linalg.norm(q[2]-q[3])) /
+                          max(1e-6, np.linalg.norm(q[3]-q[0]) + np.linalg.norm(q[2]-q[1])))
+ROT = {'upright': None, 'upside_down': cv2.ROTATE_180,
+       'rotated_cw': cv2.ROTATE_90_CLOCKWISE, 'rotated_ccw': cv2.ROTATE_90_COUNTERCLOCKWISE}
+
+def band(im, f=0.03):
+    h, w = im.shape[:2]; b = max(4, int(f * min(h, w))); p = _paper_like(im)
+    return max(1-float(p[:b].mean()), 1-float(p[-b:].mean()),
+               1-float(p[:, :b].mean()), 1-float(p[:, -b:].mean()))
+
+rows, tu, tq, bu, bq = [], 0, 0, [], []
+for stem in sorted(lat):
+    rec = lat[stem]
+    im = cv2.imread(f'/home/asdf/pagedewarp/work/pages100/{stem}.jpg')
+    if im is None:
+        rows.append(f"{stem} NO IMAGE"); continue
+    h, w = im.shape[:2]
+    pts = np.asarray(rec['points'], np.float64) * np.array([w, h]).reshape(1, 1, 2)
+    try:
+        warped = tps_from_grid(im, pts, 4, 4, aspect=aspect.get(stem))
+    except Exception as e:
+        rows.append(f"{stem} WARP FAILED {e}"); continue
+    code = ROT.get(rec.get('printed', 'upright'), None)
+    out = warped if code is None else cv2.rotate(warped, code)
+    cu, bdu = len(ocr_text(out)[0]), band(out)
+    bf = sorted(glob.glob(f'/home/asdf/pagedewarp/work/final_mask/{stem}*.png'))
+    cq, bdq = (len(ocr_text(cv2.imread(bf[0]))[0]), band(cv2.imread(bf[0]))) if bf else (0, 1.0)
+    tu += cu; tq += cq; bu.append(bdu); bq.append(bdq)
+    rows.append(f"{stem:24} {rec.get('printed','').ljust(11)} uv {cu:5} | quad {cq:5} | {cu-cq:+6}")
+rows.append(f"TOTAL uv {tu} vs quad {tq} ({tu-tq:+})")
+rows.append(f"band median uv {np.median(bu):.2f} vs quad {np.median(bq):.2f}; uv >0.5 {sum(1 for b in bu if b>0.5)}, quad >0.5 {sum(1 for b in bq if b>0.5)}")
+Path('/home/asdf/pagedewarp/work/uv_final_out.txt').write_text("\n".join(rows))
+print("\n".join(rows[-2:]))
+====
+{"IMG_20260506_224729": {"printed": "upside_down", "points": [[0.8108, 0.8879], [0.5752, 0.8879], [0.3396, 0.8879], [0.1039, 0.8879], [0.8108, 0.6378], [0.575, 0.6378], [0.3392, 0.6378], [0.1033, 0.6378], [0.8108, 0.3876], [0.5748, 0.3876], [0.3388, 0.3876], [0.1027, 0.3876], [0.8108, 0.1374], [0.5746, 0.1374], [0.3384, 0.1374], [0.1021, 0.1374]]}, "IMG_20260506_225326": {"printed": "rotated_cw", "points": [[0.8004, 0.1178], [0.8058, 0.398], [0.856, 0.6782], [0.8624, 0.9583], [0.6016, 0.1173], [0.6073, 0.3962], [0.6429, 0.6751], [0.6493, 0.9541], [0.4027, 0.1167], [0.4088, 0.3944], [0.4298, 0.6721], [0.4362, 0.9498], [0.2038, 0.1162], [0.2102, 0.3926], [0.2166, 0.6691], [0.2231, 0.9455]]}, "IMG_20260506_224551": {"printed": "upside_down", "points": [[0.7655, 0.8386], [0.5622, 0.8461], [0.3588, 0.8537], [0.1554, 0.8612], [0.7655, 0.6235], [0.5622, 0.6286], [0.3588, 0.6336], [0.1554, 0.6386], [0.7655, 0.4085], [0.5622, 0.411], [0.3588, 0.4135], [0.1554, 0.4161], [0.7655, 0.1935], [0.5622, 0.1935], [0.3588, 0.1935], [0.1554, 0.1935]]}}

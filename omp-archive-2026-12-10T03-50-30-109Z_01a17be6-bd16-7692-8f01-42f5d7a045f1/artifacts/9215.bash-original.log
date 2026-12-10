@@ -1,0 +1,41 @@
+pageflat/edges.py:195:def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
+pageflat/edges.py-196-                  max_side: int = 2400, pad: float = 0.02,
+pageflat/edges.py-197-                  aspect: float | None = None) -> np.ndarray:
+pageflat/edges.py-198-    """Rectify by mapping annotated **interior** grid points to an even grid.
+pageflat/edges.py-199-
+pageflat/edges.py-200-    This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
+pageflat/edges.py-201-    on the page's own surface -- at printed features where possible -- and the page is then
+pageflat/edges.py-202-    stretched so those points land on a regular lattice. Unlike a perimeter walk, every
+pageflat/edges.py-203-    interior point constrains the interior, so a bulge in the middle of the page is
+pageflat/edges.py-204-    corrected rather than interpolated across.
+pageflat/edges.py-205-
+pageflat/edges.py-206-    `grid_pts` is row-major, len == rows * cols, in source pixels. `aspect` (width/height
+pageflat/edges.py-207-    of the true page, e.g. from the mask quad) overrides the size the lattice implies.
+pageflat/edges.py-208-    """
+pageflat/edges.py-209-    pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
+pageflat/edges.py-210-    if not np.isfinite(pts).all():
+pageflat/edges.py-211-        raise ValueError("non-finite lattice points")
+pageflat/edges.py-212-    span_x = float(np.median(np.linalg.norm(np.diff(pts, axis=1), axis=2)))
+pageflat/edges.py-213-    span_y = float(np.median(np.linalg.norm(np.diff(pts, axis=0), axis=2)))
+pageflat/edges.py-214-    width = span_x * (cols - 1)
+pageflat/edges.py-215-    height = span_y * (rows - 1)
+pageflat/edges.py-216-    # A lattice extrapolated or mis-annotated can produce a huge or NaN span, and the
+pageflat/edges.py-217-    # output allocation then takes the process down (measured: SIGKILL in 15 s). Refuse
+pageflat/edges.py-218-    # anything that is not a sane fraction of the source instead.
+pageflat/edges.py-219-    lim = 4.0 * max(img.shape[:2])
+pageflat/edges.py-220-    if not (1 < width < lim) or not (1 < height < lim):
+pageflat/edges.py-221-        raise ValueError(f"implausible lattice span {width:.0f}x{height:.0f}")
+pageflat/edges.py-222-    if aspect:
+pageflat/edges.py-223-        # The lattice's own spacing is a poor estimate of the page's shape: annotators
+pageflat/edges.py-224-        # place points on features, not on a ruler, so the median spacing can be off by
+pageflat/edges.py-225-        # tens of percent and the output comes out stretched. The page mask gives a much
+pageflat/edges.py-226-        # better aspect ratio, so take the size from it and let the lattice supply only
+pageflat/edges.py-227-        # the deformation.
+pageflat/edges.py-228-        diag = float(np.hypot(width, height))
+pageflat/edges.py-229-        height = diag / float(np.hypot(aspect, 1.0))
+pageflat/edges.py-230-        width = aspect * height
+pageflat/edges.py-231-    scale = min(1.0, max_side / max(width, height))
+pageflat/edges.py-232-    out_w = max(32, int(round(width * scale * (1 + 2 * pad))))
+pageflat/edges.py-233-    out_h = max(32, int(round(height * scale * (1 + 2 * pad))))
+pageflat/edges.py-234-    mx, my = out_w * pad, out_h * pad
+pageflat/edges.py-235-    xs = np.linspace(mx, out_w - 1 - mx, cols)

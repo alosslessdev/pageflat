@@ -1,0 +1,456 @@
+CPD
+DocRes
+STATE.md
+affected.txt
+audit_det.log
+bench100_run.log
+bench100_v2.log
+bench_watch.log
+build_a.log
+build_s0.log
+build_s1.log
+build_s2.log
+build_s3.log
+build_s4.log
+build_s5.log
+build_s6.log
+build_s7.log
+cands_a.txt
+cands_all.txt
+cands_b.txt
+chunk_0.txt
+chunk_1.txt
+chunk_2.txt
+chunk_3.txt
+clef.log
+clef2.log
+clef3.log
+clef4.log
+clef5.log
+clef_pages.jsonl
+clef_verdicts.jsonl
+depth-anything-3
+dewarpnet
+doc_subset.json
+docaligner
+docres.pkl
+f_0.log
+f_1.log
+f_2.log
+f_3.log
+f_4.log
+f_5.log
+f_6.log
+f_7.log
+fin_0.json
+fin_1.json
+fin_2.json
+fin_3.json
+fin_4.json
+fin_5.json
+fin_6.json
+fin_7.json
+finish.log
+finish_outer.log
+finish_pdfs.sh
+g_0.log
+g_1.log
+g_2.log
+g_3.log
+m2_0.log
+m2_1.log
+m2_2.log
+m2_3.log
+m2_4.log
+m2_5.log
+m2_6.log
+m2_7.log
+m3_0.log
+m3_1.log
+m3_2.log
+m3_3.log
+m3_4.log
+m3_5.log
+m3_6.log
+m3_7.log
+mbd.pkl
+miss_0.log
+miss_1.log
+miss_2.log
+miss_3.log
+miss_4.log
+miss_5.log
+miss_6.log
+miss_7.log
+missing.txt
+missing_final.txt
+oc_0.log
+oc_1.log
+oc_2.log
+oc_3.log
+ocr_0.log
+ocr_0.txt
+ocr_1.log
+ocr_1.txt
+ocr_2.log
+ocr_2.txt
+ocr_3.log
+ocr_3.txt
+ocr_changed
+ocr_changed.log
+orient_all.txt
+orient_c1.txt
+orient_c2.txt
+orient_gpu.txt
+out
+pipeline
+pw_0.log
+pw_1.log
+pw_2.log
+pw_3.log
+pw_4.log
+pw_5.log
+r4_0.txt
+r4_1.txt
+r4_2.txt
+r4_3.txt
+r5_0.txt
+r5_1.txt
+r_0.txt
+r_1.txt
+r_2.txt
+r_3.txt
+r_4.txt
+r_5.txt
+rb_1793214612333350184.log
+rb_1793214612333358355.log
+rb_1793214792514790192.log
+rb_1793214837564412658.log
+rb_1793215184523178332.log
+rb_1793215184523181684.log
+rb_1793215184523223589.log
+rb_1793215184523469362.log
+rb_1793215184523664988.log
+rb_1793215280615540710.log
+rb_1793215331400156070.log
+rb_1793215421507323360.log
+rb_1793215556675219776.log
+rb_1793215691799161061.log
+rb_1793215781899651981.log
+rb_1793215935695390059.log
+rb_1793216025829760593.log
+rb_1793216115963524398.log
+rebuild1.log
+rebuild2.log
+rebuild3.log
+rebuild4.log
+rebuild5.log
+rebuild6.log
+rebuild_super.sh
+rectify_4_0_4.log
+rectify_4_1_4.log
+rectify_4_2_4.log
+rectify_4_3_4.log
+rectify_run.log
+rectify_super.log
+rectify_super.sh
+redo_docs.json
+rem_0.txt
+rem_1.txt
+rem_2.txt
+rem_3.txt
+rem_4.txt
+remaining_a.txt
+remaining_b.txt
+remaining_final.txt
+repo
+repos
+rewarp_all.log
+rewarp_forever.log
+rewarp_forever.sh
+rewarp_pilot.log
+rewarp_pilot2.log
+rotated_by_doctr.txt
+round2_0.txt
+round2_1.txt
+round2_2.txt
+round2_3.txt
+round2_4.txt
+round2_5.txt
+round2_6.txt
+round2_7.txt
+scans
+sheets
+super.log
+super2.log
+super_0.log
+super_1.log
+super_2.log
+super_3.log
+switch_to_gpu.sh
+tail_0.log
+tail_0.txt
+tail_00.txt
+tail_01.txt
+tail_02.txt
+tail_03.txt
+tail_1.log
+tail_1.txt
+tail_2.log
+tail_2.txt
+tf_00.txt
+tf_01.txt
+tf_02.txt
+tf_03.txt
+tmp
+tmp2
+unwarp_set
+vlm
+vlm_server.log
+w2_0.log
+w2_1.log
+w2_2.log
+w2_3.log
+w2_4.log
+w2_5.log
+w3.log
+w_0.log
+w_1.log
+w_2.log
+w_3.log
+w_4.log
+w_5.log
+w_6.log
+w_7.log
+weights
+work
+---
+ls: cannot access '/home/asdf/pagedewarp/STATE.md/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/affected.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/audit_det.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/bench100_run.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/bench100_v2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/bench_watch.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_a.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/build_s7.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/cands_a.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/cands_all.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/cands_b.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/chunk_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/chunk_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/chunk_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/chunk_3.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef_pages.jsonl/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/clef_verdicts.jsonl/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/doc_subset.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/docres.pkl/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/f_7.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_0.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_1.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_2.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_3.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_4.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_5.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_6.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/fin_7.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/finish.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/finish_outer.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/finish_pdfs.sh/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/g_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/g_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/g_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/g_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m2_7.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/m3_7.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/mbd.pkl/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/miss_7.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/missing.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/missing_final.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/oc_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/oc_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/oc_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/oc_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_3.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/ocr_changed.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/orient_all.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/orient_c1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/orient_c2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/orient_gpu.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/pw_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/pw_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/pw_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/pw_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/pw_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/pw_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r4_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r4_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r4_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r4_3.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r5_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r5_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r_3.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r_4.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/r_5.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793214612333350184.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793214612333358355.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793214792514790192.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793214837564412658.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215184523178332.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215184523181684.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215184523223589.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215184523469362.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215184523664988.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215280615540710.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215331400156070.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215421507323360.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215556675219776.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215691799161061.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215781899651981.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793215935695390059.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793216025829760593.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rb_1793216115963524398.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rebuild_super.sh/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_4_0_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_4_1_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_4_2_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_4_3_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_run.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_super.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rectify_super.sh/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/redo_docs.json/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rem_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rem_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rem_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rem_3.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rem_4.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/remaining_a.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/remaining_b.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/remaining_final.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rewarp_all.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rewarp_forever.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rewarp_forever.sh/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rewarp_pilot.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rewarp_pilot2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/rotated_by_doctr.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_3.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_4.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_5.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_6.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/round2_7.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/super.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/super2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/super_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/super_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/super_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/super_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/switch_to_gpu.sh/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_0.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_00.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_01.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_02.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_03.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_1.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tail_2.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tf_00.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tf_01.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tf_02.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/tf_03.txt/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/vlm_server.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w2_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w2_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w2_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w2_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w2_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w2_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_0.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_1.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_2.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_3.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_4.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_5.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_6.log/': Not a directory
+ls: cannot access '/home/asdf/pagedewarp/w_7.log/': Not a directory
+/home/asdf/pagedewarp/CPD/
+/home/asdf/pagedewarp/DocRes/
+/home/asdf/pagedewarp/depth-anything-3/
+/home/asdf/pagedewarp/dewarpnet/
+/home/asdf/pagedewarp/docaligner/
+/home/asdf/pagedewarp/ocr_changed/
+/home/asdf/pagedewarp/out/
+/home/asdf/pagedewarp/pipeline/
+/home/asdf/pagedewarp/repo/
+/home/asdf/pagedewarp/repos/
+/home/asdf/pagedewarp/scans/
+/home/asdf/pagedewarp/sheets/
+/home/asdf/pagedewarp/tmp/
+/home/asdf/pagedewarp/tmp2/
+/home/asdf/pagedewarp/unwarp_set/
+/home/asdf/pagedewarp/vlm/
+/home/asdf/pagedewarp/weights/
+/home/asdf/pagedewarp/work/
+---
+/home/asdf/pagedewarp/work/qa_in/IMG_20260506_225045_p1.jpg 1000x887
+/home/asdf/pagedewarp/work/qa_in/IMG_20260506_224716.jpg 925x1000

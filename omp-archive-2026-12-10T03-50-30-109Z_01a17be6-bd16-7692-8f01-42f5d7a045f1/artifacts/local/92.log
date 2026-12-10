@@ -1,0 +1,17 @@
+{'split_at': 0.49965, 'probe_before_px': 22.6, 'probe_after_px': 3.4, 'gate': {'aspect': 1.01, 'aniso': 1.26, 'area': 1.04, 'ocr': [3917, 3574], 'pass': True}, 'passes': 5, 'note': "5x17: row 1 on the flat bottom edge, row 5 on the curled paper edge (image top) traced at 17 points, columns 1/17 on the page sides, column 9 on the fold, interior Coons only. Row 5 was traced as the lower boundary of the shadow the lifted edge casts on the copy below, then refined +-22 px by Gauss-Newton against a probe on the band's printed upper edge (the waviest part, x 2900-7700 of the source; the rest is under the folded newspaper). Before/after are max deviation of that probe, 3000-wide output: lat81_f0 22.6 px (median 6.3), this lattice 3.4 px (median 0.6). Note probe_straightness.py evaluated the dst->source TPS at source points, i.e. it reported another invalid map (a straight source line scored 138 px); it now solves the preimage, so both numbers come from the corrected tool. Band OCR (bottom 12% of the sheet) 62 -> 65 chars, whole-page 3617 -> 3917; no band text cropped, no stack visible below the band."}
+(85, 2)
+[0.09699 0.14203] [0.8896  0.84433]
+[[0.8874 0.7939]
+ [0.838  0.7971]
+ [0.7886 0.8002]]
+split_at 0.49965
+184:    import argparse
+187:    ap = argparse.ArgumentParser(description="Nested-grid page annotation helper")
+191:    r.add_argument("image")
+192:    r.add_argument("out")
+193:    r.add_argument("--box", required=True, help="x0,y0,x1,y1 in original pixels")
+194:    r.add_argument("--cells", type=int, default=3)
+195:    r.add_argument("--side", type=int, default=1000)
+196:    r.add_argument("--no-grid", action="store_true")
+199:    m.add_argument("--spec", help="JSON file: {rendered_file: {points, box}}")
+200:    m.add_argument("--out")

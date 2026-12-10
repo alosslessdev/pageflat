@@ -1,0 +1,27 @@
+{
+ "IMG_20260506_225038": {
+  "points": 81,
+  "split_at": 0.5,
+  "gate": {
+   "aspect": 1.0,
+   "aniso": 1.27,
+   "area": 1.07,
+   "ocr": 3617
+  },
+  "passes": 1,
+  "note": "Coons 9x9 from four edge curves: each curve is a natural cubic spline through the VLM-verified reference ring's five samples on that side (corners shared), resampled at 9 arc-length stations; the 64 interior knots are the Coons blend S(u,v)=(1-v)T(u)+vB(u)+(1-u)L(v)+uR(v)-bilinear(corners). Interior is therefore an interpolation of the four edges, not nudged knots. Crease = column 4 (split 0.50). Residual background: the page's bottom-left corner (output top-right) is rounded and overlapped by a clear plastic sleeve; a rectangular frame cannot exclude it without cutting the printed corner, leaving a <1.5% wedge there. An image-gradient edge trace was tried and rejected: it locks onto edge shadows and the next sheet in the stack, which tilts the text and costs OCR."
+ },
+ "IMG_20260506_225025": {
+  "points": 81,
+  "split_at": 0.5,
+  "gate": {
+   "aspect": 1.0,
+   "aniso": 1.2,
+   "area": 1.05,
+   "ocr": 1537
+  },
+  "passes": 1,
+  "note": "Coons 9x9 from four edge curves (natural cubic splines through the VLM-verified ring's five samples per side, resampled at 9 arc-length stations); interior knots are the Coons blend, crease = column 4 (split 0.50). Residual background: the page's rounded corner at output top-right lies on the stack of copies beneath; the wedge is ~2% of the width and cannot be removed with
+IMG_20260506_225038  aspect 1.00  aniso  1.27  area  1.07  ocr  3617/ 3119  PASS
+IMG_20260506_225025  aspect 1.00  aniso  1.20  area  1.05  ocr  1537/ 1500  PASS
+IMG_20260506_225029  aspect 1.00  aniso  1.30  area  1.03  ocr  3542/ 3182  PASS

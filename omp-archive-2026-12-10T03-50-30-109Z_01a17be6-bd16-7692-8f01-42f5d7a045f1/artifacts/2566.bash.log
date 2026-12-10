@@ -1,0 +1,10 @@
+IMG_20251229_122404.json
+IMG_20251229_122404.txt
+IMG_20251229_122419.json
+=== sample ocr
+{"file": "IMG_20251229_122404.jpg", "width": 1351, "height": 1800, "lines": [{"text": "y , \u00a1r:ln.\u00a1!", "bbox": [660, 1307, 25, 414], "conf": 67.9}, {"text": ".\u2026 29 de diciembre de 2025 - A\u00f1o 45 - N* 15245", "bbox": [636, 789, 39, 930], "conf": 89.1}, {"text": "\u2026_I.._.____=% Panam\u00e1", "bbox": [643, 585, 62, 203], "conf": 75.5}, {"text": "S Lunes", "bbox": [603, 1615, 29, 101], "conf": 80.0}, {"text": "= =m\u2014_\u2014-_\u00ba\u00ba QQ \u2014=\u00ba==\u2014.-.\u2014\u00ba=\u201d\u00ba Panam\u00e1 se quedaatr\u00e1sen", "bbox": [539, 515, 93, 1081], "conf": 71.0}, {"text": "ocupaci\u00f3nhotelerafrente a Costa", "bbox": [513, 1306, 36, 394], "conf": 71.1}, {"text": "- O\u2014.=\u2014._\u00d3.=\u2014._.Hm\u2014=m am mw\u00f1ma\u00ba 3$%\u2026\u2026E, _8o055,_$_\u2026.\u2026_\u2026", "bbox": [396, 522, 132, 1106], "conf": 54.4}]}=== sizes
+764 IMG_20251229_122452.txt
+283 IMG_20251229_122419.txt
+279 IMG_20251229_122404.txt
+191 IMG_20251229_122517.txt
+135 IMG_20251229_122510.txt

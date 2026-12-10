@@ -1,0 +1,26 @@
+window free=1914
+free 1799 MB
+
+== A) equivalence, 5 photos, batch=1 ==
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+current path 6.66 s/img | gpu path 0.50 s/img | vram peak 1495 MB
+   IMG_20250602_202757_p1.png: missing
+   IMG_20250602_202757_p2.png: missing
+   IMG_20250604_215352.png: missing
+   IMG_20250604_215356.png: missing
+   IMG_20250604_215402.png: missing
+   IMG_20250604_215405.png: missing
+   worst max 0  worst mean 0.0
+   statuses ref ['ok', 'ok', 'ok', 'ok', 'ok'] gpu ['error', 'error', 'error', 'error', 'error']
+   reasons gpu [('error', "OutOfMemoryError('CUDA out of memory. Tried to allocate 640.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 498.56 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3379478 has 520.00 MiB memory in use. Process 3379543 has 862.00 MiB memory in use. Process 3379594 has 630.00 MiB memory in use. Process 3388717 has 1.16 GiB memory in use. Process 3403948 has 640.00 MiB memory in use. Including non-PyTorch memory, this process has 1.38 GiB memory in use. Of the allocated memory 1.07 GiB is allocated by PyTorch, and 173.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')"), ('error', "OutOfMemoryError('CUDA out of memory. Tried to allocate 640.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 498.56 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3379478 has 520.00 MiB memory in use. Process 3379543 has 862.00 MiB memory in use. Process 3379594 has 630.00 MiB memory in use. Process 3388717 has 1.16 GiB memory in use. Process 3403948 has 640.00 MiB memory in use. Including non-PyTorch memory, this process has 1.38 GiB memory in use. Of the allocated memory 1.07 GiB is allocated by PyTorch, and 173.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')"), ('error', "OutOfMemoryError('CUDA out of memory. Tried to allocate 640.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 498.56 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3379478 has 520.00 MiB memory in use. Process 3379543 has 862.00 MiB memory in use. Process 3379594 has 630.00 MiB memory in use. Process 3388717 has 1.16 GiB memory in use. Process 3403948 has 640.00 MiB memory in use. Including non-PyTorch memory, this process has 1.38 GiB memory in use. Of the allocated memory 1.07 GiB is allocated by PyTorch, and 173.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')"), ('error', "OutOfMemoryError('CUDA out of memory. Tried to allocate 640.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 498.56 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3379478 has 520.00 MiB memory in use. Process 3379543 has 862.00 MiB memory in use. Process 3379594 has 630.00 MiB memory in use. Process 3388717 has 1.16 GiB memory in use. Process 3403948 has 640.00 MiB memory in use. Including non-PyTorch memory, this process has 1.38 GiB memory in use. Of the allocated memory 1.07 GiB is allocated by PyTorch, and 173.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')"), ('error', "OutOfMemoryError('CUDA out of memory. Tried to allocate 640.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 498.56 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3379478 has 520.00 MiB memory in use. Process 3379543 has 862.00 MiB memory in use. Process 3379594 has 630.00 MiB memory in use. Process 3388717 has 1.16 GiB memory in use. Process 3403948 has 640.00 MiB memory in use. Including non-PyTorch memory, this process has 1.38 GiB memory in use. Of the allocated memory 1.07 GiB is allocated by PyTorch, and 173.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')")]
+
+== B) wall clock, 3 photos ==
+current path 6.19 s/img | gpu path 0.52 s/img | vram 1519 MB
+
+== C) batch scaling, 3 photos ==
+batch=1 0.67 s/img (vram 1519 MB) | batch=4 0.74 s/img (vram 1519 MB)
+   equivalence batch4 vs batch1: C: NO OUTPUT
+
+== D) batch=4 on 4 photos ==
+batch=4 0.67 s/img on 4 photos | vram peak 1410 MB
+peak overall 1410 MB

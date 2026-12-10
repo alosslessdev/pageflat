@@ -1,0 +1,8 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected /home/asdf/pagedewarp/.venv, got /home/asdf/pagedewarp/repo/../.venv
+10 photos of 64.2 MP (64.2-64.2 MP), 2439 MB of GPU memory free
+/home/asdf/pagedewarp/.venv/lib/python3.14/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+GPU phase aborted: CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 37.44 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3379478 has 520.00 MiB memory in use. Process 3379543 has 862.00 MiB memory in use. Process 3379594 has 630.00 MiB memory in use. Process 3386669 has 1.01 GiB memory in use. Process 3388717 has 600.00 MiB memory in use. Including non-PyTorch memory, this process has 1.39 GiB memory in use. Process 3388812 has 640.00 MiB memory in use. Of the allocated memory 946.92 MiB is allocated by PyTorch, and 43.08 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+free VRAM now 37 MB - rerun when the GPU is idle (64 MP nvjpeg decode needs ~0.7 GB of workspace)
+--- free
+1481 MiB

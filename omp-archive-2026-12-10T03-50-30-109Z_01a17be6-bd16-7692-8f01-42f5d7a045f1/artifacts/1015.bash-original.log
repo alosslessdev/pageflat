@@ -1,0 +1,48 @@
+160:def detect_rotation_fast(img_bgr: np.ndarray, device: str = "cuda") -> int:
+161-    """Page orientation from docTR's MobileNetV3 classifier (GPU, ~10 ms).
+162-
+163-    Class index = number of 90 degree clockwise turns needed to make the page
+164-    upright. Falls back to the OCR scoring path when the model is unavailable.
+165-    """
+166-    global _PREDICTOR
+167-    try:
+168-        if _PREDICTOR is None:
+169-            from doctr.models import page_orientation_predictor
+170-
+171-            _PREDICTOR = page_orientation_predictor(pretrained=True)
+172-            if device != "cpu":
+173-                _PREDICTOR.model = _PREDICTOR.model.to(device)
+174-        out = _PREDICTOR([cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)])
+175-        cls = int(np.asarray(out[0]).ravel()[0])
+176-        conf = float(np.asarray(out[2]).ravel()[0]) if len(out) > 2 else 1.0
+177-        if conf >= 0.6:
+178-            return (cls * 90) % 360
+179-    except Exception:
+180-        pass
+181-    return detect_rotation(img_bgr)
+146:def deskew(img_bgr: np.ndarray, max_angle: float = 12.0) -> tuple[np.ndarray, float]:
+147-    a = skew_angle(img_bgr, max_angle)
+148-    if abs(a) < 0.25:
+149-        return img_bgr, a
+150-    h, w = img_bgr.shape[:2]
+151-    M = cv2.getRotationMatrix2D((w / 2, h / 2), a, 1.0)
+152-    out = cv2.warpAffine(img_bgr, M, (w, h), flags=cv2.INTER_CUBIC,
+153-                         borderMode=cv2.BORDER_REPLICATE)
+154-    return out, a
+155-
+156-
+157-_PREDICTOR = None
+158-
+159-
+160-def detect_rotation_fast(img_bgr: np.ndarray, device: str = "cuda") -> int:
+161-    """Page orientation from docTR's MobileNetV3 classifier (GPU, ~10 ms).
+162-
+163-    Class index = number of 90 degree clockwise turns needed to make the page
+164-    upright. Falls back to the OCR scoring path when the model is unavailable.
+165-    """
+166-    global _PREDICTOR
+167-    try:
+168-        if _PREDICTOR is None:
+169-            from doctr.models import page_orientation_predictor
+170-
+171-            _PREDICTOR = page_orientation_predictor(pretrained=True)

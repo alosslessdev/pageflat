@@ -1,0 +1,747 @@
+URL: https://arxiv.org/html/2501.03145
+Content-Type: text/html
+Method: native
+
+---
+
+---
+meta-viewport: width=device-width, initial-scale=1, shrink-to-fit=no
+title: Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration
+---
+[Skip to main content](#infobox)
+
+[](https://arxiv.org/IgnoreMe) [![archive](https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg)](https://arxiv.org/)
+
+[Why HTML?](https://info.arxiv.org/about/accessible_HTML.html) ![SVG Image]Report Issue
+
+[![SVG Image]Back to Abstract](/abs/2501.03145v3 "Back to abstract page") [![SVG Image]Download PDF](/pdf/2501.03145v3 "Download PDF") ![SVG Image]Contents
+
+![SVG Image]Reading mode
+
+![SVG Image]![SVG Image]![SVG Image]Colour theme
+
+[License: CC BY-NC-ND 4.0](https://info.arxiv.org/help/license/index.html#licenses-available)
+
+arXiv:2501.03145v3 [cs.CV] 15 Nov 2025
+
+# Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration
+
+Valery Istomin Email: <pc_valery@mail.ru> Affiliation: Shuya Branch of the Ivanovo State University, Shuya, 155908, Russia   Oleg Pereziabov Email: <o.perezyabov@innopolis.ru> Affiliation: Research Center of the Artificial Intelligence Institute,
+Innopolis University, Innopolis, 420500, Russia   Ilya Afanasyev Email: <i.afanasyev@innopolis.ru> Affiliation: Research Center of the Artificial Intelligence Institute,
+Innopolis University, Innopolis, 420500, RussiaAffiliation: Saint Petersburg Electrotechnical University ”LETI”, St. Petersburg, 197022, Russia
+
+###### Abstract
+
+Camera-captured document images often suffer from geometric distortions caused by paper deformation, perspective distortion, and lens aberrations, significantly reducing OCR accuracy. This study develops an efficient automated method for document image dewarping that balances accuracy with computational efficiency.
+We propose a hybrid approach combining deep learning for document detection with classical computer vision for geometry restoration. YOLOv8 performs initial document segmentation and mask generation. Subsequently, classical CV techniques construct a topological 2D grid through cubic polynomial interpolation of document boundaries, followed by image remapping to correct nonlinear distortions. A new annotated dataset and open-source framework are provided to facilitate reproducibility and further research.
+Experimental evaluation against state-of-the-art methods (RectiNet, DocGeoNet, DocTr++) and mobile applications (DocScan, CamScanner, TapScanner) demonstrates superior performance. Our method achieves the lowest median Character Error Rate (CER=0.0235), Levenshtein Distance (LD=27.8), and highest Jaro–Winkler similarity (JW=0.902), approaching the quality of scanned originals. The approach requires significantly fewer computational resources and memory compared to pure deep learning solutions while delivering better OCR readability and geometry restoration quality.
+The proposed hybrid methodology effectively restores document geometry with computational efficiency superior to existing deep learning approaches, making it suitable for resource-constrained applications while maintaining high-quality document digitization.
+Project page: <https://github.com/HorizonParadox/DRCCBI>
+
+###### keywords
+
+Document Image Dewarping, Geometry Restoration, Hybrid Deep Learning, OCR Enhancement
+
+††equal-contributors: These authors contributed equally to this work.††equal-contributors: These authors contributed equally to this work.
+
+## 1 Introduction
+
+Digital document management systems are increasingly critical across government, business, healthcare, and education sectors. While specialized scanners produce high-quality digitized documents, their availability remains limited, creating demand for efficient camera-based alternatives. Modern smartphones with high-resolution cameras offer convenient document capture, but camera-captured images suffer from multiple degradation factors: perspective distortion from improper camera angles, paper deformations (folds, curves, wrinkles), lens aberrations, unstable lighting conditions, shadows, and motion blur. These distortions significantly impair document readability and drastically reduce Optical Character Recognition (OCR) accuracy, hindering effective integration into electronic document management workflows.
+
+Existing solutions for document image dewarping fall into three categories: classical computer vision approaches using edge detection and geometric transformations, pure deep learning methods that predict dense deformation fields or control points, and hybrid approaches combining both paradigms. Classical methods struggle with complex deformations and varying environmental conditions, while pure deep learning solutions, though achieving promising results on benchmark datasets, demand substantial computational resources (often requiring 15+ GB GPU memory) and training data. Moreover, state-of-the-art deep learning methods (RectiNet, DocGeoNet, DocTr++) frequently exhibit imprecise document boundary delineation, leading to blurred edges that exacerbate rather than correct distortions. Commercial mobile applications (DocScan, CamScanner, TapScanner) demonstrate limited effectiveness with geometric restoration, particularly for documents with severe deformations, often failing to restore original document topology or inadvertently including background artifacts.
+
+This research addresses these limitations by proposing an efficient hybrid methodology that strategically integrates deep learning for robust document detection with classical computer vision for precise geometry restoration. Our approach employs YOLOv8 exclusively for initial document boundary detection and mask generation, a task in which deep learning excels due to its ability to handle complex backgrounds and varying document formats. Subsequently, classical CV techniques construct a topological 2D grid through cubic polynomial interpolation of document boundaries, followed by bicubic image remapping to correct nonlinear distortions. This architecture leverages each paradigm’s strengths: deep learning for robust semantic understanding and classical methods for computationally efficient, mathematically precise geometric transformations.
+
+The key advantages of our hybrid approach include: (1) significantly reduced computational requirements compared to pure deep learning solutions, as no specialized GPU training is needed for geometry restoration; (2) superior document boundary precision through polynomial approximation, avoiding the blurred edges characteristic of CNN-based methods; (3) faster inference time with lower memory footprint, enabling deployment on resource-constrained devices; and (4) improved OCR accuracy through topology-preserving geometric correction.
+
+We make three principal contributions:
+
+1. Efficient Hybrid Dewarping Methodology: We propose a novel document geometry restoration approach that combines YOLOv8 deep learning for document outline detection with classical computer vision techniques, specifically cubic polynomial interpolation and bicubic remapping, to create topology-preserving 2D grids that correct nonlinear distortions. This hybrid architecture achieves superior computational efficiency compared to pure deep learning methods while maintaining higher geometric accuracy.
+
+2. Open-Source Pipeline and Annotated Dataset: We developed and released a complete automated document dewarping pipeline (DRCCBI framework) along with an annotated dataset of 392 images featuring diverse document formats and deformation types. The dataset includes documents with varying geometric distortions (folds, curves, perspective distortion), different paper sizes, and challenging environmental conditions. All materials are publicly available at <https://github.com/HorizonParadox/DRCCBI> to facilitate reproducibility and enable further research.
+
+3. Comprehensive Benchmark Evaluation: We conducted extensive experimental validation against state-of-the-art deep learning solutions (RectiNet, DocGeoNet, DocTr++) and commercial mobile applications (DocScan, CamScanner, TapScanner). Our method achieves the lowest Character Error Rate (CER=0.0235), Levenshtein Distance (LD=27.8), and highest Jaro-Winkler similarity (JW=0.902) among computational methods, approaching the quality of direct scanning while requiring substantially fewer computational resources. Evaluation using geometry restoration metrics (SSIM, MSE, NRMSE) confirms superior topology reconstruction quality.
+
+The remainder of this paper is organized as follows: Section [2](#S2 "2 Related Work ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") reviews related work in document image dewarping, analyzing both deep learning and classical approaches, along with commercial mobile applications. Section [3](#S3 "3 Methodology ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents our hybrid methodology, detailing the YOLOv8-based document detection and the classical CV geometry restoration algorithm. Section [4](#S4 "4 Dataset and Metrics ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") describes the dataset and evaluation metrics. Section [5](#S5 "5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents comparative results against mobile applications and deep learning benchmarks, demonstrating superiority in both OCR-based readability and geometry restoration quality. Section [6](#S6 "6 Conclusion and Discussion ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") concludes with discussion and future research directions.
+
+## 2 Related Work
+
+Document image dewarping addresses geometric distortions caused by paper deformation, perspective distortion, and lens aberrations in camera-captured images. Existing approaches can be categorized into three paradigms: learning-free methods based on classical computer vision (CV), hybrid methods combining CV and deep learning (DL), and pure deep learning solutions. This section reviews representative methods from each category, with particular focus on state-of-the-art deep learning benchmarks and commercial mobile applications against which we evaluate our approach.
+
+### 2.1 Learning-Free and Hybrid Approaches
+
+Early document dewarping methods relied on classical computer vision techniques. The multistage curvilinear coordinate transform method [Dasgupta et al. (2020)](#bib.bib1) employs iterative curvilinear homography with quality estimation based on parallelism, orthogonality, and linearity of text lines. The grid regularization technique [Jiang et al. (2022)](#bib.bib2) minimizes image distortions by enforcing regular grid structures through mathematical optimization. The geometric control points method [Li et al. (2023)](#bib.bib3) uses document boundaries and text lines to create control point grids, applying thin plate spline interpolation for smooth transformation. While these methods demonstrate effectiveness on well-constrained scenarios, they struggle with complex deformations, varying environmental conditions, and require careful parameter tuning.
+
+Hybrid approaches combine deep learning for specific subtasks with classical CV for geometry restoration. The semi-CNN approach [Garai et al. (2021)](#bib.bib4) evaluates pixel position changes using deformation parameters assessed by CNNs on synthetic datasets. Fourier Document Restoration (FDRNet) [Xue et al. (2022)](#bib.bib5) employs Fourier transformation and thin-plate splines, using a Coarse and Refinement Transformer to predict control points for dewarping. The text-lines and line segments strategy [Kil et al. (2017)](#bib.bib6) detects regions of interest, such as horizontal lines for text alignment and document borders, to build a comprehensive understanding of document layout before correction. Despite improved robustness, hybrid methods often still require substantial computational resources for the DL components.
+
+### 2.2 Deep Learning Methods
+
+Pure deep learning approaches dominate recent document dewarping research. DewarpNet [Das et al. (2019)](#bib.bib7) utilizes 3D and 2D regression networks for explicit 3D shape modeling and introduced the comprehensive Doc3D dataset with various deformation annotations. DocUNet [Ma et al. (2018)](#bib.bib8) employs a U-Net module with intermediate supervision to improve deformation grid prediction accuracy, presenting a broad dataset of geometrically distorted images from mobile devices. The adversarial gated unwarping network [Liu et al. (2020)](#bib.bib9) uses pyramid encoder-decoder architecture with gated modules to focus on significant visual features such as text lines and table borders, enhanced through adversarial training.
+
+The “Learning From Documents in the Wild” [Ma et al. (2022)](#bib.bib10) method employs two networks: Enet performs edge-based coarse global dewarping using segmentation masks for weakly supervised training, while Tnet refines local deformations learned from document texture. DocReal [Yu et al. (2024)](#bib.bib11) offers robust dewarping via an attention-enhanced control point (AECP) module, where Enet performs edge-based dewarping to produce coarse results, and AECP improves precision by predicting control points for local deformations. The displacement flow estimation method [Xie et al. (2020)](#bib.bib12) uses fully convolutional networks to estimate pixel-wise displacements, training on synthetically distorted images to learn correction of various deformation types.
+
+State-of-the-Art Benchmarks. Three methods represent current state-of-the-art performance on standard benchmarks and serve as primary comparisons for our work:
+
+RectiNet [Bandyopadhyay et al. (2021)](#bib.bib13) introduces a gated and bifurcated stacked U-Net module for document image dewarping. The architecture prevents grid coordinate mixing through bifurcation and uses a gating network to incorporate fine details. Trained on synthetic distorted images and evaluated on real-world datasets, RectiNet demonstrates robust performance on documents with perspective distortions and folds.
+
+DocGeoNet [Feng et al. (2022)](#bib.bib14) proposes explicit geometric representation learning by incorporating two key document attributes: 3D shape and text lines. The 3D shape provides global cues for rectifying distorted documents, while text lines offer local geometric features. This dual representation significantly enhances correction quality on documents with complex deformations.
+
+DocTr [Feng et al. (2021)](#bib.bib15); [Feng et al. (2023)](#bib.bib16) employs dual transformers for geometric dewarping and illumination correction. The first transformer captures global context through self-attention mechanisms and decodes pixel shift solutions for geometric correction. The second transformer removes shadow artifacts post-geometric correction, enhancing visual quality and OCR accuracy. DocTr++ extends this with hierarchical encoder-decoder structure for multi-scale representation, handling unrestricted distorted images including documents with partially missing borders.
+
+Common Limitations. Despite promising results on benchmark datasets, state-of-the-art deep learning methods exhibit several critical limitations. First, they demand substantial computational resources, often requiring 15+ GB GPU memory for training and inference, limiting deployment on resource-constrained devices. Second, these methods frequently demonstrate imprecise document boundary delineation, leading to blurred edges that can exacerbate rather than correct distortions. Third, pure DL approaches require large annotated training datasets and extensive training time. These limitations motivate our hybrid approach that leverages deep learning only for document detection while employing classical CV for efficient, precise geometry restoration.
+
+### 2.3 Commercial Mobile Applications
+
+Commercial mobile document scanning applications represent practical deployments of document dewarping technology. We evaluated three widely-used applications from Google Play Store:
+
+DocScan [Simple Design Ltd. (2025)](#bib.bib17) provides automated document detection and digitization without manual intervention. Analysis revealed that while it handles documents with simple backgrounds effectively, geometric restoration quality degrades significantly with severe paper deformations.
+
+CamScanner [INTSIG PTE (2025)](#bib.bib18) offers document scanning with automatic edge detection and perspective correction. Testing showed limitations in detecting edges when document color is similar to background color or when documents have colored borders. Non-standard sized documents (non-ISO format) pose additional challenges.
+
+TapScanner [Tap AI (2025)](#bib.bib19) implements automatic document boundary detection with geometry correction capabilities. Evaluation demonstrated that pages of open books are often scanned as single sheets without separation, and documents with geometric distortions frequently retain distorted appearance after processing.
+
+Observed Limitations. Across all evaluated mobile applications, several consistent limitations emerged: (1) false positive detection when fragments of other documents appear in the frame; (2) failure to restore original document topology when significant paper deformations exist; (3) inadvertent inclusion of background artifacts in digitized output; (4) missing portions of documents due to imprecise boundary detection; (5) inability to handle documents with colored borders or non-standard formats. These limitations, combined with the computational constraints of mobile devices, demonstrate the need for efficient hybrid approaches that balance accuracy with resource requirements.
+
+### 2.4 Positioning of Our Approach
+
+The reviewed literature reveals a critical gap: pure deep learning methods achieve high accuracy but demand prohibitive computational resources, while classical CV and mobile applications fail to handle complex deformations effectively. Our hybrid methodology addresses this gap by strategically combining YOLOv8 deep learning, used exclusively for robust document detection (a task requiring semantic understanding), with classical computer vision techniques for geometry restoration via cubic polynomial interpolation and bicubic remapping. This architecture achieves superior computational efficiency compared to pure DL methods (no GPU required for geometry restoration), superior boundary precision through polynomial approximation (avoiding blurred edges characteristic of CNNs), and improved topology preservation compared to mobile applications. The following sections detail our methodology and demonstrate through comprehensive benchmarking that this hybrid approach delivers state-of-the-art OCR accuracy and geometry restoration quality while requiring substantially fewer computational resources than pure deep learning alternatives.
+
+## 3 Methodology
+
+This section presents our hybrid document image dewarping methodology that strategically integrates deep learning for document detection with classical computer vision for geometry restoration. We first provide an overview of the complete pipeline architecture, then detail each stage: YOLOv8-based document detection with mask generation, followed by the classical CV geometry restoration algorithm employing cubic polynomial interpolation and bicubic remapping.
+
+### 3.1 Pipeline Overview
+
+Our document dewarping pipeline comprises four principal stages (Figure [1](#S3.F1 "Figure 1 ‣ 3.1 Pipeline Overview ‣ 3 Methodology ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration")).
+
+![Refer to caption](2501.03145v3/methodology.png)
+
+*Figure 1: Flowchart of the document geometry restoration and dewarping algorithm: 1) Document mask detection with YOLOv8; 2) Contour edge detection and segmentation into document sides; 3) Construction of a topological 2D grid via interpolation with cubic polynomials; 4) Detection of intersection points, grid formation, transformation mapping, and image remapping.*
+
+Let <!-- MathML: <math alttext="I=\{(x,y)\mid x\in[0,W),y\in[0,H]\}" class="ltx_math_unparsed" display="inline" id="S3.SS1.p2.m1" intent=":literal"><semantics><mrow><mi>I</mi><mo>=</mo><mrow><mo stretchy="false">{</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow><mo lspace="0em" rspace="0.167em">∣</mo><mi>x</mi><mo>∈</mo><mrow><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mi>W</mi><mo stretchy="false">)</mo></mrow><mo>,</mo><mi>y</mi><mo>∈</mo><mrow><mo stretchy="false">[</mo><mn>0</mn><mo>,</mo><mi>H</mi><mo stretchy="false">]</mo></mrow><mo stretchy="false">}</mo></mrow></mrow><annotation encoding="application/x-tex">I=\{(x,y)\mid x\in[0,W),y\in[0,H]\}</annotation></semantics></math> --> I={(x,y)∣x∈[0,W),y∈[0,H]}I=\\{(x,y)\mid x\in[0,W),y\in[0,H]\\} be the set of all pixels in the image of width <!-- MathML: <math alttext="W" class="ltx_Math" display="inline" id="S3.SS1.p2.m2" intent=":literal"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math> --> WW and height <!-- MathML: <math alttext="H" class="ltx_Math" display="inline" id="S3.SS1.p2.m3" intent=":literal"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math> --> HH. Our hybrid document dewarping methodology strategically integrates YOLOv8 deep learning for document detection with classical computer vision for geometry restoration. The complete pipeline comprises four principal stages (Figure [1](#S3.F1 "Figure 1 ‣ 3.1 Pipeline Overview ‣ 3 Methodology ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration")): (1) document mask detection with YOLOv8, (2) contour edge detection and segmentation into document sides, (3) construction of a topological 2D grid via cubic polynomial interpolation, and (4) grid intersection detection, transformation mapping, and image remapping. Algorithm [1](#alg1 "Algorithm 1 ‣ 3.1 Pipeline Overview ‣ 3 Methodology ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents the complete pseudocode.
+
+*Algorithm 1  Hybrid Document Image Dewarping*
+
+1: Document image <!-- MathML: <math alttext="I(x,y)" class="ltx_Math" display="inline" id="alg1.l1.m1" intent=":literal"><semantics><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I(x,y)</annotation></semantics></math> --> I⁡(x,y)I(x,y), dimensions <!-- MathML: <math alttext="W\times H" class="ltx_Math" display="inline" id="alg1.l1.m2" intent=":literal"><semantics><mrow><mi>W</mi><mo lspace="0.222em" rspace="0.222em">×</mo><mi>H</mi></mrow><annotation encoding="application/x-tex">W\times H</annotation></semantics></math> --> W×HW\times H
+
+2: Dewarped image <!-- MathML: <math alttext="I^{\prime}(x,y)" class="ltx_Math" display="inline" id="alg1.l2.m1" intent=":literal"><semantics><mrow><msup><mi>I</mi><mo>′</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I^{\prime}(x,y)</annotation></semantics></math> --> I′​(x,y)I^{\prime}(x,y)
+
+3: Stage 1: Document Detection
+
+4:<!-- MathML: <math alttext="M(x,y)\leftarrow\text{YOLOv8\_Detect}(I(x,y))" class="ltx_Math" display="inline" id="alg1.l4.m1" intent=":literal"><semantics><mrow><mrow><mi>M</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>YOLOv8_Detect</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">M(x,y)\leftarrow\text{YOLOv8\_Detect}(I(x,y))</annotation></semantics></math> --> M⁡(x,y)←YOLOv8_Detect​(I⁡(x,y))M(x,y)\leftarrow\text{YOLOv8\\_Detect}(I(x,y))
+
+5:<!-- MathML: <math alttext="M_{\text{refined}}(x,y)\leftarrow\text{GuidedFilter}(M(x,y),I(x,y))" class="ltx_Math" display="inline" id="alg1.l5.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>M</mi><mtext>refined</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>GuidedFilter</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>M</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">M_{\text{refined}}(x,y)\leftarrow\text{GuidedFilter}(M(x,y),I(x,y))</annotation></semantics></math> --> Mrefined​(x,y)←GuidedFilter​(M⁡(x,y),I⁡(x,y))M_{\text{refined}}(x,y)\leftarrow\text{GuidedFilter}(M(x,y),I(x,y))
+
+6:<!-- MathML: <math alttext="M_{\text{binary}}(x,y)\leftarrow\text{OtsuThreshold}(M_{\text{refined}}(x,y))" class="ltx_Math" display="inline" id="alg1.l6.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>M</mi><mtext>binary</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>OtsuThreshold</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><msub><mi>M</mi><mtext>refined</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">M_{\text{binary}}(x,y)\leftarrow\text{OtsuThreshold}(M_{\text{refined}}(x,y))</annotation></semantics></math> --> Mbinary​(x,y)←OtsuThreshold​(Mrefined​(x,y))M_{\text{binary}}(x,y)\leftarrow\text{OtsuThreshold}(M_{\text{refined}}(x,y))
+
+7:
+
+8: Stage 2: Contour Extraction and Segmentation
+
+9:<!-- MathML: <math alttext="C\leftarrow\text{ExtractContour}(M_{\text{binary}})" class="ltx_Math" display="inline" id="alg1.l9.m1" intent=":literal"><semantics><mrow><mi>C</mi><mo stretchy="false">←</mo><mrow><mtext>ExtractContour</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>M</mi><mtext>binary</mtext></msub><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">C\leftarrow\text{ExtractContour}(M_{\text{binary}})</annotation></semantics></math> --> C←ExtractContour​(Mbinary)C\leftarrow\text{ExtractContour}(M_{\text{binary}})
+
+10:<!-- MathML: <math alttext="\text{corners}\leftarrow\text{DetectCorners}(C)" class="ltx_Math" display="inline" id="alg1.l10.m1" intent=":literal"><semantics><mrow><mtext>corners</mtext><mo stretchy="false">←</mo><mrow><mtext>DetectCorners</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>C</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\text{corners}\leftarrow\text{DetectCorners}(C)</annotation></semantics></math> --> corners←DetectCorners​(C)\text{corners}\leftarrow\text{DetectCorners}(C)
+
+11:<!-- MathML: <math alttext="\{S_{1},S_{2},S_{3},S_{4}\}\leftarrow\text{SegmentSides}(C,\text{corners})" class="ltx_Math" display="inline" id="alg1.l11.m1" intent=":literal"><semantics><mrow><mrow><mo stretchy="false">{</mo><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>,</mo><msub><mi>S</mi><mn>2</mn></msub><mo>,</mo><msub><mi>S</mi><mn>3</mn></msub><mo>,</mo><msub><mi>S</mi><mn>4</mn></msub></mrow><mo stretchy="false">}</mo></mrow><mo stretchy="false">←</mo><mrow><mtext>SegmentSides</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>C</mi><mo>,</mo><mtext>corners</mtext><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\{S_{1},S_{2},S_{3},S_{4}\}\leftarrow\text{SegmentSides}(C,\text{corners})</annotation></semantics></math> --> {S1,S2,S3,S4}←SegmentSides​(C,corners)\\{S_{1},S_{2},S_{3},S_{4}\\}\leftarrow\text{SegmentSides}(C,\text{corners})
+
+12:
+
+13: Stage 3: Topological Grid Construction
+
+14: for each side <!-- MathML: <math alttext="S_{i}" class="ltx_Math" display="inline" id="alg1.l14.m1" intent=":literal"><semantics><msub><mi>S</mi><mi>i</mi></msub><annotation encoding="application/x-tex">S_{i}</annotation></semantics></math> --> SiS_{i} do
+
+15:<!-- MathML: <math alttext="L_{i}(\lambda)\leftarrow\text{LinearInterpolate}(S_{i},\lambda)" class="ltx_Math" display="inline" id="alg1.l15.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>L</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>LinearInterpolate</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>S</mi><mi>i</mi></msub><mo>,</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">L_{i}(\lambda)\leftarrow\text{LinearInterpolate}(S_{i},\lambda)</annotation></semantics></math> --> Li​(λ)←LinearInterpolate​(Si,λ)L_{i}(\lambda)\leftarrow\text{LinearInterpolate}(S_{i},\lambda)
+
+16:<!-- MathML: <math alttext="f_{i}(x)\leftarrow\text{CubicPolynomialFit}(L_{i})" class="ltx_Math" display="inline" id="alg1.l16.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>f</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>CubicPolynomialFit</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>L</mi><mi>i</mi></msub><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">f_{i}(x)\leftarrow\text{CubicPolynomialFit}(L_{i})</annotation></semantics></math> --> fi​(x)←CubicPolynomialFit​(Li)f_{i}(x)\leftarrow\text{CubicPolynomialFit}(L_{i})
+
+17: end for
+
+18:<!-- MathML: <math alttext="G_{\text{distorted}}\leftarrow\text{ConstructGrid}(\{f_{1},f_{2},f_{3},f_{4}\})" class="ltx_Math" display="inline" id="alg1.l18.m1" intent=":literal"><semantics><mrow><msub><mi>G</mi><mtext>distorted</mtext></msub><mo stretchy="false">←</mo><mrow><mtext>ConstructGrid</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mo stretchy="false">{</mo><mrow><msub><mi>f</mi><mn>1</mn></msub><mo>,</mo><msub><mi>f</mi><mn>2</mn></msub><mo>,</mo><msub><mi>f</mi><mn>3</mn></msub><mo>,</mo><msub><mi>f</mi><mn>4</mn></msub></mrow><mo stretchy="false">}</mo></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">G_{\text{distorted}}\leftarrow\text{ConstructGrid}(\{f_{1},f_{2},f_{3},f_{4}\})</annotation></semantics></math> --> Gdistorted←ConstructGrid​({f1,f2,f3,f4})G_{\text{distorted}}\leftarrow\text{ConstructGrid}(\\{f_{1},f_{2},f_{3},f_{4}\\})
+
+19:
+
+20: Stage 4: Grid Intersection and Remapping
+
+21:<!-- MathML: <math alttext="G_{\text{intersections}}\leftarrow\text{FindIntersections}(G_{\text{distorted}})" class="ltx_Math" display="inline" id="alg1.l21.m1" intent=":literal"><semantics><mrow><msub><mi>G</mi><mtext>intersections</mtext></msub><mo stretchy="false">←</mo><mrow><mtext>FindIntersections</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>G</mi><mtext>distorted</mtext></msub><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">G_{\text{intersections}}\leftarrow\text{FindIntersections}(G_{\text{distorted}})</annotation></semantics></math> --> Gintersections←FindIntersections​(Gdistorted)G_{\text{intersections}}\leftarrow\text{FindIntersections}(G_{\text{distorted}})
+
+22:<!-- MathML: <math alttext="G_{\text{uniform}}\leftarrow\text{CreateUniformGrid}(W,H)" class="ltx_Math" display="inline" id="alg1.l22.m1" intent=":literal"><semantics><mrow><msub><mi>G</mi><mtext>uniform</mtext></msub><mo stretchy="false">←</mo><mrow><mtext>CreateUniformGrid</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>W</mi><mo>,</mo><mi>H</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">G_{\text{uniform}}\leftarrow\text{CreateUniformGrid}(W,H)</annotation></semantics></math> --> Guniform←CreateUniformGrid​(W,H)G_{\text{uniform}}\leftarrow\text{CreateUniformGrid}(W,H)
+
+23:<!-- MathML: <math alttext="\Delta(x,y)\leftarrow\text{ComputeDisplacement}(G_{\text{intersections}},G_{\text{uniform}})" class="ltx_Math" display="inline" id="alg1.l23.m1" intent=":literal"><semantics><mrow><mrow><mi mathvariant="normal">Δ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>ComputeDisplacement</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><msub><mi>G</mi><mtext>intersections</mtext></msub><mo>,</mo><msub><mi>G</mi><mtext>uniform</mtext></msub><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">\Delta(x,y)\leftarrow\text{ComputeDisplacement}(G_{\text{intersections}},G_{\text{uniform}})</annotation></semantics></math> --> Δ⁡(x,y)←ComputeDisplacement​(Gintersections,Guniform)\Delta(x,y)\leftarrow\text{ComputeDisplacement}(G_{\text{intersections}},G_{\text{uniform}})
+
+24:<!-- MathML: <math alttext="I^{\prime}(x,y)\leftarrow\text{BicubicRemap}(I(x,y),\Delta(x,y))" class="ltx_Math" display="inline" id="alg1.l24.m1" intent=":literal"><semantics><mrow><mrow><msup><mi>I</mi><mo>′</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">←</mo><mrow><mtext>BicubicRemap</mtext><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><mi mathvariant="normal">Δ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">I^{\prime}(x,y)\leftarrow\text{BicubicRemap}(I(x,y),\Delta(x,y))</annotation></semantics></math> --> I′​(x,y)←BicubicRemap​(I⁡(x,y),Δ⁡(x,y))I^{\prime}(x,y)\leftarrow\text{BicubicRemap}(I(x,y),\Delta(x,y))
+
+25: return <!-- MathML: <math alttext="I^{\prime}(x,y)" class="ltx_Math" display="inline" id="alg1.l25.m1" intent=":literal"><semantics><mrow><msup><mi>I</mi><mo>′</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I^{\prime}(x,y)</annotation></semantics></math> --> I′​(x,y)I^{\prime}(x,y)
+
+### 3.2 Document Mask Detection with YOLOv8
+
+A) Document region detection. YOLOv8 [Jocher et al. (2023)](#bib.bib20) predicts a document region <!-- MathML: <math alttext="D(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p1.m1" intent=":literal"><semantics><mrow><mi>D</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(x,y)</annotation></semantics></math> --> D⁡(x,y)D(x,y) within the input image <!-- MathML: <math alttext="I(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p1.m2" intent=":literal"><semantics><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I(x,y)</annotation></semantics></math> --> I⁡(x,y)I(x,y), outputting a probability map:
+
+|  | <!-- MathML: <math alttext="M(x,y)\in[0,1],\quad\forall(x,y)\in I." class="ltx_Math" display="block" id="S3.E1.m1" intent=":literal"><semantics><mrow><mrow><mrow><mrow><mi>M</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>∈</mo><mrow><mo stretchy="false">[</mo><mrow><mn>0</mn><mo>,</mo><mn>1</mn></mrow><mo stretchy="false">]</mo></mrow></mrow><mo rspace="1.167em">,</mo><mrow><mrow><mo>∀</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>∈</mo><mi>I</mi></mrow></mrow><mo lspace="0em">.</mo></mrow><annotation encoding="application/x-tex">M(x,y)\in[0,1],\quad\forall(x,y)\in I.</annotation></semantics></math> --> M⁡(x,y)∈[0,1],∀(x,y)∈I.M(x,y)\in[0,1],\quad\forall(x,y)\in I. |  | (1) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+This initial mask provides rough segmentation but may contain noise or imprecise edges. YOLOv8 was trained on a dataset of 392 annotated document images comprising DocUNet [Ma et al. (2018)](#bib.bib8), COCO [Lin et al. (2014)](#bib.bib21), SmartDoc-QA [Bonnin et al. (2015)](#bib.bib22), and custom captures. Training employed the pretrained YOLOv8x-seg model for 150 epochs on Google Colab, achieving superior boundary precision compared to Mask R-CNN alternatives.
+
+B) Mask refinement using guided filter. To improve spatial coherence, the guided filter [He et al. (2012)](#bib.bib23) is applied:
+
+|  | <!-- MathML: <math alttext="M_{\text{refined}}(x,y)=a(x,y)\cdot D(x,y)+b(x,y)," class="ltx_Math" display="block" id="S3.E2.m1" intent=":literal"><semantics><mrow><mrow><mrow><msub><mi>M</mi><mtext>refined</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mrow><mi>a</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo rspace="0.055em" stretchy="false">)</mo></mrow></mrow><mo rspace="0.222em">⋅</mo><mrow><mi>D</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mo>+</mo><mrow><mi>b</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">M_{\text{refined}}(x,y)=a(x,y)\cdot D(x,y)+b(x,y),</annotation></semantics></math> --> Mrefined​(x,y)=a⁡(x,y)⋅D⁡(x,y)+b⁡(x,y),M_{\text{refined}}(x,y)=a(x,y)\cdot D(x,y)+b(x,y), |  | (2) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+where <!-- MathML: <math alttext="M_{\text{refined}}(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p2.m1" intent=":literal"><semantics><mrow><msub><mi>M</mi><mtext>refined</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">M_{\text{refined}}(x,y)</annotation></semantics></math> --> Mrefined​(x,y)M_{\text{refined}}(x,y) is the refined mask; <!-- MathML: <math alttext="a(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p2.m2" intent=":literal"><semantics><mrow><mi>a</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">a(x,y)</annotation></semantics></math> --> a⁡(x,y)a(x,y), <!-- MathML: <math alttext="b(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p2.m3" intent=":literal"><semantics><mrow><mi>b</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">b(x,y)</annotation></semantics></math> --> b⁡(x,y)b(x,y) are the linear regression coefficients, derived from local statistics of initial mask <!-- MathML: <math alttext="M(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p2.m4" intent=":literal"><semantics><mrow><mi>M</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">M(x,y)</annotation></semantics></math> --> M⁡(x,y)M(x,y) and guidance image <!-- MathML: <math alttext="D(x,y)" class="ltx_Math" display="inline" id="S3.SS2.p2.m5" intent=":literal"><semantics><mrow><mi>D</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">D(x,y)</annotation></semantics></math> --> D⁡(x,y)D(x,y). The window radius is set to 1% of the minimum mask dimension, with smoothing parameter <!-- MathML: <math alttext="\epsilon" class="ltx_Math" display="inline" id="S3.SS2.p2.m6" intent=":literal"><semantics><mi>ϵ</mi><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math> --> ϵ\epsilon (half the radius) controlling blur while preserving edge sharpness.
+
+C) Mask binarization via Otsu’s method. An optimal threshold <!-- MathML: <math alttext="t" class="ltx_Math" display="inline" id="S3.SS2.p3.m1" intent=":literal"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math> --> tt minimizes within-class variance [Otsu (1979)](#bib.bib24):
+
+|  | <!-- MathML: <math alttext="\sigma_{\omega}^{2}(t)=\omega_{0}(t)\sigma_{0}^{2}(t)+\omega_{1}(t)\sigma_{1}^{2}(t)" class="ltx_Math" display="block" id="S3.E3.m1" intent=":literal"><semantics><mrow><mrow><msubsup><mi>σ</mi><mi>ω</mi><mn>2</mn></msubsup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><msub><mi>ω</mi><mn>0</mn></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><mo lspace="0em" rspace="0em">​</mo><msubsup><mi>σ</mi><mn>0</mn><mn>2</mn></msubsup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><mo>+</mo><mrow><msub><mi>ω</mi><mn>1</mn></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><mo lspace="0em" rspace="0em">​</mo><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></mrow><annotation encoding="application/x-tex">\sigma_{\omega}^{2}(t)=\omega_{0}(t)\sigma_{0}^{2}(t)+\omega_{1}(t)\sigma_{1}^{2}(t)</annotation></semantics></math> --> σω2​(t)=ω0​(t)​σ02​(t)+ω1​(t)​σ12​(t)\sigma_{\omega}^{2}(t)=\omega_{0}(t)\sigma_{0}^{2}(t)+\omega_{1}(t)\sigma_{1}^{2}(t) |  | (3) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+where <!-- MathML: <math alttext="\omega_{0}(t)" class="ltx_Math" display="inline" id="S3.SS2.p3.m2" intent=":literal"><semantics><mrow><msub><mi>ω</mi><mn>0</mn></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\omega_{0}(t)</annotation></semantics></math> --> ω0​(t)\omega_{0}(t), <!-- MathML: <math alttext="\omega_{1}(t)" class="ltx_Math" display="inline" id="S3.SS2.p3.m3" intent=":literal"><semantics><mrow><msub><mi>ω</mi><mn>1</mn></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\omega_{1}(t)</annotation></semantics></math> --> ω1​(t)\omega_{1}(t) are the probabilities of pixel intensities of the background and foreground classes, respectively; <!-- MathML: <math alttext="\sigma_{0}^{2}(t)" class="ltx_Math" display="inline" id="S3.SS2.p3.m4" intent=":literal"><semantics><mrow><msubsup><mi>σ</mi><mn>0</mn><mn>2</mn></msubsup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sigma_{0}^{2}(t)</annotation></semantics></math> --> σ02​(t)\sigma_{0}^{2}(t), <!-- MathML: <math alttext="\sigma_{1}^{2}(t)" class="ltx_Math" display="inline" id="S3.SS2.p3.m5" intent=":literal"><semantics><mrow><msubsup><mi>σ</mi><mn>1</mn><mn>2</mn></msubsup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\sigma_{1}^{2}(t)</annotation></semantics></math> --> σ12​(t)\sigma_{1}^{2}(t) are the variances within these two classes, resulting in: <!-- MathML: <math alttext="M_{\text{binary}}(x,y)=\begin{cases}1,&amp;\text{if }M_{\text{refined}}(x,y)&gt;t\\
+0,&amp;\text{otherwise}\end{cases}" class="ltx_Math" display="inline" id="S3.SS2.p3.m6" intent=":literal"><semantics><mrow><mrow><msub><mi>M</mi><mtext>binary</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mo>{</mo><mtable columnspacing="5pt" rowspacing="0pt"><mtr><mtd class="ltx_align_left" columnalign="left"><mrow><mn>1</mn><mo>,</mo></mrow></mtd><mtd class="ltx_align_left" columnalign="left"><mrow><mrow><mtext>if </mtext><mo lspace="0em" rspace="0em">​</mo><msub><mi>M</mi><mtext>refined</mtext></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>&gt;</mo><mi>t</mi></mrow></mtd></mtr><mtr><mtd class="ltx_align_left" columnalign="left"><mrow><mn>0</mn><mo>,</mo></mrow></mtd><mtd class="ltx_align_left" columnalign="left"><mtext>otherwise</mtext></mtd></mtr></mtable></mrow></mrow><annotation encoding="application/x-tex">M_{\text{binary}}(x,y)=\begin{cases}1,&amp;\text{if }M_{\text{refined}}(x,y)&gt;t\\
+0,&amp;\text{otherwise}\end{cases}</annotation></semantics></math> --> Mbinary​(x,y)={1,if ​Mrefined​(x,y)>t0,otherwiseM_{\text{binary}}(x,y)=\begin{cases}1,&\text{if }M_{\text{refined}}(x,y)>t\\\\
+0,&\text{otherwise}\end{cases}
+
+### 3.3 Document Contour Edge Detection and Segmentation
+
+A) Contour extraction. The largest mask by area is selected, and its contour is identified using edge-following topological structural analysis [Suzuki et al. (1985)](#bib.bib25). The contour is approximated using the Douglas-Peucker algorithm [Douglas and Peucker (1973)](#bib.bib26), which simplifies geometric shapes while ensuring distances between remaining points remain below specified precision <!-- MathML: <math alttext="\epsilon" class="ltx_Math" display="inline" id="S3.SS3.p1.m1" intent=":literal"><semantics><mi>ϵ</mi><annotation encoding="application/x-tex">\epsilon</annotation></semantics></math> --> ϵ\epsilon.
+
+B) Corner detection and sorting. The convex hull is computed using the Sklansky algorithm [Sklansky (1982)](#bib.bib27) with complexity <!-- MathML: <math alttext="O(N\log N)" class="ltx_Math" display="inline" id="S3.SS3.p2.m1" intent=":literal"><semantics><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>N</mi><mo lspace="0.167em" rspace="0em">​</mo><mrow><mi>log</mi><mo lspace="0.167em">⁡</mo><mi>N</mi></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">O(N\log N)</annotation></semantics></math> --> O⁡(N​log⁡N)O(N\log N). Corner coordinates are extracted and sorted by calculating the center of mass, then ordering based on increasing angle between the center-to-point direction and positive Y-axis.
+
+C) Segmentation of document sides. The document contour is split into four parts: <!-- MathML: <math alttext="S=\{S_{1},S_{2},S_{3},S_{4}\}" class="ltx_Math" display="inline" id="S3.SS3.p3.m1" intent=":literal"><semantics><mrow><mi>S</mi><mo>=</mo><mrow><mo stretchy="false">{</mo><mrow><msub><mi>S</mi><mn>1</mn></msub><mo>,</mo><msub><mi>S</mi><mn>2</mn></msub><mo>,</mo><msub><mi>S</mi><mn>3</mn></msub><mo>,</mo><msub><mi>S</mi><mn>4</mn></msub></mrow><mo stretchy="false">}</mo></mrow></mrow><annotation encoding="application/x-tex">S=\{S_{1},S_{2},S_{3},S_{4}\}</annotation></semantics></math> --> S={S1,S2,S3,S4}S=\\{S_{1},S_{2},S_{3},S_{4}\\}, where <!-- MathML: <math alttext="S_{i}\subset P" class="ltx_Math" display="inline" id="S3.SS3.p3.m2" intent=":literal"><semantics><mrow><msub><mi>S</mi><mi>i</mi></msub><mo>⊂</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">S_{i}\subset P</annotation></semantics></math> --> Si⊂PS_{i}\subset P, and <!-- MathML: <math alttext="S_{i}" class="ltx_Math" display="inline" id="S3.SS3.p3.m3" intent=":literal"><semantics><msub><mi>S</mi><mi>i</mi></msub><annotation encoding="application/x-tex">S_{i}</annotation></semantics></math> --> SiS_{i} is the set of points belonging to the <!-- MathML: <math alttext="i" class="ltx_Math" display="inline" id="S3.SS3.p3.m4" intent=":literal"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> --> ii-th side. Diagonal lines connecting opposite corners partition the document, with edge points identified via cross product calculations and sorted accordingly.
+
+### 3.4 Construction of Topological 2D Grid
+
+A) Constructing a topological 2D grid. Opposite sides of the grid are interpolated with curves:
+
+|  | <!-- MathML: <math alttext="L_{i}(\lambda)=(1-\lambda)P_{i}+\lambda P_{j},\quad\lambda\in[0,1]," class="ltx_Math" display="block" id="S3.E4.m1" intent=":literal"><semantics><mrow><mrow><mrow><mrow><msub><mi>L</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>λ</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><mrow><mo stretchy="false">(</mo><mrow><mn>1</mn><mo>−</mo><mi>λ</mi></mrow><mo stretchy="false">)</mo></mrow><mo lspace="0em" rspace="0em">​</mo><msub><mi>P</mi><mi>i</mi></msub></mrow><mo>+</mo><mrow><mi>λ</mi><mo lspace="0em" rspace="0em">​</mo><msub><mi>P</mi><mi>j</mi></msub></mrow></mrow></mrow><mo rspace="1.167em">,</mo><mrow><mi>λ</mi><mo>∈</mo><mrow><mo stretchy="false">[</mo><mrow><mn>0</mn><mo>,</mo><mn>1</mn></mrow><mo stretchy="false">]</mo></mrow></mrow></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">L_{i}(\lambda)=(1-\lambda)P_{i}+\lambda P_{j},\quad\lambda\in[0,1],</annotation></semantics></math> --> Li​(λ)=(1−λ)​Pi+λ​Pj,λ∈[0,1],L_{i}(\lambda)=(1-\lambda)P_{i}+\lambda P_{j},\quad\lambda\in[0,1], |  | (4) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+where <!-- MathML: <math alttext="L_{i}" class="ltx_Math" display="inline" id="S3.SS4.p1.m1" intent=":literal"><semantics><msub><mi>L</mi><mi>i</mi></msub><annotation encoding="application/x-tex">L_{i}</annotation></semantics></math> --> LiL_{i} is the interpolated segment between corresponding points <!-- MathML: <math alttext="P_{i}" class="ltx_Math" display="inline" id="S3.SS4.p1.m2" intent=":literal"><semantics><msub><mi>P</mi><mi>i</mi></msub><annotation encoding="application/x-tex">P_{i}</annotation></semantics></math> --> PiP_{i}, <!-- MathML: <math alttext="P_{j}" class="ltx_Math" display="inline" id="S3.SS4.p1.m3" intent=":literal"><semantics><msub><mi>P</mi><mi>j</mi></msub><annotation encoding="application/x-tex">P_{j}</annotation></semantics></math> --> PjP_{j}, and <!-- MathML: <math alttext="\lambda" class="ltx_Math" display="inline" id="S3.SS4.p1.m4" intent=":literal"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math> --> λ\lambda is the interpolation parameter. This creates both vertical (left-right) and horizontal (top-bottom) grid lines. Obtained coordinates are smoothed using the Savitzky-Golay filter [Savitzky and Golay (1964)](#bib.bib28).
+
+B) Curve approximation with cubic polynomials. Each grid line is fitted with a cubic polynomial via nonlinear least squares:
+
+|  | <!-- MathML: <math alttext="f_{i}(x)=a_{i}x^{3}+b_{i}x^{2}+c_{i}x+d_{i}" class="ltx_Math" display="block" id="S3.E5.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>f</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><msub><mi>a</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><mo>+</mo><mrow><msub><mi>b</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><msub><mi>c</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mi>x</mi></mrow><mo>+</mo><msub><mi>d</mi><mi>i</mi></msub></mrow></mrow><annotation encoding="application/x-tex">f_{i}(x)=a_{i}x^{3}+b_{i}x^{2}+c_{i}x+d_{i}</annotation></semantics></math> --> fi​(x)=ai​x3+bi​x2+ci​x+dif_{i}(x)=a_{i}x^{3}+b_{i}x^{2}+c_{i}x+d_{i} |  | (5) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+where coefficients <!-- MathML: <math alttext="a_{i},b_{i},c_{i},d_{i}" class="ltx_Math" display="inline" id="S3.SS4.p2.m1" intent=":literal"><semantics><mrow><msub><mi>a</mi><mi>i</mi></msub><mo>,</mo><msub><mi>b</mi><mi>i</mi></msub><mo>,</mo><msub><mi>c</mi><mi>i</mi></msub><mo>,</mo><msub><mi>d</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">a_{i},b_{i},c_{i},d_{i}</annotation></semantics></math> --> ai,bi,ci,dia_{i},b_{i},c_{i},d_{i} are found via least squares optimization. Approximated lines are extrapolated to obtain additional points, increasing point density and ensuring intersection capability between perpendicular grid lines.
+
+### 3.5 Grid Intersection, Transformation, and Remapping
+
+A) Finding intersection points. Solving the system of equations: <!-- MathML: <math alttext="f_{i}(x)=g_{j}(x)" class="ltx_Math" display="inline" id="S3.SS5.p1.m1" intent=":literal"><semantics><mrow><mrow><msub><mi>f</mi><mi>i</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>j</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><annotation encoding="application/x-tex">f_{i}(x)=g_{j}(x)</annotation></semantics></math> --> fi​(x)=gj​(x)f_{i}(x)=g_{j}(x) for each pair of curves, where <!-- MathML: <math alttext="g_{j}(x)" class="ltx_Math" display="inline" id="S3.SS5.p1.m2" intent=":literal"><semantics><mrow><msub><mi>g</mi><mi>j</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">g_{j}(x)</annotation></semantics></math> --> gj​(x)g_{j}(x) represents curves formed in the topological 2D grid. The k-d tree algorithm [Bentley (1975)](#bib.bib29) accelerates nearest neighbor searches with complexity <!-- MathML: <math alttext="O(\log N)" class="ltx_Math" display="inline" id="S3.SS5.p1.m3" intent=":literal"><semantics><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>log</mi><mo lspace="0.167em">⁡</mo><mi>N</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">O(\log N)</annotation></semantics></math> --> O⁡(log⁡N)O(\log N), using a threshold of 1% of the greater document dimension.
+
+B) Building the final transformation grid. <!-- MathML: <math alttext="G=\{g_{i,j}\}" class="ltx_Math" display="inline" id="S3.SS5.p2.m1" intent=":literal"><semantics><mrow><mi>G</mi><mo>=</mo><mrow><mo stretchy="false">{</mo><msub><mi>g</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo stretchy="false">}</mo></mrow></mrow><annotation encoding="application/x-tex">G=\{g_{i,j}\}</annotation></semantics></math> --> G={gi,j}G=\\{g_{i,j}\\}, where <!-- MathML: <math alttext="g_{i,j}=(x_{i,j},y_{i,j})" class="ltx_Math" display="inline" id="S3.SS5.p2.m2" intent=":literal"><semantics><mrow><msub><mi>g</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>=</mo><mrow><mo stretchy="false">(</mo><msub><mi>x</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></msub><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">g_{i,j}=(x_{i,j},y_{i,j})</annotation></semantics></math> --> gi,j=(xi,j,yi,j)g_{i,j}=(x_{i,j},y_{i,j}), and <!-- MathML: <math alttext="G" class="ltx_Math" display="inline" id="S3.SS5.p2.m3" intent=":literal"><semantics><mi>G</mi><annotation encoding="application/x-tex">G</annotation></semantics></math> --> GG is the final grid point set. A uniform rectangular target grid is created with evenly spaced coordinates covering the document dimensions.
+
+C) Displacement map via cubic interpolation. The image is transformed using the displacement map:
+
+|  | <!-- MathML: <math alttext="\Delta(x,y)=(\Delta_{x}(x,y),\Delta_{y}(x,y))=(I_{x}(x,y)-x,I_{y}(x,y)-y)" class="ltx_Math" display="block" id="S3.E6.m1" intent=":literal"><semantics><mrow><mrow><mi mathvariant="normal">Δ</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mo stretchy="false">(</mo><mrow><msub><mi mathvariant="normal">Δ</mi><mi>x</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><msub><mi mathvariant="normal">Δ</mi><mi>y</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow><mo>=</mo><mrow><mo stretchy="false">(</mo><mrow><mrow><msub><mi>I</mi><mi>x</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>−</mo><mi>x</mi></mrow><mo>,</mo><mrow><mrow><msub><mi>I</mi><mi>y</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>−</mo><mi>y</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">\Delta(x,y)=(\Delta_{x}(x,y),\Delta_{y}(x,y))=(I_{x}(x,y)-x,I_{y}(x,y)-y)</annotation></semantics></math> --> Δ⁡(x,y)=(Δx​(x,y),Δy​(x,y))=(Ix​(x,y)−x,Iy​(x,y)−y)\Delta(x,y)=(\Delta_{x}(x,y),\Delta_{y}(x,y))=(I_{x}(x,y)-x,I_{y}(x,y)-y) |  | (6) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+where <!-- MathML: <math alttext="I_{x}(x,y)" class="ltx_Math" display="inline" id="S3.SS5.p3.m1" intent=":literal"><semantics><mrow><msub><mi>I</mi><mi>x</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I_{x}(x,y)</annotation></semantics></math> --> Ix​(x,y)I_{x}(x,y) and <!-- MathML: <math alttext="I_{y}(x,y)" class="ltx_Math" display="inline" id="S3.SS5.p3.m2" intent=":literal"><semantics><mrow><msub><mi>I</mi><mi>y</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I_{y}(x,y)</annotation></semantics></math> --> Iy​(x,y)I_{y}(x,y) are the x and y components of the displacement field obtained from cubic interpolation between grid points.
+
+D) Image remapping. The original image <!-- MathML: <math alttext="I(x,y)" class="ltx_Math" display="inline" id="S3.SS5.p4.m1" intent=":literal"><semantics><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I(x,y)</annotation></semantics></math> --> I⁡(x,y)I(x,y) is remapped using the displacement map:
+
+|  | <!-- MathML: <math alttext="I^{\prime}(x,y)=I(x+\Delta_{x}(x,y),y+\Delta_{y}(x,y))." class="ltx_Math" display="block" id="S3.E7.m1" intent=":literal"><semantics><mrow><mrow><mrow><msup><mi>I</mi><mo>′</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mi>I</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>x</mi><mo>+</mo><mrow><msub><mi mathvariant="normal">Δ</mi><mi>x</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mo>,</mo><mrow><mi>y</mi><mo>+</mo><mrow><msub><mi mathvariant="normal">Δ</mi><mi>y</mi></msub><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow><mo lspace="0em">.</mo></mrow><annotation encoding="application/x-tex">I^{\prime}(x,y)=I(x+\Delta_{x}(x,y),y+\Delta_{y}(x,y)).</annotation></semantics></math> --> I′​(x,y)=I⁡(x+Δx​(x,y),y+Δy​(x,y)).I^{\prime}(x,y)=I(x+\Delta_{x}(x,y),y+\Delta_{y}(x,y)). |  | (7) |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --- | --- |
+
+This bicubic remapping operation corrects geometric distortions by redistributing pixels according to the transformation from the distorted grid to the uniform rectangular grid, yielding the dewarped output image <!-- MathML: <math alttext="I^{\prime}(x,y)" class="ltx_Math" display="inline" id="S3.SS5.p4.m2" intent=":literal"><semantics><mrow><msup><mi>I</mi><mo>′</mo></msup><mo lspace="0em" rspace="0em">​</mo><mrow><mo stretchy="false">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy="false">)</mo></mrow></mrow><annotation encoding="application/x-tex">I^{\prime}(x,y)</annotation></semantics></math> --> I′​(x,y)I^{\prime}(x,y).
+
+## 4 Dataset and Metrics
+
+This section details the dataset, evaluation metrics, and implementation specifics used for benchmarking the proposed document image dewarping pipeline.
+
+### 4.1 Dataset
+
+We used a diverse dataset comprising 392 annotated camera-captured document images, made publicly available for reproducibility at <https://github.com/HorizonParadox/DRCCBI>. Our dataset integrates:
+
+- •
+    DocUNet, SmartDoc-QA, and selected images from the COCO “book” class;
+
+- •
+    Additional document photographs collected from various online sources and captured with smartphone cameras;
+
+- •
+    Manual polygon annotations, converted to the COCO and YOLOv8 formats using Roboflow and MakeSense.
+
+The dataset includes documents with various geometric deformations, noise, paper sizes, backgrounds, and lighting conditions. It is split into 359 training, 23 validation, and 10 test images. Full annotation and preprocessing details are documented and versioned on the project GitHub repository.
+
+### 4.2 Evaluation Metrics
+
+Performance was evaluated using both geometry restoration and OCR-based readability metrics:
+
+- •
+    Structural Similarity Index (SSIM) and Normalized Root Mean Square Error (NRMSE) for geometric fidelity;
+
+- •
+    Mean Squared Error (MSE) for direct pixel-level comparison;
+
+- •
+    Character Error Rate (CER), Levenshtein Distance (LD), and Jaro-Winkler Similarity (JW) using Tesseract OCR on the dewarped output.
+
+All metrics are computed with respect to scanned ground-truth images. OCR-based scores are averaged over all available samples. A strong focus is placed on CER and SSIM, as they are most sensitive to practical restoration performance and end-user document usability.
+
+## 5 Experiments and Results
+
+This section presents a comprehensive evaluation of our hybrid document dewarping methodology through comparison with commercial mobile applications and state-of-the-art deep learning solutions. We assess both OCR-based text readability and geometry restoration quality using the metrics defined in Section [4](#S4 "4 Dataset and Metrics ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration").
+
+### 5.1 Comparison with Mobile Applications
+
+We evaluated three widely-used commercial mobile document scanning applications from Google Play Store: DocScan, CamScanner, and TapScanner. For each application, 15 test images with varying deformation types were uploaded without manual adjustments or parameter tuning (Figure [2](#S5.F2 "Figure 2 ‣ 5.1 Comparison with Mobile Applications ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration")). Two reference images were included for comparison: a scanner-produced digital copy (”Scanned image”) representing the ideal scenario, and the unprocessed camera-captured image (”Original image”) representing the worst-case baseline.
+
+![Refer to caption](2501.03145v3/testsamples2.jpg)
+
+*Figure 2: Example input images from the test set of 15 camera-captured documents with diverse geometric distortions (e.g., perspective, curvature, folds), used to evaluate mobile scanning applications: DocScan, CamScanner, and TapScanner.*
+
+#### 5.1.1 OCR-Based Text Readability Evaluation
+
+Text recognition was performed using both EasyOCR [Jaided AI (2024)](#bib.bib30) and Tesseract OCR [Open Source (2021)](#bib.bib31) libraries on all dewarped images. For each document, the original text was manually transcribed to enable accurate metric calculation. Recognized text elements were concatenated into a single string without spaces to facilitate character-level comparison across all evaluation metrics.
+
+EasyOCR Results. Table [1](#S5.T1 "Table 1 ‣ 5.1.1 OCR-Based Text Readability Evaluation ‣ 5.1 Comparison with Mobile Applications ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents median metric values across all 15 test images. Our method achieves the lowest Levenshtein Distance (LD=268), highest Jaro-Winkler Similarity (JW=0.88), and lowest Character Error Rate (CER=0.39) among all computational methods, approaching the quality of direct scanning (LD=50, JW=0.91, CER=0.05). DocScan ranks second with LD=364, demonstrating moderate performance degradation relative to our approach. CamScanner and TapScanner exhibit substantially higher error rates (LD=432 and LD=479, respectively), with CER values exceeding 0.64, indicating significant character recognition failures.
+
+*Table 1: OCR-based text readability comparison using EasyOCR library*
+
+| Method                    | LD <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T1.m1" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | JW <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T1.m2" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | CER <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T1.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | # Chars |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Original (camera)         | 524                                                                                                                                                                                                      | 0.80                                                                                                                                                                                                     | 0.79                                                                                                                                                                                                     | 726     |
+| Scanned (ideal)           | 50                                                                                                                                                                                                       | 0.91                                                                                                                                                                                                     | 0.05                                                                                                                                                                                                     | 683     |
+| Our method                | 268                                                                                                                                                                                                      | 0.88                                                                                                                                                                                                     | 0.39                                                                                                                                                                                                     | 686     |
+| DocScan                   | 364                                                                                                                                                                                                      | 0.82                                                                                                                                                                                                     | 0.47                                                                                                                                                                                                     | 692     |
+| CamScanner                | 432                                                                                                                                                                                                      | 0.87                                                                                                                                                                                                     | 0.64                                                                                                                                                                                                     | 708     |
+| TapScanner                | 479                                                                                                                                                                                                      | 0.83                                                                                                                                                                                                     | 0.67                                                                                                                                                                                                     | 706     |
+| True character count: 684 | | | | |
+
+The character count analysis reveals that our method produces 686 characters (2 more than ground truth), while mobile applications generate substantially more characters (692-708), indicating spurious character recognition caused by imprecise geometry restoration.
+
+Tesseract Results. Table [2](#S5.T2 "Table 2 ‣ 5.1.1 OCR-Based Text Readability Evaluation ‣ 5.1 Comparison with Mobile Applications ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents Tesseract OCR evaluation results, which include recognition confidence scores. Our method maintains first rank with LD=145, JW=0.82, and CER=0.21, achieving 96% recognition confidence-matching the scanned image baseline. DocScan follows with LD=160 but substantially lower confidence (88%). TapScanner demonstrates improved performance relative to EasyOCR results (LD=175), outperforming CamScanner (LD=298). The character count from our method (679) most closely approximates ground truth among all computational solutions.
+
+*Table 2: OCR-based text readability comparison using Tesseract library*
+
+| Method                    | LD <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T2.m1" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | JW <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T2.m2" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | CER <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T2.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | Conf. <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T2.m4" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | # Chars |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Original (camera)         | 879                                                                                                                                                                                                      | 0.67                                                                                                                                                                                                     | 1.32                                                                                                                                                                                                     | 31                                                                                                                                                                                                       | 1150    |
+| Scanned (ideal)           | 22                                                                                                                                                                                                       | 0.90                                                                                                                                                                                                     | 0.03                                                                                                                                                                                                     | 96                                                                                                                                                                                                       | 688     |
+| Our method                | 145                                                                                                                                                                                                      | 0.82                                                                                                                                                                                                     | 0.21                                                                                                                                                                                                     | 96                                                                                                                                                                                                       | 679     |
+| DocScan                   | 160                                                                                                                                                                                                      | 0.80                                                                                                                                                                                                     | 0.22                                                                                                                                                                                                     | 88                                                                                                                                                                                                       | 641     |
+| CamScanner                | 298                                                                                                                                                                                                      | 0.75                                                                                                                                                                                                     | 0.43                                                                                                                                                                                                     | 85                                                                                                                                                                                                       | 820     |
+| TapScanner                | 175                                                                                                                                                                                                      | 0.79                                                                                                                                                                                                     | 0.26                                                                                                                                                                                                     | 89                                                                                                                                                                                                       | 673     |
+| True character count: 684 | | | | | |
+
+#### 5.1.2 Geometry Restoration Quality
+
+Document topology reconstruction quality was assessed using SSIM, MSE, and NRMSE metrics, with the scanned image serving as ground truth reference. Table [3](#S5.T3 "Table 3 ‣ 5.1.2 Geometry Restoration Quality ‣ 5.1 Comparison with Mobile Applications ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents median values across all test images.
+
+*Table 3: Geometry restoration quality relative to scanned ground truth*
+
+| Method            | SSIM <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T3.m1" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | MSE <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T3.m2" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | NRMSE <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T3.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Original (camera) | 0.27                                                                                                                                                                                                     | 72542                                                                                                                                                                                                    | 0.63                                                                                                                                                                                                     |
+| Our method        | 0.66                                                                                                                                                                                                     | 15476                                                                                                                                                                                                    | 0.29                                                                                                                                                                                                     |
+| DocScan           | 0.53                                                                                                                                                                                                     | 16528                                                                                                                                                                                                    | 0.30                                                                                                                                                                                                     |
+| CamScanner        | 0.49                                                                                                                                                                                                     | 20779                                                                                                                                                                                                    | 0.40                                                                                                                                                                                                     |
+| TapScanner        | 0.61                                                                                                                                                                                                     | 18828                                                                                                                                                                                                    | 0.32                                                                                                                                                                                                     |
+
+Our method achieves the highest SSIM (0.66) and lowest error metrics (MSE=15476, NRMSE=0.29), demonstrating superior geometric fidelity. TapScanner ranks second in SSIM (0.61) but exhibits higher MSE, while DocScan shows competitive NRMSE (0.30) despite lower structural similarity. CamScanner demonstrates the weakest geometry restoration among evaluated applications.
+
+The substantial improvement over the camera-captured baseline (SSIM improvement from 0.27 to 0.66) validates the effectiveness of our topology-preserving grid construction approach. The relatively small gap between our method and DocScan in NRMSE (0.29 vs. 0.30) contrasts sharply with the larger differences in OCR readability metrics, suggesting that precise boundary delineation and topology preservation-strengths of our cubic polynomial interpolation approach-contribute more significantly to OCR performance than overall geometric similarity alone.
+
+### 5.2 Comparison with Deep Learning Methods
+
+We conducted comprehensive benchmarking against three state-of-the-art deep learning document dewarping methods: RectiNet, DocGeoNet, and DocTr++. These models represent current best practices in pure deep learning approaches and demonstrate strong performance on standard benchmarks such as DocUNet dataset.
+
+#### 5.2.1 Visual Quality Assessment
+
+Figures [3](#S5.F3 "Figure 3 ‣ 5.2.1 Visual Quality Assessment ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") and [4](#S5.F4 "Figure 4 ‣ 5.2.1 Visual Quality Assessment ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") present visual comparison of geometry restoration results across multiple documents with varying deformation severities, formats, and color palettes. Our method consistently produces sharper boundary delineation compared to DL alternatives, which exhibit characteristic blurred edges-a common artifact of CNN-based pixel displacement prediction.
+
+In the first example (top row), all methods encounter difficulty with the curved left boundary due to severe physical paper deformation. However, our approach produces the most presentable result with minimal boundary waviness. RectiNet and DocGeoNet introduce substantial geometric artifacts, while DocTr++ partially preserves document structure but with noticeable edge blur. This pattern repeats across all test cases: our classical CV geometry restoration maintains crisp boundaries through explicit polynomial approximation, whereas neural network methods struggle to precisely delineate document edges despite their sophisticated architectures.
+
+![Refer to caption](2501.03145v3/dlcomparison1.jpg)
+
+*Figure 3: The visual comparative analysis of documents reconstructed by our algorithm and popular desktop DL models - DocTr++,
+DocGeoNet and RectiNet.*
+
+![Refer to caption](2501.03145v3/dlcomparison2.jpg)
+
+*Figure 4: Visual comparative analysis of documents reconstructed by the proposed algorithm and popular deep learning models (DocTr++, DocGeoNet, RectiNet) on an additional dataset. Multiple documents with diverse geometric distortions, paper colors, and lighting conditions demonstrate consistent superior boundary precision and topology preservation of our method, resulting in sharper text edges and minimal spurious artifacts compared to all alternatives.*
+
+#### 5.2.2 OCR-Based Text Readability
+
+Tables [4](#S5.T4 "Table 4 ‣ 5.2.2 OCR-Based Text Readability ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") and [5](#S5.T5 "Table 5 ‣ 5.2.2 OCR-Based Text Readability ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") present OCR-based readability metrics for documents processed by our method and DL benchmarks, using the same 15 test images as the mobile application comparison (Figure [2](#S5.F2 "Figure 2 ‣ 5.1 Comparison with Mobile Applications ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration")).
+
+*Table 4: Text readability comparison with DL methods using EasyOCR*
+
+| Method                    | LD <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T4.m1" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | JW <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T4.m2" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | CER <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T4.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | # Chars |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Original (camera)         | 361                                                                                                                                                                                                      | 0.80                                                                                                                                                                                                     | 0.79                                                                                                                                                                                                     | 673     |
+| Scanned (ideal)           | 20                                                                                                                                                                                                       | 0.89                                                                                                                                                                                                     | 0.05                                                                                                                                                                                                     | 683     |
+| Our method                | 126                                                                                                                                                                                                      | 0.87                                                                                                                                                                                                     | 0.33                                                                                                                                                                                                     | 674     |
+| RectiNet                  | 465                                                                                                                                                                                                      | 0.78                                                                                                                                                                                                     | 0.80                                                                                                                                                                                                     | 680     |
+| DocGeoNet                 | 287                                                                                                                                                                                                      | 0.83                                                                                                                                                                                                     | 0.70                                                                                                                                                                                                     | 685     |
+| DocTr++                   | 165                                                                                                                                                                                                      | 0.81                                                                                                                                                                                                     | 0.51                                                                                                                                                                                                     | 668     |
+| True character count: 684 | | | | |
+
+EasyOCR Results. Our method substantially outperforms all DL alternatives across all metrics (Table [4](#S5.T4 "Table 4 ‣ 5.2.2 OCR-Based Text Readability ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration")). With LD=126 and CER=0.33, our approach achieves 3.7<!-- MathML: <math alttext="\times" class="ltx_Math" display="inline" id="S5.SS2.SSS2.p2.m1" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> --> ×\times lower error rate than RectiNet (CER=0.80) and 2.1<!-- MathML: <math alttext="\times" class="ltx_Math" display="inline" id="S5.SS2.SSS2.p2.m2" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> --> ×\times lower than DocGeoNet (CER=0.70). Even DocTr++, the strongest DL baseline, exhibits 54% higher CER (0.51 vs. 0.33). Character count accuracy further validates our method’s superiority: 674 characters (10 fewer than ground truth) compared to DocTr++’s 668, suggesting our approach introduces minimal spurious recognitions.
+
+Tesseract Results. Tesseract OCR evaluation (Table [5](#S5.T5 "Table 5 ‣ 5.2.2 OCR-Based Text Readability ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration")) reinforces our method’s dominance. Recognition confidence (an internal Tesseract metric) reaches 84% for our approach, dramatically exceeding all DL methods, which score only 33-37%. This 2.3-2.5<!-- MathML: <math alttext="\times" class="ltx_Math" display="inline" id="S5.SS2.SSS2.p3.m1" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> --> ×\times confidence advantage indicates that our geometry restoration produces substantially more recognizable character shapes. RectiNet performs poorly (LD=904, CER=1.60), generating 2545 characters, i.e. 3.7<!-- MathML: <math alttext="\times" class="ltx_Math" display="inline" id="S5.SS2.SSS2.p3.m2" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> --> ×\times more than ground truth, indicating catastrophic over-segmentation from blurred boundaries.
+
+The character count metric reveals a critical insight: while our method underestimates slightly (554 vs. 684 true characters), DL methods dramatically overestimate (939-2545 characters), suggesting they create spurious text regions from geometric artifacts. This pattern explains why high character counts in Table [4](#S5.T4 "Table 4 ‣ 5.2.2 OCR-Based Text Readability ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") do not correlate with recognition quality, as the excess characters are predominantly false positives.
+
+*Table 5: Text readability comparison with DL methods using Tesseract*
+
+| Method                    | LD <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T5.m1" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | JW <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T5.m2" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | CER <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T5.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | Conf. <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T5.m4" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | # Chars |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| Original (camera)         | 974                                                                                                                                                                                                      | 0.60                                                                                                                                                                                                     | 1.32                                                                                                                                                                                                     | 31                                                                                                                                                                                                       | 1042    |
+| Scanned (ideal)           | 25                                                                                                                                                                                                       | 0.90                                                                                                                                                                                                     | 0.04                                                                                                                                                                                                     | 96                                                                                                                                                                                                       | 688     |
+| Our method                | 194                                                                                                                                                                                                      | 0.72                                                                                                                                                                                                     | 0.43                                                                                                                                                                                                     | 84                                                                                                                                                                                                       | 554     |
+| RectiNet                  | 904                                                                                                                                                                                                      | 0.57                                                                                                                                                                                                     | 1.60                                                                                                                                                                                                     | 33                                                                                                                                                                                                       | 2545    |
+| DocGeoNet                 | 620                                                                                                                                                                                                      | 0.60                                                                                                                                                                                                     | 0.94                                                                                                                                                                                                     | 36                                                                                                                                                                                                       | 1123    |
+| DocTr++                   | 488                                                                                                                                                                                                      | 0.68                                                                                                                                                                                                     | 0.79                                                                                                                                                                                                     | 37                                                                                                                                                                                                       | 939     |
+| True character count: 684 | | | | | |
+
+#### 5.2.3 OCR Enhancement with DeepSeek-VL
+
+Beyond raw OCR metrics, we evaluated post-processing using DeepSeek-VL multimodal language model for semantic text correction on an additional diverse document dataset. This approach leverages the model’s understanding of document layout and language patterns to correct systematic OCR errors beyond character-level recognition. Figure [2](#S5.F2 "Figure 2 ‣ 5.1 Comparison with Mobile Applications ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents the varied document dataset used for DeepSeek-VL evaluation, demonstrating different deformation types, formats, and color palettes.
+
+Table [6](#S5.T6 "Table 6 ‣ 5.2.3 OCR Enhancement with DeepSeek-VL ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") presents comparative OCR results where all methods (ours, RectiNet, DocGeoNet, DocTr++, DocScan) first dewarp documents using their respective algorithms, then OCR is performed using DeepSeek-VL on the dewarped outputs. Our method achieves the lowest error metrics: LD=27.8, JW=0.902, and CER=0.0235, approaching scanned reference quality (LD=22.5, CER=0.0675). This substantially outperforms all alternatives: DocScan (LD=41.5, CER=0.0515), DocGeoNet (LD=45.5, CER=0.077), RectiNet (LD=130.5, CER=0.3), and DocTr++ (LD=175, CER=0.2655).
+
+*Table 6: Document geometry reconstruction comparison with DeepSeek-VL OCR*
+
+| Method            | LD <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T6.m1" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | JW <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T6.m2" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | CER <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T6.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Original (camera) | 167.8                                                                                                                                                                                                    | 0.856                                                                                                                                                                                                    | 0.194                                                                                                                                                                                                    |
+| Scanned (ideal)   | 22.5                                                                                                                                                                                                     | 0.9075                                                                                                                                                                                                   | 0.0675                                                                                                                                                                                                   |
+| Our method        | 27.8                                                                                                                                                                                                     | 0.902                                                                                                                                                                                                    | 0.0235                                                                                                                                                                                                   |
+| RectiNet          | 130.5                                                                                                                                                                                                    | 0.831                                                                                                                                                                                                    | 0.3                                                                                                                                                                                                      |
+| DocGeoNet         | 45.5                                                                                                                                                                                                     | 0.879                                                                                                                                                                                                    | 0.077                                                                                                                                                                                                    |
+| DocTr++           | 175                                                                                                                                                                                                      | 0.8525                                                                                                                                                                                                   | 0.2655                                                                                                                                                                                                   |
+| DocScan           | 41.5                                                                                                                                                                                                     | 0.901                                                                                                                                                                                                    | 0.0515                                                                                                                                                                                                   |
+
+The results validate that superior geometric restoration directly translates to improved OCR performance even with advanced post-processing. While DeepSeek-VL’s multimodal understanding provides sophisticated text correction, the fundamental quality of geometry restoration remains the primary determinant of OCR accuracy. Our method’s explicit topology preservation through cubic polynomial grid construction produces text regions with minimal distortion, enabling DeepSeek-VL to achieve near-scanned quality results (CER=0.0235 vs. scanned CER=0.0675).
+
+Notably, DocScan, which ranks second among computational methods, exhibits a CER that is 2.2 times higher than that of our approach, while pure DL methods demonstrate substantially degraded performance: DocTr++ achieves CER=0.2655 (11.3<!-- MathML: <math alttext="\times" class="ltx_Math" display="inline" id="S5.SS2.SSS3.p4.m1" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> --> ×\times worse than ours) despite its sophisticated transformer architecture. This dramatic performance gap confirms that learned pixel displacement fields struggle to preserve the geometric constraints essential for accurate text recognition, whereas our analytical polynomial-based approach mathematically guarantees topology preservation.
+
+#### 5.2.4 Geometry Restoration Quality
+
+Our method achieves the highest SSIM (0.56) and lowest errors (MSE=4527, NRMSE=0.27), outperforming all DL baselines by substantial margins. RectiNet, the second-best performer, exhibits SSIM=0.29 (48% lower) and MSE=15499 (3.4<!-- MathML: <math alttext="\times" class="ltx_Math" display="inline" id="S5.SS2.SSS4.p1.m1" intent=":literal"><semantics><mo>×</mo><annotation encoding="application/x-tex">\times</annotation></semantics></math> --> ×\times higher). DocGeoNet and DocTr++, despite their sophisticated geometric modeling and transformer architectures, perform barely better than the uncorrected camera baseline, with SSIM values of 0.19 and 0.16, respectively.
+
+These results validate our hypothesis that explicit topology modeling through cubic polynomial grid construction preserves document structure more effectively than learned pixel displacement fields. DL methods optimize for pixel-wise similarity on training data but struggle to generalize to the geometric constraints of document topology, particularly boundary preservation.
+
+Table [7](#S5.T7 "Table 7 ‣ 5.2.4 Geometry Restoration Quality ‣ 5.2 Comparison with Deep Learning Methods ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration") quantifies geometric fidelity using SSIM, MSE, and NRMSE metrics.
+
+*Table 7: Geometry restoration quality comparison with DL methods*
+
+| Method            | SSIM <!-- MathML: <math alttext="\uparrow" class="ltx_Math" display="inline" id="S5.T7.m1" intent=":literal"><semantics><mo stretchy="false">↑</mo><annotation encoding="application/x-tex">\uparrow</annotation></semantics></math> --> ↑\uparrow | MSE <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T7.m2" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow | NRMSE <!-- MathML: <math alttext="\downarrow" class="ltx_Math" display="inline" id="S5.T7.m3" intent=":literal"><semantics><mo stretchy="false">↓</mo><annotation encoding="application/x-tex">\downarrow</annotation></semantics></math> --> ↓\downarrow |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Original (camera) | 0.18                                                                                                                                                                                                     | 24180                                                                                                                                                                                                    | 0.63                                                                                                                                                                                                     |
+| Our method        | 0.56                                                                                                                                                                                                     | 4527                                                                                                                                                                                                     | 0.27                                                                                                                                                                                                     |
+| RectiNet          | 0.29                                                                                                                                                                                                     | 15499                                                                                                                                                                                                    | 0.50                                                                                                                                                                                                     |
+| DocGeoNet         | 0.19                                                                                                                                                                                                     | 24470                                                                                                                                                                                                    | 0.61                                                                                                                                                                                                     |
+| DocTr++           | 0.16                                                                                                                                                                                                     | 25840                                                                                                                                                                                                    | 0.67                                                                                                                                                                                                     |
+
+### 5.3 Computational Efficiency Analysis
+
+A critical advantage of our hybrid approach is computational efficiency. The complete pipeline is implemented in Python using the OpenCV library for classical computer vision operations, the Ultralytics library for YOLOv8 integration [Jocher et al. (2023)](#bib.bib20), and NumPy for numerical computations. The YOLOv8 model was trained in Google Colab using an NVIDIA T4 GPU, and the resulting weights were deployed for inference on a local laptop equipped with an Intel Core i5-10300H CPU, 16 GB of RAM, and an NVIDIA GTX 1650 Ti GPU (4 GB VRAM). Performance was evaluated across 11 diverse test documents from our dataset (resolution <!-- MathML: <math alttext="4080\times 3072" class="ltx_Math" display="inline" id="S5.SS3.p1.m1" intent=":literal"><semantics><mrow><mn>4080</mn><mo lspace="0.222em" rspace="0.222em">×</mo><mn>3072</mn></mrow><annotation encoding="application/x-tex">4080\times 3072</annotation></semantics></math> --> 4080×30724080\times 3072 pixels, JPEG format, average file size <!-- MathML: <math alttext="\sim" class="ltx_Math" display="inline" id="S5.SS3.p1.m2" intent=":literal"><semantics><mo>∼</mo><annotation encoding="application/x-tex">\sim</annotation></semantics></math> --> ∼\sim5 MB). The complete pipeline (YOLOv8 detection + geometry restoration) achieves the performance shown in Table [8](#S5.T8 "Table 8 ‣ 5.3 Computational Efficiency Analysis ‣ 5 Experiments and Results ‣ Efficient Document Image Dewarping via Hybrid Deep Learning and Cubic Polynomial Geometry Restoration").
+
+*Table 8: Processing time per image (seconds)*
+
+| Metric   | Mean | Median | Minimum | Maximum |
+| -------- | ---- | ------ | ------- | ------- |
+| Time (s) | 5.12 | 4.97   | 3.79    | 7.64    |
+
+Notably, the geometry restoration stage, which comprises cubic polynomial fitting and bicubic remapping, runs entirely on the CPU and consumes less than 2 GB of RAM. This modular design allows independent optimisation of the detection and restoration stages and makes our solution highly suitable for deployment in resource-constrained environments where GPU acceleration is either unavailable or economically impractical. In contrast, pure deep learning approaches for comparable dewarping tasks typically require 15+ GB of GPU memory, rendering them infeasible on edge or mobile hardware.
+
+While we did not benchmark pure deep learning methods (RectiNet, DocGeoNet, DocTr++) on our hardware due to environment configuration challenges, published literature provides useful context. DocGeoNet [Feng et al. (2022)](#bib.bib14), a transformer-based method with 24.8 million parameters, was evaluated on an RTX 2080Ti GPU for 1080p images. DocTr++ [Feng et al. (2023)](#bib.bib16) achieves 11.29 FPS with 26.6 million parameters, demonstrating high computational efficiency among deep learning approaches.
+
+## 6 Conclusion and Discussion
+
+Our comprehensive evaluation on the proposed document images dataset confirms that the hybrid methodology, which combines deep learning for semantic boundary detection with classical computer vision for geometry restoration, consistently outperforms both commercial mobile applications and state-of-the-art deep learning approaches (including RectiNet, DocGeoNet, and DocTr++) in terms of geometric fidelity, OCR accuracy, and computational efficiency.
+
+The key strengths of our approach stem from three design principles:
+
+1. 1.
+     Explicit topology preservation: By constructing a 2D grid via cubic polynomial interpolation of opposite document sides, we enforce geometric constraints (e.g., parallelism of opposite edges) that are often violated by end-to-end neural models learning deformations implicitly from data.
+
+2. 2.
+     Boundary precision: Analytical fitting of document contours yields sharp, well-defined edges, which are critical for downstream OCR, whereas dense displacement fields predicted by neural networks inherently suffer from spatial smoothing.
+
+3. 3.
+     Resource-aware architecture: Deep learning is confined to the detection stage (where semantic understanding is essential), while geometry restoration leverages lightweight classical algorithms that run entirely on CPU and require less than 2 GB of RAM. This enables deployment on smartphones and edge devices, where pure deep learning solutions (typically demanding 15-22 GB GPU memory) are infeasible.
+
+Summary of contributions. This work makes three principal contributions to the field of document image analysis:
+
+1. 1.
+     A novel hybrid dewarping pipeline that strategically integrates YOLOv8 for robust boundary detection with classical CV for efficient geometry restoration via cubic polynomial interpolation and bicubic remapping;
+
+2. 2.
+     An open-source implementation and a curated dataset of 392 real-world camera-captured document images, annotated with diverse deformations, lighting conditions, and backgrounds, addressing the scarcity of publicly available dewarping benchmarks under realistic capture settings;
+
+3. 3.
+     A comprehensive experimental evaluation against both deep learning baselines and commercial tools, demonstrating superior performance in OCR metrics (CER, Jaro-Winkler similarity) and geometric quality (SSIM, MSE, NRMSE).
+
+Despite its advantages, the method has limitations. Performance degrades both under extreme occlusions, where polynomial fitting becomes ill-conditioned, and on non-quadrilateral documents, such as circular or irregularly shaped certificates, highlighting the current reliance on 2D contour-based modeling.
+
+Future work will explore: (i) integration of depth sensors (e.g., LiDAR) for 3D-aware dewarping of severely curved surfaces; (ii) adoption of advanced detection architectures (e.g., YOLOv11 with GELAN); (iii) extension to multi-page layouts and real-time mobile deployment via TensorFlow Lite or ONNX Runtime; and (iv) domain adaptation techniques for handling degraded archival or multilingual documents.
+
+In summary, our results show that the most viable path toward practical, high-quality, and deployable document digitization systems lies in a principled fusion of deep learning and classical computer vision, not in end-to-end neural architectures. The full pipeline, dataset, and evaluation code are publicly available at <https://github.com/HorizonParadox/DRCCBI>.
+
+## References
+
+- Dasgupta et al. (2020) Dasgupta, T.,
+Das, N.,
+Nasipuri, M.:
+Multistage curvilinear coordinate transform based document image dewarping using a novel quality estimator.
+arXiv preprint arXiv:2003.06872
+(2020)
+
+- Jiang et al. (2022) Jiang, X.,
+Long, R.,
+Xue, N.,
+Yang, Z.,
+Yao, C.,
+Xia, G.-S.:
+Revisiting document image dewarping by grid regularization.
+In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,
+pp. 4543–4552
+(2022)
+
+- Li et al. (2023) Li, R.-X.,
+Yin, F.,
+Huang, L.-L.:
+Dewarping document image in complex scene by geometric control points.
+In: Asian Conference on Pattern Recognition,
+pp. 265–278
+(2023).
+Springer
+
+- Garai et al. (2021) Garai, A.,
+Biswas, S.,
+Mandal, S.,
+Chaudhuri, B.B.:
+Dewarping of document images: A semi-cnn based approach.
+Multimedia Tools and Applications80(28),
+36009–36032
+(2021)
+
+- Xue et al. (2022) Xue, C.,
+Tian, Z.,
+Zhan, F.,
+Lu, S.,
+Bai, S.:
+Fourier document restoration for robust document dewarping and recognition.
+In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition,
+pp. 4573–4582
+(2022)
+
+- Kil et al. (2017) Kil, T.,
+Seo, W.,
+Koo, H.I.,
+Cho, N.I.:
+Robust document image dewarping method using text-lines and line segments.
+In: 2017 14Th IAPR International Conference on Document Analysis and Recognition (ICDAR),
+vol. 1,
+pp. 865–870
+(2017).
+IEEE
+
+- Das et al. (2019) Das, S.,
+Ma, K.,
+Shu, Z.,
+Samaras, D.,
+Shilkrot, R.:
+Dewarpnet: Single-image document unwarping with stacked 3d and 2d regression networks.
+In: Proceedings of the IEEE/CVF International Conference on Computer Vision,
+pp. 131–140
+(2019)
+
+- Ma et al. (2018) Ma, K.,
+Shu, Z.,
+Bai, X.,
+Wang, J.,
+Samaras, D.:
+Docunet: Document image unwarping via a stacked u-net.
+In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition,
+pp. 4700–4709
+(2018)
+
+- Liu et al. (2020) Liu, X.,
+Meng, G.,
+Fan, B.,
+Xiang, S.,
+Pan, C.:
+Geometric rectification of document images using adversarial gated unwarping network.
+Pattern Recognition108,
+107576
+(2020)
+
+- Ma et al. (2022) Ma, K.,
+Das, S.,
+Shu, Z.,
+Samaras, D.:
+Learning from documents in the wild to improve document unwarping.
+In: ACM SIGGRAPH 2022 Conference Proceedings,
+pp. 1–9
+(2022)
+
+- Yu et al. (2024) Yu, F.,
+Xie, Y.,
+Wu, L.,
+Wen, Y.,
+Wang, G.,
+Ren, S.,
+Chen, X.,
+Mao, J.,
+Li, W.:
+Docreal: Robust document dewarping of real-life images via attention-enhanced control point prediction.
+In: Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision,
+pp. 665–674
+(2024)
+
+- Xie et al. (2020) Xie, G.-W.,
+Yin, F.,
+Zhang, X.-Y.,
+Liu, C.-L.:
+Dewarping document image by displacement flow estimation with fully convolutional network.
+In: International Workshop on Document Analysis Systems,
+pp. 131–144
+(2020).
+Springer
+
+- Bandyopadhyay et al. (2021) Bandyopadhyay, H.,
+Dasgupta, T.,
+Das, N.,
+Nasipuri, M.:
+A gated and bifurcated stacked u-net module for document image dewarping.
+In: 2020 25th International Conference on Pattern Recognition (ICPR),
+pp. 10548–10554
+(2021).
+IEEE
+
+- Feng et al. (2022) Feng, H.,
+Zhou, W.,
+Deng, J.,
+Wang, Y.,
+Li, H.:
+Geometric representation learning for document image rectification.
+In: European Conference on Computer Vision,
+pp. 475–492
+(2022).
+Springer
+
+- Feng et al. (2021) Feng, H.,
+Wang, Y.,
+Zhou, W.,
+Deng, J.,
+Li, H.:
+Doctr: Document image transformer for geometric unwarping and illumination correction.
+arXiv preprint arXiv:2110.12942
+(2021)
+
+- Feng et al. (2023) Feng, H.,
+Liu, S.,
+Deng, J.,
+Zhou, W.,
+Li, H.:
+Deep unrestricted document image rectification.
+IEEE Transactions on Multimedia26,
+6142–6154
+(2023)
+
+- Simple Design Ltd. (2025) Simple Design Ltd.:
+PDF Scanner - DocScan.
+Google Play
+(2025).
+<https://play.google.com/store/apps/details?id=pdf.scanner.scannerapp.free.pdfscanner>
+- INTSIG PTE (2025) INTSIG PTE:
+CamScanner - Scanner, PDF Maker.
+Google Play
+(2025).
+<https://play.google.com/store/apps/details?id=com.intsig.camscanner&hl=en_US>
+- Tap AI (2025) Tap AI:
+PDF Scanner App - TapScanner.
+Google Play
+(2025).
+<https://play.google.com/store/apps/details?id=pdf.tap.scanner&hl=en_US>
+- Jocher et al. (2023) Jocher, G.,
+Chaurasia, A.,
+Qiu, J.:
+Ultralytics YOLOv8.
+<https://github.com/ultralytics/ultralytics>
+- Lin et al. (2014) Lin, T.-Y.,
+Maire, M.,
+Belongie, S.,
+Hays, J.,
+Perona, P.,
+Ramanan, D.,
+Dollár, P.,
+Zitnick, C.L.:
+Microsoft coco: Common objects in context.
+In: European Conference on Computer Vision,
+pp. 740–755
+(2014).
+Springer
+
+- Bonnin et al. (2015) Bonnin, P.,
+Guerra, C.F.V.,
+D’Amelio, D.,
+Almeida, S.J.M.G.S.,
+Alameida, D.D.S.,
+Assis, R.P.M.:
+Competition on Smartphone Document Capture and OCR (SmartDoc).
+In: Proceedings of the 13th International Conference on Document Analysis and Recognition (ICDAR 2015),
+pp. 1216–1220.
+IEEE, ???
+(2015).
+<https://doi.org/10.1109/ICDAR.2015.470>
+- He et al. (2012) He, K.,
+Sun, J.,
+Tang, X.:
+Guided image filtering.
+IEEE transactions on pattern analysis and machine intelligence35(6),
+1397–1409
+(2012)
+
+- Otsu (1979) Otsu, N.:
+A threshold selection method from gray-level histograms.
+IEEE Transactions on Systems, Man, and Cybernetics9(1),
+62–66
+(1979)
+
+- Suzuki et al. (1985) Suzuki, S., et al.:
+Topological structural analysis of digitized binary images by border following.
+Computer vision, graphics, and image processing30(1),
+32–46
+(1985)
+
+- Douglas and Peucker (1973) Douglas, D.H.,
+Peucker, T.K.:
+Algorithms for the reduction of the number of points required to represent a digitized line or its caricature.
+Cartographica: the international journal for geographic information and geovisualization10(2),
+112–122
+(1973)
+
+- Sklansky (1982) Sklansky, J.:
+Finding the convex hull of a simple polygon.
+Pattern Recognition Letters1(2),
+79–83
+(1982)
+
+- Savitzky and Golay (1964) Savitzky, A.,
+Golay, M.J.:
+Smoothing and differentiation of data by simplified least squares procedures.
+Analytical chemistry36(8),
+1627–1639
+(1964)
+
+- Bentley (1975) Bentley, J.L.:
+Multidimensional binary search trees used for associative searching.
+Communications of the ACM18(9),
+509–517
+(1975)
+
+- Jaided AI (2024) Jaided AI:
+EasyOCR.
+GitHub
+(2024).
+<https://github.com/JaidedAI/EasyOCR>
+- Open Source (2021) Open Source:
+Tesseract OCR.
+GitHub
+(2021).
+<https://github.com/tesseract-ocr/tesseract>
+
+[![SVG Image]](javascript:toggleReadingMode(); "Disable reading mode, show header and footer")

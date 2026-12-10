@@ -1,0 +1,6 @@
+lat81 n 81
+rows mean x [0.492 0.492 0.492 0.493 0.493 0.493 0.493 0.493 0.493]
+rows mean y [0.819 0.738 0.657 0.576 0.495 0.415 0.334 0.253 0.172]
+cols mean x [0.889 0.79  0.691 0.592 0.493 0.394 0.295 0.196 0.097]
+cols mean y [0.483 0.486 0.489 0.492 0.495 0.499 0.502 0.505 0.508]
+lat45 [[np.float64(0.887), np.float64(0.794)], [np.float64(0.694), np.float64(0.806)], [np.float64(0.501), np.float64(0.819)], [np.float64(0.299), np.float64(0.831)], [np.float64(0.097), np.float64(0.844)], [np.float64(0.888), np.float64(0.587)], [np.float64(0.691), np.float64(0.595)], [np.float64(0.494), np.float64(0.603)], [np.float64(0.295), np.float64(0.612)], [np.float64(0.097), np.float64(0.62)], [np.float64(0.889), np.float64(0.379)], [np.float64(0.688), np.float64(0.383)], [np.float64(0.486), np.float64(0.388)], [np.float64(0.292), np.float64(0.392)], [np.float64(0.097), np.float64(0.396)], [np.float64(0.89), np.float64(0.172)], [np.float64(0.684), np.float64(0.172)], [np.float64(0.479), np.float64(0.172)], [np.float64(0.288), np.float64(0.172)], [np.float64(0.097), np.float64(0.172)]]

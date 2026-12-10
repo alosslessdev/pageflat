@@ -1,0 +1,25 @@
+1471 MiB
+free 1135 MB
+
+== A) equivalence, 5 photos, batch=1 ==
+current path 8.52 s/img | gpu path 3.09 s/img | vram peak 1090 MB
+   IMG_20250602_202757_p1.png: missing
+   IMG_20250602_202757_p2.png: missing
+   IMG_20250604_215352.png: missing
+   IMG_20250604_215356.png: missing
+   IMG_20250604_215402.png: missing
+   IMG_20250604_215405.png: missing
+   worst max 0  worst mean 0.0
+   statuses ref ['ok', 'ok', 'ok', 'ok', 'ok'] gpu ['error', 'error', 'error', 'error', 'error'] free 3290
+   reasons gpu [('error', 'error("OpenCV(5.0.0) :-1: error: (-5:Bad argument) in function \'cvtColor\'\\n> Overload resolution failed:\\n>  - src is not a numpy array, neither a scalar\\n>  - Expected Ptr<cv::UMat> for argument \'src\'\\n")'), ('error', 'error("OpenCV(5.0.0) :-1: error: (-5:Bad argument) in function \'cvtColor\'\\n> Overload resolution failed:\\n>  - src is not a numpy array, neither a scalar\\n>  - Expected Ptr<cv::UMat> for argument \'src\'\\n")'), ('error', 'error("OpenCV(5.0.0) :-1: error: (-5:Bad argument) in function \'cvtColor\'\\n> Overload resolution failed:\\n>  - src is not a numpy array, neither a scalar\\n>  - Expected Ptr<cv::UMat> for argument \'src\'\\n")'), ('error', 'error("OpenCV(5.0.0) :-1: error: (-5:Bad argument) in function \'cvtColor\'\\n> Overload resolution failed:\\n>  - src is not a numpy array, neither a scalar\\n>  - Expected Ptr<cv::UMat> for argument \'src\'\\n")'), ('error', 'error("OpenCV(5.0.0) :-1: error: (-5:Bad argument) in function \'cvtColor\'\\n> Overload resolution failed:\\n>  - src is not a numpy array, neither a scalar\\n>  - Expected Ptr<cv::UMat> for argument \'src\'\\n")')]
+
+== B) wall clock, 3 photos ==
+current path 4.19 s/img | gpu path 2.36 s/img | vram 713 MB
+
+== C) batch scaling, 3 photos ==
+batch=1 2.89 s/img (vram 713 MB) | batch=4 3.07 s/img (vram 713 MB)
+   equivalence batch4 vs batch1: C: NO OUTPUT
+
+== D) batch=4 on 4 photos ==
+batch=4 2.84 s/img on 4 photos | vram peak 901 MB
+peak overall 901 MB

@@ -1,0 +1,307 @@
+# Session archive
+
+Generated 2026-12-10T03:50:30.109Z from session `01a17be6-bd16-7692-8f01-42f5d7a045f1`.
+
+## Layout
+
+| Path | Contents |
+| --- | --- |
+| `manifest.json` | Index of everything below (counts, sizes, subagent list) |
+| `session.jsonl` | The main session transcript, verbatim |
+| `agents.json` | Live per-agent state captured while the session ran (model, system prompt, tools) |
+| `jobs.json` | Background jobs: `completed` (recovered from transcripts) + `live` (running/recent at archive time) |
+| `artifacts/` | Every file under the session artifact directory, verbatim |
+| `viewer.html` | Standalone HTML viewer (all subagent sessions embedded) |
+
+`artifacts/` is the important part: it holds each subagent's own
+`<AgentId>.jsonl` transcript (recursively nested), the session's
+`*.bash.log` / `*.eval.log` / `*.read.log` files with the **full, untruncated**
+tool and background-job output, and `*.jsonl.tombstone` kill markers.
+
+## Background jobs
+
+841 completed jobs recovered from the transcripts (main + every subagent); full list in `jobs.json`. A live snapshot of running/recent jobs for Main, P2, P4, P5, P1, P3, P0 is also included. Per-job output lives in the owning transcript and in `artifacts/*.log`.
+
+## Subagents (277)
+
+- `A0` — 337 entries, 1405555 bytes
+- `A1` — 440 entries, 1911364 bytes
+- `Ann20` — 54 entries, 120037 bytes
+- `Ann21` — 81 entries, 201884 bytes
+- `Ann22` — 407 entries, 1047786 bytes
+- `Ann23` — 150 entries, 319073 bytes
+- `Ann24` — 46 entries, 97804 bytes
+- `Ann25` — 32 entries, 56697 bytes
+- `Ann26` — 34 entries, 70995 bytes
+- `Ann27` — 220 entries, 410026 bytes
+- `Ann28` — 39 entries, 74223 bytes
+- `Ann29` — 34 entries, 59344 bytes
+- `Ann30` — 31 entries, 79956 bytes
+- `Ann31` — 50 entries, 114427 bytes
+- `Ann32` — 50 entries, 98539 bytes
+- `Anno00` — 19 entries, 46706 bytes
+- `Anno01` — 28 entries, 60017 bytes
+- `Anno02` — 17 entries, 51445 bytes
+- `Anno03` — 59 entries, 131572 bytes
+- `Anno04` — 43 entries, 145480 bytes
+- `Anno05` — 19 entries, 53022 bytes
+- `Anno06` — 19 entries, 63890 bytes
+- `Anno07` — 58 entries, 106619 bytes
+- `Anno08` — 19 entries, 46892 bytes
+- `Anno09` — 19 entries, 52559 bytes
+- `Anno10` — 19 entries, 47525 bytes
+- `Anno11` — 19 entries, 42419 bytes
+- `Anno12` — 19 entries, 59142 bytes
+- `Anno13` — 61 entries, 130445 bytes
+- `Anno14` — 19 entries, 46883 bytes
+- `Anno15` — 28 entries, 84258 bytes
+- `Anno16` — 43 entries, 88835 bytes
+- `Anno17` — 31 entries, 73625 bytes
+- `Anno18` — 25 entries, 64634 bytes
+- `AnnotatePage` — 156 entries, 248991 bytes
+- `B0` — 592 entries, 2220282 bytes
+- `B1` — 482 entries, 2555584 bytes
+- `B2` — 562 entries, 2671151 bytes
+- `B3` — 561 entries, 2544635 bytes
+- `B4` — 359 entries, 1398590 bytes
+- `changes` — 291 entries, 525666 bytes
+- `ContentRouter` — 525 entries, 1487985 bytes
+- `CP00` — 27 entries, 74182 bytes
+- `CP01` — 23 entries, 81625 bytes
+- `CP02` — 23 entries, 80618 bytes
+- `CP03` — 24 entries, 83399 bytes
+- `CP04` — 23 entries, 80829 bytes
+- `CP05` — 974 entries, 2017247 bytes
+- `CP06` — 23 entries, 81977 bytes
+- `CP07` — 23 entries, 80138 bytes
+- `CP08` — 37 entries, 107481 bytes
+- `CP09` — 27 entries, 64215 bytes
+- `CP10` — 23 entries, 81582 bytes
+- `CP11` — 23 entries, 58648 bytes
+- `CP12` — 26 entries, 82924 bytes
+- `CP13` — 23 entries, 81472 bytes
+- `CP14` — 23 entries, 128225 bytes
+- `CP15` — 32 entries, 116710 bytes
+- `CropA` — 261 entries, 294861 bytes
+- `CropB` — 367 entries, 484758 bytes
+- `CURL` — 365 entries, 1558266 bytes
+- `D0` — 439 entries, 1700555 bytes
+- `D1` — 582 entries, 1827072 bytes
+- `DecentBadger` — 666 entries, 2733766 bytes
+- `F0` — 409 entries, 1533615 bytes
+- `F1` — 470 entries, 1578181 bytes
+- `Fold00` — 357 entries, 647652 bytes
+- `Fold01` — 342 entries, 724370 bytes
+- `Fold02` — 285 entries, 752127 bytes
+- `Fold03` — 282 entries, 646998 bytes
+- `Fold04` — 449 entries, 726904 bytes
+- `Fold05` — 277 entries, 664399 bytes
+- `Fold06` — 204 entries, 432511 bytes
+- `G0` — 296 entries, 1249059 bytes
+- `G1` — 258 entries, 715802 bytes
+- `G2` — 188 entries, 553984 bytes
+- `G3` — 221 entries, 799508 bytes
+- `G4` — 314 entries, 891718 bytes
+- `G5` — 312 entries, 650486 bytes
+- `G6` — 275 entries, 908654 bytes
+- `Gut00` — 326 entries, 525103 bytes
+- `Gut01` — 167 entries, 366478 bytes
+- `Gut02` — 310 entries, 754827 bytes
+- `Gut03` — 270 entries, 623062 bytes
+- `Gut04` — 346 entries, 585077 bytes
+- `Gut05` — 264 entries, 605832 bytes
+- `Gut06` — 333 entries, 577916 bytes
+- `J00` — 195 entries, 226686 bytes
+- `J01` — 234 entries, 470862 bytes
+- `J02` — 314 entries, 430596 bytes
+- `Judge00` — 254 entries, 345157 bytes
+- `Judge02` — 235 entries, 474930 bytes
+- `Judge04` — 392 entries, 713050 bytes
+- `Judge06` — 437 entries, 546435 bytes
+- `Judge08` — 270 entries, 487367 bytes
+- `Judge10` — 392 entries, 550603 bytes
+- `Judge12` — 190 entries, 314772 bytes
+- `Judge14` — 95 entries, 225833 bytes
+- `JudgeCrops` — 123 entries, 141231 bytes
+- `L0` — 387 entries, 1601772 bytes
+- `L00` — 208 entries, 420707 bytes
+- `L01` — 206 entries, 373098 bytes
+- `L02` — 220 entries, 342854 bytes
+- `L03` — 187 entries, 314748 bytes
+- `L04` — 211 entries, 361658 bytes
+- `L05` — 215 entries, 406766 bytes
+- `L06` — 243 entries, 511720 bytes
+- `L07` — 188 entries, 301797 bytes
+- `L08` — 184 entries, 374687 bytes
+- `L09` — 219 entries, 415177 bytes
+- `L1` — 475 entries, 2086787 bytes
+- `L10` — 244 entries, 395173 bytes
+- `L11` — 213 entries, 382173 bytes
+- `L12` — 200 entries, 321663 bytes
+- `L13` — 217 entries, 354088 bytes
+- `L14` — 208 entries, 321295 bytes
+- `L15` — 215 entries, 319647 bytes
+- `L16` — 185 entries, 289565 bytes
+- `L17` — 192 entries, 347999 bytes
+- `L18` — 181 entries, 387363 bytes
+- `L19` — 242 entries, 371038 bytes
+- `L2` — 464 entries, 2094453 bytes
+- `L20` — 229 entries, 339955 bytes
+- `L21` — 213 entries, 327355 bytes
+- `L22` — 251 entries, 444507 bytes
+- `L3` — 515 entries, 1845020 bytes
+- `L4` — 261 entries, 1069049 bytes
+- `L5` — 191 entries, 889195 bytes
+- `L6` — 270 entries, 902681 bytes
+- `Last00` — 304 entries, 691792 bytes
+- `Last01` — 370 entries, 522292 bytes
+- `Last02` — 341 entries, 486143 bytes
+- `Last03` — 305 entries, 421968 bytes
+- `Last04` — 509 entries, 838980 bytes
+- `Last05` — 305 entries, 504167 bytes
+- `LinesUnwarp` — 354 entries, 934125 bytes
+- `M00` — 262 entries, 565621 bytes
+- `M01` — 302 entries, 444837 bytes
+- `M02` — 233 entries, 474751 bytes
+- `M03` — 333 entries, 526865 bytes
+- `M04` — 326 entries, 559101 bytes
+- `M05` — 193 entries, 427575 bytes
+- `M06` — 251 entries, 518386 bytes
+- `M07` — 199 entries, 402071 bytes
+- `M08` — 265 entries, 477604 bytes
+- `M09` — 203 entries, 491801 bytes
+- `M10` — 321 entries, 502240 bytes
+- `M11` — 269 entries, 446976 bytes
+- `M12` — 245 entries, 359650 bytes
+- `M13` — 296 entries, 535611 bytes
+- `M14` — 348 entries, 584639 bytes
+- `M15` — 332 entries, 540572 bytes
+- `M16` — 186 entries, 297550 bytes
+- `M17` — 307 entries, 702952 bytes
+- `M18` — 227 entries, 501028 bytes
+- `M19` — 245 entries, 561811 bytes
+- `M20` — 230 entries, 594166 bytes
+- `M21` — 260 entries, 458175 bytes
+- `M22` — 277 entries, 427622 bytes
+- `N00` — 325 entries, 1247839 bytes
+- `N01` — 317 entries, 1407812 bytes
+- `N02` — 293 entries, 991924 bytes
+- `N02b` — 557 entries, 1517292 bytes
+- `N03` — 384 entries, 1397664 bytes
+- `N04` — 376 entries, 1714992 bytes
+- `N05` — 215 entries, 794377 bytes
+- `N06` — 248 entries, 1034879 bytes
+- `N06b` — 269 entries, 843309 bytes
+- `N07` — 342 entries, 1111482 bytes
+- `N07b` — 577 entries, 1883305 bytes
+- `N08` — 215 entries, 1041506 bytes
+- `N08b` — 485 entries, 1547627 bytes
+- `N09` — 220 entries, 855544 bytes
+- `N10` — 381 entries, 1245506 bytes
+- `N10b` — 394 entries, 1287631 bytes
+- `N11` — 183 entries, 679420 bytes
+- `N12` — 272 entries, 1117916 bytes
+- `N13` — 267 entries, 885434 bytes
+- `N14` — 309 entries, 1115538 bytes
+- `N15` — 237 entries, 1049278 bytes
+- `N16` — 374 entries, 1298126 bytes
+- `N17` — 265 entries, 1108102 bytes
+- `N17b` — 335 entries, 1215513 bytes
+- `N18` — 320 entries, 1354130 bytes
+- `N19` — 223 entries, 828995 bytes
+- `N20` — 287 entries, 1051508 bytes
+- `Nest00` — 277 entries, 651517 bytes
+- `Nest01` — 301 entries, 681466 bytes
+- `Nest02` — 366 entries, 642308 bytes
+- `Nest03` — 294 entries, 860787 bytes
+- `Nest04` — 314 entries, 781247 bytes
+- `Nest05` — 479 entries, 898269 bytes
+- `O0` — 284 entries, 437069 bytes
+- `O1` — 206 entries, 590941 bytes
+- `OrientBatch` — 39 entries, 49231 bytes
+- `OrientPage` — 23 entries, 32653 bytes
+- `P0` — 595 entries, 2430327 bytes
+- `P1` — 647 entries, 2273427 bytes
+- `P2` — 666 entries, 2971268 bytes
+- `P3` — 641 entries, 2052183 bytes
+- `P4` — 491 entries, 2072661 bytes
+- `P5` — 605 entries, 1580556 bytes
+- `Pg00` — 349 entries, 698281 bytes
+- `Pg01` — 261 entries, 545420 bytes
+- `Pg02` — 382 entries, 692609 bytes
+- `Pg03` — 402 entries, 677935 bytes
+- `Pg04` — 290 entries, 597414 bytes
+- `Pg05` — 290 entries, 590856 bytes
+- `Pg06` — 380 entries, 793152 bytes
+- `Pg07` — 350 entries, 710410 bytes
+- `Pg08` — 393 entries, 717781 bytes
+- `Pg09` — 354 entries, 705056 bytes
+- `Pg10` — 295 entries, 532046 bytes
+- `Pg11` — 327 entries, 561939 bytes
+- `Pg12` — 390 entries, 699314 bytes
+- `Pg13` — 242 entries, 434604 bytes
+- `PrefA` — 21 entries, 36998 bytes
+- `PrefB` — 54 entries, 68216 bytes
+- `ProfessionalMarmot` — 278 entries, 675627 bytes
+- `Qa` — 169 entries, 306113 bytes
+- `QA00` — 327 entries, 533105 bytes
+- `QA01` — 305 entries, 532121 bytes
+- `QA02` — 163 entries, 219361 bytes
+- `QA03` — 161 entries, 321284 bytes
+- `Qb` — 388 entries, 704567 bytes
+- `Qc` — 264 entries, 353171 bytes
+- `Qd` — 383 entries, 540509 bytes
+- `Qe` — 202 entries, 320963 bytes
+- `Qf` — 373 entries, 504435 bytes
+- `Qg` — 192 entries, 242027 bytes
+- `QuadA` — 200 entries, 378455 bytes
+- `QuadB` — 207 entries, 275401 bytes
+- `QuadC` — 356 entries, 454330 bytes
+- `QuadD` — 344 entries, 531082 bytes
+- `QuadE` — 151 entries, 200189 bytes
+- `QuadF` — 151 entries, 273490 bytes
+- `R0` — 522 entries, 2253481 bytes
+- `R1` — 439 entries, 1978969 bytes
+- `Ref00` — 221 entries, 349652 bytes
+- `Ref01` — 294 entries, 491625 bytes
+- `Ref02` — 229 entries, 525295 bytes
+- `Ref03` — 202 entries, 436033 bytes
+- `Ref04` — 307 entries, 574573 bytes
+- `Ref05` — 201 entries, 393552 bytes
+- `Ref06` — 98 entries, 157426 bytes
+- `RichSmelt` — 134 entries, 223375 bytes
+- `Rp00` — 307 entries, 601128 bytes
+- `Rp01` — 374 entries, 781129 bytes
+- `Rp02` — 265 entries, 601366 bytes
+- `Rp03` — 311 entries, 818923 bytes
+- `Rp04` — 332 entries, 591812 bytes
+- `Rp05` — 295 entries, 782937 bytes
+- `S0` — 638 entries, 2690313 bytes
+- `S1` — 709 entries, 2871558 bytes
+- `SheetQuad` — 123 entries, 225740 bytes
+- `Sp00` — 332 entries, 686267 bytes
+- `Sp01` — 284 entries, 451817 bytes
+- `Sp02` — 580 entries, 957118 bytes
+- `Sp03` — 499 entries, 729635 bytes
+- `Sp04` — 602 entries, 1022486 bytes
+- `Sp05` — 398 entries, 523706 bytes
+- `Sp06` — 374 entries, 583093 bytes
+- `Tile00` — 351 entries, 726426 bytes
+- `Tile01` — 379 entries, 569396 bytes
+- `Tile02` — 313 entries, 935410 bytes
+- `Tile03` — 311 entries, 558977 bytes
+- `Tile04` — 250 entries, 585450 bytes
+- `Tile05` — 286 entries, 580903 bytes
+- `UV00` — 528 entries, 912087 bytes
+- `UV01` — 321 entries, 931564 bytes
+- `UV02` — 414 entries, 710972 bytes
+- `UV03` — 392 entries, 664234 bytes
+- `UV200` — 396 entries, 720419 bytes
+- `UV201` — 297 entries, 662289 bytes
+- `UV202` — 321 entries, 666277 bytes
+- `UV203` — 278 entries, 574857 bytes
+- `Validate` — 622 entries, 1072016 bytes
+
+## Totals
+
+1189 files, 592214486 bytes.

@@ -1,0 +1,83 @@
+{"points": [[0.31358131487889274, 0.29898816198589023], [0.3568339100346021, 0.29456161130284075], [0.4000865051903114, 0.2898686050685779], [0.44333910034602075, 0.2855198347823406], [0.4865916955017301, 0.2820251084301132], [0.5298442906574394, 0.2791356828750806], [0.5730968858131488, 0.2776047185741858], [0.6163494809688581, 0.2760714439763584], [0.6596020761245674, 0.27427017360798484], [0.7028546712802768, 0.27196140552841763], [0.7461072664359861, 0.2694331581603266], [0.7893598615916955, 0.2666846614117977], [0.8326124567474048, 0.26383297086998064]]}---
+{"points": [[0.22480536332179932, 0.5820852534562212], [0.24978373702422146, 0.5616359447004609], [0.2747621107266436, 0.5588997695852534], [0.29974048442906576, 0.7789458525345622], [0.3247188581314879, 0.7767857142857143], [0.34969723183391005, 0.7759216589861752], [0.37467560553633217, 0.7750576036866359], [0.42463235294117646, 0.8241647465437788], [0.44961072664359863, 0.6391129032258065], [0.47458910034602075, 0.6386808755760369], [0.5245458477508651, 0.6395449308755761], [0.5495242214532872, 0.6362327188940092], [0.5745025951557093, 0.7661290322580645], [0.5994809688581315, 0.7795218894009217], [0.6244593425605537, 0.7584965437788018], [0.6494377162629758, 0.7628168202764977], [0.6744160899653979, 0.7603686635944701], [0.6993944636678201, 0.7642569124423964], [0.7243728373702422, 0.7530241935483871], [0.7493512110726643, 0.7517281105990783], [0.7743295847750865, 0.7507200460829493], [0.7993079584775087, 0.7497119815668203], [0.8242863321799307, 0.7487039170506913], [0.8492647058823529, 0.7476958525345622], [0.8742430795847751, 0.7465437788018433], [0.8992214532871973, 0.6936923963133641]]}---
+"""Probe the paper boundary: first station, scanning inward from outside, where the paper
+is both bright and smooth over a 40 px run (and stays that way 120 px further in).
+
+Blank page margin = bright + textureless; table = either darker or grainy.  Scanning from
+outside in and taking the FIRST hit gives the outer boundary, so print inside the page is
+never mistaken for the edge.
+
+usage: b3_probe.py STEM
+prints, per side, the estimated edge at a set of stations plus the local raw numbers.
+"""
+import sys, json
+import numpy as np
+import cv2
+
+WORK = '/home/asdf/pagedewarp/work'
+STEM = sys.argv[1]
+
+todo = json.load(open(f'{WORK}/lat81_todo.json'))
+p0 = np.array(todo[STEM]['points'], float).reshape(9, 9, 2)
+im = cv2.imread(f'{WORK}/pages100/{STEM}.jpg')
+H0, W0 = im.shape[:2]
+XMAX = W0 - 1
+rot0 = np.stack([p0[..., 1], XMAX - p0[..., 0]], -1)
+
+g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY).astype(np.float32)
+g = cv2.GaussianBlur(g, (9, 9), 0)
+lap = cv2.Laplacian(g, cv2.CV_32F, ksize=3)
+TEX = cv2.boxFilter(lap * lap, -1, (41, 41))
+
+
+def I_at(u, v):
+    vv = np.clip(np.rint(XMAX - np.asarray(v)).astype(np.int32), 0, W0 - 1)
+    uu = np.clip(np.rint(np.asarray(u)).astype(np.int32), 0, H0 - 1)
+    return g[uu, vv], TEX[uu, vv]
+
+
+def run_mean(u, v, n, axis):
+    if axis == 'u':
+        vs = v + np.arange(n)
+        I = np.array([I_at(u, x)[0] for x in vs])
+        T = np.array([I_at(u, x)[1] for x in vs])
+    else:
+        us = u + np.arange(n)
+        I = np.array([I_at(x, v)[0] for x in us])
+        T = np.array([I_at(x, v)[1] for x in us])
+    return I.mean(), np.median(T)
+
+
+def probe(axis, station, start, step, span, Ithr=150, Tthr=60):
+    """walk from `start` by `step` for `span` steps, return the first paper station."""
+    hits = []
+    for k in range(span):
+        s = start + step * k
+        u, v = (station, s) if axis == 'v' else (s, station)
+        mi, mt = run_mean(u, v, 40, axis)
+        if axis == 'v':
+            beyond_i, beyond_t = run_mean(u, v + step * 4, 40, 'u')
+        else:
+            beyond_i, beyond_t = run_mean(u + step * 4, v, 40, 'v')
+        if mi > Ithr and mt < Tthr and beyond_i > Ithr and beyond_t < Tthr:
+            hits.append((s, mi, mt))
+            break
+    return hits[0] if hits else (None, None, None)
+
+
+print(f'== {STEM}')
+# top / bottom: station = u
+us_t = [int(rot0[0, 0, 0]), 1500, 3000, 4500, 5300, 6500, 7800, int(rot0[0, -1, 0])]
+for nm, ridx in (('top', 0), ('bottom', 8)):
+    pv = np.interp(us_t, rot0[ridx, :, 0], rot0[ridx, :, 1])
+    step = -25 if nm == 'top' else 25
+    start = pv - 300 if nm == 'top' else pv + 300
+    out = []
+    for u, s0 in zip(us_t, start):
+        s, mi, mt = probe('v', u, int(s0), step, 24)
+        out.append((u, int(s0), s))
+    print(f' {nm}: ' + '  '.join(f'u={u}:{s}' for u, s0, s in out))
+# left / right: station = v
+vs_t = [int(rot0[0, 0, 1]), 1800, 2800, 3800, 4800, int(rot0[-1, 0, 1])]
+for nm, cidx in (('left', 0), ('right', 8)):
+    pu = np.interp(vs_t, rot0[:, cidx, 1], rot0[:, ci

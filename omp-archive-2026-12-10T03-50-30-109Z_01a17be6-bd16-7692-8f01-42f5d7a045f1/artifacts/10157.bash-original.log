@@ -1,0 +1,26 @@
+1337:def ocr_text(img_bgr: np.ndarray, max_side: int = 1600) -> tuple[str, float, int]:
+1338-    """Recognised text, its mean confidence, and the word count."""
+1339-    h, w = img_bgr.shape[:2]
+1340-    scale = min(1.0, max_side / float(max(h, w)))
+1341-    small = (cv2.resize(img_bgr, (int(w * scale), int(h * scale)),
+1342-                        interpolation=cv2.INTER_AREA) if scale < 1 else img_bgr)
+1343-    with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as fh:
+1344-        tmp = fh.name
+1345-    cv2.imwrite(tmp, small)
+1346-    def _run(psm: str) -> str:
+1347-        cmd = ["tesseract", tmp, "stdout", "--psm", psm]
+1348-        if orientation.ocr_lang():
+1349-            cmd += ["-l", orientation.ocr_lang()]
+1350-        return subprocess.run(cmd, capture_output=True, text=True, timeout=120).stdout
+1351-
+1352-    try:
+1353-        out = _run("3")
+1354-        # Automatic page segmentation returns nothing on photo-heavy spreads: measured on
+1355-        # a two-page layout it gave 0 characters against 3068 for sparse text. Without
+1356-        # this fallback any comparison involving an unsplit spread was measuring the
+1357-        # layout analyser's opinion of the page, not its text.
+1358-        if len(out.strip()) < 32:
+1359-            alt = _run("11")
+1360-            if len(alt.strip()) > len(out.strip()):
+1361-                out = alt
+1362-    except Exception:  # noqa: BLE001

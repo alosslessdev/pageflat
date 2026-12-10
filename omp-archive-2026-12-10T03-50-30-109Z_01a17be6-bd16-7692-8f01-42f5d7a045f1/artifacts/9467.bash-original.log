@@ -1,0 +1,45 @@
+195:def tps_from_grid(img: np.ndarray, grid_pts, rows: int, cols: int,
+196-                  max_side: int = 2400, pad: float = 0.02,
+197-                  aspect: float | None = None) -> np.ndarray:
+198-    """Rectify by mapping annotated **interior** grid points to an even grid.
+199-
+200-    This is the UV-unwrap formulation: the annotator places a rows x cols lattice of points
+201-    on the page's own surface -- at printed features where possible -- and the page is then
+202-    stretched so those points land on a regular lattice. Unlike a perimeter walk, every
+203-    interior point constrains the interior, so a bulge in the middle of the page is
+204-    corrected rather than interpolated across.
+205-
+206-    `grid_pts` is row-major, len == rows * cols, in source pixels. `aspect` (width/height
+207-    of the true page, e.g. from the mask quad) overrides the size the lattice implies.
+208-    """
+209-    pts = np.asarray(grid_pts, np.float64).reshape(rows, cols, 2)
+210-    if not np.isfinite(pts).all():
+211-        raise ValueError("non-finite lattice points")
+212-    span_x = float(np.median(np.linalg.norm(np.diff(pts, axis=1), axis=2)))
+213-    span_y = float(np.median(np.linalg.norm(np.diff(pts, axis=0), axis=2)))
+214-    width = span_x * (cols - 1)
+215-    height = span_y * (rows - 1)
+216-    # A lattice extrapolated or mis-annotated can produce a huge or NaN span, and the
+217-    # output allocation then takes the process down (measured: SIGKILL in 15 s). Refuse
+218-    # anything that is not a sane fraction of the source instead.
+219-    lim = 4.0 * max(img.shape[:2])
+220-    if not (1 < width < lim) or not (1 < height < lim):
+221-        raise ValueError(f"implausible lattice span {width:.0f}x{height:.0f}")
+222-    if aspect:
+223-        # The lattice's own spacing is a poor estimate of the page's shape: annotators
+224-        # place points on features, not on a ruler, so the median spacing can be off by
+225-        # tens of percent and the output comes out stretched. The page mask gives a much
+226-        # better aspect ratio, so take the size from it and let the lattice supply only
+227-        # the deformation.
+228-        diag = float(np.hypot(width, height))
+229-        height = diag / float(np.hypot(aspect, 1.0))
+230-        width = aspect * height
+231-    scale = min(1.0, max_side / max(width, height))
+232-    out_w = max(32, int(round(width * scale * (1 + 2 * pad))))
+233-    out_h = max(32, int(round(height * scale * (1 + 2 * pad))))
+234-    mx, my = out_w * pad, out_h * pad
+235-    xs = np.linspace(mx, out_w - 1 - mx, cols)
+236-    ys = np.linspace(my, out_h - 1 - my, rows)
+237-    dst = np.stack([np.repeat(xs, rows), np.tile(ys, cols)], axis=1)
+238-    src = pts.reshape(-1, 2)
+239-    return tps_dewarp(img, src, dst, (out_w, out_h))

@@ -1,0 +1,270 @@
+total 880096
+drwxr-xr-x  21 asdf asdf     12288 Oct 29 15:17 .
+drwxrwxrwx 137 asdf root     28672 Nov 28 22:57 ..
+drwxr-xr-x   5 asdf asdf      4096 Oct 27 05:08 .venv
+drwxr-xr-x   4 asdf asdf      4096 Oct 28 15:03 CPD
+drwxr-xr-x  11 asdf asdf      4096 Oct 28 13:52 DocRes
+-rw-r--r--   1 asdf asdf     25741 Oct 29 00:43 STATE.md
+-rw-r--r--   1 asdf asdf      1065 Oct 28 14:11 affected.txt
+-rw-r--r--   1 asdf asdf      3001 Oct 28 21:25 audit_det.log
+-rw-r--r--   1 asdf asdf      1304 Oct 28 21:39 bench100_run.log
+-rw-r--r--   1 asdf asdf      5936 Oct 28 22:20 bench100_v2.log
+-rw-r--r--   1 asdf asdf      4930 Oct 30 01:36 bench_watch.log
+-rw-r--r--   1 asdf asdf       508 Oct 27 14:33 build_a.log
+-rw-r--r--   1 asdf asdf       375 Oct 27 14:50 build_s0.log
+-rw-r--r--   1 asdf asdf       349 Oct 27 14:50 build_s1.log
+-rw-r--r--   1 asdf asdf       484 Oct 27 14:52 build_s2.log
+-rw-r--r--   1 asdf asdf       349 Oct 27 14:51 build_s3.log
+-rw-r--r--   1 asdf asdf       484 Oct 27 14:55 build_s4.log
+-rw-r--r--   1 asdf asdf       349 Oct 27 14:52 build_s5.log
+-rw-r--r--   1 asdf asdf      1025 Oct 27 15:01 build_s6.log
+-rw-r--r--   1 asdf asdf       376 Oct 27 14:52 build_s7.log
+-rw-r--r--   1 asdf asdf     30888 Oct 27 05:28 cands_a.txt
+-rw-r--r--   1 asdf asdf     61595 Oct 27 05:28 cands_all.txt
+-rw-r--r--   1 asdf asdf     30707 Oct 27 05:28 cands_b.txt
+-rw-r--r--   1 asdf asdf     15492 Oct 27 06:55 chunk_0.txt
+-rw-r--r--   1 asdf asdf     15288 Oct 27 06:55 chunk_1.txt
+-rw-r--r--   1 asdf asdf     15396 Oct 27 06:55 chunk_2.txt
+-rw-r--r--   1 asdf asdf     15419 Oct 27 06:55 chunk_3.txt
+-rw-r--r--   1 asdf asdf      2898 Oct 28 09:39 clef.log
+-rw-r--r--   1 asdf asdf    242592 Oct 29 13:04 clef2.log
+-rw-r--r--   1 asdf asdf      4169 Oct 29 13:07 clef3.log
+-rw-r--r--   1 asdf asdf    206951 Oct 29 14:50 clef4.log
+-rw-r--r--   1 asdf asdf      3183 Oct 29 15:21 clef5.log
+-rw-r--r--   1 asdf asdf    220218 Oct 27 09:31 clef_pages.jsonl
+-rw-r--r--   1 asdf asdf    237409 Oct 27 09:42 clef_verdicts.jsonl
+drwxr-xr-x   8 asdf asdf      4096 Oct 28 23:30 depth-anything-3
+drwxr-xr-x   3 asdf asdf      4096 Oct 28 09:43 dewarpnet
+-rw-r--r--   1 asdf asdf     10459 Oct 28 09:25 doc_subset.json
+drwxr-xr-x   2 asdf asdf      4096 Oct 28 15:02 docaligner
+-rw-r--r--   1 asdf asdf 183260711 Oct 28 13:51 docres.pkl
+-rw-r--r--   1 asdf asdf       374 Oct 27 16:07 f_0.log
+-rw-r--r--   1 asdf asdf       457 Oct 27 16:07 f_1.log
+-rw-r--r--   1 asdf asdf       592 Oct 27 16:11 f_2.log
+-rw-r--r--   1 asdf asdf       727 Oct 27 16:11 f_3.log
+-rw-r--r--   1 asdf asdf       511 Oct 27 16:10 f_4.log
+-rw-r--r--   1 asdf asdf       484 Oct 27 16:10 f_5.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:06 f_6.log
+-rw-r--r--   1 asdf asdf       538 Oct 27 16:10 f_7.log
+-rw-r--r--   1 asdf asdf    102163 Oct 27 16:12 fin_0.json
+-rw-r--r--   1 asdf asdf     63173 Oct 27 16:12 fin_1.json
+-rw-r--r--   1 asdf asdf     45695 Oct 27 16:12 fin_2.json
+-rw-r--r--   1 asdf asdf     44361 Oct 27 16:12 fin_3.json
+-rw-r--r--   1 asdf asdf     40390 Oct 27 16:12 fin_4.json
+-rw-r--r--   1 asdf asdf     61287 Oct 27 16:12 fin_5.json
+-rw-r--r--   1 asdf asdf     65474 Oct 27 16:12 fin_6.json
+-rw-r--r--   1 asdf asdf     40236 Oct 27 16:12 fin_7.json
+-rw-r--r--   1 asdf asdf      3764 Oct 27 16:20 finish.log
+-rw-r--r--   1 asdf asdf         4 Oct 27 16:12 finish_outer.log
+-rwxr-xr-x   1 asdf asdf      1103 Oct 27 16:12 finish_pdfs.sh
+-rw-r--r--   1 asdf asdf       666 Oct 27 16:12 g_0.log
+-rw-r--r--   1 asdf asdf       646 Oct 27 16:12 g_1.log
+-rw-r--r--   1 asdf asdf       800 Oct 27 16:12 g_2.log
+-rw-r--r--   1 asdf asdf       403 Oct 27 16:11 g_3.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 15:06 m2_0.log
+-rw-r--r--   1 asdf asdf       510 Oct 27 15:08 m2_1.log
+-rw-r--r--   1 asdf asdf       349 Oct 27 15:07 m2_2.log
+-rw-r--r--   1 asdf asdf       511 Oct 27 15:15 m2_3.log
+-rw-r--r--   1 asdf asdf       681 Oct 27 15:08 m2_4.log
+-rw-r--r--   1 asdf asdf       537 Oct 27 15:14 m2_5.log
+-rw-r--r--   1 asdf asdf       431 Oct 27 15:15 m2_6.log
+-rw-r--r--   1 asdf asdf       553 Oct 27 15:08 m2_7.log
+-rw-r--r--   1 asdf asdf       503 Oct 27 15:17 m3_0.log
+-rw-r--r--   1 asdf asdf       503 Oct 27 15:16 m3_1.log
+-rw-r--r--   1 asdf asdf       503 Oct 27 15:16 m3_2.log
+-rw-r--r--   1 asdf asdf       503 Oct 27 15:16 m3_3.log
+-rw-r--r--   1 asdf asdf       349 Oct 27 15:16 m3_4.log
+-rw-r--r--   1 asdf asdf       376 Oct 27 15:16 m3_5.log
+-rw-r--r--   1 asdf asdf       504 Oct 27 15:19 m3_6.log
+-rw-r--r--   1 asdf asdf       452 Oct 27 15:20 m3_7.log
+-rw-r--r--   1 asdf asdf 712981585 Oct 28 13:52 mbd.pkl
+-rw-r--r--   1 asdf asdf       295 Oct 27 15:01 miss_0.log
+-rw-r--r--   1 asdf asdf       349 Oct 27 15:01 miss_1.log
+-rw-r--r--   1 asdf asdf       430 Oct 27 15:02 miss_2.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 15:01 miss_3.log
+-rw-r--r--   1 asdf asdf       699 Oct 27 15:05 miss_4.log
+-rw-r--r--   1 asdf asdf       403 Oct 27 15:02 miss_5.log
+-rw-r--r--   1 asdf asdf       538 Oct 27 15:05 miss_6.log
+-rw-r--r--   1 asdf asdf       511 Oct 27 15:03 miss_7.log
+-rw-r--r--   1 asdf asdf      2138 Oct 27 08:41 missing.txt
+-rw-r--r--   1 asdf asdf      3621 Oct 27 08:40 missing_final.txt
+-rw-r--r--   1 asdf asdf       445 Oct 27 16:06 oc_0.log
+-rw-r--r--   1 asdf asdf       338 Oct 27 16:06 oc_1.log
+-rw-r--r--   1 asdf asdf       338 Oct 27 16:06 oc_2.log
+-rw-r--r--   1 asdf asdf       338 Oct 27 16:06 oc_3.log
+-rw-r--r--   1 asdf asdf      1584 Oct 27 16:02 ocr_0.log
+-rw-r--r--   1 asdf asdf     15752 Oct 27 16:02 ocr_0.txt
+-rw-r--r--   1 asdf asdf      1584 Oct 27 16:02 ocr_1.log
+-rw-r--r--   1 asdf asdf     15759 Oct 27 16:02 ocr_1.txt
+-rw-r--r--   1 asdf asdf      1584 Oct 27 16:02 ocr_2.log
+-rw-r--r--   1 asdf asdf     15658 Oct 27 16:02 ocr_2.txt
+-rw-r--r--   1 asdf asdf      1584 Oct 27 16:02 ocr_3.log
+-rw-r--r--   1 asdf asdf     15657 Oct 27 16:02 ocr_3.txt
+drwxr-xr-x   2 asdf asdf     90112 Oct 28 13:59 ocr_changed
+-rw-r--r--   1 asdf asdf       656 Oct 28 14:06 ocr_changed.log
+-rw-r--r--   1 asdf asdf     90793 Oct 27 08:49 orient_all.txt
+-rw-r--r--   1 asdf asdf     22724 Oct 27 08:49 orient_c1.txt
+-rw-r--r--   1 asdf asdf     22670 Oct 27 08:49 orient_c2.txt
+-rw-r--r--   1 asdf asdf     45399 Oct 27 08:49 orient_gpu.txt
+drwxr-xr-x  57 asdf asdf      4096 Oct 28 10:28 out
+drwxr-xr-x   3 asdf asdf      4096 Oct 27 05:04 pipeline
+-rw-r--r--   1 asdf asdf       295 Oct 27 23:28 pw_0.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 23:28 pw_1.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 23:28 pw_2.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 23:28 pw_3.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 23:28 pw_4.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 23:28 pw_5.log
+-rw-r--r--   1 asdf asdf     81010 Oct 27 12:24 r4_0.txt
+-rw-r--r--   1 asdf asdf     80808 Oct 27 12:24 r4_1.txt
+-rw-r--r--   1 asdf asdf     80959 Oct 27 12:24 r4_2.txt
+-rw-r--r--   1 asdf asdf     80845 Oct 27 12:24 r4_3.txt
+-rw-r--r--   1 asdf asdf     57165 Oct 27 15:01 r5_0.txt
+-rw-r--r--   1 asdf asdf     57475 Oct 27 15:01 r5_1.txt
+-rw-r--r--   1 asdf asdf      9945 Oct 27 07:55 r_0.txt
+-rw-r--r--   1 asdf asdf      9923 Oct 27 07:55 r_1.txt
+-rw-r--r--   1 asdf asdf      9877 Oct 27 07:55 r_2.txt
+-rw-r--r--   1 asdf asdf     10063 Oct 27 07:55 r_3.txt
+-rw-r--r--   1 asdf asdf      9844 Oct 27 07:55 r_4.txt
+-rw-r--r--   1 asdf asdf      9843 Oct 27 07:55 r_5.txt
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:10 rb_1793214612333350184.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:10 rb_1793214612333358355.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:13 rb_1793214792514790192.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:13 rb_1793214837564412658.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:19 rb_1793215184523178332.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:19 rb_1793215184523181684.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:19 rb_1793215184523223589.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:19 rb_1793215184523469362.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:19 rb_1793215184523664988.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:21 rb_1793215280615540710.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:22 rb_1793215331400156070.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:23 rb_1793215421507323360.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:25 rb_1793215556675219776.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:28 rb_1793215691799161061.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:29 rb_1793215781899651981.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:32 rb_1793215935695390059.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:33 rb_1793216025829760593.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 14:35 rb_1793216115963524398.log
+-rw-r--r--   1 asdf asdf       295 Oct 28 14:07 rebuild1.log
+-rw-r--r--   1 asdf asdf       141 Oct 28 14:07 rebuild2.log
+-rw-r--r--   1 asdf asdf       141 Oct 28 14:07 rebuild3.log
+-rw-r--r--   1 asdf asdf       141 Oct 28 14:07 rebuild4.log
+-rw-r--r--   1 asdf asdf       141 Oct 28 14:07 rebuild5.log
+-rw-r--r--   1 asdf asdf       141 Oct 28 14:07 rebuild6.log
+-rwxr-xr-x   1 asdf asdf       560 Oct 28 14:19 rebuild_super.sh
+-rw-r--r--   1 asdf asdf       627 Oct 28 17:31 rectify_4_0_4.log
+-rw-r--r--   1 asdf asdf       627 Oct 28 17:31 rectify_4_1_4.log
+-rw-r--r--   1 asdf asdf       627 Oct 28 17:31 rectify_4_2_4.log
+-rw-r--r--   1 asdf asdf       627 Oct 28 17:31 rectify_4_3_4.log
+-rw-r--r--   1 asdf asdf     10822 Oct 28 17:31 rectify_run.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 17:24 rectify_super.log
+-rwxr-xr-x   1 asdf asdf       863 Oct 28 17:31 rectify_super.sh
+-rw-r--r--   1 asdf asdf      9279 Oct 27 23:41 redo_docs.json
+-rw-r--r--   1 asdf asdf     67854 Oct 27 12:12 rem_0.txt
+-rw-r--r--   1 asdf asdf     67847 Oct 27 12:12 rem_1.txt
+-rw-r--r--   1 asdf asdf     67851 Oct 27 12:12 rem_2.txt
+-rw-r--r--   1 asdf asdf     67915 Oct 27 12:12 rem_3.txt
+-rw-r--r--   1 asdf asdf     68026 Oct 27 12:12 rem_4.txt
+-rw-r--r--   1 asdf asdf     29666 Oct 27 07:55 remaining_a.txt
+-rw-r--r--   1 asdf asdf     29829 Oct 27 07:55 remaining_b.txt
+-rw-r--r--   1 asdf asdf    370885 Oct 27 11:41 remaining_final.txt
+drwxr-xr-x   9 asdf asdf      4096 Oct 27 09:46 repo
+drwxr-xr-x   6 asdf asdf      4096 Oct 27 00:59 repos
+-rw-r--r--   1 asdf asdf      2987 Oct 28 17:32 rewarp_all.log
+-rw-r--r--   1 asdf asdf    417789 Oct 28 21:10 rewarp_forever.log
+-rwxr-xr-x   1 asdf asdf       942 Oct 28 18:34 rewarp_forever.sh
+-rw-r--r--   1 asdf asdf     23023 Oct 28 17:48 rewarp_pilot.log
+-rw-r--r--   1 asdf asdf      2433 Oct 28 18:28 rewarp_pilot2.log
+-rw-r--r--   1 asdf asdf     16646 Oct 27 09:10 rotated_by_doctr.txt
+-rw-r--r--   1 asdf asdf     59931 Oct 27 09:31 round2_0.txt
+-rw-r--r--   1 asdf asdf     59931 Oct 27 09:31 round2_1.txt
+-rw-r--r--   1 asdf asdf     60026 Oct 27 09:31 round2_2.txt
+-rw-r--r--   1 asdf asdf     60036 Oct 27 09:31 round2_3.txt
+-rw-r--r--   1 asdf asdf     59827 Oct 27 09:31 round2_4.txt
+-rw-r--r--   1 asdf asdf     59908 Oct 27 09:31 round2_5.txt
+-rw-r--r--   1 asdf asdf     59840 Oct 27 09:31 round2_6.txt
+-rw-r--r--   1 asdf asdf     59854 Oct 27 09:31 round2_7.txt
+drwxr-xr-x   2 asdf asdf      4096 Oct 27 11:20 scans
+drwxr-xr-x   2 asdf asdf      4096 Oct 27 05:45 sheets
+-rw-r--r--   1 asdf asdf       225 Oct 28 14:13 super.log
+-rw-r--r--   1 asdf asdf      2025 Oct 28 14:35 super2.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 17:31 super_0.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 17:31 super_1.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 17:31 super_2.log
+-rw-r--r--   1 asdf asdf         0 Oct 28 17:31 super_3.log
+-rwxr-xr-x   1 asdf asdf      1291 Oct 27 11:54 switch_to_gpu.sh
+-rw-r--r--   1 asdf asdf      4117 Oct 27 15:52 tail_0.log
+-rw-r--r--   1 asdf asdf     32482 Oct 27 15:32 tail_0.txt
+-rw-r--r--   1 asdf asdf      1010 Oct 27 08:38 tail_00.txt
+-rw-r--r--   1 asdf asdf      1019 Oct 27 08:38 tail_01.txt
+-rw-r--r--   1 asdf asdf      1028 Oct 27 08:38 tail_02.txt
+-rw-r--r--   1 asdf asdf       937 Oct 27 08:38 tail_03.txt
+-rw-r--r--   1 asdf asdf      4089 Oct 27 15:52 tail_1.log
+-rw-r--r--   1 asdf asdf     32726 Oct 27 15:32 tail_1.txt
+-rw-r--r--   1 asdf asdf      4008 Oct 27 15:52 tail_2.log
+-rw-r--r--   1 asdf asdf     32537 Oct 27 15:32 tail_2.txt
+-rw-r--r--   1 asdf asdf       919 Oct 27 08:40 tf_00.txt
+-rw-r--r--   1 asdf asdf       928 Oct 27 08:40 tf_01.txt
+-rw-r--r--   1 asdf asdf       919 Oct 27 08:40 tf_02.txt
+-rw-r--r--   1 asdf asdf       855 Oct 27 08:40 tf_03.txt
+drwxr-xr-x  13 asdf asdf      4096 Nov 28 22:49 tmp
+drwxr-xr-x  36 asdf asdf      4096 Nov 28 22:51 tmp2
+drwxr-xr-x   2 asdf asdf     36864 Oct 28 09:39 unwarp_set
+drwxr-xr-x   3 asdf asdf      4096 Oct 29 00:29 vlm
+-rw-r--r--   1 asdf asdf      3129 Nov 18 14:25 vlm_server.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:33 w2_0.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:33 w2_1.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:33 w2_2.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:33 w2_3.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:33 w2_4.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:33 w2_5.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 17:18 w3.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_0.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_1.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_2.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_3.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_4.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_5.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_6.log
+-rw-r--r--   1 asdf asdf       295 Oct 27 16:20 w_7.log
+drwxr-xr-x   2 asdf asdf      4096 Oct 28 19:10 weights
+drwxr-xr-x 133 asdf asdf     20480 Nov 28 23:00 work
+./repo/README.md
+./out/final4.json
+./out/sp4.json
+./out/t_sh.json
+./out/sp5.json
+./out/t_err2.json
+./out/t_err.json
+./out/t_time3.json
+./out/spreadtest2.json
+./out/audit7.json
+./out/sample12.json
+./out/t_err3.json
+./out/final5.json
+./out/spreadtest3.json
+./out/audit6.json
+./STATE.md
+./docaligner/configuration.json
+./docaligner/manifest.json
+./fin_7.json
+./work/cp_vlm_all_wrapped.json
+./work/border_bg.json
+./work/score_it9.json
+./work/t2.json
+./work/score_it5.json
+./work/cp_tiled.json
+./work/score_it3.json
+./work/quads4.json
+./work/score_it4_seam.json
+./work/score_it2b.json
+./work/bench_stems.json
+./work/sheet.py
+./work/score_it10.json
+./work/recall_single.py
+./work/ori_gpu3.json
+./work/trim2.json
+./work/score_base_aligned.json
+./work/recall_check.py
+./work/score_it7_src.json
+./work/ori_gpu2.json
+./work/test_quads.json

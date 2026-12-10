@@ -1,0 +1,16 @@
+1000 938
+0 0.00 first_nonwall x 20 0.0213 [ 82  96 135]
+80 0.08 first_nonwall x 26 0.0277 [162 171 176]
+160 0.16 first_nonwall x 32 0.0341 [201 178 147]
+240 0.24 first_nonwall x 33 0.0352 [ 90 117 138]
+320 0.32 first_nonwall x 36 0.0384 [ 99 106 122]
+400 0.40 first_nonwall x 39 0.0416 [90 93 84]
+480 0.48 first_nonwall x 39 0.0416 [41 42 36]
+560 0.56 all wall
+640 0.64 all wall
+720 0.72 first_nonwall x 33 0.0352 [163 153 143]
+800 0.80 first_nonwall x 5 0.0053 [255 248 229]
+880 0.88 first_nonwall x 0 0.0000 [206 187 172]
+960 0.96 first_nonwall x 0 0.0000 [251 219 206]
+col colors near left at y=500: [(0, (np.int64(255), np.int64(255), np.int64(255))), (1, (np.int64(255), np.int64(255), np.int64(255))), (2, (np.int64(255), np.int64(255), np.int64(255))), (3, (np.int64(255), np.int64(255), np.int64(255))), (4, (np.int64(255), np.int64(255), np.int64(255))), (5, (np.int64(255), np.int64(255), np.int64(255))), (6, (np.int64(255), np.int64(255), np.int64(255))), (7, (np.int64(255), np.int64(255), np.int64(255))), (8, (np.int64(255), np.int64(255), np.int64(255))), (9, (np.int64(255), np.int64(255), np.int64(255))), (10, (np.int64(255), np.int64(255), np.int64(255))), (11, (np.int64(255), np.int64(255), np.int64(255))), (12, (np.int64(255), np.int64(255), np.int64(255))), (13, (np.int64(255), np.int64(255), np.int64(255))), (14, (np.int64(255), np.int64(255), np.int64(255))), (15, (np.int64(255), np.int64(255), np.int64(255)))]
+col colors near left at y=950: [(0, (np.int64(250), np.int64(221), np.int64(207))), (1, (np.int64(250), np.int64(221), np.int64(207))), (2, (np.int64(250), np.int64(221), np.int64(207))), (3, (np.int64(250), np.int64(221), np.int64(207))), (4, (np.int64(250), np.int64(221), np.int64(207))), (5, (np.int64(250), np.int64(221), np.int64(207))), (6, (np.int64(250), np.int64(221), np.int64(207))), (7, (np.int64(250), np.int64(221), np.int64(207))), (8, (np.int64(247), np.int64(218), np.int64(204))), (9, (np.int64(248), np.int64(219), np.int64(205))), (10, (np.int64(247), np.int64(218), np.int64(204))), (11, (np.int64(247), np.int64(218), np.int64(204))), (12, (np.int64(247), np.int64(218), np.int64(204))), (13, (np.int64(248), np.int64(219), np.int64(205))), (14, (np.int64(246), np.int64(217), np.int64(203))), (15, (np.int64(243), np.int64(214), np.int64(200)))]
