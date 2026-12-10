@@ -1,0 +1,6440 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122443.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    45.5099983215332,
+    71.63999938964844
+   ],
+   [
+    3222.050048828125,
+    173.6300048828125
+   ],
+   [
+    3288.830078125,
+    4198.72021484375
+   ],
+   [
+    375.1300048828125,
+    4617.02978515625
+   ]
+  ],
+  "area_frac": 0.8133,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.721,
+   "ink_fraction": 0.15976,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2502
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 3.39
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122443.png"
+  ],
+  "elapsed_s": 20.9
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122456.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    598.6699829101562,
+    93.88999938964844
+   ],
+   [
+    3040.320068359375,
+    162.16000366210938
+   ],
+   [
+    3288.1298828125,
+    4075.0400390625
+   ],
+   [
+    166.1199951171875,
+    4584.740234375
+   ]
+  ],
+  "area_frac": 0.7361,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.604,
+   "ink_fraction": 0.17251,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2318
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    2
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -10.18
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122456.png"
+  ],
+  "elapsed_s": 20.7
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122504.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    141.8000030517578,
+    276.1600036621094
+   ],
+   [
+    3049.1201171875,
+    53.27000045776367
+   ],
+   [
+    3139.8701171875,
+    4222.990234375
+   ],
+   [
+    188.60000610351562,
+    4551.64013671875
+   ]
+  ],
+  "area_frac": 0.7572,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 7.0,
+   "paper_fraction": 0.592,
+   "ink_fraction": 0.1244,
+   "long_lines": 13
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1678,
+    2444
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1830
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122504_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122504_p2.png"
+  ],
+  "elapsed_s": 30.77
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122507.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    1.9299999475479126,
+    211.10000610351562
+   ],
+   [
+    3328.22998046875,
+    127.79000091552734
+   ],
+   [
+    3199.3798828125,
+    4403.14990234375
+   ],
+   [
+    216.83999633789062,
+    4319.5
+   ]
+  ],
+  "area_frac": 0.8002,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 7.0,
+   "paper_fraction": 0.59,
+   "ink_fraction": 0.17642,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    344,
+    3508,
+    2295
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    1
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     2
+    ],
+    "cuts": [
+     1434
+    ]
+   },
+   "deskew_final": -1.02
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122507.png"
+  ],
+  "elapsed_s": 15.67
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122517.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    556.9099731445312,
+    185.30999755859375
+   ],
+   [
+    3179.7900390625,
+    81.80999755859375
+   ],
+   [
+    3303.949951171875,
+    4480.47998046875
+   ],
+   [
+    155.60000610351562,
+    4199.68017578125
+   ]
+  ],
+  "area_frac": 0.7849,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 7.0,
+   "paper_fraction": 0.432,
+   "ink_fraction": 0.16066,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2094,
+    2277
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    2
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1414
+    ]
+   },
+   "deskew_final": 5.79
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122517.png"
+  ],
+  "elapsed_s": 11.31
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122522.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    475.5199890136719,
+    94.9000015258789
+   ],
+   [
+    3036.18994140625,
+    107.73999786376953
+   ],
+   [
+    3261.1298828125,
+    4422.27978515625
+   ],
+   [
+    346.20001220703125,
+    4248.81005859375
+   ]
+  ],
+  "area_frac": 0.746,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.704,
+   "ink_fraction": 0.12711,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2262,
+    3508
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    2
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -1.38
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122522.png"
+  ],
+  "elapsed_s": 13.55
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20251229_122528.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    375.79998779296875,
+    193.02000427246094
+   ],
+   [
+    3120.31005859375,
+    180.41000366210938
+   ],
+   [
+    3197.43994140625,
+    4336.0498046875
+   ],
+   [
+    305.19000244140625,
+    4328.669921875
+   ]
+  ],
+  "area_frac": 0.7436,
+  "rectangularity": 0.9915,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.726,
+   "ink_fraction": 0.14513,
+   "long_lines": 20
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    8,
+    0,
+    1793,
+    2385
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    2
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1715
+    ]
+   },
+   "deskew_final": -5.53
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122528_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20251229_122528_p2.png"
+  ],
+  "elapsed_s": 14.11
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124421.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    216.07000732421875,
+    554.5800170898438
+   ],
+   [
+    3121.679931640625,
+    361.7099914550781
+   ],
+   [
+    2915.8701171875,
+    4335.52978515625
+   ],
+   [
+    445.54998779296875,
+    4262.509765625
+   ]
+  ],
+  "area_frac": 0.6437,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.533,
+   "ink_fraction": 0.15624,
+   "long_lines": 15
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2086,
+    3508
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.48
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124421.png"
+  ],
+  "elapsed_s": 10.59
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124434.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    302.2300109863281,
+    175.8300018310547
+   ],
+   [
+    4450.97021484375,
+    356.2300109863281
+   ],
+   [
+    4448.60009765625,
+    3324.300048828125
+   ],
+   [
+    308.4700012207031,
+    3327.39990234375
+   ]
+  ],
+  "area_frac": 0.7943,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.565,
+   "ink_fraction": 0.16002,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2752
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     1
+    ],
+    "cuts": [
+     1885
+    ]
+   },
+   "deskew_final": -1.17
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124434.png"
+  ],
+  "elapsed_s": 13.82
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124452.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    236.67999267578125,
+    303.6000061035156
+   ],
+   [
+    3182.56005859375,
+    266.5199890136719
+   ],
+   [
+    3207.60009765625,
+    4470.1201171875
+   ],
+   [
+    235.7899932861328,
+    4414.33984375
+   ]
+  ],
+  "area_frac": 0.7989,
+  "rectangularity": 0.956,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.525,
+   "ink_fraction": 0.11749,
+   "long_lines": 10
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2619,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 1.24
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124452.png"
+  ],
+  "elapsed_s": 10.01
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124522.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    426.3900146484375,
+    160.50999450683594
+   ],
+   [
+    3069.6201171875,
+    683.989990234375
+   ],
+   [
+    3017.280029296875,
+    4484.0
+   ],
+   [
+    237.58999633789062,
+    4480.52978515625
+   ]
+  ],
+  "area_frac": 0.692,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.547,
+   "ink_fraction": 0.10238,
+   "long_lines": 19
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    473,
+    2364,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124522.png"
+  ],
+  "elapsed_s": 10.5
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124541.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    95.44999694824219,
+    338.0
+   ],
+   [
+    4155.080078125,
+    541.0800170898438
+   ],
+   [
+    4323.490234375,
+    2898.89990234375
+   ],
+   [
+    251.0800018310547,
+    3280.139892578125
+   ]
+  ],
+  "area_frac": 0.6821,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.551,
+   "ink_fraction": 0.13887,
+   "long_lines": 6
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2665
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     2106
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124541.png"
+  ],
+  "elapsed_s": 12.46
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124612.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    335.8399963378906,
+    151.25
+   ],
+   [
+    3087.780029296875,
+    234.33999633789062
+   ],
+   [
+    3376.52001953125,
+    4557.52001953125
+   ],
+   [
+    416.4700012207031,
+    4451.509765625
+   ]
+  ],
+  "area_frac": 0.7529,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.664,
+   "ink_fraction": 0.09487,
+   "long_lines": 6
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2322,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124612.png"
+  ],
+  "elapsed_s": 9.4
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260104_124615.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    352.3500061035156,
+    277.1499938964844
+   ],
+   [
+    2973.739990234375,
+    364.9599914550781
+   ],
+   [
+    3256.889892578125,
+    4338.4599609375
+   ],
+   [
+    318.5400085449219,
+    4354.580078125
+   ]
+  ],
+  "area_frac": 0.7083,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.69,
+   "ink_fraction": 0.0998,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2614,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -1.68
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260104_124615.png"
+  ],
+  "elapsed_s": 10.55
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260129_202334.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    369.82000732421875,
+    287.260009765625
+   ],
+   [
+    4547.64013671875,
+    215.1300048828125
+   ],
+   [
+    4137.830078125,
+    3390.199951171875
+   ],
+   [
+    225.30999755859375,
+    3421.47998046875
+   ]
+  ],
+  "area_frac": 0.8016,
+  "rectangularity": 0.9795,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.928,
+   "ink_fraction": 0.0672,
+   "long_lines": 11
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    71,
+    3508,
+    2984
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     10
+    ],
+    "cuts": [
+     1867
+    ]
+   },
+   "deskew_final": 0.97
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260129_202334.png"
+  ],
+  "elapsed_s": 18.75
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260129_202756.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    16.469999313354492,
+    107.0999984741211
+   ],
+   [
+    3365.2099609375,
+    321.3399963378906
+   ],
+   [
+    3070.590087890625,
+    4154.25
+   ],
+   [
+    417.2200012207031,
+    4562.81982421875
+   ]
+  ],
+  "area_frac": 0.7768,
+  "rectangularity": 0.9571,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 2.0,
+   "paper_fraction": 0.928,
+   "ink_fraction": 0.05362,
+   "long_lines": 4
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    51,
+    2283,
+    3427
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 1.55
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260129_202756.png"
+  ],
+  "elapsed_s": 11.91
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260129_202806.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    369.1700134277344,
+    340.6199951171875
+   ],
+   [
+    3248.580078125,
+    769.5700073242188
+   ],
+   [
+    3223.52001953125,
+    3929.429931640625
+   ],
+   [
+    250.02999877929688,
+    4559.509765625
+   ]
+  ],
+  "area_frac": 0.679,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 2.0,
+   "paper_fraction": 0.931,
+   "ink_fraction": 0.05525,
+   "long_lines": 3
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2085,
+    3474
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.66
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260129_202806.png"
+  ],
+  "elapsed_s": 10.62
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260413_233715.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    269.8699951171875,
+    373.4800109863281
+   ],
+   [
+    3399.760009765625,
+    140.3800048828125
+   ],
+   [
+    3236.10009765625,
+    4548.64013671875
+   ],
+   [
+    317.20001220703125,
+    4531.7001953125
+   ]
+  ],
+  "area_frac": 0.8302,
+  "rectangularity": 0.9006,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 2.0,
+   "paper_fraction": 0.962,
+   "ink_fraction": 0.03101,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2480,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    3,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -0.3
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260413_233715.png"
+  ],
+  "elapsed_s": 10.6
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224123.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    284.44000244140625,
+    380.010009765625
+   ],
+   [
+    3017.159912109375,
+    302.5400085449219
+   ],
+   [
+    3309.409912109375,
+    4071.169921875
+   ],
+   [
+    633.7000122070312,
+    4358.3798828125
+   ]
+  ],
+  "area_frac": 0.6515,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.537,
+   "ink_fraction": 0.08676,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    3508,
+    2432
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 2.95
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224123.png"
+  ],
+  "elapsed_s": 13.52
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224210.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    257.6700134277344,
+    358.44000244140625
+   ],
+   [
+    3301.489990234375,
+    171.05999755859375
+   ],
+   [
+    3154.469970703125,
+    4368.47021484375
+   ],
+   [
+    344.3399963378906,
+    4255.080078125
+   ]
+  ],
+  "area_frac": 0.7498,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.693,
+   "ink_fraction": 0.24192,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    9,
+    13,
+    1981,
+    2540
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1527
+    ]
+   },
+   "deskew_final": -3.95
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224210_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224210_p2.png"
+  ],
+  "elapsed_s": 14.06
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224218.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    312.4200134277344,
+    344.3299865722656
+   ],
+   [
+    3374.18994140625,
+    181.6699981689453
+   ],
+   [
+    3115.10009765625,
+    4332.58984375
+   ],
+   [
+    448.2099914550781,
+    4311.240234375
+   ]
+  ],
+  "area_frac": 0.7382,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.673,
+   "ink_fraction": 0.26913,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    104,
+    2569,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 2.98
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224218.png"
+  ],
+  "elapsed_s": 14.0
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224351.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    156.4600067138672,
+    310.05999755859375
+   ],
+   [
+    3471.0,
+    202.88999938964844
+   ],
+   [
+    3121.2900390625,
+    4269.47998046875
+   ],
+   [
+    224.8000030517578,
+    4203.08984375
+   ]
+  ],
+  "area_frac": 0.7798,
+  "rectangularity": 0.9983,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.692,
+   "ink_fraction": 0.21151,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    109,
+    2387,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -8.1
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224351.png"
+  ],
+  "elapsed_s": 13.76
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224356.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    218.9499969482422,
+    244.66000366210938
+   ],
+   [
+    3447.639892578125,
+    229.00999450683594
+   ],
+   [
+    3262.340087890625,
+    4342.259765625
+   ],
+   [
+    153.50999450683594,
+    4264.759765625
+   ]
+  ],
+  "area_frac": 0.824,
+  "rectangularity": 0.9993,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.678,
+   "ink_fraction": 0.20252,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2405,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224356.png"
+  ],
+  "elapsed_s": 15.11
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224359.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    560.1400146484375,
+    162.0399932861328
+   ],
+   [
+    3329.77001953125,
+    249.89999389648438
+   ],
+   [
+    3129.75,
+    4080.419921875
+   ],
+   [
+    214.11000061035156,
+    4583.759765625
+   ]
+  ],
+  "area_frac": 0.7484,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.597,
+   "ink_fraction": 0.24354,
+   "long_lines": 3
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    162,
+    2414,
+    3488
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -3.98
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224359.png"
+  ],
+  "elapsed_s": 13.92
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224404.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    315.010009765625,
+    220.38999938964844
+   ],
+   [
+    3374.300048828125,
+    301.75
+   ],
+   [
+    3205.39990234375,
+    4462.91015625
+   ],
+   [
+    440.94000244140625,
+    4152.02001953125
+   ]
+  ],
+  "area_frac": 0.7361,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.652,
+   "ink_fraction": 0.20003,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    42,
+    0,
+    2476,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -8.19
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224404.png"
+  ],
+  "elapsed_s": 12.8
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224412.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    574.1199951171875,
+    267.2799987792969
+   ],
+   [
+    3381.52001953125,
+    338.760009765625
+   ],
+   [
+    3087.590087890625,
+    4367.31982421875
+   ],
+   [
+    218.63999938964844,
+    4451.419921875
+   ]
+  ],
+  "area_frac": 0.7339,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.582,
+   "ink_fraction": 0.18893,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    149,
+    0,
+    3508,
+    2192
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    3,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     1720
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224412.png"
+  ],
+  "elapsed_s": 14.7
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224416.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    320.1700134277344,
+    324.79998779296875
+   ],
+   [
+    3366.659912109375,
+    126.77999877929688
+   ],
+   [
+    3219.97998046875,
+    4257.33984375
+   ],
+   [
+    180.61000061035156,
+    4614.2998046875
+   ]
+  ],
+  "area_frac": 0.8002,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.523,
+   "ink_fraction": 0.15297,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1766,
+    2211
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1742
+    ]
+   },
+   "deskew_final": 1.09
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224416_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224416_p2.png"
+  ],
+  "elapsed_s": 18.84
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224418.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    272.1600036621094,
+    362.9599914550781
+   ],
+   [
+    3251.93994140625,
+    157.91000366210938
+   ],
+   [
+    3170.0400390625,
+    4166.7998046875
+   ],
+   [
+    86.95999908447266,
+    4117.5400390625
+   ]
+  ],
+  "area_frac": 0.7289,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.675,
+   "ink_fraction": 0.16386,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2304,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224418.png"
+  ],
+  "elapsed_s": 18.25
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224427.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    290.2799987792969,
+    376.44000244140625
+   ],
+   [
+    3386.77001953125,
+    527.8699951171875
+   ],
+   [
+    3168.77001953125,
+    4115.47021484375
+   ],
+   [
+    86.5199966430664,
+    4082.409912109375
+   ]
+  ],
+  "area_frac": 0.6974,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.661,
+   "ink_fraction": 0.20926,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    3453,
+    2291
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -6.45
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224427.png"
+  ],
+  "elapsed_s": 12.36
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224440.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    227.77999877929688,
+    460.70001220703125
+   ],
+   [
+    3398.090087890625,
+    135.52000427246094
+   ],
+   [
+    3147.929931640625,
+    4048.139892578125
+   ],
+   [
+    202.80999755859375,
+    4120.419921875
+   ]
+  ],
+  "area_frac": 0.7211,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.673,
+   "ink_fraction": 0.20259,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2247,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 9.61
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224440.png"
+  ],
+  "elapsed_s": 14.01
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224449.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    236.0800018310547,
+    235.75999450683594
+   ],
+   [
+    2980.60009765625,
+    435.6499938964844
+   ],
+   [
+    3144.02001953125,
+    4465.169921875
+   ],
+   [
+    605.239990234375,
+    4348.72998046875
+   ]
+  ],
+  "area_frac": 0.6837,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.515,
+   "ink_fraction": 0.20134,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    42,
+    134,
+    3508,
+    2474
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     1563
+    ]
+   },
+   "deskew_final": -11.06
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224449.png"
+  ],
+  "elapsed_s": 12.42
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224457.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    222.42999267578125,
+    365.17999267578125
+   ],
+   [
+    3329.820068359375,
+    274.04998779296875
+   ],
+   [
+    3101.52001953125,
+    4510.58984375
+   ],
+   [
+    130.1199951171875,
+    3841.949951171875
+   ]
+  ],
+  "area_frac": 0.7424,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.609,
+   "ink_fraction": 0.21352,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    89,
+    3497,
+    2530
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     5
+    ],
+    "cuts": [
+     2020
+    ]
+   },
+   "deskew_final": -4.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224457.png"
+  ],
+  "elapsed_s": 11.39
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224505.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    207.57000732421875,
+    255.1699981689453
+   ],
+   [
+    3275.030029296875,
+    102.05000305175781
+   ],
+   [
+    3308.969970703125,
+    4271.27001953125
+   ],
+   [
+    483.7799987792969,
+    4384.4501953125
+   ]
+  ],
+  "area_frac": 0.7608,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.619,
+   "ink_fraction": 0.21216,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2477
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     7
+    ],
+    "cuts": [
+     2143
+    ]
+   },
+   "deskew_final": -6.58
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224505.png"
+  ],
+  "elapsed_s": 12.29
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224508.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    266.6300048828125,
+    231.4199981689453
+   ],
+   [
+    3331.169921875,
+    129.55999755859375
+   ],
+   [
+    3246.570068359375,
+    4200.58984375
+   ],
+   [
+    260.3500061035156,
+    4355.990234375
+   ]
+  ],
+  "area_frac": 0.7625,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.57,
+   "ink_fraction": 0.23279,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    38,
+    0,
+    3508,
+    2353
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224508.png"
+  ],
+  "elapsed_s": 13.38
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224512.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    182.27000427246094,
+    311.8999938964844
+   ],
+   [
+    3220.260009765625,
+    191.88999938964844
+   ],
+   [
+    3198.320068359375,
+    4348.27978515625
+   ],
+   [
+    195.55999755859375,
+    4424.3701171875
+   ]
+  ],
+  "area_frac": 0.7881,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.604,
+   "ink_fraction": 0.1762,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2346,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.48
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224512.png"
+  ],
+  "elapsed_s": 13.3
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224517.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    226.36000061035156,
+    226.86000061035156
+   ],
+   [
+    3362.7099609375,
+    138.02999877929688
+   ],
+   [
+    3278.47998046875,
+    4041.070068359375
+   ],
+   [
+    316.4200134277344,
+    4209.02978515625
+   ]
+  ],
+  "area_frac": 0.7447,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.672,
+   "ink_fraction": 0.20226,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    26,
+    3508,
+    2538
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     6
+    ],
+    "cuts": [
+     1576
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224517.png"
+  ],
+  "elapsed_s": 12.88
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224522.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    292.3999938964844,
+    220.16000366210938
+   ],
+   [
+    3316.030029296875,
+    194.0
+   ],
+   [
+    3277.6201171875,
+    4398.3798828125
+   ],
+   [
+    85.56999969482422,
+    4456.64990234375
+   ]
+  ],
+  "area_frac": 0.803,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.551,
+   "ink_fraction": 0.18612,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    3508,
+    2369
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     1600
+    ]
+   },
+   "deskew_final": -1.39
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224522.png"
+  ],
+  "elapsed_s": 10.15
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224543.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    286.5,
+    234.47000122070312
+   ],
+   [
+    3365.56005859375,
+    363.8599853515625
+   ],
+   [
+    3158.60009765625,
+    4492.0498046875
+   ],
+   [
+    587.4400024414062,
+    4353.5498046875
+   ]
+  ],
+  "area_frac": 0.7212,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.738,
+   "ink_fraction": 0.09248,
+   "long_lines": 6
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2401,
+    3216
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.95
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224543.png"
+  ],
+  "elapsed_s": 14.71
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224547.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    451.6099853515625,
+    228.2100067138672
+   ],
+   [
+    3327.60009765625,
+    199.50999450683594
+   ],
+   [
+    3157.60009765625,
+    4559.1298828125
+   ],
+   [
+    622.5999755859375,
+    4310.7099609375
+   ]
+  ],
+  "area_frac": 0.7167,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.783,
+   "ink_fraction": 0.10863,
+   "long_lines": 15
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2468,
+    2465
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -0.46
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224547.png"
+  ],
+  "elapsed_s": 17.09
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224551.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    529.9299926757812,
+    179.41000366210938
+   ],
+   [
+    3283.010009765625,
+    366.3500061035156
+   ],
+   [
+    3134.81005859375,
+    4455.2099609375
+   ],
+   [
+    538.8699951171875,
+    4516.4501953125
+   ]
+  ],
+  "area_frac": 0.7246,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.741,
+   "ink_fraction": 0.09486,
+   "long_lines": 13
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2229,
+    3195
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -2.38
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224551.png"
+  ],
+  "elapsed_s": 14.58
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224555.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    543.739990234375,
+    34.81999969482422
+   ],
+   [
+    3267.60009765625,
+    250.83999633789062
+   ],
+   [
+    3042.5400390625,
+    4388.22021484375
+   ],
+   [
+    450.0899963378906,
+    4427.1298828125
+   ]
+  ],
+  "area_frac": 0.6978,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.668,
+   "ink_fraction": 0.13033,
+   "long_lines": 13
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2343,
+    2516
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    2
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -3.46
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224555.png"
+  ],
+  "elapsed_s": 10.43
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224559.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    256.30999755859375,
+    469.8900146484375
+   ],
+   [
+    3354.510009765625,
+    275.4700012207031
+   ],
+   [
+    3049.0400390625,
+    4157.1298828125
+   ],
+   [
+    359.54998779296875,
+    4358.18994140625
+   ]
+  ],
+  "area_frac": 0.7001,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.675,
+   "ink_fraction": 0.10276,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2615,
+    2982
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 7.15
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224559.png"
+  ],
+  "elapsed_s": 9.26
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224602.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    430.95001220703125,
+    67.91999816894531
+   ],
+   [
+    3248.469970703125,
+    225.92999267578125
+   ],
+   [
+    2550.72998046875,
+    4533.97021484375
+   ],
+   [
+    234.00999450683594,
+    4128.18994140625
+   ]
+  ],
+  "area_frac": 0.6814,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.82,
+   "ink_fraction": 0.0981,
+   "long_lines": 27
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    91,
+    2326,
+    2496
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -6.95
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224602.png"
+  ],
+  "elapsed_s": 20.72
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224606.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    304.9800109863281,
+    45.599998474121094
+   ],
+   [
+    3235.56005859375,
+    356.8800048828125
+   ],
+   [
+    2938.93994140625,
+    4442.18017578125
+   ],
+   [
+    331.9700012207031,
+    4448.89013671875
+   ]
+  ],
+  "area_frac": 0.7596,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.715,
+   "ink_fraction": 0.1308,
+   "long_lines": 9
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    38,
+    2326,
+    2555
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224606.png"
+  ],
+  "elapsed_s": 9.36
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224611.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    180.9600067138672,
+    61.380001068115234
+   ],
+   [
+    3285.840087890625,
+    305.5400085449219
+   ],
+   [
+    3166.820068359375,
+    4212.72998046875
+   ],
+   [
+    306.3900146484375,
+    4459.06005859375
+   ]
+  ],
+  "area_frac": 0.7714,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.719,
+   "ink_fraction": 0.0951,
+   "long_lines": 25
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2527,
+    3049
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -1.81
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224611.png"
+  ],
+  "elapsed_s": 9.69
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224615.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    173.55999755859375,
+    140.80999755859375
+   ],
+   [
+    3413.75,
+    176.89999389648438
+   ],
+   [
+    3088.1201171875,
+    4400.47998046875
+   ],
+   [
+    289.3699951171875,
+    4477.02001953125
+   ]
+  ],
+  "area_frac": 0.785,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.699,
+   "ink_fraction": 0.11479,
+   "long_lines": 9
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2471,
+    3211
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    1
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 4.82
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224615.png"
+  ],
+  "elapsed_s": 9.3
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224619.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    210.80999755859375,
+    242.27000427246094
+   ],
+   [
+    3471.0,
+    319.82000732421875
+   ],
+   [
+    3154.969970703125,
+    4460.72998046875
+   ],
+   [
+    354.3299865722656,
+    4373.5
+   ]
+  ],
+  "area_frac": 0.7623,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.747,
+   "ink_fraction": 0.10948,
+   "long_lines": 22
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2567,
+    3384
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -2.97
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224619.png"
+  ],
+  "elapsed_s": 8.38
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224625.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    435.6700134277344,
+    135.8800048828125
+   ],
+   [
+    3293.969970703125,
+    468.1499938964844
+   ],
+   [
+    2976.489990234375,
+    4445.39013671875
+   ],
+   [
+    256.2300109863281,
+    4492.18017578125
+   ]
+  ],
+  "area_frac": 0.7356,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.698,
+   "ink_fraction": 0.16694,
+   "long_lines": 22
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2524,
+    2843
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     14
+    ],
+    "cuts": [
+     1170
+    ]
+   },
+   "deskew_final": 3.99
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224625.png"
+  ],
+  "elapsed_s": 8.47
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224629.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    78.05000305175781,
+    314.0899963378906
+   ],
+   [
+    3007.080078125,
+    311.82000732421875
+   ],
+   [
+    3192.340087890625,
+    4279.5498046875
+   ],
+   [
+    209.8699951171875,
+    4528.0
+   ]
+  ],
+  "area_frac": 0.7468,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.707,
+   "ink_fraction": 0.10184,
+   "long_lines": 29
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2537,
+    3129
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.69
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224629.png"
+  ],
+  "elapsed_s": 8.94
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224633.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    395.4599914550781,
+    52.380001068115234
+   ],
+   [
+    3316.02001953125,
+    148.0399932861328
+   ],
+   [
+    3102.590087890625,
+    4307.27001953125
+   ],
+   [
+    263.6199951171875,
+    4205.39013671875
+   ]
+  ],
+  "area_frac": 0.7858,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.657,
+   "ink_fraction": 0.10335,
+   "long_lines": 22
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2430,
+    2982
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 1.96
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224633.png"
+  ],
+  "elapsed_s": 8.15
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224637.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    203.2899932861328,
+    141.4600067138672
+   ],
+   [
+    3444.429931640625,
+    652.260009765625
+   ],
+   [
+    3112.02001953125,
+    4179.72998046875
+   ],
+   [
+    276.82000732421875,
+    4431.169921875
+   ]
+  ],
+  "area_frac": 0.7373,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.783,
+   "ink_fraction": 0.14223,
+   "long_lines": 7
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2482,
+    3153
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224637.png"
+  ],
+  "elapsed_s": 8.5
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224643.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    227.44000244140625,
+    216.6999969482422
+   ],
+   [
+    3285.89990234375,
+    220.4199981689453
+   ],
+   [
+    3459.360107421875,
+    4287.35009765625
+   ],
+   [
+    142.17999267578125,
+    4246.7998046875
+   ]
+  ],
+  "area_frac": 0.7953,
+  "rectangularity": 0.9729,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.79,
+   "ink_fraction": 0.10549,
+   "long_lines": 15
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2465,
+    3176
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 1.01
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224643.png"
+  ],
+  "elapsed_s": 8.9
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224646.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    35.459999084472656,
+    140.10000610351562
+   ],
+   [
+    3447.81005859375,
+    141.77999877929688
+   ],
+   [
+    3110.10009765625,
+    4212.68994140625
+   ],
+   [
+    220.86000061035156,
+    4508.10986328125
+   ]
+  ],
+  "area_frac": 0.8069,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.738,
+   "ink_fraction": 0.14139,
+   "long_lines": 27
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2465,
+    3162
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -2.95
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224646.png"
+  ],
+  "elapsed_s": 9.22
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224649.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    71.19999694824219,
+    196.1699981689453
+   ],
+   [
+    3310.2099609375,
+    179.2100067138672
+   ],
+   [
+    3337.590087890625,
+    4307.10009765625
+   ],
+   [
+    182.22000122070312,
+    4184.47998046875
+   ]
+  ],
+  "area_frac": 0.8064,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.771,
+   "ink_fraction": 0.11995,
+   "long_lines": 22
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2465,
+    3125
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224649.png"
+  ],
+  "elapsed_s": 7.74
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224652.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    96.94000244140625,
+    448.8500061035156
+   ],
+   [
+    2883.159912109375,
+    187.99000549316406
+   ],
+   [
+    2962.590087890625,
+    4289.2099609375
+   ],
+   [
+    152.0500030517578,
+    4258.10986328125
+   ]
+  ],
+  "area_frac": 0.7071,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.801,
+   "ink_fraction": 0.11709,
+   "long_lines": 3
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2482,
+    2685
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -7.33
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224652.png"
+  ],
+  "elapsed_s": 11.42
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224655.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    392.010009765625,
+    301.6300048828125
+   ],
+   [
+    3363.14990234375,
+    172.16000366210938
+   ],
+   [
+    3323.52001953125,
+    4361.9501953125
+   ],
+   [
+    223.61000061035156,
+    4359.669921875
+   ]
+  ],
+  "area_frac": 0.7651,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.78,
+   "ink_fraction": 0.10764,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2610,
+    3347
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    1
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 1.11
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224655.png"
+  ],
+  "elapsed_s": 10.83
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224658.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    491.5,
+    308.7099914550781
+   ],
+   [
+    3314.06005859375,
+    165.25999450683594
+   ],
+   [
+    3199.760009765625,
+    4336.31005859375
+   ],
+   [
+    142.5399932861328,
+    4102.1298828125
+   ]
+  ],
+  "area_frac": 0.7285,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.853,
+   "ink_fraction": 0.10877,
+   "long_lines": 10
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2586,
+    2811
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    1
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 4.46
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224658.png"
+  ],
+  "elapsed_s": 12.78
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224702.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    482.2300109863281,
+    198.82000732421875
+   ],
+   [
+    3432.5,
+    364.0299987792969
+   ],
+   [
+    2949.969970703125,
+    4516.0400390625
+   ],
+   [
+    247.58999633789062,
+    4181.39990234375
+   ]
+  ],
+  "area_frac": 0.6961,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.82,
+   "ink_fraction": 0.09026,
+   "long_lines": 4
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2586,
+    2806
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    2
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.41
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224702.png"
+  ],
+  "elapsed_s": 14.52
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224707.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    345.6400146484375,
+    596.3300170898438
+   ],
+   [
+    3137.840087890625,
+    246.63999938964844
+   ],
+   [
+    3050.070068359375,
+    4365.31005859375
+   ],
+   [
+    323.79998779296875,
+    4595.43994140625
+   ]
+  ],
+  "area_frac": 0.6912,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.745,
+   "ink_fraction": 0.10277,
+   "long_lines": 26
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2398,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -4.39
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224707.png"
+  ],
+  "elapsed_s": 9.31
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224716.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    60.5,
+    211.3300018310547
+   ],
+   [
+    3424.389892578125,
+    249.52000427246094
+   ],
+   [
+    3067.4599609375,
+    4296.35009765625
+   ],
+   [
+    315.1199951171875,
+    4241.83984375
+   ]
+  ],
+  "area_frac": 0.7671,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.799,
+   "ink_fraction": 0.11724,
+   "long_lines": 11
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2586,
+    2794
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 6.28
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224716.png"
+  ],
+  "elapsed_s": 9.87
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224719.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    122.87999725341797,
+    259.44000244140625
+   ],
+   [
+    3273.739990234375,
+    357.6600036621094
+   ],
+   [
+    3034.909912109375,
+    4443.27978515625
+   ],
+   [
+    284.0,
+    4115.3798828125
+   ]
+  ],
+  "area_frac": 0.746,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.806,
+   "ink_fraction": 0.10929,
+   "long_lines": 13
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    109,
+    2628,
+    2822
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224719.png"
+  ],
+  "elapsed_s": 16.0
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224725.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    265.4700012207031,
+    327.760009765625
+   ],
+   [
+    3312.89990234375,
+    333.79998779296875
+   ],
+   [
+    3072.43994140625,
+    4279.259765625
+   ],
+   [
+    320.6600036621094,
+    4302.31005859375
+   ]
+  ],
+  "area_frac": 0.7118,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.795,
+   "ink_fraction": 0.11934,
+   "long_lines": 17
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2649,
+    2806
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.45
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224725.png"
+  ],
+  "elapsed_s": 9.97
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224729.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    297.0400085449219,
+    268.5199890136719
+   ],
+   [
+    3322.820068359375,
+    254.97999572753906
+   ],
+   [
+    3398.820068359375,
+    4182.47998046875
+   ],
+   [
+    352.7300109863281,
+    4375.509765625
+   ]
+  ],
+  "area_frac": 0.7567,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.778,
+   "ink_fraction": 0.11454,
+   "long_lines": 14
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2653,
+    3446
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224729.png"
+  ],
+  "elapsed_s": 7.33
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224731.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    383.2300109863281,
+    401.7200012207031
+   ],
+   [
+    3239.2900390625,
+    203.9499969482422
+   ],
+   [
+    3147.27001953125,
+    4518.580078125
+   ],
+   [
+    230.3300018310547,
+    4484.85009765625
+   ]
+  ],
+  "area_frac": 0.7549,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.791,
+   "ink_fraction": 0.10173,
+   "long_lines": 27
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2413,
+    2982
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -2.51
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224731.png"
+  ],
+  "elapsed_s": 9.69
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224735.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    518.97998046875,
+    353.1700134277344
+   ],
+   [
+    3286.8701171875,
+    221.52000427246094
+   ],
+   [
+    2877.090087890625,
+    4470.89990234375
+   ],
+   [
+    0.0,
+    4384.14013671875
+   ]
+  ],
+  "area_frac": 0.7289,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.757,
+   "ink_fraction": 0.10354,
+   "long_lines": 27
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2687,
+    2826
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224735.png"
+  ],
+  "elapsed_s": 13.02
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_224741.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    200.5500030517578,
+    228.25999450683594
+   ],
+   [
+    3429.219970703125,
+    244.91000366210938
+   ],
+   [
+    2991.889892578125,
+    4527.85986328125
+   ],
+   [
+    206.64999389648438,
+    4461.2099609375
+   ]
+  ],
+  "area_frac": 0.7941,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.781,
+   "ink_fraction": 0.13549,
+   "long_lines": 23
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2503,
+    3088
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 4.87
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_224741.png"
+  ],
+  "elapsed_s": 9.67
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225025.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    386.5799865722656,
+    162.02000427246094
+   ],
+   [
+    3411.8701171875,
+    316.7099914550781
+   ],
+   [
+    3098.22998046875,
+    4376.10009765625
+   ],
+   [
+    95.1500015258789,
+    4172.56982421875
+   ]
+  ],
+  "area_frac": 0.7672,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.711,
+   "ink_fraction": 0.11596,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    112,
+    371,
+    1796,
+    2105
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1712
+    ]
+   },
+   "deskew_final": 1.48
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225025_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225025_p2.png"
+  ],
+  "elapsed_s": 12.03
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225029.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    206.94000244140625,
+    377.8500061035156
+   ],
+   [
+    3392.860107421875,
+    591.530029296875
+   ],
+   [
+    3200.830078125,
+    4432.10009765625
+   ],
+   [
+    147.07000732421875,
+    4263.5498046875
+   ]
+  ],
+  "area_frac": 0.733,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.796,
+   "ink_fraction": 0.131,
+   "long_lines": 4
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    9,
+    305,
+    3508,
+    2213
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     7
+    ],
+    "cuts": [
+     1588
+    ]
+   },
+   "deskew_final": -0.45
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225029.png"
+  ],
+  "elapsed_s": 13.24
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225038.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    351.3399963378906,
+    151.9199981689453
+   ],
+   [
+    4509.77001953125,
+    64.48999786376953
+   ],
+   [
+    4493.14013671875,
+    3350.260009765625
+   ],
+   [
+    511.69000244140625,
+    3348.669921875
+   ]
+  ],
+  "area_frac": 0.8062,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.712,
+   "ink_fraction": 0.12624,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    3508,
+    2376
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     7
+    ],
+    "cuts": [
+     1422
+    ]
+   },
+   "deskew_final": 5.57
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225038.png"
+  ],
+  "elapsed_s": 12.6
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225042.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    392.17999267578125,
+    422.5400085449219
+   ],
+   [
+    4430.06005859375,
+    36.040000915527344
+   ],
+   [
+    4570.5498046875,
+    3460.97998046875
+   ],
+   [
+    490.0,
+    3339.2099609375
+   ]
+  ],
+  "area_frac": 0.809,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.777,
+   "ink_fraction": 0.10303,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    168,
+    0,
+    3508,
+    2325
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     1985
+    ]
+   },
+   "deskew_final": -6.14
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225042.png"
+  ],
+  "elapsed_s": 13.49
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225045.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    320.5299987792969,
+    221.5800018310547
+   ],
+   [
+    4347.72021484375,
+    85.95999908447266
+   ],
+   [
+    4594.0,
+    3415.43994140625
+   ],
+   [
+    543.5399780273438,
+    3409.719970703125
+   ]
+  ],
+  "area_frac": 0.8092,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.737,
+   "ink_fraction": 0.13547,
+   "long_lines": 6
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1468,
+    1847
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1782
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225045_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225045_p2.png"
+  ],
+  "elapsed_s": 10.6
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225048.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    285.510009765625,
+    218.2899932861328
+   ],
+   [
+    4231.47998046875,
+    120.7300033569336
+   ],
+   [
+    4477.97998046875,
+    3366.85009765625
+   ],
+   [
+    397.0899963378906,
+    3285.85009765625
+   ]
+  ],
+  "area_frac": 0.7928,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.73,
+   "ink_fraction": 0.09046,
+   "long_lines": 4
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    191,
+    1520,
+    2053
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    4
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1988
+    ]
+   },
+   "deskew_final": -0.4
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225048_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225048_p2.png"
+  ],
+  "elapsed_s": 16.1
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225057.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    211.41000366210938,
+    237.2899932861328
+   ],
+   [
+    4371.41015625,
+    161.08999633789062
+   ],
+   [
+    4522.22998046875,
+    3427.169921875
+   ],
+   [
+    599.2999877929688,
+    3314.739990234375
+   ]
+  ],
+  "area_frac": 0.8124,
+  "rectangularity": 0.9809,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.894,
+   "ink_fraction": 0.09862,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2208
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     8,
+     6
+    ],
+    "cuts": [
+     1357,
+     2400
+    ]
+   },
+   "deskew_final": 3.8
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225057.png"
+  ],
+  "elapsed_s": 9.51
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225101.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    186.24000549316406,
+    251.88999938964844
+   ],
+   [
+    4388.25,
+    188.82000732421875
+   ],
+   [
+    4467.490234375,
+    3386.4599609375
+   ],
+   [
+    520.9299926757812,
+    3404.830078125
+   ]
+  ],
+  "area_frac": 0.81,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.846,
+   "ink_fraction": 0.1029,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1417,
+    1875
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    1,
+    1
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     2091
+    ]
+   },
+   "deskew_final": -2.83
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225101_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225101_p2.png"
+  ],
+  "elapsed_s": 16.68
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225112.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    335.3699951171875,
+    201.74000549316406
+   ],
+   [
+    4395.81982421875,
+    243.33999633789062
+   ],
+   [
+    4487.43994140625,
+    3410.89990234375
+   ],
+   [
+    427.7900085449219,
+    3393.0400390625
+   ]
+  ],
+  "area_frac": 0.7966,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.807,
+   "ink_fraction": 0.10371,
+   "long_lines": 6
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1972,
+    2336
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1536
+    ]
+   },
+   "deskew_final": -0.49
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225112_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225112_p2.png"
+  ],
+  "elapsed_s": 13.24
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225125.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    467.010009765625,
+    146.80999755859375
+   ],
+   [
+    4376.91015625,
+    185.91000366210938
+   ],
+   [
+    4118.41015625,
+    3371.1298828125
+   ],
+   [
+    200.8000030517578,
+    3210.02001953125
+   ]
+  ],
+  "area_frac": 0.7847,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.763,
+   "ink_fraction": 0.11298,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    13,
+    941,
+    1666
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0,
+     0
+    ],
+    "cuts": [
+     1498,
+     2567
+    ]
+   },
+   "deskew_final": 3.15
+  },
+  "route": "",
+  "pages": 3,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225125_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225125_p2.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225125_p3.png"
+  ],
+  "elapsed_s": 14.22
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225128.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    496.1099853515625,
+    159.13999938964844
+   ],
+   [
+    4541.5400390625,
+    117.94999694824219
+   ],
+   [
+    4290.89990234375,
+    3351.43994140625
+   ],
+   [
+    296.5400085449219,
+    3261.449951171875
+   ]
+  ],
+  "area_frac": 0.8061,
+  "rectangularity": 0.9962,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.819,
+   "ink_fraction": 0.1086,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    121,
+    1435,
+    1759
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     2073
+    ]
+   },
+   "deskew_final": 8.58
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225128_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225128_p2.png"
+  ],
+  "elapsed_s": 13.96
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225234.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    428.6199951171875,
+    237.88999938964844
+   ],
+   [
+    3445.139892578125,
+    254.80999755859375
+   ],
+   [
+    3394.780029296875,
+    4327.47021484375
+   ],
+   [
+    207.55999755859375,
+    4512.06005859375
+   ]
+  ],
+  "area_frac": 0.7881,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.769,
+   "ink_fraction": 0.20363,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1821,
+    1945
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1687
+    ]
+   },
+   "deskew_final": -3.01
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225234_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225234_p2.png"
+  ],
+  "elapsed_s": 11.69
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225242.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    440.489990234375,
+    260.44000244140625
+   ],
+   [
+    3435.5,
+    323.92999267578125
+   ],
+   [
+    3184.340087890625,
+    4357.240234375
+   ],
+   [
+    181.91000366210938,
+    4423.6201171875
+   ]
+  ],
+  "area_frac": 0.7395,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.661,
+   "ink_fraction": 0.25867,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    409,
+    0,
+    3508,
+    2485
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     4
+    ],
+    "cuts": [
+     1420
+    ]
+   },
+   "deskew_final": 0.37
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225242.png"
+  ],
+  "elapsed_s": 10.59
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225246.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    418.3299865722656,
+    323.8699951171875
+   ],
+   [
+    3365.47998046875,
+    349.0899963378906
+   ],
+   [
+    3282.179931640625,
+    4401.25
+   ],
+   [
+    187.25999450683594,
+    4375.72021484375
+   ]
+  ],
+  "area_frac": 0.7644,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.692,
+   "ink_fraction": 0.18574,
+   "long_lines": 13
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    302,
+    0,
+    2015,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -3.97
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225246.png"
+  ],
+  "elapsed_s": 9.71
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225252.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    476.5400085449219,
+    268.57000732421875
+   ],
+   [
+    3372.530029296875,
+    746.1099853515625
+   ],
+   [
+    3404.47998046875,
+    4354.9501953125
+   ],
+   [
+    192.05999755859375,
+    4317.10009765625
+   ]
+  ],
+  "area_frac": 0.7212,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.722,
+   "ink_fraction": 0.18938,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    15,
+    0,
+    1930,
+    3325
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    1,
+    2
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 2.71
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225252.png"
+  ],
+  "elapsed_s": 10.75
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225300.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    273.94000244140625,
+    191.8000030517578
+   ],
+   [
+    3404.639892578125,
+    731.760009765625
+   ],
+   [
+    3431.070068359375,
+    4448.740234375
+   ],
+   [
+    112.02999877929688,
+    4313.89990234375
+   ]
+  ],
+  "area_frac": 0.7738,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.711,
+   "ink_fraction": 0.19297,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    357,
+    0,
+    3508,
+    1945
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     2
+    ],
+    "cuts": [
+     2076
+    ]
+   },
+   "deskew_final": -5.83
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225300.png"
+  ],
+  "elapsed_s": 10.29
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225304.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    258.44000244140625,
+    285.0400085449219
+   ],
+   [
+    3432.31005859375,
+    673.489990234375
+   ],
+   [
+    3354.989990234375,
+    4494.64013671875
+   ],
+   [
+    202.61000061035156,
+    4363.330078125
+   ]
+  ],
+  "area_frac": 0.7686,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.728,
+   "ink_fraction": 0.13837,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1405,
+    1984
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     2103
+    ]
+   },
+   "deskew_final": -1.71
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225304_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225304_p2.png"
+  ],
+  "elapsed_s": 11.61
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225311.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    166.9499969482422,
+    396.8399963378906
+   ],
+   [
+    3423.64990234375,
+    169.13999938964844
+   ],
+   [
+    3402.77001953125,
+    4400.7900390625
+   ],
+   [
+    174.44000244140625,
+    4360.5
+   ]
+  ],
+  "area_frac": 0.8118,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.672,
+   "ink_fraction": 0.19367,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1579,
+    1933
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1929
+    ]
+   },
+   "deskew_final": 9.53
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225311_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225311_p2.png"
+  ],
+  "elapsed_s": 12.39
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225318.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    220.83999633789062,
+    251.7899932861328
+   ],
+   [
+    3343.6201171875,
+    133.47000122070312
+   ],
+   [
+    3448.110107421875,
+    4384.4599609375
+   ],
+   [
+    233.10000610351562,
+    4341.97021484375
+   ]
+  ],
+  "area_frac": 0.8182,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.723,
+   "ink_fraction": 0.1446,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    67,
+    0,
+    1832,
+    2666
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1676
+    ]
+   },
+   "deskew_final": 2.55
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225318_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225318_p2.png"
+  ],
+  "elapsed_s": 14.15
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225326.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    170.39999389648438,
+    233.1199951171875
+   ],
+   [
+    3351.929931640625,
+    107.11000061035156
+   ],
+   [
+    3442.449951171875,
+    4416.990234375
+   ],
+   [
+    151.57000732421875,
+    4386.81005859375
+   ]
+  ],
+  "area_frac": 0.8503,
+  "rectangularity": 0.9703,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.742,
+   "ink_fraction": 0.15261,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    91,
+    0,
+    1930,
+    2065
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    1
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1578
+    ]
+   },
+   "deskew_final": 1.7
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225326_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225326_p2.png"
+  ],
+  "elapsed_s": 15.92
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225334.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    305.82000732421875,
+    362.57000732421875
+   ],
+   [
+    3428.139892578125,
+    40.31999969482422
+   ],
+   [
+    2942.31005859375,
+    4623.0
+   ],
+   [
+    140.24000549316406,
+    4436.52978515625
+   ]
+  ],
+  "area_frac": 0.7926,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.725,
+   "ink_fraction": 0.1411,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2180
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    3,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     1,
+     0
+    ],
+    "cuts": [
+     1217,
+     2115
+    ]
+   },
+   "deskew_final": 4.46
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225334.png"
+  ],
+  "elapsed_s": 9.81
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225339.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    204.7899932861328,
+    427.739990234375
+   ],
+   [
+    3404.639892578125,
+    0.0
+   ],
+   [
+    3388.840087890625,
+    4550.06982421875
+   ],
+   [
+    160.55999755859375,
+    4384.240234375
+   ]
+  ],
+  "area_frac": 0.83,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.706,
+   "ink_fraction": 0.13278,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1874,
+    2096
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     4
+    ],
+    "cuts": [
+     943
+    ]
+   },
+   "deskew_final": -0.53
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225339.png"
+  ],
+  "elapsed_s": 7.13
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225343.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    176.2100067138672,
+    279.2799987792969
+   ],
+   [
+    3258.5400390625,
+    59.95000076293945
+   ],
+   [
+    3401.3701171875,
+    4518.7900390625
+   ],
+   [
+    220.74000549316406,
+    4364.56982421875
+   ]
+  ],
+  "area_frac": 0.8282,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.654,
+   "ink_fraction": 0.14596,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    50,
+    168,
+    2074,
+    2575
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1434
+    ]
+   },
+   "deskew_final": -3.5
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225343_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225343_p2.png"
+  ],
+  "elapsed_s": 15.29
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225346.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    186.08999633789062,
+    399.0299987792969
+   ],
+   [
+    3411.429931640625,
+    88.88999938964844
+   ],
+   [
+    3414.699951171875,
+    4561.39990234375
+   ],
+   [
+    197.44000244140625,
+    4366.91015625
+   ]
+  ],
+  "area_frac": 0.8271,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.705,
+   "ink_fraction": 0.19703,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    58,
+    1878,
+    2079
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     1
+    ],
+    "cuts": [
+     830
+    ]
+   },
+   "deskew_final": 5.21
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225346.png"
+  ],
+  "elapsed_s": 8.61
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225350.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    456.8399963378906,
+    227.72000122070312
+   ],
+   [
+    3407.679931640625,
+    116.44000244140625
+   ],
+   [
+    3375.219970703125,
+    4520.990234375
+   ],
+   [
+    250.32000732421875,
+    4410.7900390625
+   ]
+  ],
+  "area_frac": 0.8199,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.594,
+   "ink_fraction": 0.12739,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1912,
+    1768
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     1
+    ],
+    "cuts": [
+     1131
+    ]
+   },
+   "deskew_final": -3.28
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225350.png"
+  ],
+  "elapsed_s": 5.83
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225358.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    417.8599853515625,
+    188.58999633789062
+   ],
+   [
+    3384.719970703125,
+    131.47000122070312
+   ],
+   [
+    3341.2099609375,
+    4384.27001953125
+   ],
+   [
+    246.42999267578125,
+    4336.68017578125
+   ]
+  ],
+  "area_frac": 0.793,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.731,
+   "ink_fraction": 0.13001,
+   "long_lines": 6
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    878,
+    2142
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1004
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225358_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225358_p2.png"
+  ],
+  "elapsed_s": 7.93
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225419.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    258.2799987792969,
+    134.5
+   ],
+   [
+    3294.090087890625,
+    264.32000732421875
+   ],
+   [
+    3427.800048828125,
+    4181.1298828125
+   ],
+   [
+    208.30999755859375,
+    4434.919921875
+   ]
+  ],
+  "area_frac": 0.7748,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.751,
+   "ink_fraction": 0.1824,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1962,
+    3493
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    1,
+    2
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225419.png"
+  ],
+  "elapsed_s": 9.77
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225430.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    231.97000122070312,
+    412.1000061035156
+   ],
+   [
+    3356.93994140625,
+    273.3299865722656
+   ],
+   [
+    3281.719970703125,
+    4392.5400390625
+   ],
+   [
+    203.9600067138672,
+    4359.419921875
+   ]
+  ],
+  "area_frac": 0.7707,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.647,
+   "ink_fraction": 0.13191,
+   "long_lines": 17
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    148,
+    1715,
+    2699
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    1,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1793
+    ]
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225430_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225430_p2.png"
+  ],
+  "elapsed_s": 18.73
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225556.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    272.54998779296875,
+    269.8699951171875
+   ],
+   [
+    3422.9599609375,
+    309.69000244140625
+   ],
+   [
+    3140.340087890625,
+    4337.52978515625
+   ],
+   [
+    153.47999572753906,
+    4385.3701171875
+   ]
+  ],
+  "area_frac": 0.7575,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.701,
+   "ink_fraction": 0.15968,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1775,
+    2368
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "quad",
+   "cut_lines": [
+    2,
+    1
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1724
+    ]
+   },
+   "deskew_final": -2.88
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225556_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225556_p2.png"
+  ],
+  "elapsed_s": 12.83
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225606.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    454.1300048828125,
+    260.5899963378906
+   ],
+   [
+    3217.780029296875,
+    298.8800048828125
+   ],
+   [
+    3184.5,
+    4384.259765625
+   ],
+   [
+    134.60000610351562,
+    4433.31982421875
+   ]
+  ],
+  "area_frac": 0.7385,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.616,
+   "ink_fraction": 0.19844,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    86,
+    0,
+    1696,
+    1992
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1671
+    ]
+   },
+   "deskew_final": 1.98
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225606_p1.png",
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225606_p2.png"
+  ],
+  "elapsed_s": 11.59
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225624.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    235.8300018310547,
+    219.5800018310547
+   ],
+   [
+    3395.2099609375,
+    61.22999954223633
+   ],
+   [
+    2890.030029296875,
+    4421.52001953125
+   ],
+   [
+    97.7300033569336,
+    4343.419921875
+   ]
+  ],
+  "area_frac": 0.7806,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.702,
+   "ink_fraction": 0.15099,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2023,
+    3291
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225624.png"
+  ],
+  "elapsed_s": 10.04
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225632.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    309.8299865722656,
+    168.14999389648438
+   ],
+   [
+    3379.219970703125,
+    293.0299987792969
+   ],
+   [
+    2897.7900390625,
+    4304.27001953125
+   ],
+   [
+    217.44000244140625,
+    4605.02001953125
+   ]
+  ],
+  "area_frac": 0.76,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.721,
+   "ink_fraction": 0.21762,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    16,
+    3508,
+    1845
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     1
+    ],
+    "cuts": [
+     1678
+    ]
+   },
+   "deskew_final": -6.06
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225632.png"
+  ],
+  "elapsed_s": 9.58
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225649.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    305.94000244140625,
+    151.6300048828125
+   ],
+   [
+    3273.419921875,
+    180.05999755859375
+   ],
+   [
+    3052.199951171875,
+    4283.18017578125
+   ],
+   [
+    212.52000427246094,
+    4401.240234375
+   ]
+  ],
+  "area_frac": 0.7634,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 3.0,
+   "paper_fraction": 0.839,
+   "ink_fraction": 0.15069,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    60,
+    2128,
+    2273
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     2
+    ],
+    "cuts": [
+     1143
+    ]
+   },
+   "deskew_final": 8.0
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225649.png"
+  ],
+  "elapsed_s": 9.02
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/pages100/IMG_20260506_225734.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    605.0599975585938,
+    195.07000732421875
+   ],
+   [
+    4174.3701171875,
+    309.94000244140625
+   ],
+   [
+    3841.530029296875,
+    3333.110107421875
+   ],
+   [
+    275.54998779296875,
+    3193.35009765625
+   ]
+  ],
+  "area_frac": 0.6629,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.817,
+   "ink_fraction": 0.11382,
+   "long_lines": 7
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2956,
+    3508
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "outline": "control_points",
+   "cut_lines": [
+    0,
+    0
+   ],
+   "split": {
+    "split": false
+   },
+   "deskew_final": -9.06
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/arb/IMG_20260506_225734.png"
+  ],
+  "elapsed_s": 15.5
+ }
+]

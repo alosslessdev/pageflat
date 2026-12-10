@@ -1,0 +1,68 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/e2_in/IMG_20260506_224427.jpg",
+  "status": "error",
+  "reason": "KeyError(0)",
+  "quad": [
+   [
+    290.2799987792969,
+    376.44000244140625
+   ],
+   [
+    3386.77001953125,
+    527.8699951171875
+   ],
+   [
+    3168.77001953125,
+    4115.47021484375
+   ],
+   [
+    86.5199966430664,
+    4082.409912109375
+   ]
+  ],
+  "area_frac": 0.6974,
+  "rectangularity": 1.0,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.653,
+   "ink_fraction": 0.19439,
+   "long_lines": 2
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    2969,
+    3398
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "align": {
+    "aad": 1.421,
+    "iterations": 1,
+    "history": [
+     1.421,
+     1.779
+    ]
+   },
+   "edge_shear": {
+    "corrected": true,
+    "median_shift": 35.1,
+    "max_shift": 81.8
+   },
+   "split": {
+    "split": false
+   }
+  },
+  "route": "",
+  "pages": 0,
+  "outputs": [],
+  "elapsed_s": 15.42
+ }
+]

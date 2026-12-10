@@ -1,0 +1,45 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/ori_in/IMG_20260506_224356.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    218.9499969482422,
+    244.66000366210938
+   ],
+   [
+    3447.639892578125,
+    229.00999450683594
+   ],
+   [
+    3262.340087890625,
+    4342.259765625
+   ],
+   [
+    153.50999450683594,
+    4264.759765625
+   ]
+  ],
+  "area_frac": 0.824,
+  "rectangularity": 0.9993,
+  "rotation": 0,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.687,
+   "ink_fraction": 0.21368,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {},
+  "kind": "",
+  "pick": {},
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/ori_gpu/IMG_20260506_224356.png"
+  ],
+  "elapsed_s": 6.65
+ }
+]

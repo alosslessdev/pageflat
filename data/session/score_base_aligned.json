@@ -1,0 +1,1379 @@
+[
+ {
+  "page": "IMG_20251229_122443.png",
+  "bow": 0.04029041710403621,
+  "tilt": 2.88,
+  "rules": 12,
+  "band": 0.216,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122456.png",
+  "bow": 0.028031552800470844,
+  "tilt": 1.6,
+  "rules": 17,
+  "band": 0.299,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122504_p1.png",
+  "bow": 0.05067627088801234,
+  "tilt": 1.43,
+  "rules": 4,
+  "band": 0.34,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122504_p2.png",
+  "bow": 0.041013564137026455,
+  "tilt": 4.05,
+  "rules": 1,
+  "band": 0.262,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122507_p1.png",
+  "bow": 0.08929329983106393,
+  "tilt": 4.92,
+  "rules": 1,
+  "band": 0.35,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122507_p2.png",
+  "bow": null,
+  "tilt": -3.56,
+  "rules": 3,
+  "band": 0.29,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122517_p1.png",
+  "bow": 0.0989955604455,
+  "tilt": 1.29,
+  "rules": 3,
+  "band": 0.374,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122517_p2.png",
+  "bow": 0.06499314606309024,
+  "tilt": 2.02,
+  "rules": 2,
+  "band": 0.403,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122522_p1.png",
+  "bow": 0.0781607851575458,
+  "tilt": 4.02,
+  "rules": 2,
+  "band": 0.304,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122522_p2.png",
+  "bow": null,
+  "tilt": 5.28,
+  "rules": 5,
+  "band": 0.554,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122528_p1.png",
+  "bow": 0.07461431767476999,
+  "tilt": -2.67,
+  "rules": 1,
+  "band": 0.369,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20251229_122528_p2.png",
+  "bow": 0.06813609389727408,
+  "tilt": -0.67,
+  "rules": 5,
+  "band": 0.308,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124421.png",
+  "bow": 0.2057481702523308,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.454,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124434.png",
+  "bow": 0.1143601103216098,
+  "tilt": 1.27,
+  "rules": 11,
+  "band": 0.258,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124452.png",
+  "bow": null,
+  "tilt": 2.18,
+  "rules": 2,
+  "band": 0.294,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124522.png",
+  "bow": null,
+  "tilt": 1.68,
+  "rules": 2,
+  "band": 0.515,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124541.png",
+  "bow": 0.08559597342853668,
+  "tilt": 1.03,
+  "rules": 2,
+  "band": 0.335,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124612.png",
+  "bow": null,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.338,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260104_124615.png",
+  "bow": 0.1394998367182941,
+  "tilt": 2.29,
+  "rules": 2,
+  "band": 0.357,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260129_202334.png",
+  "bow": null,
+  "tilt": -0.12,
+  "rules": 73,
+  "band": 0.051,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260129_202756_p1.png",
+  "bow": null,
+  "tilt": -4.21,
+  "rules": 4,
+  "band": 0.534,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260129_202756_p2.png",
+  "bow": 0.1134309681287012,
+  "tilt": 2.74,
+  "rules": 1,
+  "band": 0.348,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260129_202806_p1.png",
+  "bow": 0.06139255718604452,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.122,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260129_202806_p2.png",
+  "bow": 0.031080038611018046,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.111,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260413_233715.png",
+  "bow": 0.08835747683035826,
+  "tilt": 0.61,
+  "rules": 1,
+  "band": 0.0,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224123.png",
+  "bow": 0.038693245341709155,
+  "tilt": -1.29,
+  "rules": 11,
+  "band": 0.333,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224210_p1.png",
+  "bow": null,
+  "tilt": -0.94,
+  "rules": 5,
+  "band": 0.349,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224210_p2.png",
+  "bow": null,
+  "tilt": -1.6,
+  "rules": 8,
+  "band": 0.32,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224218_p1.png",
+  "bow": 0.10142175264570427,
+  "tilt": 0.71,
+  "rules": 6,
+  "band": 0.285,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224218_p2.png",
+  "bow": null,
+  "tilt": 5.17,
+  "rules": 7,
+  "band": 0.354,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224351_p1.png",
+  "bow": 0.034505087433688984,
+  "tilt": 0.48,
+  "rules": 3,
+  "band": 0.307,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224351_p2.png",
+  "bow": 0.10931758246571081,
+  "tilt": -1.89,
+  "rules": 1,
+  "band": 0.771,
+  "cut_lines": 6,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224351_p3.png",
+  "bow": 0.14087452783508705,
+  "tilt": -0.25,
+  "rules": 1,
+  "band": 0.328,
+  "cut_lines": 16,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224356.png",
+  "bow": null,
+  "tilt": -0.57,
+  "rules": 55,
+  "band": 0.261,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224359_p1.png",
+  "bow": 0.01647919062524484,
+  "tilt": -3.61,
+  "rules": 8,
+  "band": 1.0,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224359_p2.png",
+  "bow": 0.09137436527829407,
+  "tilt": 0.77,
+  "rules": 9,
+  "band": 0.235,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224404.png",
+  "bow": 0.04900378070368636,
+  "tilt": -0.67,
+  "rules": 15,
+  "band": 0.357,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224412_p1.png",
+  "bow": 0.06072142739092069,
+  "tilt": -2.26,
+  "rules": 2,
+  "band": 0.327,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224412_p2.png",
+  "bow": 0.06874635660795678,
+  "tilt": -0.26,
+  "rules": 4,
+  "band": 1.0,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224416_p1.png",
+  "bow": 0.03344186487950304,
+  "tilt": -1.9,
+  "rules": 11,
+  "band": 0.384,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224416_p2.png",
+  "bow": 0.05639984573477441,
+  "tilt": -0.81,
+  "rules": 11,
+  "band": 0.283,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224418_p1.png",
+  "bow": 0.02960939689518368,
+  "tilt": -0.37,
+  "rules": 5,
+  "band": 0.331,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224418_p2.png",
+  "bow": 0.06407825167232073,
+  "tilt": -2.33,
+  "rules": 11,
+  "band": 0.329,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224427.png",
+  "bow": 0.03984666059390723,
+  "tilt": -0.01,
+  "rules": 24,
+  "band": 0.622,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224440_p1.png",
+  "bow": 0.07658877938976369,
+  "tilt": -0.61,
+  "rules": 11,
+  "band": 0.289,
+  "cut_lines": 7,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224440_p2.png",
+  "bow": 0.050169842040814705,
+  "tilt": 0.99,
+  "rules": 6,
+  "band": 0.353,
+  "cut_lines": 13,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224449_p1.png",
+  "bow": 0.05358267080445828,
+  "tilt": 3.84,
+  "rules": 3,
+  "band": 0.295,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224449_p2.png",
+  "bow": 0.14203221532974425,
+  "tilt": 3.16,
+  "rules": 8,
+  "band": 0.499,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224457_p1.png",
+  "bow": 0.07844707944118758,
+  "tilt": -0.11,
+  "rules": 4,
+  "band": 0.494,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224457_p2.png",
+  "bow": 0.04876389851132118,
+  "tilt": 2.39,
+  "rules": 8,
+  "band": 0.337,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224505_p1.png",
+  "bow": 0.03981703673810915,
+  "tilt": 3.19,
+  "rules": 3,
+  "band": 0.973,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224505_p2.png",
+  "bow": null,
+  "tilt": 3.45,
+  "rules": 44,
+  "band": 1.0,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224508_p1.png",
+  "bow": 0.10004693483189049,
+  "tilt": -2.73,
+  "rules": 6,
+  "band": 0.247,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224508_p2.png",
+  "bow": 0.06963631197263111,
+  "tilt": -1.59,
+  "rules": 10,
+  "band": 0.224,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224512.png",
+  "bow": 0.023509389632429722,
+  "tilt": -0.17,
+  "rules": 20,
+  "band": 0.556,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224517_p1.png",
+  "bow": 0.027986821520797508,
+  "tilt": 2.23,
+  "rules": 10,
+  "band": 0.306,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224517_p2.png",
+  "bow": 0.03723674928964774,
+  "tilt": 0.13,
+  "rules": 14,
+  "band": 0.221,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224522.png",
+  "bow": 0.04410258863654163,
+  "tilt": -0.56,
+  "rules": 3,
+  "band": 0.338,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224543.png",
+  "bow": 0.03901461354251289,
+  "tilt": -0.54,
+  "rules": 5,
+  "band": 0.281,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224547.png",
+  "bow": 0.03560372049230793,
+  "tilt": -1.14,
+  "rules": 5,
+  "band": 0.555,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224551.png",
+  "bow": 0.04086144017739045,
+  "tilt": -0.5,
+  "rules": 7,
+  "band": 1.0,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224555.png",
+  "bow": 0.04426983334276466,
+  "tilt": 0.46,
+  "rules": 6,
+  "band": 0.621,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224559.png",
+  "bow": 0.04073494805334208,
+  "tilt": 1.4,
+  "rules": 7,
+  "band": 0.999,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224602.png",
+  "bow": 0.06163416239234135,
+  "tilt": 0.22,
+  "rules": 1,
+  "band": 0.753,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224606.png",
+  "bow": 0.04251824442993733,
+  "tilt": -1.16,
+  "rules": 4,
+  "band": 0.996,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224611.png",
+  "bow": 0.02877839700880594,
+  "tilt": -1.21,
+  "rules": 6,
+  "band": 0.165,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224615.png",
+  "bow": 0.034429392634282435,
+  "tilt": 0.25,
+  "rules": 10,
+  "band": 0.137,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224619.png",
+  "bow": 0.051742026817476916,
+  "tilt": -1.41,
+  "rules": 11,
+  "band": 0.182,
+  "cut_lines": 0,
+  "rot": 180
+ },
+ {
+  "page": "IMG_20260506_224625.png",
+  "bow": 0.03783935020320882,
+  "tilt": 0.37,
+  "rules": 7,
+  "band": 0.999,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224629.png",
+  "bow": 0.031650734306999065,
+  "tilt": 0.25,
+  "rules": 7,
+  "band": 0.991,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224633.png",
+  "bow": 0.033806136539019815,
+  "tilt": -1.01,
+  "rules": 4,
+  "band": 0.197,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224637.png",
+  "bow": 0.0359687716112012,
+  "tilt": 1.06,
+  "rules": 2,
+  "band": 0.139,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224643.png",
+  "bow": 0.03865425665039711,
+  "tilt": -3.11,
+  "rules": 13,
+  "band": 0.448,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224646.png",
+  "bow": 0.06127195437279312,
+  "tilt": 0.68,
+  "rules": 7,
+  "band": 0.744,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224649.png",
+  "bow": 0.035598366009940915,
+  "tilt": -1.05,
+  "rules": 7,
+  "band": 0.912,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224652.png",
+  "bow": 0.06764053983437049,
+  "tilt": -1.01,
+  "rules": 7,
+  "band": 0.355,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224655.png",
+  "bow": 0.042633529532865255,
+  "tilt": -0.37,
+  "rules": 11,
+  "band": 0.803,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224658.png",
+  "bow": 0.05677677897018045,
+  "tilt": -1.8,
+  "rules": 5,
+  "band": 0.403,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224702.png",
+  "bow": 0.04192488335432151,
+  "tilt": -0.41,
+  "rules": 5,
+  "band": 0.267,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224707.png",
+  "bow": 0.03800884012620679,
+  "tilt": -2.01,
+  "rules": 6,
+  "band": 0.186,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224716.png",
+  "bow": 0.060239292584569046,
+  "tilt": -1.06,
+  "rules": 7,
+  "band": 0.311,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224719.png",
+  "bow": 0.053034901541094824,
+  "tilt": 1.63,
+  "rules": 3,
+  "band": 0.236,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224725.png",
+  "bow": 0.03192024190282032,
+  "tilt": 0.4,
+  "rules": 8,
+  "band": 0.187,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224729.png",
+  "bow": 0.037526834281636647,
+  "tilt": 0.18,
+  "rules": 8,
+  "band": 0.211,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224731.png",
+  "bow": 0.045704270942800634,
+  "tilt": 1.44,
+  "rules": 8,
+  "band": 0.312,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224735.png",
+  "bow": 0.04254995247416447,
+  "tilt": 0.83,
+  "rules": 8,
+  "band": 0.186,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_224741.png",
+  "bow": 0.060139897809429244,
+  "tilt": 0.77,
+  "rules": 6,
+  "band": 0.079,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225025_p1.png",
+  "bow": null,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.997,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225025_p2.png",
+  "bow": null,
+  "tilt": -9.5,
+  "rules": 1,
+  "band": 0.802,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225029_p1.png",
+  "bow": 0.06238986952756996,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.978,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225029_p2.png",
+  "bow": null,
+  "tilt": 0.03,
+  "rules": 1,
+  "band": 0.816,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225038_p1.png",
+  "bow": 0.07966883231320336,
+  "tilt": 4.61,
+  "rules": 2,
+  "band": 0.888,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225038_p2.png",
+  "bow": 0.08534928398065175,
+  "tilt": 1.11,
+  "rules": 4,
+  "band": 0.818,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225042_p1.png",
+  "bow": null,
+  "tilt": -5.49,
+  "rules": 2,
+  "band": 0.951,
+  "cut_lines": 5,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225042_p2.png",
+  "bow": null,
+  "tilt": -1.1,
+  "rules": 2,
+  "band": 0.947,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225045_p1.png",
+  "bow": null,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.536,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225045_p2.png",
+  "bow": 0.08257721236793845,
+  "tilt": 0.02,
+  "rules": 44,
+  "band": 1.0,
+  "cut_lines": 9,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225048_p1.png",
+  "bow": 0.04165156373358159,
+  "tilt": -5.05,
+  "rules": 3,
+  "band": 0.897,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225048_p2.png",
+  "bow": null,
+  "tilt": -3.05,
+  "rules": 1,
+  "band": 0.946,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225057_p1.png",
+  "bow": 0.06685860626848866,
+  "tilt": -0.2,
+  "rules": 1,
+  "band": 0.225,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225057_p2.png",
+  "bow": 0.0313052206852224,
+  "tilt": -3.85,
+  "rules": 4,
+  "band": 0.843,
+  "cut_lines": 5,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225101_p1.png",
+  "bow": null,
+  "tilt": -1.62,
+  "rules": 2,
+  "band": 1.0,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225101_p2.png",
+  "bow": null,
+  "tilt": -3.96,
+  "rules": 1,
+  "band": 1.0,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225112_p1.png",
+  "bow": null,
+  "tilt": -1.86,
+  "rules": 12,
+  "band": 0.978,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225112_p2.png",
+  "bow": 0.06822428555307822,
+  "tilt": 1.48,
+  "rules": 1,
+  "band": 0.889,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225125_p1.png",
+  "bow": null,
+  "tilt": -0.56,
+  "rules": 1,
+  "band": 0.335,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225125_p2.png",
+  "bow": null,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.305,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225125_p3.png",
+  "bow": null,
+  "tilt": 0.19,
+  "rules": 2,
+  "band": 0.339,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225128_p1.png",
+  "bow": null,
+  "tilt": 0.25,
+  "rules": 3,
+  "band": 0.963,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225128_p2.png",
+  "bow": null,
+  "tilt": 0.83,
+  "rules": 3,
+  "band": 0.931,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225234.png",
+  "bow": 0.02980302025049537,
+  "tilt": -0.11,
+  "rules": 35,
+  "band": 0.463,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225242_p1.png",
+  "bow": null,
+  "tilt": -0.32,
+  "rules": 61,
+  "band": 0.498,
+  "cut_lines": 0,
+  "rot": 180
+ },
+ {
+  "page": "IMG_20260506_225242_p2.png",
+  "bow": 0.038067636271477995,
+  "tilt": -1.53,
+  "rules": 10,
+  "band": 0.322,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225246_p1.png",
+  "bow": null,
+  "tilt": 3.71,
+  "rules": 8,
+  "band": 0.202,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225246_p2.png",
+  "bow": 0.013574045455683834,
+  "tilt": 0.84,
+  "rules": 7,
+  "band": 0.432,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225252_p1.png",
+  "bow": 0.02323876635564286,
+  "tilt": 0.28,
+  "rules": 8,
+  "band": 0.979,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225252_p2.png",
+  "bow": null,
+  "tilt": -0.49,
+  "rules": 50,
+  "band": 0.348,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225300_p1.png",
+  "bow": 0.08010483042252663,
+  "tilt": 0.81,
+  "rules": 6,
+  "band": 0.239,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225300_p2.png",
+  "bow": 0.024684922878594178,
+  "tilt": 2.76,
+  "rules": 8,
+  "band": 1.0,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225304_p1.png",
+  "bow": null,
+  "tilt": 1.4,
+  "rules": 7,
+  "band": 0.236,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225304_p2.png",
+  "bow": 0.05150793065732841,
+  "tilt": 2.24,
+  "rules": 12,
+  "band": 1.0,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225311_p1.png",
+  "bow": 0.09710697054649668,
+  "tilt": -0.3,
+  "rules": 2,
+  "band": 0.566,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225311_p2.png",
+  "bow": 0.05286906565942861,
+  "tilt": -0.38,
+  "rules": 9,
+  "band": 0.309,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225318_p1.png",
+  "bow": null,
+  "tilt": null,
+  "rules": 0,
+  "band": 0.47,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225318_p2.png",
+  "bow": 0.04172748864476749,
+  "tilt": 2.3,
+  "rules": 9,
+  "band": 0.242,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225326_p1.png",
+  "bow": null,
+  "tilt": 0.11,
+  "rules": 4,
+  "band": 0.201,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225326_p2.png",
+  "bow": 0.03191102230394335,
+  "tilt": 0.73,
+  "rules": 2,
+  "band": 0.535,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225334_p1.png",
+  "bow": 0.07765656999757085,
+  "tilt": -2.13,
+  "rules": 4,
+  "band": 0.28,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225334_p2.png",
+  "bow": null,
+  "tilt": 3.26,
+  "rules": 1,
+  "band": 0.465,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225339_p1.png",
+  "bow": 0.018836161045039726,
+  "tilt": -2.76,
+  "rules": 1,
+  "band": 0.301,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225339_p2.png",
+  "bow": 0.029598090193133218,
+  "tilt": 2.2,
+  "rules": 5,
+  "band": 0.297,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225343_p1.png",
+  "bow": null,
+  "tilt": 4.87,
+  "rules": 2,
+  "band": 0.435,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225343_p2.png",
+  "bow": 0.047591102870134086,
+  "tilt": -1.98,
+  "rules": 4,
+  "band": 0.428,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225346_p1.png",
+  "bow": 0.049785375876091845,
+  "tilt": -0.79,
+  "rules": 8,
+  "band": 0.379,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225346_p2.png",
+  "bow": null,
+  "tilt": 5.91,
+  "rules": 4,
+  "band": 0.589,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225350_p1.png",
+  "bow": null,
+  "tilt": 1.62,
+  "rules": 3,
+  "band": 0.287,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225350_p2.png",
+  "bow": 0.04475302702889362,
+  "tilt": -0.76,
+  "rules": 4,
+  "band": 0.415,
+  "cut_lines": 4,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225358_p1.png",
+  "bow": null,
+  "tilt": 3.8,
+  "rules": 14,
+  "band": 0.275,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225358_p2.png",
+  "bow": null,
+  "tilt": 5.08,
+  "rules": 4,
+  "band": 0.437,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225419_p1.png",
+  "bow": 0.0576720058113932,
+  "tilt": -1.34,
+  "rules": 5,
+  "band": 1.0,
+  "cut_lines": 2,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225419_p2.png",
+  "bow": 0.06562183778945481,
+  "tilt": 0.88,
+  "rules": 2,
+  "band": 0.307,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225430_p1.png",
+  "bow": 0.0792223626844509,
+  "tilt": -1.39,
+  "rules": 4,
+  "band": 0.247,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225430_p2.png",
+  "bow": 0.04872470867739105,
+  "tilt": -5.16,
+  "rules": 2,
+  "band": 0.28,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225556_p1.png",
+  "bow": null,
+  "tilt": -2.0,
+  "rules": 5,
+  "band": 0.381,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225556_p2.png",
+  "bow": 0.07443689675103425,
+  "tilt": -0.92,
+  "rules": 8,
+  "band": 0.517,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225606_p1.png",
+  "bow": 0.10674200398837924,
+  "tilt": 1.09,
+  "rules": 4,
+  "band": 0.202,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225606_p2.png",
+  "bow": 0.13579554234340477,
+  "tilt": -2.76,
+  "rules": 4,
+  "band": 0.47,
+  "cut_lines": 6,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225624_p1.png",
+  "bow": null,
+  "tilt": 2.66,
+  "rules": 9,
+  "band": 0.342,
+  "cut_lines": 1,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225624_p2.png",
+  "bow": 0.04857655933991406,
+  "tilt": -2.83,
+  "rules": 12,
+  "band": 0.279,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225632_p1.png",
+  "bow": 0.11335709734181428,
+  "tilt": -1.99,
+  "rules": 6,
+  "band": 0.277,
+  "cut_lines": 3,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225632_p2.png",
+  "bow": 0.07231152786489653,
+  "tilt": -1.25,
+  "rules": 34,
+  "band": 0.336,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225649.png",
+  "bow": 0.0829144213605566,
+  "tilt": -2.31,
+  "rules": 6,
+  "band": 0.327,
+  "cut_lines": 0,
+  "rot": 0
+ },
+ {
+  "page": "IMG_20260506_225734.png",
+  "bow": 0.05032317783356773,
+  "tilt": 4.82,
+  "rules": 3,
+  "band": 0.239,
+  "cut_lines": 0,
+  "rot": 0
+ }
+]

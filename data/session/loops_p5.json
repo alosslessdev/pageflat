@@ -1,0 +1,132 @@
+{
+ "IMG_20260506_225606": {
+  "points": [
+   [
+    0.8644,
+    0.1
+   ],
+   [
+    0.8615,
+    0.19
+   ],
+   [
+    0.8607,
+    0.3
+   ],
+   [
+    0.8603,
+    0.41
+   ],
+   [
+    0.8617,
+    0.5
+   ],
+   [
+    0.8665,
+    0.56
+   ],
+   [
+    0.874,
+    0.62
+   ],
+   [
+    0.8725,
+    0.69
+   ],
+   [
+    0.8643,
+    0.77
+   ],
+   [
+    0.8605,
+    0.85
+   ],
+   [
+    0.8633,
+    0.91
+   ],
+   [
+    0.8673,
+    0.947
+   ],
+   [
+    0.78,
+    0.95
+   ],
+   [
+    0.6,
+    0.952
+   ],
+   [
+    0.4,
+    0.955
+   ],
+   [
+    0.235,
+    0.9572
+   ],
+   [
+    0.2325,
+    0.89
+   ],
+   [
+    0.228,
+    0.78
+   ],
+   [
+    0.2215,
+    0.68
+   ],
+   [
+    0.2165,
+    0.6
+   ],
+   [
+    0.2265,
+    0.535
+   ],
+   [
+    0.219,
+    0.48
+   ],
+   [
+    0.2188,
+    0.38
+   ],
+   [
+    0.2195,
+    0.26
+   ],
+   [
+    0.2255,
+    0.125
+   ],
+   [
+    0.25,
+    0.103
+   ],
+   [
+    0.42,
+    0.0995
+   ],
+   [
+    0.62,
+    0.0995
+   ]
+  ],
+  "corners": [
+   0,
+   11,
+   15,
+   24
+  ],
+  "gradients": {
+   "top": 20.9,
+   "bottom": 23.9,
+   "left": 24.4,
+   "right": 43.9
+  },
+  "passes": 7,
+  "note": "Photo is rotated 90 deg CCW from readable; loop given in the ORIGINAL image fractions (readable (u,v) -> original (1-v,u)). Sheet lies on a stack of copies offset up/right: their edges show above the top edge (top-right) and right of the right edge near the top, so the loop follows the topmost sheet only. Top edge: TL/bottom/left/right are crisp (shadow line on the table/floor), but the top edge from u~0.35 to 0.55 is blown out by glare (no gradient at all), so the top side sits ~2 mm inside the paper margin there to keep the frame on paper; it is the only side that could not be traced exactly on the edge. Bottom edge has a real V notch at the fold (u~0.535) where the two folded halves separate and the dark floor shows through; the loop follows that notch."
+ }
+}

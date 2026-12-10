@@ -1,0 +1,21 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/nosplit_in/IMG_20260506_224359.jpg",
+  "status": "error",
+  "reason": "OutOfMemoryError('CUDA out of memory. Tried to allocate 64.00 MiB. GPU 0 has a total capacity of 5.72 GiB of which 69.44 MiB is free. Process 8222 has 7.67 MiB memory in use. Process 3849998 has 1.16 GiB memory in use. Process 3868022 has 3.70 GiB memory in use. Including non-PyTorch memory, this process has 714.00 MiB memory in use. Of the allocated memory 489.92 MiB is allocated by PyTorch, and 92.08 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)')",
+  "quad": [],
+  "area_frac": 0.0,
+  "rectangularity": 0.0,
+  "rotation": 0,
+  "dewarp": "",
+  "content": {},
+  "lines": {},
+  "trim": {},
+  "kind": "",
+  "pick": {},
+  "route": "",
+  "pages": 0,
+  "outputs": [],
+  "elapsed_s": 1.4
+ }
+]

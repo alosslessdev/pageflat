@@ -1,0 +1,54 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/smoke_in/IMG_20260506_224351.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    156.4600067138672,
+    310.05999755859375
+   ],
+   [
+    3471.0,
+    202.91000366210938
+   ],
+   [
+    3121.830078125,
+    4269.490234375
+   ],
+   [
+    224.8000030517578,
+    4203.08984375
+   ]
+  ],
+  "area_frac": 0.7798,
+  "rectangularity": 0.9983,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.645,
+   "ink_fraction": 0.20834,
+   "long_lines": 5
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    95,
+    2029,
+    2733
+   ]
+  },
+  "kind": "",
+  "pick": {},
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/g1/IMG_20260506_224351_p1.png",
+   "/home/asdf/pagedewarp/work/g1/IMG_20260506_224351_p2.png"
+  ],
+  "elapsed_s": 10.79
+ }
+]

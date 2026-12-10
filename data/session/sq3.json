@@ -1,0 +1,264 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/sq_in/IMG_20260104_124421.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    216.07000732421875,
+    554.5800170898438
+   ],
+   [
+    3121.679931640625,
+    361.7099914550781
+   ],
+   [
+    2915.8701171875,
+    4335.52978515625
+   ],
+   [
+    445.54998779296875,
+    4262.509765625
+   ]
+  ],
+  "area_frac": 0.6437,
+  "rectangularity": 1.0,
+  "rotation": 180,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.533,
+   "ink_fraction": 0.15624,
+   "long_lines": 15
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    2086,
+    3508
+   ],
+   "rejected": "ocr"
+  },
+  "kind": "",
+  "pick": {
+   "edge_shear": {
+    "corrected": false,
+    "reason": "shift too large"
+   },
+   "split": {
+    "split": false
+   },
+   "deskew_final": 0.48
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260104_124421.png"
+  ],
+  "elapsed_s": 8.36
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/sq_in/IMG_20260129_202806.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    369.1700134277344,
+    340.6199951171875
+   ],
+   [
+    3248.580078125,
+    769.5700073242188
+   ],
+   [
+    3223.52001953125,
+    3929.429931640625
+   ],
+   [
+    250.02999877929688,
+    4559.509765625
+   ]
+  ],
+  "area_frac": 0.679,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 2.0,
+   "paper_fraction": 0.725,
+   "ink_fraction": 0.07532,
+   "long_lines": 11
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    1619,
+    2828
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "edge_shear": {
+    "corrected": false,
+    "reason": "shift too large"
+   },
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1889
+    ]
+   },
+   "deskew_final": -0.97
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260129_202806_p1.png",
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260129_202806_p2.png"
+  ],
+  "elapsed_s": 10.75
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/sq_in/IMG_20260506_225419.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    258.239990234375,
+    134.05999755859375
+   ],
+   [
+    3294.090087890625,
+    264.42999267578125
+   ],
+   [
+    3427.800048828125,
+    4181.1298828125
+   ],
+   [
+    208.2899932861328,
+    4434.919921875
+   ]
+  ],
+  "area_frac": 0.7748,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.693,
+   "ink_fraction": 0.16011,
+   "long_lines": 15
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1847,
+    2401
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "edge_shear": {
+    "corrected": false,
+    "reason": "shift too large"
+   },
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1661
+    ]
+   },
+   "deskew_final": -2.76
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260506_225419_p1.png",
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260506_225419_p2.png"
+  ],
+  "elapsed_s": 10.85
+ },
+ {
+  "source": "/home/asdf/pagedewarp/work/sq_in/IMG_20260506_225556.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    272.5299987792969,
+    269.8699951171875
+   ],
+   [
+    3422.9599609375,
+    309.69000244140625
+   ],
+   [
+    3140.340087890625,
+    4337.52978515625
+   ],
+   [
+    155.35000610351562,
+    4385.33984375
+   ]
+  ],
+  "area_frac": 0.7575,
+  "rectangularity": 1.0,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 4.0,
+   "paper_fraction": 0.744,
+   "ink_fraction": 0.15819,
+   "long_lines": 3
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    0,
+    1728,
+    2594
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "edge_shear": {
+    "corrected": false,
+    "reason": "shift too large"
+   },
+   "split": {
+    "split": true,
+    "lines_crossed": [
+     0
+    ],
+    "cuts": [
+     1709
+    ]
+   },
+   "deskew_final": -3.72
+  },
+  "route": "",
+  "pages": 2,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260506_225556_p1.png",
+   "/home/asdf/pagedewarp/work/sq3_out/IMG_20260506_225556_p2.png"
+  ],
+  "elapsed_s": 9.65
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/one_in/IMG_20260506_224416.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    555.52001953125,
+    249.6999969482422
+   ],
+   [
+    2680.3798828125,
+    397.6600036621094
+   ],
+   [
+    2659.550048828125,
+    3967.389892578125
+   ],
+   [
+    527.739990234375,
+    3976.639892578125
+   ]
+  ],
+  "area_frac": 0.4838,
+  "rectangularity": 1.0,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.674,
+   "ink_fraction": 0.1672,
+   "long_lines": 1
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    2049
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     1532
+    ]
+   },
+   "deskew_final": 0.22
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/one_q3/IMG_20260506_224416.png"
+  ],
+  "elapsed_s": 8.11
+ }
+]

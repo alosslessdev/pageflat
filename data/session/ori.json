@@ -1,0 +1,59 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/ori_in/IMG_20260506_224356.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    192.77000427246094,
+    210.49000549316406
+   ],
+   [
+    3471.0,
+    194.5800018310547
+   ],
+   [
+    3287.5,
+    4377.22021484375
+   ],
+   [
+    126.23999786376953,
+    4298.39990234375
+   ]
+  ],
+  "area_frac": 0.824,
+  "rectangularity": 0.9972,
+  "rotation": 90,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 6.0,
+   "paper_fraction": 0.668,
+   "ink_fraction": 0.23344,
+   "long_lines": 0
+  },
+  "lines": {
+   "lines": 49,
+   "bow": 11.72,
+   "corrected": false,
+   "spread": 26.48,
+   "rejected": "bow_inconsistent"
+  },
+  "trim": {
+   "trimmed": true,
+   "box": [
+    0,
+    109,
+    3508,
+    2730
+   ]
+  },
+  "kind": "unknown",
+  "pick": {},
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/ori_out/IMG_20260506_224356.png"
+  ],
+  "elapsed_s": 6.45
+ }
+]

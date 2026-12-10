@@ -1,0 +1,69 @@
+[
+ {
+  "source": "/home/asdf/pagedewarp/work/dbg/IMG_20251229_122504.jpg",
+  "status": "ok",
+  "reason": "",
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    2995.7099609375,
+    470.6499938964844
+   ],
+   [
+    1647.1700439453125,
+    4228.64013671875
+   ],
+   [
+    250.3000030517578,
+    4623.0
+   ]
+  ],
+  "area_frac": 0.5724,
+  "rectangularity": 0.8414,
+  "rotation": 270,
+  "dewarp": "doctr",
+  "content": {
+   "texture": 5.0,
+   "paper_fraction": 0.749,
+   "ink_fraction": 0.09013,
+   "long_lines": 0
+  },
+  "lines": {},
+  "trim": {
+   "trimmed": false,
+   "box": [
+    0,
+    0,
+    3508,
+    1824
+   ]
+  },
+  "kind": "",
+  "pick": {
+   "edge_shear": {
+    "corrected": false,
+    "reason": "already straight"
+   },
+   "split": {
+    "split": false,
+    "rejected": "cuts text",
+    "lines_crossed": [
+     3
+    ],
+    "cuts": [
+     1939
+    ]
+   },
+   "deskew_final": 0.41
+  },
+  "route": "",
+  "pages": 1,
+  "outputs": [
+   "/home/asdf/pagedewarp/work/dbg_out/IMG_20251229_122504.png"
+  ],
+  "elapsed_s": 9.42
+ }
+]

@@ -1,0 +1,6173 @@
+{
+  "live": {
+    "main": {
+      "agentId": "Main",
+      "snapshot": {
+        "running": [],
+        "recent": [],
+        "delivery": {
+          "queued": 0,
+          "delivering": false,
+          "pendingJobIds": []
+        }
+      }
+    },
+    "agents": {
+      "Main": {
+        "agentId": "Main",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      },
+      "P2": {
+        "agentId": "P2",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      },
+      "P4": {
+        "agentId": "P4",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      },
+      "P5": {
+        "agentId": "P5",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      },
+      "P1": {
+        "agentId": "P1",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      },
+      "P3": {
+        "agentId": "P3",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      },
+      "P0": {
+        "agentId": "P0",
+        "snapshot": {
+          "running": [],
+          "recent": [],
+          "delivery": {
+            "queued": 0,
+            "delivering": false,
+            "pendingJobIds": []
+          }
+        }
+      }
+    }
+  },
+  "completed": [
+    {
+      "agent": "main",
+      "entryId": "fd46c2cb",
+      "at": "2026-10-27T05:49:17.606Z",
+      "label": "bg_1",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1adf290b",
+      "at": "2026-10-27T05:58:36.680Z",
+      "label": "bg_7",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "22d6286b",
+      "at": "2026-10-27T05:59:57.829Z",
+      "label": "bg_9",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "25224f9b",
+      "at": "2026-10-27T10:00:36.966Z",
+      "label": "bg_13",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "645d0b54",
+      "at": "2026-10-27T10:01:02.899Z",
+      "label": "bg_17",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8058dc8f",
+      "at": "2026-10-27T10:11:45.694Z",
+      "label": "bg_21",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "58c57c85",
+      "at": "2026-10-27T10:11:49.140Z",
+      "label": "bg_22",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e0904f12",
+      "at": "2026-10-27T10:14:58.875Z",
+      "label": "bg_23",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "feacb01b",
+      "at": "2026-10-27T10:19:00.596Z",
+      "label": "bg_25",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1dcfcfe7",
+      "at": "2026-10-27T10:20:30.011Z",
+      "label": "bg_26",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5c4718c1",
+      "at": "2026-10-27T10:27:03.142Z",
+      "label": "bg_27",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b4402723",
+      "at": "2026-10-27T10:33:40.474Z",
+      "label": "bg_31",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9fcd674a",
+      "at": "2026-10-27T10:34:47.336Z",
+      "label": "bg_33",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7c604ee5",
+      "at": "2026-10-27T10:39:22.419Z",
+      "label": "bg_34",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8d008359",
+      "at": "2026-10-27T10:42:10.920Z",
+      "label": "bg_36",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "22c92ef5",
+      "at": "2026-10-27T10:44:37.603Z",
+      "label": "bg_37",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ecdd44f3",
+      "at": "2026-10-27T11:56:18.540Z",
+      "label": "bg_47",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5c192006",
+      "at": "2026-10-27T11:56:36.332Z",
+      "label": "bg_48",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "40300824",
+      "at": "2026-10-27T11:58:54.010Z",
+      "label": "bg_51",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6f2b7088",
+      "at": "2026-10-27T12:00:43.008Z",
+      "label": "bg_57",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "63ecdc61",
+      "at": "2026-10-27T12:04:45.552Z",
+      "label": "bg_63",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "138eea71",
+      "at": "2026-10-27T12:20:50.209Z",
+      "label": "bg_45",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e17da461",
+      "at": "2026-10-27T12:22:49.316Z",
+      "label": "bg_68",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "afdc64d3",
+      "at": "2026-10-27T12:25:42.562Z",
+      "label": "bg_69",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6e551b56",
+      "at": "2026-10-27T12:30:42.030Z",
+      "label": "bg_74",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "501d033c",
+      "at": "2026-10-27T12:30:57.199Z",
+      "label": "bg_75",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9c41182d",
+      "at": "2026-10-27T12:33:09.186Z",
+      "label": "bg_76",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e1541a86",
+      "at": "2026-10-27T12:33:19.342Z",
+      "label": "bg_77",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "87147327",
+      "at": "2026-10-27T12:39:05.141Z",
+      "label": "bg_78",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "605fd391",
+      "at": "2026-10-27T12:39:58.288Z",
+      "label": "bg_79",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "62201ba6",
+      "at": "2026-10-27T12:45:35.788Z",
+      "label": "bg_85",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fa86eb10",
+      "at": "2026-10-27T12:49:30.256Z",
+      "label": "bg_87",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9af3c80b",
+      "at": "2026-10-27T12:50:37.735Z",
+      "label": "bg_88",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "975d7b04",
+      "at": "2026-10-27T12:52:23.550Z",
+      "label": "bg_89",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "738278cb",
+      "at": "2026-10-27T12:55:53.808Z",
+      "label": "bg_95",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bec9baf6",
+      "at": "2026-10-27T12:57:07.583Z",
+      "label": "bg_94",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "435b620b",
+      "at": "2026-10-27T12:57:13.308Z",
+      "label": "bg_103",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8092d185",
+      "at": "2026-10-27T13:00:33.255Z",
+      "label": "bg_105",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "01a90ee5",
+      "at": "2026-10-27T13:16:53.200Z",
+      "label": "bg_107",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2c37534b",
+      "at": "2026-10-27T13:23:51.217Z",
+      "label": "bg_111",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6771af4c",
+      "at": "2026-10-27T13:37:19.124Z",
+      "label": "bg_121",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "caa7ac72",
+      "at": "2026-10-27T13:40:06.773Z",
+      "label": "bg_123",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "41fec0e2",
+      "at": "2026-10-27T13:43:18.823Z",
+      "label": "bg_137",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fab2a81a",
+      "at": "2026-10-27T13:45:53.689Z",
+      "label": "bg_138",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "be0c2d78",
+      "at": "2026-10-27T13:49:17.322Z",
+      "label": "bg_148",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9db255c0",
+      "at": "2026-10-27T13:50:52.359Z",
+      "label": "bg_150",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1d8576a6",
+      "at": "2026-10-27T13:51:17.300Z",
+      "label": "bg_146",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e38187d7",
+      "at": "2026-10-27T13:55:08.630Z",
+      "label": "bg_152",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4af74925",
+      "at": "2026-10-27T14:00:44.930Z",
+      "label": "bg_155",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "dcfd33dd",
+      "at": "2026-10-27T14:05:54.206Z",
+      "label": "bg_157",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c2b1cf91",
+      "at": "2026-10-27T14:07:10.123Z",
+      "label": "bg_159",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b40d4672",
+      "at": "2026-10-27T14:07:25.117Z",
+      "label": "bg_158",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bf569685",
+      "at": "2026-10-27T14:09:56.147Z",
+      "label": "bg_160",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b3183ec9",
+      "at": "2026-10-27T14:10:14.036Z",
+      "label": "bg_156",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "74edf0b7",
+      "at": "2026-10-27T14:11:27.431Z",
+      "label": "bg_161",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "346567db",
+      "at": "2026-10-27T14:12:33.801Z",
+      "label": "bg_163",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4975c450",
+      "at": "2026-10-27T14:15:36.980Z",
+      "label": "bg_166",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c99653a0",
+      "at": "2026-10-27T14:15:55.389Z",
+      "label": "bg_167",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f93bbe15",
+      "at": "2026-10-27T14:16:18.986Z",
+      "label": "bg_168",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "397cb557",
+      "at": "2026-10-27T14:16:39.937Z",
+      "label": "bg_169",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2ff13bff",
+      "at": "2026-10-27T14:17:09.911Z",
+      "label": "bg_170",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0eda19a8",
+      "at": "2026-10-27T14:20:40.983Z",
+      "label": "bg_171",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "aa332e08",
+      "at": "2026-10-27T14:26:43.883Z",
+      "label": "bg_175",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "836d3f04",
+      "at": "2026-10-27T14:27:07.476Z",
+      "label": "bg_176",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "18d5ecae",
+      "at": "2026-10-27T14:28:16.845Z",
+      "label": "bg_174",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "62669083",
+      "at": "2026-10-27T14:28:52.983Z",
+      "label": "bg_178",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8c0e3b72",
+      "at": "2026-10-27T14:30:20.846Z",
+      "label": "bg_180",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d8292f06",
+      "at": "2026-10-27T14:31:02.428Z",
+      "label": "bg_177",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "30d3510e",
+      "at": "2026-10-27T14:32:15.450Z",
+      "label": "bg_181",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3a257c50",
+      "at": "2026-10-27T14:33:36.401Z",
+      "label": "bg_189",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "54e2cb59",
+      "at": "2026-10-27T14:34:57.813Z",
+      "label": "bg_188",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7351970c",
+      "at": "2026-10-27T14:37:08.408Z",
+      "label": "bg_193",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e113ffe2",
+      "at": "2026-10-27T14:37:31.794Z",
+      "label": "bg_192",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "321f0e6f",
+      "at": "2026-10-27T14:38:57.834Z",
+      "label": "bg_191",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8597ccdc",
+      "at": "2026-10-27T14:41:11.677Z",
+      "label": "bg_196",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7c04da3a",
+      "at": "2026-10-27T14:44:32.637Z",
+      "label": "bg_198",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fe106625",
+      "at": "2026-10-27T14:49:20.987Z",
+      "label": "bg_201",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "dc4d956a",
+      "at": "2026-10-27T14:51:47.271Z",
+      "label": "bg_203",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bafee903",
+      "at": "2026-10-27T14:53:11.384Z",
+      "label": "bg_202",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d7a8b80f",
+      "at": "2026-10-27T14:55:46.323Z",
+      "label": "bg_205",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "939182bc",
+      "at": "2026-10-27T14:56:25.267Z",
+      "label": "bg_206",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "604eb484",
+      "at": "2026-10-27T15:01:23.036Z",
+      "label": "bg_211",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0b06d22a",
+      "at": "2026-10-27T15:03:55.735Z",
+      "label": "bg_208",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "da534b30",
+      "at": "2026-10-27T15:08:42.482Z",
+      "label": "bg_221",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "536e2591",
+      "at": "2026-10-27T15:09:06.741Z",
+      "label": "bg_220",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "353470e2",
+      "at": "2026-10-27T15:09:16.471Z",
+      "label": "bg_219",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "298b3060",
+      "at": "2026-10-27T15:14:55.667Z",
+      "label": "bg_228",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ae6ad60f",
+      "at": "2026-10-27T15:18:56.156Z",
+      "label": "bg_247",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fdd70e72",
+      "at": "2026-10-27T15:25:46.006Z",
+      "label": "bg_253",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ec4b0bb9",
+      "at": "2026-10-27T15:27:10.904Z",
+      "label": "bg_241",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2d7cd88a",
+      "at": "2026-10-27T15:28:19.147Z",
+      "label": "bg_259",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8ff2abdf",
+      "at": "2026-10-27T15:32:50.281Z",
+      "label": "bg_265",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5266470f",
+      "at": "2026-10-27T15:35:01.897Z",
+      "label": "bg_263",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "07deb552",
+      "at": "2026-10-27T15:35:29.372Z",
+      "label": "bg_267",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ac54178b",
+      "at": "2026-10-27T15:36:40.624Z",
+      "label": "bg_272",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "975d82c9",
+      "at": "2026-10-27T15:39:16.418Z",
+      "label": "bg_276",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "41b379fd",
+      "at": "2026-10-27T15:39:38.874Z",
+      "label": "bg_242",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0ba6981e",
+      "at": "2026-10-27T15:40:38.814Z",
+      "label": "bg_280",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "be09087a",
+      "at": "2026-10-27T15:42:36.885Z",
+      "label": "bg_279",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a147db5f",
+      "at": "2026-10-27T15:43:17.531Z",
+      "label": "bg_284",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "13e13f35",
+      "at": "2026-10-27T15:44:25.218Z",
+      "label": "bg_282",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d6323f21",
+      "at": "2026-10-27T15:45:14.340Z",
+      "label": "bg_283",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b58be952",
+      "at": "2026-10-27T15:46:26.164Z",
+      "label": "bg_271",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "16ba7e65",
+      "at": "2026-10-27T15:47:50.772Z",
+      "label": "bg_288",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a93ac17c",
+      "at": "2026-10-27T15:48:06.819Z",
+      "label": "bg_291",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "861dd359",
+      "at": "2026-10-27T15:49:17.233Z",
+      "label": "bg_281",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9c4fd97f",
+      "at": "2026-10-27T15:59:24.541Z",
+      "label": "bg_300",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0f46e47e",
+      "at": "2026-10-27T16:00:41.135Z",
+      "label": "bg_297",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ac5648ce",
+      "at": "2026-10-27T16:04:18.063Z",
+      "label": "bg_302",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "beb4c8da",
+      "at": "2026-10-27T16:06:51.722Z",
+      "label": "bg_304",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "79db3afe",
+      "at": "2026-10-27T16:10:11.928Z",
+      "label": "bg_307",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e251c942",
+      "at": "2026-10-27T16:11:18.049Z",
+      "label": "bg_308",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7902a988",
+      "at": "2026-10-27T16:12:38.210Z",
+      "label": "bg_311",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6ad58e0c",
+      "at": "2026-10-27T16:12:45.641Z",
+      "label": "bg_313",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "24375a18",
+      "at": "2026-10-27T16:13:18.353Z",
+      "label": "bg_312",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "35649c09",
+      "at": "2026-10-27T16:14:01.260Z",
+      "label": "bg_314",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4bd6f65e",
+      "at": "2026-10-27T16:14:15.990Z",
+      "label": "bg_310",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "67a18a25",
+      "at": "2026-10-27T16:15:04.185Z",
+      "label": "bg_317",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "58d339ad",
+      "at": "2026-10-27T16:16:08.760Z",
+      "label": "bg_318",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6be14845",
+      "at": "2026-10-27T16:20:19.054Z",
+      "label": "bg_278",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "075d3eac",
+      "at": "2026-10-27T16:23:48.253Z",
+      "label": "bg_320",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e1d0973a",
+      "at": "2026-10-27T16:24:21.696Z",
+      "label": "bg_321",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "787a8236",
+      "at": "2026-10-27T16:26:07.842Z",
+      "label": "bg_322",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7c9a60d3",
+      "at": "2026-10-27T16:27:38.751Z",
+      "label": "DecentBadger",
+      "status": "completed",
+      "jobId": "DecentBadger",
+      "jobAgent": "task",
+      "duration": "1h16m",
+      "lines": "19",
+      "size": "1.5KB"
+    },
+    {
+      "agent": "main",
+      "entryId": "f943e67e",
+      "at": "2026-10-27T16:30:38.336Z",
+      "label": "bg_323",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fd80f2a3",
+      "at": "2026-10-27T16:31:08.746Z",
+      "label": "bg_328",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "894b2a1e",
+      "at": "2026-10-27T16:35:01.292Z",
+      "label": "bg_330",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "97858163",
+      "at": "2026-10-27T16:36:10.887Z",
+      "label": "bg_335",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9d1497ec",
+      "at": "2026-10-27T16:39:56.105Z",
+      "label": "bg_334",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3c6e170a",
+      "at": "2026-10-27T16:40:52.011Z",
+      "label": "bg_339",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "99b3847a",
+      "at": "2026-10-27T16:42:07.558Z",
+      "label": "bg_340",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2f210766",
+      "at": "2026-10-27T16:45:48.803Z",
+      "label": "bg_336",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3c490ffa",
+      "at": "2026-10-27T16:52:27.397Z",
+      "label": "bg_343",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f1fd0487",
+      "at": "2026-10-27T16:53:53.483Z",
+      "label": "bg_348",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a22ee271",
+      "at": "2026-10-27T16:59:01.138Z",
+      "label": "bg_354",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "020c10ef",
+      "at": "2026-10-27T17:00:28.239Z",
+      "label": "bg_351",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2c547fe7",
+      "at": "2026-10-27T17:01:11.394Z",
+      "label": "bg_341",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1e391c09",
+      "at": "2026-10-27T17:01:55.205Z",
+      "label": "bg_361",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1e47b5e2",
+      "at": "2026-10-27T17:02:06.682Z",
+      "label": "bg_362",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f298f3df",
+      "at": "2026-10-27T17:07:03.757Z",
+      "label": "bg_364",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a68eac3a",
+      "at": "2026-10-27T17:08:03.785Z",
+      "label": "bg_366",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ec7fd7a2",
+      "at": "2026-10-27T17:10:49.538Z",
+      "label": "bg_350",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7610277d",
+      "at": "2026-10-27T17:10:56.623Z",
+      "label": "bg_359",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fcfff111",
+      "at": "2026-10-27T17:14:05.190Z",
+      "label": "bg_378",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e676e338",
+      "at": "2026-10-27T17:16:44.469Z",
+      "label": "bg_376",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0b3b8cd1",
+      "at": "2026-10-27T17:22:03.941Z",
+      "label": "bg_383",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e84742a5",
+      "at": "2026-10-27T17:23:13.225Z",
+      "label": "bg_387",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a8b84a35",
+      "at": "2026-10-27T17:28:02.539Z",
+      "label": "bg_388",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6b7bce65",
+      "at": "2026-10-27T17:29:10.246Z",
+      "label": "bg_369",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ef3eab0d",
+      "at": "2026-10-27T17:29:19.189Z",
+      "label": "bg_399",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e6149955",
+      "at": "2026-10-27T17:32:02.655Z",
+      "label": "bg_398",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1153332a",
+      "at": "2026-10-27T17:48:14.025Z",
+      "label": "bg_384",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d0625268",
+      "at": "2026-10-27T18:20:56.994Z",
+      "label": "bg_407",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ac42002c",
+      "at": "2026-10-27T18:24:02.246Z",
+      "label": "bg_382",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4b26105b",
+      "at": "2026-10-27T18:26:58.070Z",
+      "label": "bg_408",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0f2db276",
+      "at": "2026-10-27T18:27:06.905Z",
+      "label": "bg_409",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "39a72603",
+      "at": "2026-10-27T18:28:25.114Z",
+      "label": "bg_404",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0b69caf7",
+      "at": "2026-10-27T18:30:25.537Z",
+      "label": "bg_413",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c9d0603b",
+      "at": "2026-10-27T18:33:33.683Z",
+      "label": "bg_419",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "09c9e652",
+      "at": "2026-10-27T18:34:43.048Z",
+      "label": "bg_415",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "42cd9059",
+      "at": "2026-10-27T18:37:25.415Z",
+      "label": "bg_414",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1a5423b1",
+      "at": "2026-10-27T18:38:58.385Z",
+      "label": "bg_418",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d459b923",
+      "at": "2026-10-27T19:03:43.284Z",
+      "label": "bg_421",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a61b303a",
+      "at": "2026-10-27T19:09:54.467Z",
+      "label": "bg_424",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "64109d6e",
+      "at": "2026-10-27T19:18:46.660Z",
+      "label": "bg_416",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a22f9206",
+      "at": "2026-10-27T19:23:27.791Z",
+      "label": "bg_426",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "24c7fc9e",
+      "at": "2026-10-27T19:27:02.112Z",
+      "label": "bg_430",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "566c658d",
+      "at": "2026-10-27T19:27:37.150Z",
+      "label": "bg_429",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bb0e4c05",
+      "at": "2026-10-27T19:30:15.588Z",
+      "label": "bg_432",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "87fa48df",
+      "at": "2026-10-27T19:34:24.188Z",
+      "label": "bg_437",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a09f9912",
+      "at": "2026-10-27T19:38:24.279Z",
+      "label": "bg_439",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "44215e0e",
+      "at": "2026-10-27T19:39:34.164Z",
+      "label": "bg_435",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f434b267",
+      "at": "2026-10-27T19:42:00.214Z",
+      "label": "bg_431",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "da67b410",
+      "at": "2026-10-27T19:44:33.016Z",
+      "label": "bg_440",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cd671b5f",
+      "at": "2026-10-27T19:46:08.784Z",
+      "label": "bg_443",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1260e652",
+      "at": "2026-10-27T19:47:19.179Z",
+      "label": "bg_442",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "61d8ec60",
+      "at": "2026-10-27T19:47:27.111Z",
+      "label": "bg_438",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e5063da5",
+      "at": "2026-10-27T19:48:36.651Z",
+      "label": "bg_434",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d971e4be",
+      "at": "2026-10-27T19:49:28.572Z",
+      "label": "bg_447",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3f259fa3",
+      "at": "2026-10-27T19:53:35.760Z",
+      "label": "bg_441",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0791d613",
+      "at": "2026-10-27T20:00:33.003Z",
+      "label": "bg_448",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "352ca004",
+      "at": "2026-10-27T20:01:41.369Z",
+      "label": "bg_396",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "98693d84",
+      "at": "2026-10-27T20:14:40.446Z",
+      "label": "bg_450",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ca371aef",
+      "at": "2026-10-27T20:14:50.485Z",
+      "label": "bg_444",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "dc9d5eb1",
+      "at": "2026-10-27T20:17:01.940Z",
+      "label": "bg_451",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "36e2773f",
+      "at": "2026-10-27T20:20:44.694Z",
+      "label": "bg_453",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f0889890",
+      "at": "2026-10-27T20:26:02.101Z",
+      "label": "bg_456",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3919a7a9",
+      "at": "2026-10-27T20:32:19.155Z",
+      "label": "bg_461",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "660f5a03",
+      "at": "2026-10-27T21:06:29.978Z",
+      "label": "bg_1",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6516de69",
+      "at": "2026-10-27T21:07:23.211Z",
+      "label": "bg_4",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "998c87a7",
+      "at": "2026-10-27T21:17:43.711Z",
+      "label": "bg_10",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c21b59d0",
+      "at": "2026-10-27T21:19:04.074Z",
+      "label": "bg_9",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cf25aea6",
+      "at": "2026-10-27T21:25:26.779Z",
+      "label": "bg_3",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fb6d8023",
+      "at": "2026-10-27T21:28:09.714Z",
+      "label": "bg_5",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c885f338",
+      "at": "2026-10-27T21:29:30.279Z",
+      "label": "bg_15",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "016caf2d",
+      "at": "2026-10-27T21:33:19.709Z",
+      "label": "bg_11",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fb63b919",
+      "at": "2026-10-27T21:38:36.190Z",
+      "label": "bg_21",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "53ebe52e",
+      "at": "2026-10-27T21:39:56.405Z",
+      "label": "bg_6",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f632ca57",
+      "at": "2026-10-27T21:45:06.553Z",
+      "label": "bg_25",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a1a91cb6",
+      "at": "2026-10-27T21:46:53.890Z",
+      "label": "bg_27",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "27c3b7a5",
+      "at": "2026-10-27T21:47:15.762Z",
+      "label": "bg_28",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "266789c1",
+      "at": "2026-10-27T21:47:49.069Z",
+      "label": "bg_26",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e11a735e",
+      "at": "2026-10-27T21:49:25.461Z",
+      "label": "bg_14",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e529a0f2",
+      "at": "2026-10-27T21:54:18.653Z",
+      "label": "bg_16",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "69abeab2",
+      "at": "2026-10-27T21:55:01.065Z",
+      "label": "bg_22",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "69f98130",
+      "at": "2026-10-27T22:18:47.450Z",
+      "label": "bg_29",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f771388d",
+      "at": "2026-10-27T22:25:43.156Z",
+      "label": "bg_30",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d81f4374",
+      "at": "2026-10-27T22:32:52.247Z",
+      "label": "bg_33",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8acda5bc",
+      "at": "2026-10-27T22:34:12.553Z",
+      "label": "bg_34",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "174937ca",
+      "at": "2026-10-27T22:39:59.025Z",
+      "label": "bg_47",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4a991462",
+      "at": "2026-10-27T22:42:15.057Z",
+      "label": "bg_53",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8c6d9bdd",
+      "at": "2026-10-27T22:42:32.627Z",
+      "label": "bg_56",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6bb75f43",
+      "at": "2026-10-27T22:50:03.785Z",
+      "label": "bg_69",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "93760c9f",
+      "at": "2026-10-27T22:55:52.847Z",
+      "label": "bg_81",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "775fb99c",
+      "at": "2026-10-27T22:58:18.578Z",
+      "label": "bg_86",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ebcb11e0",
+      "at": "2026-10-27T22:59:25.863Z",
+      "label": "bg_83",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "dc2536f4",
+      "at": "2026-10-27T22:59:30.214Z",
+      "label": "bg_87",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e003ecc3",
+      "at": "2026-10-27T23:14:12.286Z",
+      "label": "bg_90",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "423ffa5e",
+      "at": "2026-10-27T23:34:22.041Z",
+      "label": "LinesUnwarp",
+      "status": "completed",
+      "jobId": "LinesUnwarp",
+      "jobAgent": "task",
+      "duration": "1h",
+      "lines": "6",
+      "size": "5.2KB",
+      "fullOutput": "agent://LinesUnwarp"
+    },
+    {
+      "agent": "main",
+      "entryId": "ef5da203",
+      "at": "2026-10-28T04:00:20.961Z",
+      "label": "bg_104",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2c6d6a51",
+      "at": "2026-10-28T04:06:50.198Z",
+      "label": "bg_105",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1871f28b",
+      "at": "2026-10-28T04:17:19.699Z",
+      "label": "bg_108",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "df8186f8",
+      "at": "2026-10-28T04:29:16.250Z",
+      "label": "bg_111",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "754e3b51",
+      "at": "2026-10-28T04:36:20.094Z",
+      "label": "bg_112",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "686f87cd",
+      "at": "2026-10-28T04:43:32.940Z",
+      "label": "bg_117",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "19afea19",
+      "at": "2026-10-28T04:44:54.531Z",
+      "label": "bg_116",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f9703735",
+      "at": "2026-10-28T04:46:37.484Z",
+      "label": "bg_114",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fdd44689",
+      "at": "2026-10-28T04:53:45.507Z",
+      "label": "bg_115",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ecb4fd1f",
+      "at": "2026-10-28T14:18:47.489Z",
+      "label": "bg_120",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ada7e14f",
+      "at": "2026-10-28T14:23:23.179Z",
+      "label": "bg_119",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b5aef472",
+      "at": "2026-10-28T14:32:42.578Z",
+      "label": "bg_122",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "855d148e",
+      "at": "2026-10-28T14:35:48.786Z",
+      "label": "bg_127",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f319e380",
+      "at": "2026-10-28T14:41:21.202Z",
+      "label": "bg_121",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "701a53f9",
+      "at": "2026-10-28T14:42:26.942Z",
+      "label": "bg_130",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "87a7c6a5",
+      "at": "2026-10-28T14:42:49.017Z",
+      "label": "bg_132",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6d470140",
+      "at": "2026-10-28T14:45:26.219Z",
+      "label": "bg_124",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "73a10f29",
+      "at": "2026-10-28T14:46:49.011Z",
+      "label": "bg_125",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "711da28f",
+      "at": "2026-10-28T14:47:32.776Z",
+      "label": "bg_126",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "71498c12",
+      "at": "2026-10-28T14:48:43.062Z",
+      "label": "bg_134",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "497ec78d",
+      "at": "2026-10-28T14:49:59.144Z",
+      "label": "bg_135",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f8fa5735",
+      "at": "2026-10-28T14:51:10.860Z",
+      "label": "bg_136",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "74beeaa6",
+      "at": "2026-10-28T14:55:08.878Z",
+      "label": "bg_138",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cbc8e549",
+      "at": "2026-10-28T15:01:12.897Z",
+      "label": "bg_141",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "eefb8a46",
+      "at": "2026-10-28T15:04:40.932Z",
+      "label": "bg_147",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8191ee6d",
+      "at": "2026-10-28T15:05:20.447Z",
+      "label": "bg_148",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6679d094",
+      "at": "2026-10-28T15:06:30.366Z",
+      "label": "bg_131",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ad9c63eb",
+      "at": "2026-10-28T15:07:55.125Z",
+      "label": "bg_149",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c152a30d",
+      "at": "2026-10-28T15:10:17.374Z",
+      "label": "bg_150",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ebb36e1b",
+      "at": "2026-10-28T15:15:10.849Z",
+      "label": "bg_137",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "56ab21ef",
+      "at": "2026-10-28T15:16:22.330Z",
+      "label": "bg_153",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ba6e3cb8",
+      "at": "2026-10-28T15:17:50.935Z",
+      "label": "bg_139",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e115a8af",
+      "at": "2026-10-28T15:19:02.197Z",
+      "label": "bg_156",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "189447f4",
+      "at": "2026-10-28T15:23:16.766Z",
+      "label": "bg_158",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8ebefd21",
+      "at": "2026-10-28T15:24:28.895Z",
+      "label": "bg_142",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "35ed786e",
+      "at": "2026-10-28T15:32:29.746Z",
+      "label": "bg_162",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d5090747",
+      "at": "2026-10-28T15:39:36.306Z",
+      "label": "bg_165",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7c8abe4c",
+      "at": "2026-10-28T15:40:49.539Z",
+      "label": "bg_143",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d065d749",
+      "at": "2026-10-28T15:40:56.239Z",
+      "label": "bg_166",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "562627e2",
+      "at": "2026-10-28T15:42:23.177Z",
+      "label": "bg_144",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d745c5a7",
+      "at": "2026-10-28T15:43:35.926Z",
+      "label": "bg_145",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3c823fa1",
+      "at": "2026-10-28T15:43:42.427Z",
+      "label": "bg_168",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "85a2b29c",
+      "at": "2026-10-28T15:43:49.741Z",
+      "label": "bg_146",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7b8e84f8",
+      "at": "2026-10-28T15:51:23.295Z",
+      "label": "bg_170",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2616068d",
+      "at": "2026-10-28T15:55:22.318Z",
+      "label": "bg_154",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5b1f9ffb",
+      "at": "2026-10-28T15:56:58.564Z",
+      "label": "bg_155",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7d529dda",
+      "at": "2026-10-28T15:58:18.938Z",
+      "label": "bg_171",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "947eb2a7",
+      "at": "2026-10-28T15:59:08.947Z",
+      "label": "bg_157",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "761500f5",
+      "at": "2026-10-28T16:00:22.568Z",
+      "label": "bg_176",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "af196b63",
+      "at": "2026-10-28T16:07:16.817Z",
+      "label": "bg_159",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "65a64c0b",
+      "at": "2026-10-28T16:08:29.808Z",
+      "label": "bg_160",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7acdbc19",
+      "at": "2026-10-28T16:14:39.057Z",
+      "label": "bg_161",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6e837641",
+      "at": "2026-10-28T16:17:08.352Z",
+      "label": "bg_167",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "07297268",
+      "at": "2026-10-28T16:17:38.037Z",
+      "label": "bg_163",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1c7d4e0a",
+      "at": "2026-10-28T16:18:51.863Z",
+      "label": "bg_164",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1743ff0d",
+      "at": "2026-10-28T16:19:49.552Z",
+      "label": "bg_169",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a8dbda87",
+      "at": "2026-10-28T16:40:58.588Z",
+      "label": "bg_175",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "af4802be",
+      "at": "2026-10-28T16:42:11.684Z",
+      "label": "bg_172",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5aa11ec2",
+      "at": "2026-10-28T16:42:41.562Z",
+      "label": "bg_173",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c0133ad1",
+      "at": "2026-10-28T16:44:02.608Z",
+      "label": "bg_174",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a5437533",
+      "at": "2026-10-28T16:49:22.588Z",
+      "label": "bg_177",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bbeffc21",
+      "at": "2026-10-28T16:50:35.074Z",
+      "label": "bg_178",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "93bc99ce",
+      "at": "2026-10-28T16:51:47.424Z",
+      "label": "bg_179",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e41a9380",
+      "at": "2026-10-28T16:57:29.815Z",
+      "label": "bg_180",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "95be85ec",
+      "at": "2026-10-28T17:07:08.090Z",
+      "label": "bg_181",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7a11066c",
+      "at": "2026-10-28T17:36:11.713Z",
+      "label": "bg_182",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1115576a",
+      "at": "2026-10-28T17:38:02.618Z",
+      "label": "bg_183",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8726827c",
+      "at": "2026-10-28T18:32:50.636Z",
+      "label": "bg_184",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6b063cb7",
+      "at": "2026-10-28T18:49:25.247Z",
+      "label": "bg_189",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a0206829",
+      "at": "2026-10-28T18:50:21.386Z",
+      "label": "bg_188",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4cd3d896",
+      "at": "2026-10-28T19:00:31.406Z",
+      "label": "bg_190",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1c923a70",
+      "at": "2026-10-28T19:01:38.087Z",
+      "label": "bg_192",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d2f85d54",
+      "at": "2026-10-28T19:02:44.537Z",
+      "label": "bg_187",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2a8b1685",
+      "at": "2026-10-28T19:06:22.115Z",
+      "label": "bg_193",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "154e45b3",
+      "at": "2026-10-28T19:08:51.332Z",
+      "label": "bg_191",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1ed869f7",
+      "at": "2026-10-28T19:09:58.428Z",
+      "label": "bg_199",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5e96fd7a",
+      "at": "2026-10-28T19:17:58.461Z",
+      "label": "bg_195",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "eb43fcf0",
+      "at": "2026-10-28T19:19:37.560Z",
+      "label": "bg_204",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "21c51b7d",
+      "at": "2026-10-28T19:22:11.413Z",
+      "label": "bg_205",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "423c7793",
+      "at": "2026-10-28T19:23:47.281Z",
+      "label": "bg_207",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "86cacb59",
+      "at": "2026-10-28T19:28:18.134Z",
+      "label": "bg_206",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7577213a",
+      "at": "2026-10-28T19:29:37.981Z",
+      "label": "bg_211",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1669013c",
+      "at": "2026-10-28T19:30:45.069Z",
+      "label": "bg_212",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2e455acb",
+      "at": "2026-10-28T19:31:33.184Z",
+      "label": "bg_213",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fb2eac52",
+      "at": "2026-10-28T19:36:47.698Z",
+      "label": "bg_202",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5709ca76",
+      "at": "2026-10-28T19:42:13.114Z",
+      "label": "bg_215",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fa9a7589",
+      "at": "2026-10-28T19:56:10.026Z",
+      "label": "bg_219",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bbc1d9e3",
+      "at": "2026-10-28T19:58:47.391Z",
+      "label": "bg_221",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d4f94e3b",
+      "at": "2026-10-28T20:00:05.094Z",
+      "label": "bg_222",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6392d546",
+      "at": "2026-10-28T20:01:51.690Z",
+      "label": "bg_223",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "73496f99",
+      "at": "2026-10-28T20:02:05.858Z",
+      "label": "bg_225",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5a6ca066",
+      "at": "2026-10-28T20:02:18.742Z",
+      "label": "bg_226",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "566bd409",
+      "at": "2026-10-28T20:02:29.464Z",
+      "label": "bg_220",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "acc1c1a9",
+      "at": "2026-10-28T20:02:50.753Z",
+      "label": "bg_203",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "90b7a0c6",
+      "at": "2026-10-28T20:03:08.088Z",
+      "label": "bg_227",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2d70d37c",
+      "at": "2026-10-28T20:09:40.810Z",
+      "label": "bg_210",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6e7382b6",
+      "at": "2026-10-28T20:10:46.747Z",
+      "label": "bg_228",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fc14ceba",
+      "at": "2026-10-28T20:10:55.570Z",
+      "label": "bg_229",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b0bf4d45",
+      "at": "2026-10-28T20:12:29.915Z",
+      "label": "bg_231",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "04a5af17",
+      "at": "2026-10-28T20:14:01.207Z",
+      "label": "bg_232",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "56ce4172",
+      "at": "2026-10-28T20:15:10.115Z",
+      "label": "bg_233",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6fc62476",
+      "at": "2026-10-28T20:20:35.969Z",
+      "label": "bg_237",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "13a0c457",
+      "at": "2026-10-28T20:22:06.550Z",
+      "label": "bg_235",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2d835615",
+      "at": "2026-10-28T20:25:53.514Z",
+      "label": "bg_238",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "af90a309",
+      "at": "2026-10-28T20:27:01.733Z",
+      "label": "bg_239",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4c633f00",
+      "at": "2026-10-28T20:29:30.397Z",
+      "label": "bg_240",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b35d0598",
+      "at": "2026-10-28T20:30:30.559Z",
+      "label": "bg_236",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "df42e838",
+      "at": "2026-10-28T20:31:04.399Z",
+      "label": "bg_243",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4617f8ab",
+      "at": "2026-10-28T20:33:01.098Z",
+      "label": "bg_241",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f752b22d",
+      "at": "2026-10-28T20:35:01.107Z",
+      "label": "bg_242",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b0f24939",
+      "at": "2026-10-28T20:35:09.350Z",
+      "label": "bg_245",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a40df5d9",
+      "at": "2026-10-28T20:36:34.179Z",
+      "label": "bg_244",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e0dc7019",
+      "at": "2026-10-28T20:36:41.295Z",
+      "label": "bg_246",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9d354e52",
+      "at": "2026-10-28T20:43:19.431Z",
+      "label": "bg_248",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "56675435",
+      "at": "2026-10-28T20:47:02.979Z",
+      "label": "bg_249",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1ea54f02",
+      "at": "2026-10-28T20:48:31.300Z",
+      "label": "bg_250",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6469798f",
+      "at": "2026-10-28T20:50:53.402Z",
+      "label": "bg_252",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e42d9eb3",
+      "at": "2026-10-28T20:52:07.456Z",
+      "label": "bg_251",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b47f75d9",
+      "at": "2026-10-28T20:53:22.405Z",
+      "label": "bg_253",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "49752a1f",
+      "at": "2026-10-28T21:41:07.516Z",
+      "label": "bg_254",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ca4378a1",
+      "at": "2026-10-28T21:44:53.549Z",
+      "label": "bg_256",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cc3f4373",
+      "at": "2026-10-28T21:46:54.737Z",
+      "label": "bg_257",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "580c0b76",
+      "at": "2026-10-28T21:55:06.503Z",
+      "label": "bg_258",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7bb88c29",
+      "at": "2026-10-28T22:12:18.476Z",
+      "label": "bg_261",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "aea7a68f",
+      "at": "2026-10-28T22:19:09.668Z",
+      "label": "bg_264",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0c65f176",
+      "at": "2026-10-28T22:21:26.449Z",
+      "label": "bg_265",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f3464557",
+      "at": "2026-10-28T22:23:44.519Z",
+      "label": "bg_266",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "476fa937",
+      "at": "2026-10-28T22:25:19.580Z",
+      "label": "bg_268",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0e0f4656",
+      "at": "2026-10-28T22:31:23.918Z",
+      "label": "bg_255",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7a3f4bf4",
+      "at": "2026-10-28T22:32:36.841Z",
+      "label": "bg_270",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3771234f",
+      "at": "2026-10-28T22:37:06.402Z",
+      "label": "bg_271",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9050b6fc",
+      "at": "2026-10-28T22:37:17.518Z",
+      "label": "bg_259",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "466970e4",
+      "at": "2026-10-28T22:45:14.075Z",
+      "label": "bg_260",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e5ebca6b",
+      "at": "2026-10-28T22:48:10.162Z",
+      "label": "bg_272",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a2192261",
+      "at": "2026-10-28T22:53:31.653Z",
+      "label": "bg_276",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d29d870f",
+      "at": "2026-10-28T23:04:12.048Z",
+      "label": "bg_263",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f2c665c2",
+      "at": "2026-10-28T23:11:33.596Z",
+      "label": "bg_267",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "93f14325",
+      "at": "2026-10-28T23:13:21.835Z",
+      "label": "bg_281",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d48de707",
+      "at": "2026-10-28T23:13:44.588Z",
+      "label": "bg_277",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fae2b332",
+      "at": "2026-10-28T23:17:49.219Z",
+      "label": "bg_280",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "21e243c8",
+      "at": "2026-10-28T23:20:17.553Z",
+      "label": "bg_283",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ed72249e",
+      "at": "2026-10-28T23:20:30.023Z",
+      "label": "bg_284",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a2e79ae0",
+      "at": "2026-10-28T23:22:20.306Z",
+      "label": "bg_286",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f208b105",
+      "at": "2026-10-28T23:24:43.046Z",
+      "label": "bg_288",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "96b54042",
+      "at": "2026-10-28T23:25:57.649Z",
+      "label": "bg_274",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "13cb62ec",
+      "at": "2026-10-28T23:26:42.799Z",
+      "label": "bg_275",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bef9846f",
+      "at": "2026-10-28T23:27:00.697Z",
+      "label": "bg_285",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4d5dd0fa",
+      "at": "2026-10-28T23:29:51.312Z",
+      "label": "bg_287",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "32fd94fd",
+      "at": "2026-10-28T23:37:55.717Z",
+      "label": "bg_291",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b58b18a8",
+      "at": "2026-10-28T23:38:55.692Z",
+      "label": "bg_297",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "21c1f0c4",
+      "at": "2026-10-28T23:42:09.139Z",
+      "label": "bg_292",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7adcce5a",
+      "at": "2026-10-28T23:56:41.139Z",
+      "label": "bg_282",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ca4740c8",
+      "at": "2026-10-29T00:05:06.249Z",
+      "label": "bg_301",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d229caf4",
+      "at": "2026-10-29T00:09:50.246Z",
+      "label": "bg_300",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e73f60b7",
+      "at": "2026-10-29T00:13:24.987Z",
+      "label": "bg_306",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "631ecfd8",
+      "at": "2026-10-29T00:13:43.524Z",
+      "label": "bg_289",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4418ea7c",
+      "at": "2026-10-29T00:14:08.476Z",
+      "label": "bg_304",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e0bcc746",
+      "at": "2026-10-29T00:15:15.448Z",
+      "label": "bg_290",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8f3d334b",
+      "at": "2026-10-29T00:16:30.649Z",
+      "label": "bg_308",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "58ef84f4",
+      "at": "2026-10-29T00:21:34.938Z",
+      "label": "bg_302",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "acff6df4",
+      "at": "2026-10-29T00:29:02.510Z",
+      "label": "bg_298",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6ae6f744",
+      "at": "2026-10-29T00:35:22.084Z",
+      "label": "bg_305",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "949842df",
+      "at": "2026-10-29T00:46:55.554Z",
+      "label": "bg_299",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "80f2db9a",
+      "at": "2026-10-29T00:51:47.584Z",
+      "label": "bg_311",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1d0ce5de",
+      "at": "2026-10-29T00:52:54.799Z",
+      "label": "bg_303",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c3b4326b",
+      "at": "2026-10-29T00:58:15.952Z",
+      "label": "bg_312",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "64ce4ec7",
+      "at": "2026-10-29T01:01:43.181Z",
+      "label": "bg_309",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "aea2b43d",
+      "at": "2026-10-29T02:07:56.058Z",
+      "label": "bg_316",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ea43acb1",
+      "at": "2026-10-29T02:09:39.855Z",
+      "label": "bg_317",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "31985fe4",
+      "at": "2026-10-29T02:19:48.535Z",
+      "label": "bg_318",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0b4adfff",
+      "at": "2026-10-29T02:24:07.245Z",
+      "label": "bg_321",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "960c3c57",
+      "at": "2026-10-29T02:30:56.183Z",
+      "label": "bg_323",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "43f15096",
+      "at": "2026-10-29T02:34:41.439Z",
+      "label": "bg_320",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a91ac05f",
+      "at": "2026-10-29T02:40:25.445Z",
+      "label": "bg_322",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "15b17175",
+      "at": "2026-10-29T02:43:27.514Z",
+      "label": "bg_327",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "68e397a5",
+      "at": "2026-10-29T02:57:36.819Z",
+      "label": "bg_324",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5b6ef852",
+      "at": "2026-10-29T03:01:26.061Z",
+      "label": "bg_326",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "675ca513",
+      "at": "2026-10-29T03:02:52.564Z",
+      "label": "bg_319",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b8c308fe",
+      "at": "2026-10-29T03:08:14.774Z",
+      "label": "bg_330",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "403b4439",
+      "at": "2026-10-29T03:13:28.995Z",
+      "label": "bg_332",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f26096a2",
+      "at": "2026-10-29T03:18:53.170Z",
+      "label": "bg_325",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bc06872b",
+      "at": "2026-10-29T03:33:36.590Z",
+      "label": "bg_328",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "822552d3",
+      "at": "2026-10-29T03:39:39.909Z",
+      "label": "bg_338",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "35416caa",
+      "at": "2026-10-29T03:41:24.084Z",
+      "label": "bg_340",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6b3435fa",
+      "at": "2026-10-29T03:43:10.555Z",
+      "label": "bg_329",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a2331a2c",
+      "at": "2026-10-29T03:45:20.736Z",
+      "label": "bg_339",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0dfe7870",
+      "at": "2026-10-29T03:47:00.515Z",
+      "label": "bg_343",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "83a09ade",
+      "at": "2026-10-29T03:48:11.225Z",
+      "label": "bg_342",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5fbd7974",
+      "at": "2026-10-29T03:49:41.167Z",
+      "label": "bg_346",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "80ca5132",
+      "at": "2026-10-29T03:50:51.030Z",
+      "label": "bg_333",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f0c0cec1",
+      "at": "2026-10-29T03:53:37.330Z",
+      "label": "bg_344",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "14fcb699",
+      "at": "2026-10-29T03:54:30.390Z",
+      "label": "bg_331",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fceaab56",
+      "at": "2026-10-29T03:55:35.717Z",
+      "label": "bg_349",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6c06b8c8",
+      "at": "2026-10-29T03:58:42.738Z",
+      "label": "bg_345",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e04ebd46",
+      "at": "2026-10-29T03:58:53.839Z",
+      "label": "bg_350",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "dc533591",
+      "at": "2026-10-29T04:01:34.220Z",
+      "label": "bg_351",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c5d7c25d",
+      "at": "2026-10-29T04:02:39.345Z",
+      "label": "bg_352",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b1bd51ca",
+      "at": "2026-10-29T04:04:44.568Z",
+      "label": "bg_353",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "88c34728",
+      "at": "2026-10-29T04:06:55.151Z",
+      "label": "bg_348",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a5a0d14c",
+      "at": "2026-10-29T04:09:01.465Z",
+      "label": "bg_355",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "eaf6b45a",
+      "at": "2026-10-29T04:12:01.892Z",
+      "label": "bg_336",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "60447bf0",
+      "at": "2026-10-29T04:12:34.665Z",
+      "label": "bg_361",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c5740607",
+      "at": "2026-10-29T04:12:57.104Z",
+      "label": "bg_360",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4109799d",
+      "at": "2026-10-29T04:14:03.031Z",
+      "label": "bg_363",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a4d301b8",
+      "at": "2026-10-29T04:15:08.282Z",
+      "label": "bg_362",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4ad21fbe",
+      "at": "2026-10-29T04:17:14.013Z",
+      "label": "bg_358",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8a3c9a41",
+      "at": "2026-10-29T04:20:09.024Z",
+      "label": "bg_364",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ab845616",
+      "at": "2026-10-29T04:27:47.048Z",
+      "label": "bg_371",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b15c3f9e",
+      "at": "2026-10-29T04:30:22.445Z",
+      "label": "bg_373",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8de97034",
+      "at": "2026-10-29T04:31:41.817Z",
+      "label": "bg_372",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f26fb382",
+      "at": "2026-10-29T04:37:07.534Z",
+      "label": "bg_377",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7c78764a",
+      "at": "2026-10-29T04:39:11.735Z",
+      "label": "bg_379",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e2a75bfd",
+      "at": "2026-10-29T04:40:30.759Z",
+      "label": "bg_378",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a7cc1ca6",
+      "at": "2026-10-29T04:42:28.046Z",
+      "label": "bg_380",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bfbeb4f9",
+      "at": "2026-10-29T04:43:31.632Z",
+      "label": "bg_382",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0aff237c",
+      "at": "2026-10-29T04:56:19.864Z",
+      "label": "bg_383",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b408f6c8",
+      "at": "2026-10-29T05:06:54.124Z",
+      "label": "bg_388",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c9b0a875",
+      "at": "2026-10-29T05:25:49.140Z",
+      "label": "bg_386",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "840494d3",
+      "at": "2026-10-29T05:42:44.497Z",
+      "label": "bg_389",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "01a2666e",
+      "at": "2026-10-29T05:50:57.166Z",
+      "label": "bg_390",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e36fca53",
+      "at": "2026-10-29T06:12:09.169Z",
+      "label": "bg_391",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5453c09c",
+      "at": "2026-10-29T16:15:00.206Z",
+      "label": "bg_392",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7f524775",
+      "at": "2026-10-29T16:17:35.609Z",
+      "label": "bg_393",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b3773d7b",
+      "at": "2026-10-29T16:18:10.568Z",
+      "label": "bg_394",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "128b7b02",
+      "at": "2026-10-29T16:23:07.918Z",
+      "label": "bg_396",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6ee827b7",
+      "at": "2026-10-29T16:25:59.381Z",
+      "label": "bg_399",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e47e6b12",
+      "at": "2026-10-29T16:30:13.065Z",
+      "label": "bg_397",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bac8aef8",
+      "at": "2026-10-29T16:39:08.195Z",
+      "label": "bg_400",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "70a2c9d9",
+      "at": "2026-10-29T16:41:26.079Z",
+      "label": "bg_405",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d237fd8c",
+      "at": "2026-10-29T16:42:19.884Z",
+      "label": "bg_395",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "87ae2791",
+      "at": "2026-10-29T16:43:39.842Z",
+      "label": "bg_406",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1c9e9316",
+      "at": "2026-10-29T16:44:38.214Z",
+      "label": "bg_407",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6004e2dd",
+      "at": "2026-10-29T16:46:34.464Z",
+      "label": "bg_402",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8a9e8940",
+      "at": "2026-10-29T16:48:44.551Z",
+      "label": "bg_408",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bce08e75",
+      "at": "2026-10-29T16:49:51.331Z",
+      "label": "bg_398",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9e061498",
+      "at": "2026-10-29T16:50:55.218Z",
+      "label": "bg_410",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8b3e0eb2",
+      "at": "2026-10-29T16:51:10.662Z",
+      "label": "bg_409",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ae627cca",
+      "at": "2026-10-29T16:54:15.845Z",
+      "label": "bg_411",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "23a73f1e",
+      "at": "2026-10-29T16:55:22.708Z",
+      "label": "bg_403",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0d69b8e2",
+      "at": "2026-10-29T16:58:50.829Z",
+      "label": "bg_414",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "503a54cb",
+      "at": "2026-10-29T17:05:20.686Z",
+      "label": "bg_416",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7a267728",
+      "at": "2026-10-29T17:06:25.608Z",
+      "label": "bg_417",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "df21179e",
+      "at": "2026-10-29T17:07:24.869Z",
+      "label": "bg_421",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a17409e3",
+      "at": "2026-10-29T17:08:45.581Z",
+      "label": "bg_422",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "68548099",
+      "at": "2026-10-29T17:14:35.803Z",
+      "label": "bg_401",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "31712186",
+      "at": "2026-10-29T17:16:46.572Z",
+      "label": "bg_423",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e675a768",
+      "at": "2026-10-29T17:25:18.088Z",
+      "label": "bg_426",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fb598fdb",
+      "at": "2026-10-29T17:33:18.955Z",
+      "label": "bg_429",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9d295d35",
+      "at": "2026-10-29T17:40:47.291Z",
+      "label": "bg_433",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f8249c3f",
+      "at": "2026-10-29T17:42:50.198Z",
+      "label": "bg_434",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2c181b66",
+      "at": "2026-10-29T17:44:06.201Z",
+      "label": "bg_436",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c404976b",
+      "at": "2026-10-29T17:46:05.292Z",
+      "label": "bg_432",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "10a99ac0",
+      "at": "2026-10-29T17:47:09.978Z",
+      "label": "bg_438",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "18787a34",
+      "at": "2026-10-29T17:47:21.302Z",
+      "label": "bg_431",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d4ff9bfd",
+      "at": "2026-10-29T17:50:57.450Z",
+      "label": "bg_443",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4a8e6864",
+      "at": "2026-10-29T17:55:06.124Z",
+      "label": "bg_440",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "25d2cf41",
+      "at": "2026-10-29T17:57:36.353Z",
+      "label": "bg_445",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ec40ecc3",
+      "at": "2026-10-29T18:06:33.744Z",
+      "label": "bg_448",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0281267b",
+      "at": "2026-10-29T18:07:51.539Z",
+      "label": "bg_449",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b3eda4f4",
+      "at": "2026-10-29T18:08:27.453Z",
+      "label": "bg_450",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e896ddfb",
+      "at": "2026-10-29T18:15:17.810Z",
+      "label": "bg_453",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "87db5261",
+      "at": "2026-10-29T18:15:25.112Z",
+      "label": "bg_452",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a24db311",
+      "at": "2026-10-29T18:17:18.164Z",
+      "label": "bg_454",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3d1264d5",
+      "at": "2026-10-29T18:20:48.975Z",
+      "label": "bg_456",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "67301987",
+      "at": "2026-10-29T18:23:04.384Z",
+      "label": "bg_455",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cea65747",
+      "at": "2026-10-29T18:26:28.949Z",
+      "label": "bg_457",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7da5e2d6",
+      "at": "2026-10-29T18:32:17.003Z",
+      "label": "bg_459",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5fec50a3",
+      "at": "2026-10-29T18:37:40.501Z",
+      "label": "bg_461",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "aa509f9e",
+      "at": "2026-10-29T18:43:19.133Z",
+      "label": "bg_462",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a804e5ac",
+      "at": "2026-10-29T18:49:03.305Z",
+      "label": "bg_463",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ac518f7f",
+      "at": "2026-10-29T18:51:49.929Z",
+      "label": "bg_469",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a65afbae",
+      "at": "2026-10-29T18:55:13.954Z",
+      "label": "bg_464",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "661e6726",
+      "at": "2026-10-29T18:57:27.523Z",
+      "label": "bg_466",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b9ff5e0f",
+      "at": "2026-10-29T19:01:58.139Z",
+      "label": "bg_465",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "810f40ad",
+      "at": "2026-10-29T19:04:43.332Z",
+      "label": "bg_476",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0dbab486",
+      "at": "2026-10-29T19:10:58.133Z",
+      "label": "bg_477",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d2304f0d",
+      "at": "2026-10-29T19:12:05.201Z",
+      "label": "bg_473",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ddd84213",
+      "at": "2026-10-29T19:15:36.361Z",
+      "label": "bg_478",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1e9c3acc",
+      "at": "2026-10-29T19:16:43.495Z",
+      "label": "bg_479",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b2c2f396",
+      "at": "2026-10-29T19:17:43.691Z",
+      "label": "bg_474",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b8c254de",
+      "at": "2026-10-29T19:19:31.855Z",
+      "label": "bg_480",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6624b812",
+      "at": "2026-10-29T19:20:56.642Z",
+      "label": "bg_482",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3861108f",
+      "at": "2026-10-29T19:27:14.638Z",
+      "label": "bg_485",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b73ca8fe",
+      "at": "2026-10-29T19:42:47.803Z",
+      "label": "bg_486",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b80fbc48",
+      "at": "2026-10-29T19:43:36.652Z",
+      "label": "bg_491",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "015e2664",
+      "at": "2026-10-29T19:45:46.735Z",
+      "label": "bg_484",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d0e7f05e",
+      "at": "2026-10-29T19:46:22.858Z",
+      "label": "bg_489",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bbb382d6",
+      "at": "2026-10-29T19:47:05.368Z",
+      "label": "bg_492",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "04030471",
+      "at": "2026-10-29T19:49:15.491Z",
+      "label": "bg_487",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a18b1c60",
+      "at": "2026-10-29T19:50:27.415Z",
+      "label": "bg_488",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a56c4895",
+      "at": "2026-10-29T19:50:44.508Z",
+      "label": "bg_494",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c7af64ac",
+      "at": "2026-10-29T19:52:56.887Z",
+      "label": "bg_497",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bfbc2888",
+      "at": "2026-10-29T19:56:57.057Z",
+      "label": "bg_498",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "84a02e72",
+      "at": "2026-10-29T19:58:17.270Z",
+      "label": "bg_495",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "438c1d0e",
+      "at": "2026-10-29T19:59:27.389Z",
+      "label": "bg_496",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4824918f",
+      "at": "2026-10-29T20:03:12.481Z",
+      "label": "bg_499",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "137923c7",
+      "at": "2026-10-29T20:04:40.456Z",
+      "label": "bg_503",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6d8d027c",
+      "at": "2026-10-29T20:05:08.075Z",
+      "label": "bg_504",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0632b41d",
+      "at": "2026-10-29T20:05:28.825Z",
+      "label": "bg_502",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b395bc04",
+      "at": "2026-10-29T20:15:02.397Z",
+      "label": "bg_493",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "02531a6e",
+      "at": "2026-10-29T20:15:25.732Z",
+      "label": "bg_505",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "05f0bf36",
+      "at": "2026-10-29T20:17:07.024Z",
+      "label": "bg_506",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "20334e5f",
+      "at": "2026-10-29T20:18:15.520Z",
+      "label": "bg_507",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "89353fd5",
+      "at": "2026-10-29T20:21:34.511Z",
+      "label": "bg_508",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2d28c724",
+      "at": "2026-10-29T20:22:08.107Z",
+      "label": "bg_509",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "21ad5f56",
+      "at": "2026-10-29T20:24:38.638Z",
+      "label": "JudgeCrops",
+      "status": "completed",
+      "jobId": "JudgeCrops",
+      "jobAgent": "task",
+      "duration": "3m36s",
+      "lines": "38",
+      "size": "1.2KB"
+    },
+    {
+      "agent": "main",
+      "entryId": "35699f82",
+      "at": "2026-10-29T20:30:26.491Z",
+      "label": "bg_512",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "033da77e",
+      "at": "2026-10-29T20:34:20.673Z",
+      "label": "bg_516",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "12710560",
+      "at": "2026-10-29T20:35:43.137Z",
+      "label": "bg_518",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a34cf240",
+      "at": "2026-10-29T20:40:33.344Z",
+      "label": "bg_521",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "eaa7272c",
+      "at": "2026-10-29T20:42:58.304Z",
+      "label": "bg_522",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2f64bc0a",
+      "at": "2026-10-29T20:55:31.709Z",
+      "label": "bg_529",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b2ad1bed",
+      "at": "2026-10-29T20:57:13.302Z",
+      "label": "bg_526",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8c8c7875",
+      "at": "2026-10-29T20:58:22.930Z",
+      "label": "bg_519",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4496b05a",
+      "at": "2026-10-29T21:01:29.443Z",
+      "label": "bg_532",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fe4fa124",
+      "at": "2026-10-29T21:02:30.770Z",
+      "label": "bg_534",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a03ecea6",
+      "at": "2026-10-29T21:05:44.171Z",
+      "label": "bg_536",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6bbe52b0",
+      "at": "2026-10-29T21:24:03.782Z",
+      "label": "bg_546",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6ab2e9f7",
+      "at": "2026-10-29T21:26:20.594Z",
+      "label": "bg_545",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2e8030fd",
+      "at": "2026-10-29T21:33:04.113Z",
+      "label": "bg_537",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7a31f130",
+      "at": "2026-10-29T21:34:45.600Z",
+      "label": "bg_538",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e166b688",
+      "at": "2026-10-29T21:37:07.742Z",
+      "label": "bg_548",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "23df512f",
+      "at": "2026-10-29T21:39:26.599Z",
+      "label": "bg_540",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ff2191be",
+      "at": "2026-10-29T21:40:36.555Z",
+      "label": "bg_541",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d2bcd7a3",
+      "at": "2026-10-29T21:41:46.226Z",
+      "label": "bg_542",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f2421629",
+      "at": "2026-10-29T21:53:31.218Z",
+      "label": "bg_556",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4bfd03ae",
+      "at": "2026-10-29T21:59:36.550Z",
+      "label": "bg_554",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "19953e99",
+      "at": "2026-10-29T22:03:26.587Z",
+      "label": "bg_553",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "be3b9d59",
+      "at": "2026-10-29T22:03:46.151Z",
+      "label": "bg_549",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "970df769",
+      "at": "2026-10-29T22:23:34.462Z",
+      "label": "bg_563",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d8fbd373",
+      "at": "2026-10-29T22:24:56.675Z",
+      "label": "bg_550",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5a23ed78",
+      "at": "2026-10-29T22:26:07.723Z",
+      "label": "bg_551",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "156ad5d4",
+      "at": "2026-10-29T22:27:17.381Z",
+      "label": "bg_552",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b48a5ccc",
+      "at": "2026-10-29T22:42:59.080Z",
+      "label": "bg_561",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0e024324",
+      "at": "2026-10-29T22:54:57.553Z",
+      "label": "bg_557",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "66405783",
+      "at": "2026-10-29T22:56:07.767Z",
+      "label": "bg_558",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "170ab5e8",
+      "at": "2026-10-29T23:03:58.958Z",
+      "label": "bg_559",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0100ae66",
+      "at": "2026-10-29T23:05:09.275Z",
+      "label": "bg_560",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "36ecd566",
+      "at": "2026-10-30T04:42:48.425Z",
+      "label": "bg_565",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f4850dc2",
+      "at": "2026-10-30T06:31:00.560Z",
+      "label": "bg_566",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "38ad36aa",
+      "at": "2026-11-18T17:31:43.689Z",
+      "label": "bg_1",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fabb237c",
+      "at": "2026-11-18T17:34:26.068Z",
+      "label": "bg_3",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "95e33c64",
+      "at": "2026-11-18T17:36:52.979Z",
+      "label": "bg_4",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f60567e0",
+      "at": "2026-11-18T17:37:43.721Z",
+      "label": "bg_6",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "767cf3df",
+      "at": "2026-11-18T17:55:47.388Z",
+      "label": "bg_14",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7c275e33",
+      "at": "2026-11-18T18:11:39.376Z",
+      "label": "bg_21",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fe8c0a5b",
+      "at": "2026-11-18T18:27:36.161Z",
+      "label": "bg_28",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6c18db60",
+      "at": "2026-11-18T18:29:22.302Z",
+      "label": "bg_7",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "10985a40",
+      "at": "2026-11-18T18:37:12.453Z",
+      "label": "bg_8",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f51e7ea3",
+      "at": "2026-11-18T18:38:26.935Z",
+      "label": "bg_9",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a04f21c7",
+      "at": "2026-11-18T18:39:43.249Z",
+      "label": "bg_10",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8174ffc1",
+      "at": "2026-11-18T18:40:07.101Z",
+      "label": "bg_29",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b61d127d",
+      "at": "2026-11-18T18:40:47.090Z",
+      "label": "OrientPage",
+      "status": "completed",
+      "jobId": "OrientPage",
+      "jobAgent": "task",
+      "duration": "38.2s",
+      "lines": "5",
+      "size": "425B"
+    },
+    {
+      "agent": "main",
+      "entryId": "1f9e5fad",
+      "at": "2026-11-18T18:41:52.604Z",
+      "label": "bg_12",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3bfcdfc5",
+      "at": "2026-11-18T18:49:44.675Z",
+      "label": "bg_31",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "deaea8ae",
+      "at": "2026-11-18T18:53:03.001Z",
+      "label": "bg_15",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ec840f16",
+      "at": "2026-11-18T18:54:44.851Z",
+      "label": "bg_16",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "313ab4c6",
+      "at": "2026-11-18T18:56:36.798Z",
+      "label": "bg_18",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b567ba2d",
+      "at": "2026-11-18T18:57:52.007Z",
+      "label": "bg_34",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2e1bd0db",
+      "at": "2026-11-18T19:09:02.862Z",
+      "label": "bg_22",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9e5e2878",
+      "at": "2026-11-18T19:10:12.508Z",
+      "label": "bg_23",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d092229f",
+      "at": "2026-11-18T19:11:22.011Z",
+      "label": "bg_24",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "803ec4dd",
+      "at": "2026-11-18T19:12:32.265Z",
+      "label": "bg_25",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1756cb78",
+      "at": "2026-11-18T19:13:41.502Z",
+      "label": "bg_26",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "971f890f",
+      "at": "2026-11-18T19:23:22.036Z",
+      "label": "bg_36",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e7ebb4e1",
+      "at": "2026-11-18T19:25:44.077Z",
+      "label": "bg_37",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a680bae7",
+      "at": "2026-11-18T19:28:05.110Z",
+      "label": "bg_38",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "88bd48d4",
+      "at": "2026-11-18T22:34:58.134Z",
+      "label": "bg_71",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5df8dc92",
+      "at": "2026-11-18T23:20:28.530Z",
+      "label": "bg_75",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0ed1eb95",
+      "at": "2026-11-18T23:21:39.533Z",
+      "label": "bg_77",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f386bf34",
+      "at": "2026-11-18T23:37:36.536Z",
+      "label": "bg_82",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1f26c0f9",
+      "at": "2026-11-18T23:40:21.616Z",
+      "label": "bg_83",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e6274cf4",
+      "at": "2026-11-18T23:45:19.008Z",
+      "label": "bg_80",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "35bfb03f",
+      "at": "2026-11-18T23:46:15.108Z",
+      "label": "bg_84",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "62a4bc2c",
+      "at": "2026-11-18T23:48:28.473Z",
+      "label": "bg_85",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "aa3799c9",
+      "at": "2026-11-18T23:52:28.499Z",
+      "label": "bg_86",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e229f656",
+      "at": "2026-11-18T23:59:50.766Z",
+      "label": "bg_72",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "11553a1b",
+      "at": "2026-11-19T00:04:34.859Z",
+      "label": "bg_79",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bdd49828",
+      "at": "2026-11-19T00:16:13.568Z",
+      "label": "bg_90",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "71b5c83c",
+      "at": "2026-11-19T00:16:20.668Z",
+      "label": "bg_93",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bd999170",
+      "at": "2026-11-19T00:17:14.543Z",
+      "label": "bg_76",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9b546fd9",
+      "at": "2026-11-19T00:18:33.441Z",
+      "label": "bg_78",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "1982e59e",
+      "at": "2026-11-19T00:23:22.180Z",
+      "label": "bg_94",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "767a04c3",
+      "at": "2026-11-19T00:24:37.672Z",
+      "label": "bg_95",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ce0af888",
+      "at": "2026-11-19T00:25:16.382Z",
+      "label": "bg_96",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c577cc38",
+      "at": "2026-11-19T00:30:04.000Z",
+      "label": "bg_97",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "082f60f1",
+      "at": "2026-11-19T00:33:25.652Z",
+      "label": "bg_99",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "34bb1b3e",
+      "at": "2026-11-19T00:37:29.098Z",
+      "label": "bg_101",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a62981ab",
+      "at": "2026-11-19T00:50:55.915Z",
+      "label": "bg_88",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c694fbc3",
+      "at": "2026-11-19T00:58:28.799Z",
+      "label": "QuadE",
+      "status": "failed (exit 1)",
+      "jobId": "QuadE",
+      "jobAgent": "task",
+      "duration": "7m17s",
+      "lines": "1",
+      "size": "53B"
+    },
+    {
+      "agent": "main",
+      "entryId": "3e359b6c",
+      "at": "2026-11-19T00:58:34.176Z",
+      "label": "QuadF",
+      "status": "failed (exit 1)",
+      "jobId": "QuadF",
+      "jobAgent": "task",
+      "duration": "7m24s",
+      "lines": "1",
+      "size": "22B"
+    },
+    {
+      "agent": "main",
+      "entryId": "0252325b",
+      "at": "2026-11-19T01:33:06.943Z",
+      "label": "bg_133",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d5e83477",
+      "at": "2026-11-19T01:33:58.617Z",
+      "label": "bg_134",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "23cf88ae",
+      "at": "2026-11-19T01:35:28.122Z",
+      "label": "bg_135",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b63ef59b",
+      "at": "2026-11-19T01:39:14.912Z",
+      "label": "bg_136",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f6ebce5e",
+      "at": "2026-11-19T01:43:02.863Z",
+      "label": "bg_139",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "09af7631",
+      "at": "2026-11-19T01:48:00.664Z",
+      "label": "bg_137",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2ed797ab",
+      "at": "2026-11-19T01:50:18.441Z",
+      "label": "bg_143",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3b0cd319",
+      "at": "2026-11-19T01:55:58.424Z",
+      "label": "bg_145",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "50a3a25b",
+      "at": "2026-11-19T01:59:46.472Z",
+      "label": "bg_144",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "23577529",
+      "at": "2026-11-19T03:04:53.033Z",
+      "label": "CropA",
+      "status": "completed",
+      "jobId": "CropA",
+      "jobAgent": "task",
+      "duration": "10m17s",
+      "lines": "28",
+      "size": "1.3KB"
+    },
+    {
+      "agent": "main",
+      "entryId": "e4ef70ab",
+      "at": "2026-11-19T03:19:17.088Z",
+      "label": "bg_148",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ed4f50fd",
+      "at": "2026-11-19T03:25:17.386Z",
+      "label": "bg_149",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a24fa3fa",
+      "at": "2026-11-20T03:29:45.720Z",
+      "label": "Anno11",
+      "status": "completed",
+      "jobId": "Anno11",
+      "jobAgent": "task",
+      "duration": "17.5s",
+      "lines": "92",
+      "size": "1.2KB"
+    },
+    {
+      "agent": "main",
+      "entryId": "934ed894",
+      "at": "2026-11-20T03:30:59.612Z",
+      "label": "bg_151",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a31be60c",
+      "at": "2026-11-20T03:32:13.177Z",
+      "label": "Ann30",
+      "status": "completed",
+      "jobId": "Ann30",
+      "jobAgent": "task",
+      "duration": "1m",
+      "lines": "70",
+      "size": "932B"
+    },
+    {
+      "agent": "main",
+      "entryId": "b72a5bd4",
+      "at": "2026-11-20T03:32:27.377Z",
+      "label": "Anno16",
+      "status": "completed",
+      "jobId": "Anno16",
+      "jobAgent": "task",
+      "duration": "3m1s",
+      "lines": "92",
+      "size": "1.2KB"
+    },
+    {
+      "agent": "main",
+      "entryId": "c70dc90c",
+      "at": "2026-11-20T04:43:42.834Z",
+      "label": "bg_161",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "3dee2284",
+      "at": "2026-11-20T04:44:10.708Z",
+      "label": "bg_162",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6ecb796e",
+      "at": "2026-11-20T04:45:10.185Z",
+      "label": "bg_164",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4029684d",
+      "at": "2026-11-20T04:45:19.486Z",
+      "label": "bg_163",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "931e5b4a",
+      "at": "2026-11-20T04:45:37.889Z",
+      "label": "bg_165",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6bcad700",
+      "at": "2026-11-20T04:45:47.419Z",
+      "label": "bg_166",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cebfcb7b",
+      "at": "2026-11-20T04:48:19.793Z",
+      "label": "CP00",
+      "status": "completed",
+      "jobId": "CP00",
+      "jobAgent": "task",
+      "duration": "1m16s",
+      "lines": "509",
+      "size": "6.7KB",
+      "fullOutput": "agent://CP00"
+    },
+    {
+      "agent": "main",
+      "entryId": "cb0c5172",
+      "at": "2026-11-20T05:11:51.762Z",
+      "label": "bg_175",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "c612af4c",
+      "at": "2026-11-20T05:21:52.667Z",
+      "label": "bg_176",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8c5dcf5d",
+      "at": "2026-11-20T05:23:56.732Z",
+      "label": "bg_180",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "24271c4f",
+      "at": "2026-11-20T05:27:14.022Z",
+      "label": "bg_173",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "2541f903",
+      "at": "2026-11-20T05:27:43.971Z",
+      "label": "bg_174",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "32f2cfc5",
+      "at": "2026-11-20T05:43:03.480Z",
+      "label": "CP05",
+      "status": "completed",
+      "jobId": "CP05",
+      "jobAgent": "task",
+      "duration": "43m49s",
+      "lines": "549",
+      "size": "7.5KB",
+      "fullOutput": "agent://CP05"
+    },
+    {
+      "agent": "main",
+      "entryId": "24e0ecc6",
+      "at": "2026-11-22T03:27:46.361Z",
+      "label": "bg_187",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "61cb8ae9",
+      "at": "2026-11-22T03:59:53.726Z",
+      "label": "J01",
+      "status": "completed",
+      "jobId": "J01",
+      "jobAgent": "task",
+      "duration": "12m",
+      "lines": "59",
+      "size": "1.9KB"
+    },
+    {
+      "agent": "main",
+      "entryId": "9a80a826",
+      "at": "2026-11-24T10:01:52.246Z",
+      "label": "bg_223",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cd957acc",
+      "at": "2026-11-24T16:55:56.165Z",
+      "label": "bg_225",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "53b9590f",
+      "at": "2026-11-24T16:57:15.315Z",
+      "label": "bg_224",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "43c24d23",
+      "at": "2026-11-25T20:31:19.861Z",
+      "label": "bg_235",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "8c3b5153",
+      "at": "2026-11-25T20:52:23.762Z",
+      "label": "Tile00",
+      "status": "completed",
+      "jobId": "Tile00",
+      "jobAgent": "task",
+      "duration": "19m48s",
+      "lines": "456",
+      "size": "6.0KB",
+      "fullOutput": "agent://Tile00"
+    },
+    {
+      "agent": "main",
+      "entryId": "6b694e9e",
+      "at": "2026-11-29T03:48:15.173Z",
+      "label": "bg_4",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "afb0967f",
+      "at": "2026-11-29T03:51:58.028Z",
+      "label": "bg_5",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "275e4e04",
+      "at": "2026-11-29T18:51:08.111Z",
+      "label": "bg_87",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7b147a57",
+      "at": "2026-11-29T19:22:04.979Z",
+      "label": "bg_156",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b0b66dca",
+      "at": "2026-11-29T19:31:20.071Z",
+      "label": "bg_157",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5bb4e975",
+      "at": "2026-11-29T19:59:10.893Z",
+      "label": "Pg01",
+      "status": "completed",
+      "jobId": "Pg01",
+      "jobAgent": "task",
+      "duration": "27m10s",
+      "lines": "485",
+      "size": "10.9KB",
+      "fullOutput": "agent://Pg01"
+    },
+    {
+      "agent": "main",
+      "entryId": "61321b68",
+      "at": "2026-11-29T20:07:14.596Z",
+      "label": "Pg12",
+      "status": "failed (exit 1)",
+      "jobId": "Pg12",
+      "jobAgent": "task",
+      "duration": "35m44s",
+      "lines": "1",
+      "size": "128B"
+    },
+    {
+      "agent": "main",
+      "entryId": "a826afc1",
+      "at": "2026-11-29T20:07:21.015Z",
+      "label": "Pg03",
+      "status": "failed (exit 1)",
+      "jobId": "Pg03",
+      "jobAgent": "task",
+      "duration": "35m49s",
+      "lines": "1",
+      "size": "66B"
+    },
+    {
+      "agent": "main",
+      "entryId": "959c8df6",
+      "at": "2026-11-29T20:07:23.043Z",
+      "label": "Pg02",
+      "status": "failed (exit 1)",
+      "jobId": "Pg02",
+      "jobAgent": "task",
+      "duration": "35m52s",
+      "lines": "1",
+      "size": "216B"
+    },
+    {
+      "agent": "main",
+      "entryId": "c339cb38",
+      "at": "2026-11-29T20:07:28.196Z",
+      "label": "Pg00",
+      "status": "failed (exit 1)",
+      "jobId": "Pg00",
+      "jobAgent": "task",
+      "duration": "35m59s",
+      "lines": "1",
+      "size": "49B"
+    },
+    {
+      "agent": "main",
+      "entryId": "a01a06de",
+      "at": "2026-11-30T03:36:21.725Z",
+      "label": "bg_618",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0f20cab4",
+      "at": "2026-11-30T03:38:58.254Z",
+      "label": "bg_619",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "da2762eb",
+      "at": "2026-11-30T05:07:52.300Z",
+      "label": "L09",
+      "status": "failed (exit 1)",
+      "jobId": "L09",
+      "jobAgent": "task",
+      "duration": "32m32s",
+      "lines": "1",
+      "size": "38B"
+    },
+    {
+      "agent": "main",
+      "entryId": "d1c7e7f4",
+      "at": "2026-11-30T05:07:55.917Z",
+      "label": "L11",
+      "status": "failed (exit 1)",
+      "jobId": "L11",
+      "jobAgent": "task",
+      "duration": "32m34s",
+      "lines": "1",
+      "size": "41B"
+    },
+    {
+      "agent": "main",
+      "entryId": "f24f2af3",
+      "at": "2026-11-30T05:08:02.056Z",
+      "label": "L16",
+      "status": "failed (exit 1)",
+      "jobId": "L16",
+      "jobAgent": "task",
+      "duration": "32m41s",
+      "lines": "1",
+      "size": "38B"
+    },
+    {
+      "agent": "main",
+      "entryId": "0e521460",
+      "at": "2026-11-30T05:08:13.849Z",
+      "label": "L19",
+      "status": "failed (exit 1)",
+      "jobId": "L19",
+      "jobAgent": "task",
+      "duration": "32m53s",
+      "lines": "1",
+      "size": "43B"
+    },
+    {
+      "agent": "main",
+      "entryId": "d5eed9f5",
+      "at": "2026-11-30T05:08:22.485Z",
+      "label": "L18",
+      "status": "failed (exit 1)",
+      "jobId": "L18",
+      "jobAgent": "task",
+      "duration": "33m2s",
+      "lines": "1",
+      "size": "38B"
+    },
+    {
+      "agent": "main",
+      "entryId": "3b74794a",
+      "at": "2026-11-30T06:07:01.451Z",
+      "label": "bg_1 (ls -t /home/asdf/.omp/agent/sessions/-Downloads/ 2>/dev/null | head -3; echo \"---\"; ls /home/asdf/pagedewarp/work/nest/*__*.jpg 2>/dev/null | wc -l)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e2990f17",
+      "at": "2026-11-30T06:31:47.849Z",
+      "label": "N05",
+      "status": "completed",
+      "jobId": "N05",
+      "jobAgent": "task",
+      "duration": "24m46s"
+    },
+    {
+      "agent": "main",
+      "entryId": "a2cefe0a",
+      "at": "2026-11-30T06:40:07.392Z",
+      "label": "N18",
+      "status": "completed",
+      "jobId": "N18",
+      "jobAgent": "task",
+      "duration": "33m5s"
+    },
+    {
+      "agent": "main",
+      "entryId": "60ef8009",
+      "at": "2026-11-30T06:40:30.181Z",
+      "label": "N15",
+      "status": "completed",
+      "jobId": "N15",
+      "jobAgent": "task",
+      "duration": "33m27s"
+    },
+    {
+      "agent": "main",
+      "entryId": "8e880f98",
+      "at": "2026-11-30T07:01:21.653Z",
+      "label": "bg_53 (python3 - <<'PY'\\nimport pathlib\\np=pathlib.Path('/home/asdf/pagedewarp/work/uv_final.py'); s=p.read_text()\\ns=s.replace('''    pts = np.asarray(rec['points'], np.float64) * np.array([w, h]).reshape(1…ta+=cu; tb+=cq; n+=1\\n    if n<=8: rows.append(f\"{stem:24} {rec.get('printed','?'):12} {cu:5} | quad {cq:5}\")\\nprint(\"\\n\".join(rows[:8]))\\nprint(f\"pages {n}  TOTAL {ta} vs quad {tb} ({ta-tb:+})\")\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9824477b",
+      "at": "2026-11-30T07:13:28.794Z",
+      "label": "bg_54 (cat > /home/asdf/pagedewarp/work/uv_score2.py <<'PY'\\n\"\"\"Score the lattice warp with NO extra rotation.\\n\\nThe lattice is annotated row-major in readable page orientation, so the warp already comes\\no…rite_text(\"\\n\".join(rows))\\nprint(\"\\n\".join(rows[-2:]))\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 2900 ../.venv/bin/python /home/asdf/pagedewarp/work/uv_score2.py 2>&1 | grep -v Warning | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "99beabdd",
+      "at": "2026-11-30T07:29:27.241Z",
+      "label": "bg_55 (cat > /home/asdf/pagedewarp/work/uv_score3.py <<'PY'\\n\"\"\"Score the lattice warp choosing the rotation by OCR, cheaply.\\n\\nThe lattice contract said \"row-major in readable page orientation\", but annota…rite_text(\"\\n\".join(rows))\\nprint(\"\\n\".join(rows[-3:]))\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 2900 ../.venv/bin/python /home/asdf/pagedewarp/work/uv_score3.py 2>&1 | grep -v Warning | tail -4)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7197de2e",
+      "at": "2026-11-30T07:37:50.202Z",
+      "label": "bg_56 (cat > /home/asdf/pagedewarp/work/uv_score4.py <<'PY'\\n\"\"\"Score only the lattices that are actually 4x4 grids.\\n\\n55 of the 97 collected entries are not lattices at all: their first eight points share …rite_text(\"\\n\".join(rows))\\nprint(\"\\n\".join(rows[-2:]))\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 2900 ../.venv/bin/python /home/asdf/pagedewarp/work/uv_score4.py 2>&1 | grep -v Warning | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "d0155ee2",
+      "at": "2026-11-30T07:41:01.994Z",
+      "label": "bg_57 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 1200 ../.venv/bin/python - <<'EOF' 2>&1 | grep -v Warning | tail -10\\nimport json, sys, numpy as np, cv2, glob\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo'…) if bf else 0\\n    tot_c+=cu; tot_q+=cq; n+=1\\n    if n<=6: print(f\"{stem:24} closed-walk {cu:5} | quad {cq:5}\")\\nprint(f\"strip pages {n}: closed-walk {tot_c} vs quad {tot_q} ({tot_c-tot_q:+})\")\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6edd050f",
+      "at": "2026-11-30T10:34:10.640Z",
+      "label": "N10",
+      "status": "failed (exit 1)",
+      "jobId": "N10",
+      "jobAgent": "task",
+      "duration": "4h27m"
+    },
+    {
+      "agent": "main",
+      "entryId": "842f1668",
+      "at": "2026-11-30T10:34:20.635Z",
+      "label": "N07",
+      "status": "failed (exit 1)",
+      "jobId": "N07",
+      "jobAgent": "task",
+      "duration": "4h27m"
+    },
+    {
+      "agent": "main",
+      "entryId": "11531e20",
+      "at": "2026-11-30T10:34:23.634Z",
+      "label": "N06",
+      "status": "failed (exit 1)",
+      "jobId": "N06",
+      "jobAgent": "task",
+      "duration": "4h27m"
+    },
+    {
+      "agent": "main",
+      "entryId": "2e4c8c9e",
+      "at": "2026-11-30T10:34:24.897Z",
+      "label": "N08",
+      "status": "failed (exit 1)",
+      "jobId": "N08",
+      "jobAgent": "task",
+      "duration": "4h27m"
+    },
+    {
+      "agent": "main",
+      "entryId": "24c1c09d",
+      "at": "2026-11-30T10:34:34.094Z",
+      "label": "N02",
+      "status": "failed (exit 1)",
+      "jobId": "N02",
+      "jobAgent": "task",
+      "duration": "4h27m"
+    },
+    {
+      "agent": "main",
+      "entryId": "a081f18f",
+      "at": "2026-11-30T10:35:34.819Z",
+      "label": "bg_180 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 1500 ../.venv/bin/python - <<'EOF' 2>&1 | grep -v Warning | tail -12\\nimport json, sys, glob, numpy as np, cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo'…ue\\n        tot+=len(ocr_text(out)[0]); bands.append(band(out)); n+=1\\n    print(f\"inset k={k:.2f}: chars {tot:6} band median {np.median(bands):.2f} over0.5 {sum(1 for b in bands if b>0.5)}/{n}\")\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "15614fc9",
+      "at": "2026-11-30T14:31:08.196Z",
+      "label": "bg_208 (cat > /home/asdf/pagedewarp/work/uv_inset.py <<'PY'\\n\"\"\"Does insetting the lattice ring help, on the whole usable set?\\n\\nOn ten pages k=0.98 gave 10.7 % more characters but a worse band, which sugges…write_text(\"\\n\".join(rows))\\nprint(\"\\n\".join(rows[-1:]))\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3500 ../.venv/bin/python /home/asdf/pagedewarp/work/uv_inset.py 2>&1 | grep -v Warning | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4d1573d5",
+      "at": "2026-11-30T14:55:18.928Z",
+      "label": "bg_224 (TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/extract_from_session.py /home/asdf/.omp/agent/sessions/-Downloads/2026-10-27T05-48-01-686Z_01a17be6-bd16-7692-8f01-42f5d7a045f1.jsonl work/uv_all.json 2>&1 | tail -2; TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 .venv/bin/python work/uv_score4.py 2>&1 | grep -v Warning | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "126d8bcd",
+      "at": "2026-11-30T15:10:13.890Z",
+      "label": "bg_225 (TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/extract_from_session.py /home/asdf/.omp/agent/sessions/-Downloads/2026-10-27T05-48-01-686Z_01a17be6-bd16-7692-8f01-42f5d7a045f1.jsonl work/uv_all.json 2>&1 | tail -2; TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 .venv/bin/python work/uv_score4.py 2>&1 | grep -v Warning | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "407d9186",
+      "at": "2026-11-30T16:01:45.053Z",
+      "label": "bg_227 (python3 - <<'PY'\\nimport json, numpy as np\\nlat=json.load(open('work/uv_all.json')); bench=json.load(open('work/bench_stems.json'))\\n# if the 16 points are the image of a regular 4x4 grid under ONE ho…al: {int((e<th).sum())} pages ({100*(e<th).mean():.0f}%)\")\\nprint(\"largest residuals:\", [(s,round(v*100,2)) for s,v in errs[:5]])\\nprint(\"median residual: %.3f%% of diagonal\" % (np.median(e)*100))\\nPY)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b6992ae4",
+      "at": "2026-11-30T16:02:39.314Z",
+      "label": "bg_229 (ls work/*.json | head -20; echo \"===\"; python3 -c \"\\nimport json\\nd=json.load(open('work/quad_aspect.json'))\\nprint(type(d), len(d)); print(list(d.items())[:3])\\n\" 2>&1 | head -5)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6bc96df9",
+      "at": "2026-11-30T16:14:25.284Z",
+      "label": "bg_231 (python3 - <<'PY'\\nimport json, sys, numpy as np, cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges import tps_from_grid\\nlat=json.load(open('work/uv_all.json')); bench=json.loa…homography| = {d.mean():.2f}/255  median {np.median(d):.2f}  p95 {np.percentile(d,95):.2f}  max {d.max():.2f}\")\\nprint(\"largest:\", [(s,round(v,1)) for s,v in sorted(diffs,key=lambda t:-t[1])[:5]])\\nPY)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "aa34869e",
+      "at": "2026-11-30T16:15:09.414Z",
+      "label": "bg_228 (cat > work/uv_score6.py <<'PY'\\n\"\"\"Split the rectified sheet at the gutter and score each page separately.\\n\\nThe lattice's outer ring is the whole sheet, so its output is a two-page spread at half th…ork/uv_score6_out.txt').write_text(\"\\n\".join(rows))\\nprint(\"\\n\".join(rows[-2:]))\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 .venv/bin/python work/uv_score6.py 2>&1 | grep -v Warning | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "954db7f9",
+      "at": "2026-11-30T16:29:30.224Z",
+      "label": "bg_232 (cat > work/uv_gutter.py <<'PY'\\n\"\"\"Does the measured fold beat an assumed centre?\\n\\nfind_gutter locates the crease in the rectified sheet. If the annotators' ring is centred the two agree;\\nwhere the…ork/uv_gutter_out.txt').write_text(\"\\n\".join(rows))\\nprint(\"\\n\".join(rows[-2:]))\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 .venv/bin/python work/uv_gutter.py 2>&1 | grep -v Warning | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e2048ee7",
+      "at": "2026-11-30T17:53:41.792Z",
+      "label": "bg_308 (sed -i 's/max_side=3600/max_side=3000/g' work/uv_score7.py && python3 - <<'PY'\\nimport pathlib\\np=pathlib.Path('/home/asdf/pagedewarp/work/uv_score7.py'); s=p.read_text()\\ns=s.replace('    a4 += c4; a…for progress + smaller warps')\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 .venv/bin/python -u work/uv_score7.py 2>&1 | grep -v \"RuntimeWarning\\|sys.prefix\\|sys.exec_prefix\\|Warning\" | tail -6)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7d671ed7",
+      "at": "2026-11-30T18:15:31.050Z",
+      "label": "bg_355 (cat > work/uv_score8.py <<'PY'\\n\"\"\"Verified 4x5 folds against the derived 4x5 and the plain 4x4, on pages verified so far.\\n\\nAll three variants use the same source, the same split at 0.5 and the same…).write_text(\"\\n\".join(rows_out))\\nprint(rows_out[-1])\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 .venv/bin/python -u work/uv_score8.py 2>&1 | grep -v \"Warning\\|prefix\\|exec_prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "bd93270e",
+      "at": "2026-11-30T18:21:43.511Z",
+      "label": "bg_358 (cat > work/uv_score9.py <<'PY'\\n\"\"\"Does keeping the fold at its true fraction beat forcing it to the middle?\\n\\nlattice_with_fold puts a column on the crease but, by default, maps that column to 0.5 o…out.txt').write_text(\"\\n\".join(rows))\\nprint(rows[-1])\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 .venv/bin/python -u work/uv_score9.py 2>&1 | grep -v \"Warning\\|prefix\\|exec_prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "0f66b1cd",
+      "at": "2026-11-30T18:47:14.350Z",
+      "label": "bg_366 (cat > work/uv_final.py <<'PY'\\n\"\"\"The best configuration against the quad, on every fully verified spread.\\n\\n4 x 5 with the fold column at the crease, the crease kept at its measured fraction, split …_out.txt').write_text(\"\\n\".join(rows))\\nprint(rows[-1])\\nPY\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 .venv/bin/python -u work/uv_final.py 2>&1 | grep -v \"Warning\\|prefix\\|exec_prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b0501f8b",
+      "at": "2026-11-30T20:18:44.667Z",
+      "label": "bg_377 (cat > work/edge_strips.py <<'PY'\\n\"\"\"Render a warped sheet's four frame sides as zoomed strips, for visual QA.\\n\\nA pixel threshold cannot tell a wavy paper edge from print that reaches the edge -- bo…bin/python /home/asdf/pagedewarp/work/edge_strips.py /home/asdf/pagedewarp/work/nest/${s}_45sheet.jpg /home/asdf/pagedewarp/work/nest/${s}_45strips.png 2>&1 | grep -v \"Warning\\|prefix\" | tail -1; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "ad770d4e",
+      "at": "2026-11-30T20:24:07.259Z",
+      "label": "bg_379 (cat >> pageflat/edges.py <<'PY'\\n\\n\\ndef _fit_side(points: np.ndarray, samples: int) -> np.ndarray:\\n    \"\"\"Smooth a side's points with a cubic in its dominant direction, resampled evenly.\\n\\n    A si…nerr=np.abs(fit[:,1]-np.interp(fit[:,0], pts[:,0], pts[:,1])).max()\\nprint('smoothed side: max deviation from the polyline = %.1f px (removes placement noise)'%err)\\n\" 2>&1 | grep -v \"Warning\\|prefix\")",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f4df9036",
+      "at": "2026-11-30T20:25:31.281Z",
+      "label": "bg_380 (python3 - <<'PY'\\nimport pathlib\\np=pathlib.Path('docs/RESULTS.md'); s=p.read_text()\\ns=s.replace('''### The measurement on a real spread\\n\\n`IMG_20260506_225045`, seeded on the board visible at the t…ich failure is present per\\nside before any pixel measurement.\" && timeout 120 gh auth switch --user alosslessdev >/dev/null 2>&1; timeout 240 git push origin HEAD 2>&1 | tail -1; git log --oneline -1)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "187fd3af",
+      "at": "2026-11-30T21:55:38.341Z",
+      "label": "A1-2",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "b4896616",
+      "at": "2026-12-01T14:33:41.333Z",
+      "label": "bg_422 (cat > work/final_compare.py <<'PY'\\n\"\"\"Final comparison across every spread: 4x5 ring, adaptive 9x9, and the mask quad.\\n\\nAll lattice renders use the same max_side and the same inset convention so th…2:]))\\nPY\\ncd /home/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 ../.venv/bin/python -u /home/asdf/pagedewarp/work/final_compare.py 2>&1 | grep -v \"Warning\\|prefix\" | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "5eeca29a",
+      "at": "2026-12-01T15:20:15.386Z",
+      "label": "bg_556 (python3 -c \"\\nimport json\\nm={}\\nfor f in ('lat81_all.json','lat81_b4.json'):\\n    m.update(json.load(open(f)))\\njson.dump(m, open('lat81_merged.json','w'), indent=1)\\nprint(len(m),'pages')\\n\" && cd /…/home/asdf/pagedewarp/tmp3 timeout 2000 ../.venv/bin/python /home/asdf/pagedewarp/work/adaptive_eval.py /home/asdf/pagedewarp/work/lat81_merged.json --inset0 2>&1 | grep -v \"Warning\\|prefix\" | tail -4)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "04a1fe0f",
+      "at": "2026-12-01T15:29:33.684Z",
+      "label": "R0",
+      "status": "completed",
+      "jobId": "R0",
+      "jobAgent": "task",
+      "duration": "1h6m",
+      "lines": "95",
+      "size": "12.5KB",
+      "fullOutput": "agent://R0"
+    },
+    {
+      "agent": "main",
+      "entryId": "73864fe8",
+      "at": "2026-12-01T15:30:47.078Z",
+      "label": "R1",
+      "status": "completed",
+      "jobId": "R1",
+      "jobAgent": "task",
+      "duration": "1h7m",
+      "lines": "26",
+      "size": "12.4KB",
+      "fullOutput": "agent://R1"
+    },
+    {
+      "agent": "main",
+      "entryId": "923434d9",
+      "at": "2026-12-01T15:31:36.269Z",
+      "label": "bg_618 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 2000 ../.venv/bin/python /home/asdf/pagedewarp/work/adaptive_eval.py /home/asdf/pagedewarp/work/lat81_r0.json --inset0 2>&1 | grep -v \"Warning\\|prefix\" | tail -6)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "86ec8ed1",
+      "at": "2026-12-01T16:00:08.858Z",
+      "label": "bg_638 (python3 - <<'PY'\\nimport json, glob\\nmerged = {}\\n# refined versions of the original 8 take precedence over their pre-refinement copies\\norder = ['lat81_r0.json', 'lat81_r1.json', 'lat81_b0.json', 'la…=/home/asdf/pagedewarp/tmp3 timeout 3000 ../.venv/bin/python /home/asdf/pagedewarp/work/adaptive_eval.py /home/asdf/pagedewarp/work/lat81_final.json --inset0 2>&1 | grep -v \"Warning\\|prefix\" | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "a2e1af42",
+      "at": "2026-12-01T16:18:40.532Z",
+      "label": "bg_640 (echo \"=== 4x5 at fair scale (26 pages):\"; TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 ../.venv/bin/python /home/asdf/pagedewarp/work/fair_eval.py /home/asdf/pagedewarp/work/lat45_verified.json 4x5 …\"; TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 ../.venv/bin/python /home/asdf/pagedewarp/work/fair_eval.py /home/asdf/pagedewarp/work/lat81_final.json 9x9 2>&1 | grep -v \"Warning\\|prefix\" | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4e9ce778",
+      "at": "2026-12-03T04:45:53.309Z",
+      "label": "bg_644 (cat > work/pd_eval.py <<'PY'\\n\"\"\"External baseline: lmmx/page-dewarp (cubic sheet model) against our lattice warp.\\n\\npage-dewarp is built for a single text page: it samples text spans, fits a camera …t(rows[-1])\\nPY\\ncd /home/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 ../.venv/bin/python -u /home/asdf/pagedewarp/work/pd_eval.py 2>&1 | grep -v \"Warning\\|prefix\" | tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "be3e7c31",
+      "at": "2026-12-03T04:55:04.373Z",
+      "label": "bg_643 (cat > work/aspect_eval.py <<'PY'\\n\"\"\"Stretch each sheet to its predicted page shape instead of to whatever the lattice's span implies.\\n\\nThe grid is the page's pixels: its outer ring is the paper edg…2; echo \"=== predicted page shape:\"; TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 2200 ../.venv/bin/python -u /home/asdf/pagedewarp/work/aspect_eval.py --aspect 2>&1 | grep -v \"Warning\\|prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "9888b2a1",
+      "at": "2026-12-03T05:27:26.924Z",
+      "label": "bg_657 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF' 2>&1 | grep -v \"Warning\\|prefix\" | tail -4\\nimport sys, json; sys.path.insert(0,'.')\\nimport numpy as np, cv2\\nfrom pageflat.edges impor…hars  sizes {l.shape[1]}x{l.shape[0]} {r.shape[1]}x{r.shape[0]}\")\\n    cv2.imwrite(f'/home/asdf/Downloads/halfL_{stem[-6:]}.png', l); cv2.imwrite(f'/home/asdf/Downloads/halfR_{stem[-6:]}.png', r)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "50f20ef1",
+      "at": "2026-12-03T06:22:21.807Z",
+      "label": "bg_695 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3000 ../.venv/bin/python -u /home/asdf/pagedewarp/work/adaptive_eval.py /home/asdf/pagedewarp/work/lat81_v2.json --inset0 2>&1 | grep -v \"Warning\\|prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f8348331",
+      "at": "2026-12-03T06:39:01.560Z",
+      "label": "bg_696 (sed 's|lat81_final.json|lat81_v2.json|' work/compare_pages.py > work/compare_pages_v2.py && sed -i 's|compare_pages_out.txt|compare_pages_v2_out.txt|' work/compare_pages_v2.py && cd repo && TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 3400 ../.venv/bin/python -u /home/asdf/pagedewarp/work/compare_pages_v2.py 2>&1 | grep -v \"Warning\\|prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "cbd55de8",
+      "at": "2026-12-03T18:20:49.802Z",
+      "label": "bg_722 (cat > work/shape_test.py <<'PY'\\n\"\"\"Stretch the 4x5 sheet to the PREDICTED page shape, now that output sizing is correct.\\n\\nPreviously this lost 5 % (38 352 vs 40 400), but that run predated the fix … -1; echo \"=== predicted page shape:\"; TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 2000 ../.venv/bin/python -u /home/asdf/pagedewarp/work/shape_test.py --force 2>&1 | grep -v \"Warning\\|prefix\" | tail -1)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "e3d544fe",
+      "at": "2026-12-03T19:13:48.258Z",
+      "label": "S1",
+      "status": "completed",
+      "jobId": "S1",
+      "jobAgent": "task",
+      "duration": "1h10m"
+    },
+    {
+      "agent": "main",
+      "entryId": "881d83ae",
+      "at": "2026-12-09T00:25:25.120Z",
+      "label": "lsblk-1 (lsblk -o NAME,UUID,SIZE,MOUNTPOINT 2>/dev/null | grep -iE \"94d5d3c6|poco|TOSHIBA|30620d0d\" ; echo \"=== real image copies anywhere:\"; timeout 200 fd -t f -e jpg \"IMG_20260506_225048\" /home /run/media /…= pages100 symlink state:\"; readlink -f /home/asdf/pagedewarp/work/pages100/IMG_20260506_225048.jpg; test -e /home/asdf/pagedewarp/work/pages100/IMG_20260506_225048.jpg && echo READABLE || echo BROKEN)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "053a02d6",
+      "at": "2026-12-09T01:27:31.242Z",
+      "label": "python3-8 (python3 - <<'PY'\\nimport pathlib\\np=pathlib.Path('work/final_assembly.py'); s=p.read_text()\\ns=s.replace('''DENSE = {'IMG_20260506_225038': 'lat85_225038.json',\\n         'IMG_20260506_225358': 'lat85…rk/final_assembly.py > /home/asdf/pagedewarp/work/final_assembly_log.txt 2>&1; echo \"exit=$?\"; grep -v \"RuntimeWarning\\|frozen site\\|libpng\" /home/asdf/pagedewarp/work/final_assembly_log.txt | tail -4)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "f88ab88c",
+      "at": "2026-12-09T22:30:16.159Z",
+      "label": "python3-1 (python3 -c \"\\nimport cv2\\nim=cv2.imread('work/nest/IMG_20260506_225038_loop.jpg'); print(im.shape)\\ns=900/im.shape[1]; cv2.imwrite('/home/asdf/Downloads/loop_225038.png', cv2.resize(im,(int(im.shape[1]*s),int(im.shape[0]*s))))\")",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "14ec67b3",
+      "at": "2026-12-09T22:30:39.710Z",
+      "label": "python3-2 (python3 - <<'PY'\\nimport pathlib\\np=pathlib.Path('work/loop_dewarp.py'); s=p.read_text()\\ns=s.replace('''    MX = cv2.resize((X * w).astype(np.float32), (out_w, oh), interpolation=cv2.INTER_CUBIC)\\n  …p3 timeout 1200 ../.venv/bin/python -u /home/asdf/pagedewarp/work/loop_dewarp.py IMG_20260506_225038 /home/asdf/pagedewarp/work/loop_225038.json --fold 0.504 2>&1 | grep -v \"Warning\\|prefix\" | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "4c6b39cf",
+      "at": "2026-12-09T22:31:06.021Z",
+      "label": "sleep-1 (sleep 20; cat work/produce_log.txt 2>/dev/null | tail -1; python3 -c \"\\nimport cv2\\nim=cv2.imread('work/nest/IMG_20260506_225038_loop.jpg')\\nprint('sheet', im.shape if im is not None else None, 'mean px', float(im.mean()) if im is not None else None)\\ns=900/im.shape[1]; cv2.imwrite('/home/asdf/Downloads/loop_b.png', cv2.resize(im,(int(im.shape[1]*s),int(im.shape[0]*s))))\")",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "7ac7ea0c",
+      "at": "2026-12-09T22:31:54.828Z",
+      "label": "cat-2 (cat >> docs/RESULTS.md <<'EOF'\\n\\n## The closed loop is the right boundary model, and it needs no Laplace solve\\n\\nTried the free-form version: a **closed loop** of points around the page, split at fo… vs 3208) is framing, not quality: the trace is the real work.\" && timeout 120 gh auth switch --user alosslessdev >/dev/null 2>&1; timeout 240 git push origin HEAD 2>&1 | tail -1; git log --oneline -1)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "6d99797c",
+      "at": "2026-12-09T22:34:47.452Z",
+      "label": "ls-1 (ls -la loops_p*.json 2>/dev/null | head; echo \"=== running:\"; for a in P0 P1 P2 P3 P4 P5; do printf \"%s \" $a; done; echo)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "fd02c2d3",
+      "at": "2026-12-09T22:35:26.900Z",
+      "label": "python-2 (.venv/bin/python -c \"import pytesseract; print('pytesseract ok')\" 2>&1 | tail -2; cat > work/scale_ocr.py <<'PY'\\n\"\"\"Local text scale from OCR word heights -- a direct measure, not a profile heuristic…:.1f}%\")\\nPY\\ncd /home/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 1500 ../.venv/bin/python -u /home/asdf/pagedewarp/work/scale_ocr.py 2>&1 | grep -v \"Warning\\|prefix\" | tail -16)",
+      "status": "completed"
+    },
+    {
+      "agent": "main",
+      "entryId": "acad037b",
+      "at": "2026-12-09T23:01:16.959Z",
+      "label": "P5",
+      "status": "completed",
+      "jobId": "P5",
+      "jobAgent": "task",
+      "duration": "27m42s"
+    },
+    {
+      "agent": "main",
+      "entryId": "e62a5fb8",
+      "at": "2026-12-09T23:03:30.912Z",
+      "label": "P3",
+      "status": "completed",
+      "jobId": "P3",
+      "jobAgent": "task",
+      "duration": "29m56s"
+    },
+    {
+      "agent": "main",
+      "entryId": "1e69d0a8",
+      "at": "2026-12-09T23:03:47.234Z",
+      "label": "P4",
+      "status": "completed",
+      "jobId": "P4",
+      "jobAgent": "task",
+      "duration": "30m11s"
+    },
+    {
+      "agent": "main",
+      "entryId": "110653fa",
+      "at": "2026-12-09T23:07:32.984Z",
+      "label": "P1",
+      "status": "completed",
+      "jobId": "P1",
+      "jobAgent": "task",
+      "duration": "33m58s"
+    },
+    {
+      "agent": "main",
+      "entryId": "fc590abd",
+      "at": "2026-12-09T23:10:14.637Z",
+      "label": "P0",
+      "status": "completed",
+      "jobId": "P0",
+      "jobAgent": "task",
+      "duration": "36m40s"
+    },
+    {
+      "agent": "main",
+      "entryId": "eeea2a74",
+      "at": "2026-12-09T23:15:20.162Z",
+      "label": "P2",
+      "status": "completed",
+      "jobId": "P2",
+      "jobAgent": "task",
+      "duration": "41m45s"
+    },
+    {
+      "agent": "L1",
+      "entryId": "9f80347d",
+      "at": "2026-11-30T17:37:31.230Z",
+      "label": "bg_298 (cat > /home/asdf/pagedewarp/tmp3/warp.py <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'.')\\nfrom pageflat.edges import tps_from_grid,split_spread\\nstem=sys.argv[1]\\npts=json.load(open('…pe)\\nEOF\\nfor s in IMG_20260129_202756 IMG_20260129_202806 IMG_20260506_224210 IMG_20260506_224351; do TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/warp.py $s; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "L0",
+      "entryId": "06d5e359",
+      "at": "2026-11-30T17:45:17.342Z",
+      "label": "bg_315 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'.')\\nfrom pageflat.edges import tps_from_grid,split_spread\\nd=json.load(open('/home…pread(o,0.5)\\n    cv2.imwrite(f'/home/asdf/pagedewarp/work/nest/{stem}_p45l.jpg',l)\\n    cv2.imwrite(f'/home/asdf/pagedewarp/work/nest/{stem}_p45r.jpg',r)\\n    print(stem,o.shape,l.shape,r.shape)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "CURL",
+      "entryId": "4e4d0da8",
+      "at": "2026-12-03T16:33:12.044Z",
+      "label": "bg_698 (TMPDIR=/home/asdf/pagedewarp/tmp3 ./.venv/bin/python - <<'EOF'\\nimport cv2, json, numpy as np\\nim=cv2.imread('work/pages100/IMG_20260506_225038.jpg')\\nh,w=im.shape[:2]\\nsm=cv2.resize(im,(1000,750))\\nd… cv2.circle(o,(int(p[0]*1000),int(p[1]*750)),5,(0,255,0),1)\\ncv2.imwrite('work/curl_small_ov.jpg',o,[cv2.IMWRITE_JPEG_QUALITY,85])\\nprint(h,w)\\nEOF\\nls -la /home/asdf/pagedewarp/work/curl_small_ov.jpg)",
+      "status": "completed"
+    },
+    {
+      "agent": "G2",
+      "entryId": "64e84393",
+      "at": "2026-11-30T16:45:42.091Z",
+      "label": "bg_260 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF'\\nimport cv2,numpy as np\\ns='IMG_20260506_225025'\\nim=cv2.imread(f'/home/asdf/pagedewarp/work/sheets/{s}_sheet.png',0)\\nh,w=im.shape\\nfor…1200,1600,2000]:\\n    row=im[y].astype(int)\\n    seg=row[1650:1850]\\n    # print compact: min position and values every 5\\n    print(y, ' '.join('%d:%d'%(1650+i,seg[i]) for i in range(0,200,10)))\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "A0",
+      "entryId": "684cb515",
+      "at": "2026-11-30T21:18:50.740Z",
+      "label": "bg_387 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python -c \"\\nimport cv2\\nfor s in ['IMG_20260506_224210','IMG_20260506_225045','IMG_20251229_122528','IMG_20260506_224351']:\\n    im=cv2.imread('/home/as…warp/work/pages100/'+s+'.jpg')\\n    h,w=im.shape[:2]; sc=1000/max(h,w)\\n    cv2.imwrite('/home/asdf/pagedewarp/work/nest/'+s+'_srcsmall.jpg', cv2.resize(im,(int(w*sc),int(h*sc))))\\n    print(s,w,h)\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "L4",
+      "entryId": "ae3db089",
+      "at": "2026-11-30T17:38:19.323Z",
+      "label": "bg_300 (mkdir -p /home/asdf/pagedewarp/tmp3/L4 && cd /home/asdf/pagedewarp/repo && cat > /home/asdf/pagedewarp/tmp3/L4/w.py <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'.')\\nfrom pageflat.edge…))\\nprint(stem,o.shape)\\nEOF\\nfor s in IMG_20260506_225300 IMG_20260506_225304 IMG_20260506_225311; do TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/L4/w.py $s; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "L4",
+      "entryId": "c98cb27c",
+      "at": "2026-11-30T17:48:45.240Z",
+      "label": "bg_321 (cat > /home/asdf/pagedewarp/tmp3/L4/chk.py <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'.')\\nfrom pageflat.edges import tps_from_grid,split_spread\\nstem=sys.argv[1]; pf=sys.argv[2]; ta…OF\\nfor s in IMG_20260506_225252 IMG_20260506_225300 IMG_20260506_225304 IMG_20260506_225311; do TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/L4/chk.py $s - p; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "ProfessionalMarmot",
+      "entryId": "628c02e4",
+      "at": "2026-10-27T12:09:35.986Z",
+      "label": "bg_65",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "390eb678",
+      "at": "2026-12-03T05:29:41.582Z",
+      "label": "bg_664 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges import tps_from_grid, dst_fracs_f…=dst_fracs_from_ring(g,9,9)\\n    o=tps_from_grid(im,g,9,9,max_side=2200,inset=0.0,dst_cols=cf,dst_rows=rf)\\n    cv2.imwrite(f'/home/asdf/pagedewarp/work/f0t_{s}_warp.jpg',o)\\n    print(s,o.shape)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "a5d93250",
+      "at": "2026-12-03T05:30:57.903Z",
+      "label": "bg_663 (for s in IMG_20260506_225038 IMG_20260506_225025 IMG_20260506_225029; do TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 600 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f0_traced.json $s 2>&1 | grep -v Warning | tail -2; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "d08132c5",
+      "at": "2026-12-03T05:35:41.483Z",
+      "label": "bg_670 (sed -i 's/return np.stack(\\[sx(U,V),sy(U,V)\\],-1)/return np.stack([sx(nu,nv),sy(nu,nv)],-1)/' f0_variants.py && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python f0_variants.py …rid(im,g,9,9,max_side=2200,inset=0.0,dst_cols=cf,dst_rows=rf)\\n    cv2.imwrite(f'/home/asdf/pagedewarp/work/f0b_{s}_warp.jpg',o)\\n    t,conf,n=ocr_text(o); print(s,len(t),n,round(conf,1),o.shape)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "d831ef69",
+      "at": "2026-12-03T05:38:48.850Z",
+      "label": "bg_676 (for s in IMG_20260506_225038 IMG_20260506_225025 IMG_20260506_225029; do TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 600 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f0_bicubic.json $s 2>&1 | grep -v Warning | tail -1; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "9e9c15a1",
+      "at": "2026-12-03T05:39:52.317Z",
+      "label": "bg_675 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF' 2>&1 | grep -v Warning\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges import tps…=rf)\\n        cv2.imwrite(f'/home/asdf/pagedewarp/work/{tag}_{s}_warp.jpg',o)\\n        t,conf,n=ocr_text(o)\\n        print(tag.split('_',1)[1],s,len(t),n,round(conf,1),border_stats(o),flush=True)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "3a6b86da",
+      "at": "2026-12-03T05:41:32.322Z",
+      "label": "bg_680 (for s in IMG_20260506_225038 IMG_20260506_225025 IMG_20260506_225029; do TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 600 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f0_coons_cubic.json $s 2>&1 | grep -v Warning | tail -1; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "a30fa8b8",
+      "at": "2026-12-03T05:43:35.290Z",
+      "label": "bg_681 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF' 2>&1 | grep -v Warning\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges import tps…dst_cols=cf,dst_rows=rf)\\n    cv2.imwrite(f'/home/asdf/pagedewarp/work/f0s_{int(ins*1000)}_225038_warp.jpg',o)\\n    t,conf,n=ocr_text(o)\\n    print(ins,len(t),n,round(conf,1),stats(o),flush=True)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "b463d254",
+      "at": "2026-12-03T05:50:11.783Z",
+      "label": "bg_687 (sleep 60; echo ok)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "105f4cc5",
+      "at": "2026-12-03T05:56:46.130Z",
+      "label": "bg_691 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 400 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f0_sh120.json IMG_20260506_225038 2>&1 | grep -v Warning | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "491d3774",
+      "at": "2026-12-03T05:59:59.479Z",
+      "label": "bg_692 (TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport json\\nD=json.load(open('lat81_f0.json'))\\ngate={\\n 'IMG_20260506_225038': {'aspect':1.00,'aniso':1.27,'area':…timeout 400 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/lat81_f0.json IMG_20260506_225038 IMG_20260506_225025 IMG_20260506_225029 2>&1 | grep -v Warning | tail -4)",
+      "status": "completed"
+    },
+    {
+      "agent": "F0",
+      "entryId": "700c9f7e",
+      "at": "2026-12-03T06:10:05.714Z",
+      "label": "bg_693 (TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport json,numpy as np\\nD=json.load(open('lat81_f0.json'))\\ns='IMG_20260506_225025'\\ng=np.array(D[s]['points']).res… && TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 300 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f0_c225025.json IMG_20260506_225025 2>&1 | grep -v Warning | tail -2)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "12fb38ff",
+      "at": "2026-12-03T18:08:48.747Z",
+      "label": "bg_717 (cat > s0_prof.py <<'EOF'\\n\"\"\"Sample brightness/gradient profiles across each lat45 ring edge; report strongest edge offset.\"\"\"\\nimport json,sys\\nimport numpy as np, cv2\\nfrom scipy.ndimage import map_…or (q,o,v,dv) in out: print(f'   at {q}  edge_off {o:+.0f}  val {v:5.0f} grad {dv:+6.0f}')\\nEOF\\nTMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python s0_prof.py IMG_20260506_225358)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "1a165716",
+      "at": "2026-12-03T18:13:00.587Z",
+      "label": "bg_721 (TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport json,sys,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges import tps_fro…t_fracs_from_ring(g,9,9)\\n    o=tps_from_grid(im,g,9,9,max_side=2600,inset=0.0,dst_cols=cf,dst_rows=rf)\\n    cv2.imwrite(f's0lat81_warp_{s}.jpg',o,[cv2.IMWRITE_JPEG_QUALITY,88]); print(s,o.shape)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "4063eb07",
+      "at": "2026-12-03T18:24:07.594Z",
+      "label": "bg_727 (sed -i 's/    return g\\/W,H,split/    return g,H,W,split/' s0_build.py && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python s0_build.py IMG_20260506_225048 IMG_20260506_225112 I…58 IMG_20260129_202806 && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0.json IMG_20260506_225048 IMG_20260506_225112 IMG_20260506_225358 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "641df7b7",
+      "at": "2026-12-03T18:27:43.552Z",
+      "label": "bg_730 (sed -i 's/    return g,H,W,split/    return g,W,H,split/' s0_build.py && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python s0_build.py IMG_20260506_225048 IMG_20260506_225112 IM…58 IMG_20260129_202806 && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0.json IMG_20260506_225048 IMG_20260506_225112 IMG_20260506_225358 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "f1c330d1",
+      "at": "2026-12-03T18:40:02.820Z",
+      "label": "bg_734 (TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/work')\\nD=json.load(open('lat81_final.json…ppend(offs[j])\\nout=np.array(out)\\nprint('med',np.median(out),'min',out.min(),'max',out.max())\\nprint('17 stations',np.round(out[::10].astype(int)).tolist())\\nnp.save('s0paperedge_806_T.npy',out)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "8ae0cfe3",
+      "at": "2026-12-03T18:42:25.353Z",
+      "label": "bg_737 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 280 /home/asdf/pagedewarp/.venv/bin/python gate.py lat81_final.json IMG_20260506_225358 IMG_20260129_202806 IMG_20260506_225048 IMG_20260506_225112)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "e40bb91a",
+      "at": "2026-12-03T18:49:29.177Z",
+      "label": "bg_741 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 280 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0.json IMG_20260506_225358 IMG_20260506_225048 IMG_20260506_225112 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "23cd7c78",
+      "at": "2026-12-03T18:50:38.354Z",
+      "label": "bg_742 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 120 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np\\nsys.path.insert(0,'/home/asdf/pagedewarp/work'); import s0_build2 as B\\nout…=1)\\nEOF\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 240 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0_uni.json IMG_20260506_225358 IMG_20260506_225048 IMG_20260506_225112 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "f5b7e90a",
+      "at": "2026-12-03T18:56:50.204Z",
+      "label": "bg_744 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 120 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np\\nsys.path.insert(0,'/home/asdf/pagedewarp/work'); import s0_build2 as B\\nout…=1)\\nEOF\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 240 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0_mix.json IMG_20260506_225358 IMG_20260506_225048 IMG_20260506_225112 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "f3326d25",
+      "at": "2026-12-03T18:57:12.674Z",
+      "label": "bg_745 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 290 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo'); sys.path.insert(0,'/ho…0,inset=0.0,dst_cols=cf,dst_rows=rf)\\n    l,r=split_spread(o,float(cf[8]))\\n    a=len(ocr_text(l)[0]); b=len(ocr_text(r)[0])\\n    print(name,'rf',np.round(rf,3).tolist(),'ocr',a,b,a+b,flush=True)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "49d8dc84",
+      "at": "2026-12-03T19:09:01.854Z",
+      "label": "bg_750 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 200 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/work'); import s0_build2 as BB…1)\\nEOF\\nTMPDIR=/home/asdf/pagedewarp/tmp3 timeout 280 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0_ends.json IMG_20260506_225048 IMG_20260506_225112 IMG_20260506_225358 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "9de0d787",
+      "at": "2026-12-03T19:14:08.074Z",
+      "label": "bg_753 (cat > s0_final.py <<'EOF'\\n\"\"\"Final 5x17 build. Traced edges everywhere; 806's top edge is a quadratic fit of the trace\\n(the 380 px pages flap is a separate leaf, not the sheet edge -- following it d…0_final.py && TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 290 /home/asdf/pagedewarp/.venv/bin/python gate.py lat85_s0.json IMG_20260506_225048 IMG_20260506_225112 IMG_20260506_225358 IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "S0",
+      "entryId": "38e7aba0",
+      "at": "2026-12-03T19:16:00.998Z",
+      "label": "bg_756 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 290 /home/asdf/pagedewarp/.venv/bin/python - <<'EOF'\\nimport json,sys,numpy as np,cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges im…ng(g,5,17)\\n    o=tps_from_grid(im,g,5,17,max_side=2400,inset=0.0,dst_cols=cf,dst_rows=rf)\\n    cv2.imwrite(f's0fin_warp_{s}.jpg',o,[cv2.IMWRITE_JPEG_QUALITY,90])\\n    print(s,o.shape,flush=True)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "G3",
+      "entryId": "2fbcdb79",
+      "at": "2026-11-30T16:47:13.604Z",
+      "label": "bg_265 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python -c \"\\nimport cv2, numpy as np\\ns='IMG_20260506_225048'\\nim=cv2.imread(f'/home/asdf/pagedewarp/work/sheets/{s}_sheet.png',cv2.IMREAD_GRAYSCALE).ast…int(0.62*w)\\n    # strongest |gradient| in region\\n    seg=np.abs(g[lo:hi])\\n    idx=np.argsort(seg)[::-1][:3]\\n    print(y, [(int(lo+i), round(float(g[lo+i]),1)) for i in sorted(idx)])\\n\" 2>/dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "5dc895c2",
+      "at": "2026-12-01T14:25:14.405Z",
+      "label": "bg_428 (for s in IMG_20260506_225101 IMG_20260506_225300 IMG_20260506_225048 IMG_20260506_225430; do echo \"== $s\"; TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python w.py $s; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "5edd71dd",
+      "at": "2026-12-01T14:47:21.327Z",
+      "label": "bg_478 (cat > loop.py <<'EOF'\\nimport sys, json\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo'); sys.path.insert(0,'/home/asdf/pagedewarp/tmp3')\\nimport numpy as np, cv2, align, fix, sc\\nWORK='/home/asdf/pag…6_225101 IMG_20260506_225300 IMG_20260506_225048 IMG_20260506_225430; do echo \"===== $s\"; TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python loop.py $s pts/lat0.json 4 0.85; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "72e267eb",
+      "at": "2026-12-01T14:59:13.166Z",
+      "label": "bg_504 (sleep 150; cd /home/asdf/pagedewarp/tmp3 && cat /dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "e082d29c",
+      "at": "2026-12-01T15:00:12.334Z",
+      "label": "bg_510 (pkill -f creaseloop.py; sleep 1; sed -i 's/max_side=2200/max_side=1400/' crease.py && grep -n \"max_side\" crease.py && for s in IMG_20260506_225101; do echo \"== $s\"; time TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python creaseloop.py $s pts/${s}_g.json 2 0.9; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "b62a66ad",
+      "at": "2026-12-01T15:00:22.355Z",
+      "label": "bg_497 (python3 - <<'EOF'\\ns=open('crease.py').read()\\ns=s.replace('''def shadow_offset(o, u0, win=60, band=35):\\n    \"\"\"Per-row offset of the fold shadow from u0 (in output px).\"\"\"\\n    g = cv2.cvtColor(o, c…5101 IMG_20260506_225300 IMG_20260506_225048 IMG_20260506_225430; do echo \"== $s\"; TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python creaseloop.py $s pts/${s}_g.json 3 0.9; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "ed634b24",
+      "at": "2026-12-01T15:08:48.118Z",
+      "label": "bg_540 (for s in IMG_20260506_225101 IMG_20260506_225300 IMG_20260506_225048 IMG_20260506_225430; do TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python /home/asdf/pagedewarp/tmp3/w.py $s…f.json 2>&1 | tail -1; TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python edge_strips.py nest/${s}_x_sheet.jpg nest/${s}_x_strips.png >/dev/null; done; ls -la nest/*_x_strips.png)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "a7b6ca52",
+      "at": "2026-12-01T15:17:46.662Z",
+      "label": "bg_564 (cat > outfold.py <<'EOF'\\n\"\"\"Final crease placement, measured in the rectified sheet.\\n\\nIn the output the fold must be exactly vertical, so a vertical DP path over the brightness step\\nsearches one d…225101 IMG_20260506_225300 IMG_20260506_225048 IMG_20260506_225430; do echo \"== $s\"; TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python outfold.py $s pts/${s}_f.json 3 0.85; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R1",
+      "entryId": "be837a14",
+      "at": "2026-12-01T15:21:14.146Z",
+      "label": "bg_580 (TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python -c \"\\nimport sys; sys.path.insert(0,'/home/asdf/pagedewarp/repo'); sys.path.insert(0,'.')\\nimport json, numpy as np, cv2, sc, c…ld.path_of(o,int(round(cf[4]*W)))\\n    sc_=sc.score(s,p)\\n    print(f'{s[-6:]} cf4={cf[4]:.4f} fold resid median {np.median(path):+5.1f} px p90|{np.percentile(np.abs(path),90):.0f}|  '+sc.fmt(sc_))\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "a4a3787c",
+      "at": "2026-12-01T14:41:19.320Z",
+      "label": "bg_457 (B='{\"top_L\":{\"u\":[900,4860],\"v\":[1020,1340]},\"top_R\":{\"u\":[4880,8830],\"v\":[800,1120]},\"bot_L\":{\"u\":[900,4860],\"v\":[5130,5580]},\"bot_R\":{\"u\":[4880,8830],\"v\":[5080,5540]},\"left\":{\"v\":[1000,5500],\"u\":[68…00,9010]},\"crease\":{\"v\":[1000,5250],\"u\":[4680,5060]}}'; TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/b3_trace4.py IMG_20260506_225311 25 4 \"$B\" 2>&1|grep -v Warning)",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "988d8fb6",
+      "at": "2026-12-01T14:43:28.269Z",
+      "label": "bg_461 (B='{\"top_L\":{\"u\":[900,4860],\"v\":[1000,1360]},\"top_R\":{\"u\":[4880,8830],\"v\":[820,1120]},\"bot_L\":{\"u\":[900,4860],\"v\":[5150,5620]},\"bot_R\":{\"u\":[4880,8830],\"v\":[5060,5560]},\"left\":{\"v\":[1000,5500],\"u\":[70…,\"crease\":{\"v\":[1000,5250],\"u\":[4680,5060]}}'; time TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/b3_trace5.py IMG_20260506_225311 18 4 0.6 \"$B\" 2>&1|grep -v Warning)",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "275eb6aa",
+      "at": "2026-12-01T14:46:11.748Z",
+      "label": "bg_472 (B='{\"top_L\":{\"u\":[900,4860],\"v\":[1000,1360]},\"top_R\":{\"u\":[4880,8830],\"v\":[820,1120]},\"bot_L\":{\"u\":[900,4860],\"v\":[5150,5640]},\"bot_R\":{\"u\":[4880,8830],\"v\":[5100,5450]},\"left\":{\"v\":[1000,5530],\"u\":[70…,\"crease\":{\"v\":[1000,5250],\"u\":[4700,5100]}}'; time TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/b3_trace5.py IMG_20260506_225311 18 3 0.6 \"$B\" 2>&1|grep -v Warning)",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "20f3cb68",
+      "at": "2026-12-01T14:55:13.490Z",
+      "label": "bg_488 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/b3_diag.py /home/asdf/pagedewarp/work/lat_b3_rot.json IMG_20260506_225311 /home/asdf/pagedewarp/work/nest/311_diag1.png 150 2>&1|grep -v Warning)",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "4e57acaa",
+      "at": "2026-12-01T14:57:24.664Z",
+      "label": "bg_494 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/b3_diag.py /home/asdf/pagedewarp/work/lat_b3_rot.json IMG_20260506_225311 /home/asdf/pagedewarp/work/nest/311_diag1.png 300 2>&1|grep -v Warning)",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "eea89f6d",
+      "at": "2026-12-01T15:21:06.206Z",
+      "label": "bg_573 (export TMPDIR=/home/asdf/pagedewarp/tmp3 && ../.venv/bin/python /home/asdf/pagedewarp/work/b3_warp.py /home/asdf/pagedewarp/work/lat_b3_rot.json /home/asdf/pagedewarp/work/nest/p1 2>&1|grep -vE \"Warning|strips.png\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "ef21ee5e",
+      "at": "2026-12-01T15:23:06.854Z",
+      "label": "bg_587 (export TMPDIR=/home/asdf/pagedewarp/tmp3 && ../.venv/bin/python /home/asdf/pagedewarp/work/b3_warp.py /home/asdf/pagedewarp/work/lat_b3_rot.json /home/asdf/pagedewarp/work/nest/p2 2>&1|grep -vE \"Warning|strips\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "43d92f79",
+      "at": "2026-12-01T15:24:32.368Z",
+      "label": "bg_593 (python3 - <<'PY'\\nimport json\\na=json.load(open('work/spec_b3.json'))\\nb=json.load(open('work/spec_b3_p2.json'))\\nc={}\\nfor k in a:\\n    c[k]=dict(a[k])\\n    c[k]['top']=b[k]['top']; c[k]['bot']=b[k][…ewarp/work/lat_b3_rot.json 2>&1|grep -v Warning && $V /home/asdf/pagedewarp/work/b3_warp.py /home/asdf/pagedewarp/work/lat_b3_rot.json /home/asdf/pagedewarp/work/nest/p3 2>&1|grep -vE \"Warning|strips\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "7ecc6b0a",
+      "at": "2026-12-01T15:28:58.244Z",
+      "label": "bg_613 (export TMPDIR=/home/asdf/pagedewarp/tmp3 && ../.venv/bin/python /home/asdf/pagedewarp/work/b3_warp.py /home/asdf/pagedewarp/work/lat_b3_rot.json /home/asdf/pagedewarp/work/nest/final 2>&1|grep -vE \"Warning|strips\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "46032834",
+      "at": "2026-12-01T15:43:53.948Z",
+      "label": "bg_633 (export TMPDIR=/home/asdf/pagedewarp/tmp3 && V=../.venv/bin/python && F=/home/asdf/pagedewarp/work && $V $F/b3_build.py $F/spec_b3_fold2.json $F/lat_b3_rot.json 2>&1|grep -v Warning && $V $F/b3_warp.py $F/lat_b3_rot.json $F/nest/v6 2>&1|grep -vE \"Warning|strips\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B3",
+      "entryId": "2c0eb794",
+      "at": "2026-12-01T15:45:05.276Z",
+      "label": "bg_634 (python3 - <<'PY'\\np='work/b3_emit.py'\\ns=open(p).read()\\ns=s.replace(\"nest/v5_{stem}_score.json\",\"nest/v6_{stem}_score.json\")\\ns=s.replace(\"'passes': 6,\",\"'passes': 7,\")\\nopen(p,'w').write(s)\\nprint('ok')\\nPY\\nsleep 120; ls -la /home/asdf/pagedewarp/work/nest/v6_*_score.json 2>/dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "P2",
+      "entryId": "54eaedc7",
+      "at": "2026-12-09T23:13:41.986Z",
+      "label": "v-mkloop (export TMPDIR=/home/asdf/pagedewarp/tmp3 && V=/home/asdf/pagedewarp/repo/../.venv/bin/python; $V mkloop.py spec048.json >/dev/null && SNAP_R=35 $V snap.py IMG_20260506_225048 /home/asdf/pagedewarp/wor…e/asdf/pagedewarp/work/loop_out && for d in 100 150 200; do echo -n \"shift right +$d: \"; $V shift.py IMG_20260506_225048 /home/asdf/pagedewarp/work/loop_IMG_20260506_225048.json right $d 0 0.517; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "M20",
+      "entryId": "8b3b7017",
+      "at": "2026-11-30T05:50:36.667Z",
+      "label": "bg_1208",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "688bc269",
+      "at": "2026-12-01T14:59:30.338Z",
+      "label": "bg_500 (python3 - <<'EOF'\\np='pipe2.py'\\ns=open(p).read()\\nstart=s.index(\"    Gs = cv2.GaussianBlur(G, (0, 0), 1.0)\")\\nend=s.index(\"    uL = lambda v: np.interp\")\\nnew='''    Gs = cv2.GaussianBlur(G, (0, 0), …/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python /home/asdf/pagedewarp/work/edge_gradient.py /home/asdf/pagedewarp/work/nest/t.json IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "42c68eec",
+      "at": "2026-12-01T15:00:16.704Z",
+      "label": "bg_506 (python3 - <<'EOF'\\np='pipe2.py'\\ns=open(p).read()\\nstart=s.index(\"def trace(S, prior, band, lam=1.6, mu=0.0):\")\\nend=s.index(\"def subpix(pos, S):\")\\nnew='''def trace(S, prior, band, lam=1.6, mu=0.0):\\…/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python /home/asdf/pagedewarp/work/edge_gradient.py /home/asdf/pagedewarp/work/nest/t.json IMG_20260129_202806)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "6d524e59",
+      "at": "2026-12-01T15:16:45.313Z",
+      "label": "bg_563 (python3 - <<'EOF'\\np='pipe2.py'\\ns=open(p).read()\\ns=s.replace(\"\"\"    fixed = dict(fixed or {})\\n    for k, v in fixed.items():\\n        idx[k] = int(v)\"\"\",\\n\"\"\"    fixed = dict(fixed or {})\\n    for …write(s)\\nEOF\\ncd /home/asdf/pagedewarp/tmp3 && TMPDIR=/home/asdf/pagedewarp/tmp3 PYTHONPATH=. timeout 590 /home/asdf/pagedewarp/.venv/bin/python run_page.py IMG_20260506_225029 lattice 2>&1 | tail -6)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "9bdbd8ba",
+      "at": "2026-12-01T15:20:07.464Z",
+      "label": "bg_570 (export TMPDIR=/home/asdf/pagedewarp/tmp3 PYTHONPATH=. && nohup /home/asdf/pagedewarp/.venv/bin/python run_page.py IMG_20260129_202806 both > /home/asdf/pagedewarp/work/nest/202806.log 2>&1 & \\ncd /hom… IMG_20260506_225038 lattice > /home/asdf/pagedewarp/work/nest/225038.log 2>&1 &\\nsleep 100; for s in 202806 225025 225029 225038; do echo \"== $s\"; tail -1 /home/asdf/pagedewarp/work/nest/$s.log; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "5f73928a",
+      "at": "2026-12-01T15:21:11.850Z",
+      "label": "bg_579 (sleep 60; for s in 202806 225025 225029 225038; do echo \"== $s\"; tail -2 /home/asdf/pagedewarp/work/nest/$s.log; done; ls -la /home/asdf/pagedewarp/work/nest/*_run.json 2>/dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "dde1d33d",
+      "at": "2026-12-01T15:22:32.626Z",
+      "label": "bg_582 (sleep 90; for s in 202806 225025 225029 225038; do echo \"== $s\"; grep -E \"^IMG|took\" /home/asdf/pagedewarp/work/nest/$s.log | tail -2; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "ed53e44d",
+      "at": "2026-12-01T15:27:11.300Z",
+      "label": "bg_595 (export TMPDIR=/home/asdf/pagedewarp/tmp3 PYTHONPATH=. && for p in \"IMG_20260129_202806 both\" \"IMG_20260506_225025 lattice\" \"IMG_20260506_225029 lattice\" \"IMG_20260506_225038 lattice\"; do set -- $p; no…nv/bin/python run2.py $1 $2 > /home/asdf/pagedewarp/work/nest/${1}_r2.log 2>&1 & done; sleep 120; for f in /home/asdf/pagedewarp/work/nest/IMG_*_r2.log; do echo \"== $(basename $f)\"; tail -3 \"$f\"; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "411e4891",
+      "at": "2026-12-01T15:28:16.126Z",
+      "label": "bg_605 (sleep 75; for f in /home/asdf/pagedewarp/work/nest/IMG_*_r2.log; do echo \"== $(basename $f)\"; grep -E \"^IMG|keeping|took\" \"$f\" | tail -3 | cut -c1-220; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "ce3df986",
+      "at": "2026-12-01T15:29:26.538Z",
+      "label": "bg_609 (sleep 60; for f in /home/asdf/pagedewarp/work/nest/IMG_*_r2.log; do echo \"== $(basename $f)\"; grep -E \"^IMG|keeping|took\" \"$f\" | tail -3 | cut -c1-230; done; echo; ls -la /home/asdf/pagedewarp/work/nest/IMG_*_x_sheet.jpg 2>/dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "501a4136",
+      "at": "2026-12-01T15:30:11.948Z",
+      "label": "bg_615 (TMPDIR=/home/asdf/pagedewarp/tmp3 PYTHONPATH=/home/asdf/pagedewarp/repo /home/asdf/pagedewarp/.venv/bin/python -c \"\\nimport sys; sys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nimport numpy as np, cv…r n,img in (('sheet',o),('l',l),('r',r)):\\n        cv2.imwrite(NEST+'%s_x_%s.jpg'%(stem,n),img,[cv2.IMWRITE_JPEG_QUALITY,92])\\n    print(stem,'split',round(at,4),'size',o.shape,'cf',np.round(cf,3))\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "f88bad91",
+      "at": "2026-12-01T15:35:25.546Z",
+      "label": "bg_626 (TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python -c \"\\nimport json,numpy as np\\nd=json.load(open('work/lat81_todo.json'))\\nout={}\\nfor s in ['IMG_20260129_202806','IMG_20260506_225025','IMG_20260506…warp/tmp3 .venv/bin/python work/edge_gradient.py work/nest/start.json $s; echo \"--- $s FINAL\"; TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/edge_gradient.py work/nest/${s}_run.json $s; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "0dec42b7",
+      "at": "2026-12-01T15:37:51.803Z",
+      "label": "bg_629 (cat > final_perp.py <<'EOF'\\nimport sys, json\\nsys.path.insert(0, '/home/asdf/pagedewarp/repo'); sys.path.insert(0, '/home/asdf/pagedewarp/tmp3')\\nimport numpy as np, cv2, polish as PL, run2\\nNEST = '…/${s}_perp.log 2>&1 & done; sleep 75; for s in IMG_20260129_202806 IMG_20260506_225025 IMG_20260506_225029 IMG_20260506_225038; do echo \"== $s\"; cat /home/asdf/pagedewarp/work/nest/${s}_perp.log; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "03c6690f",
+      "at": "2026-12-01T15:40:42.528Z",
+      "label": "bg_630 (python3 - <<'EOF'\\np='polish.py'\\ns=open(p).read()\\ns=s.replace(\"\"\"def polish_perp(p, G, sides=('top', 'bottom', 'left', 'right'), rad=25.0, step=2.0,\\n                iters=2, n=700, verbose=False):\"…nest/${s}_fc.log 2>&1 & done; sleep 70; for s in IMG_20260129_202806 IMG_20260506_225025 IMG_20260506_225029 IMG_20260506_225038; do echo \"== $s\"; cat /home/asdf/pagedewarp/work/nest/${s}_fc.log; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "4887bcd1",
+      "at": "2026-12-01T15:43:48.138Z",
+      "label": "bg_631 (cat > assemble.py <<'EOF'\\nimport sys, json\\nsys.path.insert(0, '/home/asdf/pagedewarp/repo'); sys.path.insert(0, '/home/asdf/pagedewarp/tmp3')\\nimport numpy as np, cv2, pipe2 as Q\\nfrom pageflat.edge…indent=1)\\nprint('wrote /home/asdf/pagedewarp/work/lat81_b1.json')\\nEOF\\nTMPDIR=/home/asdf/pagedewarp/tmp3 PYTHONPATH=. /home/asdf/pagedewarp/.venv/bin/python assemble.py 2>&1 | grep -v \"side medians\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B1",
+      "entryId": "f0f07914",
+      "at": "2026-12-01T15:45:53.915Z",
+      "label": "bg_635 (python3 - <<'EOF'\\np='assemble2.py'\\ns=open(p).read()\\ns=s.replace(\"\"\"    out[stem] = {'points': [[round(float(a), 6) for a, b in [q]] + [round(float(b), 6)] for q in\\n                           (px.r…open(p,'w').write(s)\\nEOF\\ncd /home/asdf/pagedewarp/tmp3 && TMPDIR=/home/asdf/pagedewarp/tmp3 PYTHONPATH=. timeout 500 /home/asdf/pagedewarp/.venv/bin/python assemble2.py 2>&1 | grep -v \"side medians\")",
+      "status": "completed"
+    },
+    {
+      "agent": "R0",
+      "entryId": "80344e76",
+      "at": "2026-12-01T14:27:35.299Z",
+      "label": "bg_436 (for s in IMG_20260506_224210 IMG_20260506_224351 IMG_20251229_122528 IMG_20260506_225045; do TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/r0_make.py work/lat81_all.json $s base; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R0",
+      "entryId": "221ae26e",
+      "at": "2026-12-01T15:15:01.862Z",
+      "label": "bg_557 (for s in IMG_20260506_224351 IMG_20251229_122528 IMG_20260506_225045; do echo \"===== $s\"; TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/r0_apply.py work/lat81_all.json $s work/r0_${s: -6}_p1.json --iter 1 --opt 20; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "R0",
+      "entryId": "7cf924b6",
+      "at": "2026-12-01T15:20:43.290Z",
+      "label": "bg_578 (TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python - <<'EOF'\\nimport sys, json, numpy as np\\nsys.path.insert(0,'repo'); sys.path.insert(0,'work')\\nfrom r0_score import Scorer, load\\nfrom r0_apply impo…d(7).tolist()\\n    json.dump({stem:rec}, open(dst,'w'))\\n    res=sc.sides(g)\\n    print('  final', {k: (round(sc.stats(v[0])['median'],1), round(sc.stats(v[0])['p10'],1)) for k,v in res.items()})\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "R0",
+      "entryId": "8f134a9b",
+      "at": "2026-12-01T15:22:20.804Z",
+      "label": "bg_585 (for s in IMG_20260506_224351 IMG_20251229_122528 IMG_20260506_225045; do TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/r0_make.py work/r0_${s: -6}_v2.json $s v2 2>/dev/null; TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/edge_strips.py work/nest/${s}_v2_sheet.jpg work/nest/${s}_v2_strips.png; done; echo ok)",
+      "status": "completed"
+    },
+    {
+      "agent": "LinesUnwarp",
+      "entryId": "bbee76fd",
+      "at": "2026-10-27T22:47:59.884Z",
+      "label": "bg_67",
+      "status": "completed"
+    },
+    {
+      "agent": "LinesUnwarp",
+      "entryId": "2ebb4656",
+      "at": "2026-10-27T22:55:38.160Z",
+      "label": "bg_80",
+      "status": "completed"
+    },
+    {
+      "agent": "LinesUnwarp",
+      "entryId": "62542043",
+      "at": "2026-10-27T23:18:52.261Z",
+      "label": "bg_98",
+      "status": "completed"
+    },
+    {
+      "agent": "LinesUnwarp",
+      "entryId": "3ae0086a",
+      "at": "2026-10-27T23:33:27.641Z",
+      "label": "bg_103",
+      "status": "completed"
+    },
+    {
+      "agent": "ContentRouter",
+      "entryId": "5cf4acf4",
+      "at": "2026-10-27T22:42:59.996Z",
+      "label": "bg_46",
+      "status": "completed"
+    },
+    {
+      "agent": "S1",
+      "entryId": "3b459bfe",
+      "at": "2026-12-03T18:08:41.423Z",
+      "label": "bg_718 (sed -n 240,356p pageflat/edges.py)",
+      "status": "completed"
+    },
+    {
+      "agent": "S1",
+      "entryId": "a2819b4c",
+      "at": "2026-12-03T18:58:43.617Z",
+      "label": "bg_747 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF' 2>/dev/null\\nimport sys, json, numpy as np, cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat.edges import tps_from_gr…1,2),9,9,max_side=2600,inset=inset,dst_cols=cf,dst_rows=rf)\\n    l,r=split_spread(o,float(cf[4]))\\n    a=len(ocr_text(l)[0]); b=len(ocr_text(r)[0])\\n    print('inset',inset,'ocr',a,b,a+b,o.shape)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "G5",
+      "entryId": "47f459a1",
+      "at": "2026-11-30T16:48:34.845Z",
+      "label": "bg_268 (TMPDIR=/home/asdf/pagedewarp/tmp3 /home/asdf/pagedewarp/.venv/bin/python -c \"\\nimport cv2,numpy as np\\ncfg={'IMG_20260506_225318':(1750,1850),'IMG_20260506_225358':(1750,1850),'IMG_20260506_225419':(1….sum())]).T,xs[inl],rcond=None)[0]\\n    print(s,'inl',inl.sum(),'/',h,'x@0',round(c),'x@mid',round(m*h/2+c),'x@h',round(m*h+c),'frac_mid',round((m*h/2+c)/w,4),'frac_mean',round(xs[inl].mean()/w,4))\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "L2",
+      "entryId": "9e045f90",
+      "at": "2026-11-30T17:43:08.167Z",
+      "label": "bg_313 (for s in IMG_20260506_225025 IMG_20260506_225029 IMG_20260506_225045; do TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/dowarp.py $s 2>/dev/null | tail -1; done; ls -la /home/asdf/pagedewarp/tmp3/w/ | grep sheet)",
+      "status": "completed"
+    },
+    {
+      "agent": "L2",
+      "entryId": "9dbaf2c9",
+      "at": "2026-11-30T18:08:46.041Z",
+      "label": "bg_353 (cat > tmp3/measure.py <<'EOF'\\nimport sys; sys.path.insert(0,'/home/asdf/pagedewarp/tmp3')\\nfrom lib import *\\nimport numpy as np, cv2, json\\n\\nSC=0.5\\ndef img_grey(stem):\\n    return readable(stem, S…v for k,v in r.items()} for s,r in res.items()}, open('/home/asdf/pagedewarp/tmp3/meas.json','w'), default=str)\\nEOF\\nTMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python tmp3/measure.py 2>&1 | tail -60)",
+      "status": "completed"
+    },
+    {
+      "agent": "L2",
+      "entryId": "917f4d8b",
+      "at": "2026-11-30T18:30:36.516Z",
+      "label": "bg_364 (python3 - <<'EOF'\\np='tmp3/build2.py'; s=open(p).read()\\ns=s.replace(\"\"\" 'IMG_20260506_225045': dict(quad=[(990,940),(8080,880),(8080,5470),(1170,5470)], crease=(4557.0,3298.0,0.025)),\\n 'IMG_20260506…sys.path.insert(0,'/home/asdf/pagedewarp/tmp3'); sys.path.insert(0,'.')\\nfrom build2 import *\\nimport cv2,numpy as np\\nfor s in ADJ:\\n    o=warp(s,side=3600,tag='v3'); print(s,o.shape,flush=True)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "L2",
+      "entryId": "b5054a0f",
+      "at": "2026-11-30T18:36:13.335Z",
+      "label": "bg_365 (TMPDIR=/home/asdf/pagedewarp/tmp3 timeout 280 ../.venv/bin/python - <<'EOF' 2>&1 | tail -6\\nimport sys,json,numpy as np,cv2\\nsys.path.insert(0,'.')\\nfrom pageflat.edges import tps_from_grid, split_spr…3/w/%s_fin_r.jpg'%s,r,[cv2.IMWRITE_JPEG_QUALITY,90])\\n    cv2.imwrite('/home/asdf/pagedewarp/tmp3/w/%s_fin.jpg'%s,o,[cv2.IMWRITE_JPEG_QUALITY,90])\\n    print(s,o.shape,l.shape,r.shape,flush=True)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "A1",
+      "entryId": "116d7b90",
+      "at": "2026-11-30T21:31:50.201Z",
+      "label": "bg_393 (cat > /home/asdf/pagedewarp/tmp3/build.py <<'EOF'\\nimport json,sys,cv2,numpy as np\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom scipy.interpolate import CubicSpline\\nfrom pageflat.edges impo…\":[0,0.05,0.18,0.35,0.5,0.65,0.82,0.95,1.0], \"delta\":0.012}\\n}\\nEOF\\ncd /home/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/build.py --tag v1)",
+      "status": "completed"
+    },
+    {
+      "agent": "A1",
+      "entryId": "d88cd762",
+      "at": "2026-11-30T21:41:26.026Z",
+      "label": "bg_397 (python - <<'EOF'\\np='tmp3/build.py'\\ns=open(p).read()\\ns=s.replace(\"def build(s, su, sv, delta):\",\"def build(s, su, sv, delta, over=None):\")\\ns=s.replace(\"\"\"    # crease column exact\\n    for i,v in e…on.dump(c,open(p,'w'),indent=1)\\nprint(json.dumps(c,indent=1))\\nEOF\\ncd /home/asdf/pagedewarp/repo && TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/build.py --tag v2)",
+      "status": "completed"
+    },
+    {
+      "agent": "A1",
+      "entryId": "1798ab46",
+      "at": "2026-11-30T21:46:53.190Z",
+      "label": "bg_399 (python - <<'EOF'\\nimport json\\np='tmp3/cfg.json'; c=json.load(open(p))\\nfor s in c: c[s]['delta']=0.014\\nc['IMG_20260506_225300']['over']={\"0,3\":[5720.0,4871.0]}\\njson.dump(c,open(p,'w'),indent=1)\\nprint('cfg updated')\\nEOF\\ncd /home/asdf/pagedewarp/repo && timeout 400 env TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/build.py --tag v3; echo exit=$?)",
+      "status": "completed"
+    },
+    {
+      "agent": "A1",
+      "entryId": "7db0dd4f",
+      "at": "2026-11-30T21:50:36.000Z",
+      "label": "bg_401 (python - <<'EOF'\\np='tmp3/build.py'\\ns=open(p).read()\\ns=s.replace(\"\"\"    # crease column exact\\n    for i,v in enumerate(sv):\\n        g[i,4]=C(v)\\n    if over:\"\"\",\"\"\"    # crease column exact\\n    f…,'w').write(s)\\nprint('patched')\\nEOF\\ncd /home/asdf/pagedewarp/repo && timeout 400 env TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/build.py --tag v4; echo exit=$?)",
+      "status": "completed"
+    },
+    {
+      "agent": "DecentBadger",
+      "entryId": "ea1a7c9a",
+      "at": "2026-10-27T15:29:06.484Z",
+      "label": "bg_262",
+      "status": "completed"
+    },
+    {
+      "agent": "DecentBadger",
+      "entryId": "087db936",
+      "at": "2026-10-27T15:37:15.680Z",
+      "label": "bg_273",
+      "status": "completed"
+    },
+    {
+      "agent": "DecentBadger",
+      "entryId": "1b9b91b8",
+      "at": "2026-10-27T16:31:56.102Z",
+      "label": "bg_326",
+      "status": "completed"
+    },
+    {
+      "agent": "DecentBadger",
+      "entryId": "d5286261",
+      "at": "2026-10-27T16:33:06.379Z",
+      "label": "bg_331",
+      "status": "completed"
+    },
+    {
+      "agent": "G1",
+      "entryId": "1e43123a",
+      "at": "2026-11-30T16:44:25.336Z",
+      "label": "bg_258 (cat > /home/asdf/pagedewarp/tmp3/zoom.py <<'EOF'\\nimport cv2, numpy as np, sys\\nimg_path, out, x0, x1, y0, y1, step = sys.argv[1], sys.argv[2], *map(int, sys.argv[3:8])\\nim = cv2.imread(img_path)\\nh,w…rp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/tmp3/zoom.py /home/asdf/pagedewarp/work/sheets/IMG_20260129_202756_sheet.png /home/asdf/pagedewarp/work/nest/z2.jpg 1650 1950 1000 2008 10 2>/dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "L5",
+      "entryId": "3d68ee49",
+      "at": "2026-11-30T17:38:12.920Z",
+      "label": "bg_299 (mkdir -p /home/asdf/pagedewarp/work/nest && cd /home/asdf/pagedewarp/repo && cat > /tmp/w.py <<'EOF'\\nimport sys, json, numpy as np, cv2\\nsys.path.insert(0,'.')\\nfrom pageflat.edges import tps_from_gr…ad(open('/home/asdf/pagedewarp/work/lat45_derived.json'))['$s']['points']))\" 2>/dev/null)\\n  TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /tmp/w.py $s \"$P\" 2>&1 | grep -v RuntimeWarning\\ndone)",
+      "status": "completed"
+    },
+    {
+      "agent": "B0",
+      "entryId": "f8619d88",
+      "at": "2026-12-01T14:57:28.177Z",
+      "label": "bg_498 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/b0_run.py /home/asdf/pagedewarp/tmp3/specs.json IMG_20251229_122504 2>&1|tail -3)",
+      "status": "completed"
+    },
+    {
+      "agent": "B0",
+      "entryId": "7177e73c",
+      "at": "2026-12-01T15:08:21.953Z",
+      "label": "bg_533 (.venv/bin/python -c \"\\nimport cv2,numpy as np\\nfor stem in ['IMG_20251229_122504','IMG_20251229_122517']:\\n    im=cv2.imread(f'work/pages100/{stem}.jpg')\\n    g=cv2.cvtColor(im,cv2.COLOR_BGR2GRAY).ast…5,(1000,int(im.shape[0]*sc)))\\n    cv2.imwrite(f'work/nest/{stem[-6:]}_mask.png',vis)\\n    # save corner extremes\\n    ys,xs=np.where(mm>0)\\n    print('  x',xs.min(),xs.max(),'y',ys.min(),ys.max())\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B0",
+      "entryId": "4081284c",
+      "at": "2026-12-01T15:19:33.477Z",
+      "label": "bg_569 (sleep 120; cd /home/asdf/pagedewarp && cat tmp3/wall.log | tail -6)",
+      "status": "completed"
+    },
+    {
+      "agent": "B0",
+      "entryId": "3e3d2fe3",
+      "at": "2026-12-01T15:21:47.229Z",
+      "label": "bg_575 (sleep 150; cd /home/asdf/pagedewarp && cat tmp3/wall.log | tail -6; ls -la work/nest/IMG_20251229_1225*x_sheet.jpg work/nest/IMG_20260129_202756_x_sheet.jpg 2>/dev/null)",
+      "status": "completed"
+    },
+    {
+      "agent": "B0",
+      "entryId": "556c08cf",
+      "at": "2026-12-01T15:29:05.210Z",
+      "label": "bg_607 (sleep 100; cd /home/asdf/pagedewarp && tail -3 tmp3/wall4.log; ls -la work/nest/IMG_20251229_1225*_x_sheet.jpg work/nest/IMG_20260129_202756_x_sheet.jpg)",
+      "status": "completed"
+    },
+    {
+      "agent": "O0",
+      "entryId": "852f8777",
+      "at": "2026-12-03T05:37:42.591Z",
+      "label": "bg_671 (cat > _pairs_tmp/score.py <<'EOF'\\nimport subprocess, sys, os, csv, io\\nstems=\"\"\"IMG_20251229_122504 IMG_20251229_122522 IMG_20260129_202756 IMG_20260506_224210 IMG_20260506_225025 IMG_20260506_225038…m,n=ocr(tmp)\\n            res[rot]=(round(m,1),n)\\n        best=max(res,key=lambda k:(res[k][0]*min(res[k][1],400)))\\n        print(s,half,\"best\",best,res,flush=True)\\nEOF\\npython3 _pairs_tmp/score.py)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "f1ccb286",
+      "at": "2026-12-01T14:46:28.700Z",
+      "label": "bg_467 (python3 - <<'PY'\\np='/home/asdf/pagedewarp/work/b2_fit.py'\\ns=open(p).read()\\nstart=s.index('# ------------------------------------------------------------------ spline approximation')\\nend=s.index('#…,('bottom',tr['bottom'],c4)):\\n    u,e=F.greedy_knots([cur],c4=c)\\n    print(name,np.round(u,4),'err %.2f'%e)\\nu,e=F.greedy_knots([tr['left'],tr['right']])\\nprint('rows',np.round(u,4),'err %.2f'%e)\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "134e3a47",
+      "at": "2026-12-01T14:48:54.361Z",
+      "label": "bg_481 (python3 - <<'PY'\\np='/home/asdf/pagedewarp/work/b2_fit.py'\\ns=open(p).read()\\ns=s.replace(\"def greedy_knots(curves, c4=None, n_knots=9, merge=0.02, max_gap=0.21):\",\\n            \"def greedy_knots(curv…f'%at)\\nR.report(P,tr,gu,hu,eu)\\nF.save_json(stem,P,im.shape[:2],'work/b2_try.json')\\n\" && TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/edge_gradient.py work/b2_try.json IMG_20260506_225112)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "4e44258c",
+      "at": "2026-12-01T15:00:43.703Z",
+      "label": "bg_490 (cat >> work/b2_fit.py <<'PY'\\n\\n\\n# ------------------------------------------------------------------ paper/table discriminant\\ndef paper_discriminant(im, p, in_erode=160, out_band=520, ds=4):\\n    \"…      cur,off,r,sig=F.side_curve_d(im,D,pl,cen)\\n        print('  %-6s off %6.1f..%6.1f sig %5.1f resid'%(name,off.min(),off.max(),sig),\\n              ' '.join('%5.0f'%v for v in r[::len(r)//12]))\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "e06dd35e",
+      "at": "2026-12-01T15:16:47.946Z",
+      "label": "bg_562 (python3 - <<'PY'\\np='/home/asdf/pagedewarp/work/b2_make.py'\\ns=open(p).read()\\ns=s.replace(\"    T, Bo, L, R, C = tr['top'], tr['bottom'], tr['left'], tr['right'], tr['crease']\\n    g4, h4 = R.crease_f…P, (gu, hu, eu), best\")\\nopen(p,'w').write(s)\\nPY\\ncd /home/asdf/pagedewarp && timeout 590 env TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/b2_make.py IMG_20260506_225112 p1 2>&1 | tail -30)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "5e9b2955",
+      "at": "2026-12-01T15:17:00.744Z",
+      "label": "bg_565 (python3 - <<'PY'\\np='/home/asdf/pagedewarp/work/b2_run.py'\\ns=open(p).read()\\ns=s.replace('''def obj_tps(P, tr, n=240, gap_w=300.0, gap_max=0.18):\\n    tracks, cf, rf = F.frame_tracks(P, n)\\n    cost …5, 0.02, 0.008):\")\\nopen(p,'w').write(s)\\nPY\\ncd /home/asdf/pagedewarp && time timeout 280 env TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/b2_make.py IMG_20260506_225112 p1 2>&1 | tail -25)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "7972865d",
+      "at": "2026-12-01T15:20:50.946Z",
+      "label": "bg_576 (sleep 120; cd /home/asdf/pagedewarp && ls -la work/nest/*_p1_sheet.jpg 2>/dev/null; cat work/nest/*_p1_knots.json 2>/dev/null | head -20)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "c01d0df0",
+      "at": "2026-12-01T15:22:24.680Z",
+      "label": "bg_572 (for s in IMG_20260506_225128 IMG_20260506_225252 IMG_20260506_225304; do timeout 400 env TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/b2_make.py $s p1 2>&1 | tail -22; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "01f0426d",
+      "at": "2026-12-01T15:29:34.067Z",
+      "label": "bg_598 (for s in IMG_20260506_225112 IMG_20260506_225128 IMG_20260506_225252 IMG_20260506_225304; do timeout 300 env TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/b2_make.py $s p2 2>&1 | tail -18; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "95e24aa5",
+      "at": "2026-12-01T15:30:02.733Z",
+      "label": "bg_602 (sleep 240; cd /home/asdf/pagedewarp && ls -la work/nest/*_p2_sheet.jpg 2>/dev/null | tail -5; ps aux|grep -c \"[b]2_make\")",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "107dd5ab",
+      "at": "2026-12-01T15:32:16.427Z",
+      "label": "bg_616 (python3 - <<'PY'\\np='/home/asdf/pagedewarp/work/b2_tune.py'\\ns=open(p).read()\\ns=s.replace(\"def tune(P, im, grad, max_shift=40, step=4, min_gain=2.0, verbose=True):\",\\n            \"def tune(P, im, gra…=16, step=2, min_gain=3.0, verbose=True):\")\\nopen(p,'w').write(s)\\nPY\\nsleep 200; cd /home/asdf/pagedewarp && ls work/nest/*_p2_sheet.jpg 2>/dev/null; ps aux|grep \"[b]2_make\"|awk '{print $10,$13,$14}')",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "2a7fe81d",
+      "at": "2026-12-01T15:35:23.062Z",
+      "label": "bg_623 (cat > work/b2_verify.py <<'PY'\\nimport json, sys\\nimport numpy as np, cv2\\nsys.path.insert(0, '/home/asdf/pagedewarp/work')\\nsys.path.insert(0, '/home/asdf/pagedewarp/repo')\\nimport b2_fit as F, b2_to…5112 IMG_20260506_225128 IMG_20260506_225252 IMG_20260506_225304; do TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python work/edge_strips.py work/nest/${s}_f_sheet.jpg work/nest/${s}_f_strips.png; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "B2",
+      "entryId": "995048a6",
+      "at": "2026-12-01T15:35:53.080Z",
+      "label": "bg_627 (timeout 280 env TMPDIR=/home/asdf/pagedewarp/tmp3 .venv/bin/python -c \"\\nimport json, sys\\nimport numpy as np, cv2\\nsys.path.insert(0,'work'); sys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nimport b…  sc=1100/max(o.shape[:2]); cv2.imwrite(f'work/nest/{stem}_f_small.jpg',cv2.resize(o,(int(o.shape[1]*sc),int(o.shape[0]*sc))),[cv2.IMWRITE_JPEG_QUALITY,88])\\n    print(stem,o.shape,'split %.4f'%at)\\n\")",
+      "status": "completed"
+    },
+    {
+      "agent": "P1",
+      "entryId": "a0f0a91f",
+      "at": "2026-12-09T23:07:06.693Z",
+      "label": "sh-1 (P=/home/asdf/pagedewarp/tmp3; for s in IMG_20260129_202806:0.488 IMG_20260506_224210:0.518 IMG_20260506_224351:0.487 IMG_20260506_225025:0.4687 IMG_20260506_225029:0.5031; do st=${s%%:*}; f=${s##*:}; TMPDIR=$P ../.venv/bin/python /home/asdf/pagedewarp/work/loop_warp.py $st /home/asdf/pagedewarp/work/loop_$st.json --fold $f --out /home/asdf/pagedewarp/tmp3/lo 2>&1|tail -1; done)",
+      "status": "completed"
+    },
+    {
+      "agent": "Pg09",
+      "entryId": "68737fad",
+      "at": "2026-11-29T19:45:06.649Z",
+      "label": "bg_292",
+      "status": "completed"
+    },
+    {
+      "agent": "F1",
+      "entryId": "cadc9b98",
+      "at": "2026-12-03T05:27:38.332Z",
+      "label": "bg_659 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f1_cand.json IMG_20260129_202806 IMG_20260506_224210 IMG_20260506_225252 2>&1 | grep -v RuntimeWarning | tail -5)",
+      "status": "completed"
+    },
+    {
+      "agent": "F1",
+      "entryId": "bb0e15d0",
+      "at": "2026-12-03T05:36:18.964Z",
+      "label": "bg_668 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python - <<'EOF' 2>&1 | grep -v RuntimeWarning\\nimport sys, json\\nimport numpy as np, cv2\\nsys.path.insert(0,'/home/asdf/pagedewarp/repo')\\nfrom pageflat…ome/asdf/pagedewarp/work/f1_edges_{stem}.png',\\n        np.vstack([big[:int(0.10*big.shape[0])], np.full((8,big.shape[1],3),0,np.uint8), big[-int(0.10*big.shape[0]):]]))\\n    print(stem, o.shape)\\nEOF)",
+      "status": "completed"
+    },
+    {
+      "agent": "F1",
+      "entryId": "2c5ec722",
+      "at": "2026-12-03T05:38:00.921Z",
+      "label": "bg_673 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f1_traced.json IMG_20260129_202806 IMG_20260506_224210 IMG_20260506_225252 2>&1 | grep -v RuntimeWarning)",
+      "status": "completed"
+    },
+    {
+      "agent": "F1",
+      "entryId": "777219db",
+      "at": "2026-12-03T05:43:14.274Z",
+      "label": "bg_682 (TMPDIR=/home/asdf/pagedewarp/tmp3 ../.venv/bin/python /home/asdf/pagedewarp/work/gate.py /home/asdf/pagedewarp/work/f1_env.json IMG_20260129_202806 IMG_20260506_224210 IMG_20260506_225252 2>&1 | grep -v RuntimeWarning)",
+      "status": "completed"
+    }
+  ]
+}

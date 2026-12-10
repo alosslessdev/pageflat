@@ -6,3 +6,8 @@ scans/
 out/
 *.json
 scripts/session/__pycache__/
+
+# The session's annotation corpus and the archive's metadata are data, not build output:
+# the blanket *.json above would otherwise drop all 251 annotation files silently.
+!data/session/*.json
+!omp-archive-*/*.json
