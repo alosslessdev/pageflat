@@ -150,6 +150,19 @@ real curl or bulge, and the soft interior line only where the bulge cannot be re
 
 ---
 
+## 8a. The agreed annotation contract
+
+`docs/ANNOTATION.md` is the operative rule and supersedes the lattice rounds:
+
+- annotate the **top-most complete page or pages as one boundary**, including the gutter when one exists; annotate
+  several pages separately only if they are far apart with no gutter — the annotator decides;
+- **split after dewarping**, never during annotation: there is no gutter detector and none is wanted;
+- **density follows curvature**, and the gutter is where curvature lives — many points through every bend, two on a
+  straight run. The failure being fixed is a loop with evenly spread points chording across the paper's bend near
+  the crease and cropping the curve;
+- **global view first, then zoomed local passes**, with the local judgement guided by the global one;
+- accept on **content**, never on the frame-edge gradient.
+
 ## 9. Open items
 
 1. **Three stale fold values** (`122504`, `122517`, `122522`): the crease lies *between* the stored value and the
