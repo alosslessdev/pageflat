@@ -183,3 +183,12 @@ Full bibliography with links and licences: [docs/REFERENCES.md](docs/REFERENCES.
 How the external rectifiers were run (and why two of them cannot be):
 [docs/RECTIFIERS.md](docs/RECTIFIERS.md).
 
+## Session report
+
+`docs/SESSION.md` is a full account of a long measurement campaign on this pipeline: the model that survived
+(source pixels are the grid; a closed loop boundary; four corners as a homography; Coons for the deviation; the fold
+as the single interior constraint), the changes with measured wins, every approach that failed and why, and the
+numbers that were **withdrawn** during the work (a scoring artifact that made the lattice look 5.7 % better, a
+"9.1 %" that was a 2 % crop, and an OCR metric shown to be bistable at ±20 %).
+
+Reproduce anything from it with `scripts/session/` and `data/session/`.
