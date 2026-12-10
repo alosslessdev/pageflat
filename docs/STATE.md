@@ -118,6 +118,15 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## CURRENT ROUND: contract annotation (Q0-Q5, 26 pages)
+
+Running the round specified by `docs/ANNOTATION.md`: annotate the **top-most complete page(s) as one boundary
+including the gutter**, density following curvature (many points through every bend near the crease, two on a
+straight run), global view first then zoomed local passes, accepted on **content** not on the frame-edge gradient.
+
+Outputs `work/loops_q0..q5.json`. Previous round's loops (`loops_p0..p5.json`) are kept for comparison — their
+known failure was chording across the bend near the gutter and cropping the curve.
+
 ## BOUNDARY MODEL (current) — closed loop
 
 The page boundary is a **closed loop of points** (16-28), split at four corners into sides of arbitrary point
