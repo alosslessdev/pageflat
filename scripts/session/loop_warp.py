@@ -68,6 +68,19 @@ def main():
     # The corner indices may be given in the readable frame while the points are listed in image order
     # (several pages are photographed rotated). Try each rotation of the corner order and keep the one whose
     # pivot lands nearest the stored fold -- that identifies the convention instead of assuming it.
+    # Choose the corner order whose RECTIFIED SHEET matches the readable aspect -- the 4x5 lattice's ring
+    # gives that aspect for free. Matching the photograph's aspect instead is wrong: for a page photographed
+    # rotated 90 degrees the two are transposes of each other, and the photo's is the wrong one.
+    ref = None
+    try:
+        lat = json.load(open('/home/asdf/pagedewarp/work/lat45_verified.json'))[stem]
+        ring = lat if isinstance(lat, list) else lat
+        lp = np.asarray(ring, float).reshape(-1, 2)
+        if lp.max() <= 1.5: lp = lp / np.array([w, h])
+        r = np.concatenate([lp[0:5], lp[5:10], lp[10:15], lp[15:20]])
+        ref = float((r[:, 0].max() - r[:, 0].min()) / max(r[:, 1].max() - r[:, 1].min(), 1e-9))
+    except Exception:
+        ref = None
     cands = [list(d['corners'])[k:] + list(d['corners'])[:k] for k in range(4)]
     best = None
     for cs in cands:
@@ -75,13 +88,14 @@ def main():
             sd = sides_from_loop(poly, cs)
         except Exception:
             continue
-        area = 0.0
-        for key in ('top', 'right', 'bottom', 'left'):
-            pp = sd[key]
-            v = pp[-1] - pp[0]; u2 = pp[1] - pp[0]
-            area += abs(float(v[0] * u2[1] - v[1] * u2[0])) if len(pp) > 2 else 0.0
-        if best is None or area > best[0]:
-            best = (area, cs, sd)
+        o = np.concatenate([sd['top'], sd['right'], sd['bottom'], sd['left']])
+        asp = float((o[:, 0].max() - o[:, 0].min()) / max(o[:, 1].max() - o[:, 1].min(), 1e-9))
+        if ref is None:
+            score = -abs(asp - 1.0)
+        else:
+            score = -abs(asp / ref - 1.0)      # the sheet that matches the readable aspect wins
+        if best is None or score > best[0]:
+            best = (score, cs, sd)
     sides = best[2] if best else sides_from_loop(poly, d['corners'])
     sheet = dewarp_by_edges(im, sides, max_side=3000)
     if d.get('pivot'):
