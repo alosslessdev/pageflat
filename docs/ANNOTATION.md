@@ -22,6 +22,23 @@ discontinuity -- a hinge -- and a smooth extension cannot infer a hinge from a b
 - the **pivot is found from the loop's own geometry**: where the two pages meet, the boundary's direction changes --
   the apex of the V where the two page edges run away from each other. That is the fold.
 
+## The pivot is reported explicitly
+
+The annotator **states the pivot**, rather than leaving it implicit in the loop's shape:
+
+```json
+"pivot": {"x": 0.512, "y": 0.548, "at": [i, j]}
+```
+
+`x`, `y` are fractions of the original image, the point where the two pages meet; `at` optionally gives the loop
+index nearest the apex, so the pivot can be located from the loop alone. If the sheet is a single page with no
+second page, report `"pivot": null`.
+
+Why it must be stated rather than inferred afterwards: the pivot is a **hinge**, and a hinge is where the two
+pages' planes meet -- a fact that is obvious to someone looking at the page and ambiguous to a curve fit. The
+warp needs it to rectify each page independently, and it is also the one interior feature the boundary cannot
+supply (boundary-only 43 980 against boundary+crease 45 504).
+
 ## What is annotated
 
 **The top-most complete page, or the top-most complete pages, as one boundary.**
@@ -93,7 +110,8 @@ gutter are meant to increase.
 ## Output
 
 ```json
-{"<STEM>": {"points": [[x, y], ...], "corners": [i0, i1, i2, i3], "note": "orientation, where the density went, what remains"}}
+{"<STEM>": {"points": [[x, y], ...], "corners": [i0, i1, i2, i3], "pivot": {"x": 0.51, "y": 0.55, "at": [i, j]},
+ "note": "orientation, where the density went, what remains"}}
 ```
 
 Coordinates are fractions of the original image. Corners are indices into `points`, in readable clockwise order.
