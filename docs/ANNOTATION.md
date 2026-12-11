@@ -3,6 +3,25 @@
 This is the agreed way to annotate a page for dewarping. It supersedes the lattice rounds: no fixed 4×5 or 9×9
 grid, no gutter *detection*, and no splitting during annotation.
 
+## The gutter is a pivot, not a line
+
+**The two pages of a spread meet at a pivot: the gutter, whether or not the paper curves anywhere else.** That
+makes the spread a *hinged* object rather than one flat sheet, and it changes the warp:
+
+- each page is rectified **independently** against its own corners, so the pivot becomes each page's inner edge;
+- the two pages are then the two outputs, with no single map having to span across the hinge.
+
+This is why the crease must be constrained even though the boundary alone would suggest a page: the boundary-only
+warp scores **43 980**, the boundary-plus-crease warp **45 504** (+3.5 %). The crease is a curvature
+discontinuity -- a hinge -- and a smooth extension cannot infer a hinge from a boundary.
+
+**Consequences for the annotator:**
+
+- the gutter is **not** annotated and **not** traced as a dark line; it is not always dark;
+- the loop goes around the **outer edges of the two pages together**, as one;
+- the **pivot is found from the loop's own geometry**: where the two pages meet, the boundary's direction changes --
+  the apex of the V where the two page edges run away from each other. That is the fold.
+
 ## What is annotated
 
 **The top-most complete page, or the top-most complete pages, as one boundary.**
