@@ -2679,3 +2679,27 @@ few percent *left* of the stored value, P0 measured a few percent *right*). The 
 which is wrong has **not** been adjudicated -- so the stored folds for those pages stay untrusted, and the pivot
 is the better-founded source because it is a measurement of the annotated crease rather than a number carried over
 from the old lattice.
+
+## Loop + pivot versus 4x5 and quad (11 of 27 pages, partial)
+
+With the split taken from the annotator's pivot instead of the stored fold, on the 11 pages whose pivot resolved:
+
+| | characters |
+|---|---|
+| **loop + pivot** | **22 646** |
+| 4x5 ring | 20 693 (**loop +9.4 %**) |
+| mask quad | 21 219 (**loop +6.7 %**) |
+
+Per page (loop minus 4x5): +562 (225038), +365 (225112), +358 (225300), +353 (202806), +190 (225304), +97, +71, +68,
++40, -15, -136. **Nine of eleven wins**, with the two losses small against the gains. This is the first measured
+text win for the loop boundary over the 4x5, and it arrived with the pivot-driven split rather than the stored folds.
+
+**Four pages were skipped and one tool is inconsistent.** 224210, 224351, 225025, 225029 and 225606 resolved a pivot
+position of 0.995 or 0.000. `scripts/session/partial_eval.py` re-implements the corner-order choice and **disagrees
+with `loop_warp.py`** on those pages -- `loop_warp.py` gives 0.4628 for 225606 where the evaluator gave 0.993. The
+evaluator should call `loop_warp.py` rather than duplicate its convention logic; until it does, its skips are not
+evidence about those pages.
+
+**Round status: 21 of 27 annotated.** Six pages remain (225318, 225343, 225358, 225419, 225430, 225556) and both
+model providers are exhausted -- the OpenCode Go account at its weekly limit (~2d 19h) and the minimax-code Token
+Plan at its usage limit (2056).
