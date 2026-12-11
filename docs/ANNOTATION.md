@@ -115,3 +115,22 @@ gutter are meant to increase.
 ```
 
 Coordinates are fractions of the original image. Corners are indices into `points`, in readable clockwise order.
+
+## The corner convention is inferred, not assumed
+
+Several pages are photographed rotated (90° or 180°), so a loop can be listed in image order while its corners
+are labelled in the readable order. `scripts/session/loop_warp.py` therefore tries each rotation of the corner
+order and keeps the one whose **pivot lands nearest the stored fold** -- it identifies the convention from the
+data instead of trusting the annotation's wording. On `225606` that flipped the sheet from 3000x1961 to
+1961x3000, i.e. it corrected a 90-degree error, and put the split at 0.4628 against a stored 0.4986.
+
+**The split comes from the pivot**, found by searching the warp map for the pixel that samples the pivot's own
+source position. That makes the crease's position in the output a consequence of the annotation rather than a
+stored number -- which matters, because the stored fold values are known to be stale on some pages (the crease
+falls between the stored value and an independently measured estimate).
+
+So annotators should still state the convention they used, and it is worth adding to the output:
+
+```json
+"order": "image"          // or "readable"
+```

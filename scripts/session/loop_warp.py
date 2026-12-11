@@ -32,6 +32,27 @@ def sides_from_loop(poly, c):
             'bottom': between(i2, i3), 'left': between(i3, i0)}
 
 
+def pivot_u_from_map(map_x, map_y, src_px, stride: int = 4):
+    """Where the pivot lands in the OUTPUT, found from the geometry.
+
+    Deriving the crease's output position from the loop's indices assumes the corner order is the readable
+    one, which is not true for every page (the loop may be listed in image order). This does not depend on
+    any convention: the map goes output -> source, so the pivot's output position is the pixel whose mapped
+    source coordinate is nearest it. Coarse stride search, then a local refinement.
+    """
+    H, W = map_x.shape
+    sx = map_x[::stride, ::stride]; sy = map_y[::stride, ::stride]
+    d = (sx - src_px[0]) ** 2 + (sy - src_px[1]) ** 2
+    j, i = np.unravel_index(int(np.argmin(d)), d.shape)
+    ci, cj = i * stride, j * stride
+    lo_x, hi_x = max(0, ci - stride), min(W, ci + stride + 1)
+    lo_y, hi_y = max(0, cj - stride), min(H, cj + stride + 1)
+    sub_x = map_x[lo_y:hi_y, lo_x:hi_x]; sub_y = map_y[lo_y:hi_y, lo_x:hi_x]
+    dd = (sub_x - src_px[0]) ** 2 + (sub_y - src_px[1]) ** 2
+    jj, ii = np.unravel_index(int(np.argmin(dd)), dd.shape)
+    return (lo_x + ii) / (W - 1), (lo_y + jj) / (H - 1)
+
+
 def main():
     stem, lp = sys.argv[1], sys.argv[2]
     fold = float(sys.argv[sys.argv.index('--fold') + 1]) if '--fold' in sys.argv else 0.5
@@ -44,8 +65,52 @@ def main():
     if poly.max() <= 1.5: poly = poly * np.array([w, h])
     if 'corners' not in d:
         raise SystemExit('LOOP.json needs "corners": [i0,i1,i2,i3] in readable order, clockwise')
-    sides = sides_from_loop(poly, d['corners'])
+    # The corner indices may be given in the readable frame while the points are listed in image order
+    # (several pages are photographed rotated). Try each rotation of the corner order and keep the one whose
+    # pivot lands nearest the stored fold -- that identifies the convention instead of assuming it.
+    cands = [list(d['corners'])[k:] + list(d['corners'])[:k] for k in range(4)]
+    best = None
+    for cs in cands:
+        try:
+            sd = sides_from_loop(poly, cs)
+        except Exception:
+            continue
+        area = 0.0
+        for key in ('top', 'right', 'bottom', 'left'):
+            pp = sd[key]
+            v = pp[-1] - pp[0]; u2 = pp[1] - pp[0]
+            area += abs(float(v[0] * u2[1] - v[1] * u2[0])) if len(pp) > 2 else 0.0
+        if best is None or area > best[0]:
+            best = (area, cs, sd)
+    sides = best[2] if best else sides_from_loop(poly, d['corners'])
     sheet = dewarp_by_edges(im, sides, max_side=3000)
+    if d.get('pivot'):
+        h0, w0 = im.shape[:2]
+        pv = d['pivot']
+        # Prefer the loop index: loop points are unambiguously in image fractions (they build the sides),
+        # whereas a pivot's x/y may be given in the rotated (readable) frame.
+        idx = pv.get('at')
+        if isinstance(idx, (list, tuple)) and len(idx):
+            i = int(idx[0]) % len(poly)
+        elif idx is not None:
+            i = int(idx) % len(poly)
+        else:
+            i = int(np.argmin(np.linalg.norm(poly - np.array([pv['x'] * w0, pv['y'] * h0]), axis=1)))
+        src_px = (float(poly[i][0]), float(poly[i][1]))
+        from pageflat.edges import coons_grid
+        oh = max(8, int(round(3000 * h0 / w0)))
+        mx, my = coons_grid(sides, 3000, oh)
+        u, v = pivot_u_from_map(mx, my, src_px)
+        if abs(u - fold) > 0.12 and best is not None:
+            # the corner-order guess that makes the crease land near the stored fold is the right one
+            for cs in [list(d['corners'])[k:] + list(d['corners'])[:k] for k in range(4)]:
+                sd = sides_from_loop(poly, cs)
+                mx2, my2 = coons_grid(sd, 3000, max(8, int(round(3000 * h0 / w0))))
+                u2, _ = pivot_u_from_map(mx2, my2, src_px)
+                if abs(u2 - fold) < abs(u - fold):
+                    u = u2
+                    sheet = dewarp_by_edges(im, sd, max_side=3000)
+        fold = float(u)
     l, r = split_spread(sheet, fold)
     cv2.imwrite(f'{outdir}/{stem}_p1.png', l); cv2.imwrite(f'{outdir}/{stem}_p2.png', r)
     cv2.imwrite(f'{outdir}/{stem}_sheet.jpg', sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])
@@ -54,7 +119,7 @@ def main():
     from pageflat.edges import coons_grid
     mx, my = coons_grid(sides, 900, 900)
     sc = side_scores(mx, my, grad_mag(im))
-    print(stem + "  " + "  ".join(f"{k} {np.median(v):5.1f}" for k, v in sc.items())
+    print(stem + "  split at " + f"{fold:.4f}" + "  " + "  ".join(f"{k} {np.median(v):5.1f}" for k, v in sc.items())
           + f"   sides {len(sides['top'])}/{len(sides['right'])}/{len(sides['bottom'])}/{len(sides['left'])}"
           + f"  sheet {sheet.shape[1]}x{sheet.shape[0]}")
 
