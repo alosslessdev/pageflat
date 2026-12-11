@@ -2652,3 +2652,30 @@ them to 0.09 deg, and the sides only matter where they bow -- measured at 55 px 
 The honest summary of the round: the closed loop is the better *model* of a page boundary, and the corpus does not
 reward it, because the pages are near-rectangular. Its value shows up exactly where P2 found it -- on the two pages
 with a real bulge -- and there it is decisive.
+
+## Pivot-derived splits versus the stored folds
+
+With the crease's position in the output taken from the annotator's pivot (searching the warp map for the pixel
+that samples the pivot's source position) rather than from `lat45_derived.json`, 11 pages read:
+
+| page | stored fold | pivot | delta |
+|---|---|---|---|
+| 122504 | 0.472 | 0.445 | -0.027 |
+| 122517 | 0.486 | 0.469 | -0.017 |
+| 122522 | 0.489 | 0.453 | -0.036 |
+| 122528 | 0.490 | 0.451 | -0.039 |
+| 202756 | 0.483 | 0.476 | -0.007 |
+| 202806 | 0.488 | 0.452 | -0.036 |
+| 224210 | 0.518 | 0.530 | +0.012 |
+| 224351 | 0.487 | 0.489 | +0.002 |
+| 225025 | 0.469 | 0.466 | -0.003 |
+| **225029** | 0.503 | 0.640 | **+0.137** |
+| 225606 | 0.499 | 0.463 | -0.036 |
+
+Eight of eleven agree within 4 %. **225029 is 13.7 % out** and needs its pivot re-checked.
+
+**The four December pages disagree in the opposite direction to P0's earlier claim** (pivot says the crease is a
+few percent *left* of the stored value, P0 measured a few percent *right*). The two cannot both be right, and
+which is wrong has **not** been adjudicated -- so the stored folds for those pages stay untrusted, and the pivot
+is the better-founded source because it is a measurement of the annotated crease rather than a number carried over
+from the old lattice.
