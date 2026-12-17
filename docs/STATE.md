@@ -118,6 +118,43 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-17 (blockers cleared, round resuming)
+
+**Blockers:** corpus volume reconnected (readable again), both providers back, disk 12 GB free.
+**Running:** `V0` (225318, 225358, 225419) and `V1` (225430, 225556, 225343) -- the last 6 of 27 pages, on
+`task` overridden to minimax-code/MiniMax-M3.1-Flash (override persisted globally).
+**Corpus:** 21 of 27 annotated with pivots; these 6 complete it.
+
+### Headline result so far (11 pages, pivot-driven split)
+
+| | chars |
+|---|---|
+| **loop + pivot** | **22 646** |
+| 4x5 ring | 20 693 (loop +9.4 %) |
+| mask quad | 21 219 (loop +6.7 %) |
+
+Nine wins of eleven; largest +562 (225038). First measured text win for the loop boundary.
+
+### Just implemented, NOT yet measured
+
+`loop_warp.py --mask`: the loop is a **mask** -- fill everything outside it with the nearest inside pixel before
+warping, because remap's bicubic kernel reads just outside the polygon and the stack bleeds 1-2 px into the page
+edge. **Next action: measure it** on the 11 working pages (frame-edge gradient + OCR, masked vs unmasked).
+
+### Known tooling bug to fix next
+
+`scripts/session/partial_eval.py` re-implements the corner-order choice and **disagrees with `loop_warp.py`**
+(225606: 0.4628 vs 0.993), which skipped 5 pages (224210, 224351, 225025, 225029, 225606). Make it call
+`loop_warp.py` instead of duplicating the convention logic -- that alone takes the comparison from 11 to 16 pages.
+
+### Environment notes
+
+- Corpus volume `/dev/sda4` (UUID 94d5d3c6) disconnects between sessions; `udisksctl mount -b /dev/sda4` restores it.
+  If a run says "cannot read", check this first.
+- Disk filled to 36 KB once and silently killed a PNG write; cleared ~12 GB of render scratch.
+- All subagent kinds were pinned to the exhausted `opencode-go` account; the `task` kind is now overridden to
+  minimax-code (persisted). Both providers have since hit limits at various points -- check before long rounds.
+
 ## CURRENT ROUND: contract annotation (Q0-Q5, 26 pages)
 
 Running the round specified by `docs/ANNOTATION.md`: annotate the **top-most complete page(s) as one boundary
