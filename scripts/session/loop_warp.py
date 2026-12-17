@@ -53,6 +53,27 @@ def pivot_u_from_map(map_x, map_y, src_px, stride: int = 4):
     return (lo_x + ii) / (W - 1), (lo_y + jj) / (H - 1)
 
 
+def mask_outside(im, poly):
+    """Fill everything outside the loop with the nearest inside pixel.
+
+    The loop is a mask: the warp should see the page and nothing else. Without this, cv2.remap's bicubic kernel
+    reads pixels just outside the polygon and the stack bleeds a pixel or two into the rectified page's edge.
+    Nearest-inside replication keeps the local paper colour instead of a flat fill.
+    """
+    h, w = im.shape[:2]
+    m = np.zeros((h, w), np.uint8)
+    cv2.fillPoly(m, [np.round(poly).astype(np.int32)], 255)
+    _, labels = cv2.distanceTransformWithLabels(255 - m, cv2.DIST_L2, 5,
+                                               labelType=cv2.DIST_LABEL_PIXEL)
+    ys, xs = np.nonzero(m)
+    lut_y = np.zeros(labels.max() + 1, np.int32); lut_x = np.zeros(labels.max() + 1, np.int32)
+    lut_y[labels[ys, xs]] = ys; lut_x[labels[ys, xs]] = xs
+    near_y = lut_y[labels]; near_x = lut_x[labels]
+    out = im[near_y, near_x]
+    out[m > 0] = im[m > 0]
+    return out
+
+
 def main():
     stem, lp = sys.argv[1], sys.argv[2]
     fold = float(sys.argv[sys.argv.index('--fold') + 1]) if '--fold' in sys.argv else 0.5
@@ -97,7 +118,9 @@ def main():
         if best is None or score > best[0]:
             best = (score, cs, sd)
     sides = best[2] if best else sides_from_loop(poly, d['corners'])
-    sheet = dewarp_by_edges(im, sides, max_side=3000)
+    use_mask = '--mask' in sys.argv
+    src = mask_outside(im, poly) if use_mask else im
+    sheet = dewarp_by_edges(src, sides, max_side=3000)
     if d.get('pivot'):
         h0, w0 = im.shape[:2]
         pv = d['pivot']
