@@ -2703,3 +2703,23 @@ evidence about those pages.
 **Round status: 21 of 27 annotated.** Six pages remain (225318, 225343, 225358, 225419, 225430, 225556) and both
 model providers are exhausted -- the OpenCode Go account at its weekly limit (~2d 19h) and the minimax-code Token
 Plan at its usage limit (2056).
+
+## The mask step: correct, tiny, and not a win
+
+The loop is a mask -- everything outside it is filled with the nearest inside pixel before warping, so remap's bicubic
+kernel cannot pull the stack into the page's edge (`loop_warp.py --mask`). The mask is the annotator's polygon, so it
+inherits the VLM's reasoning rather than a segmentation threshold -- which matters, because automatic segmentation
+was tried at the start of this work and could not separate a page from a copy of itself.
+
+Measured:
+
+| effect | value |
+|---|---|
+| OCR, 5 pages, masked vs plain | **-120 characters (-1.1 %)** -- inside the bistability band |
+| frame-edge gradient | **identical** -- that metric samples the source image, which the mask does not change |
+| pixels altered, 225038 | **0.02 %** of the sheet: 0.9 % within 12 px of the border, 0.004 % in the interior |
+| pixels altered, 225304 | **0.03 %**: 1.2 % at the border, 0.003 % in the interior |
+
+So the bleed is real and confined exactly where predicted -- about 1 % of the border band, nothing in the interior --
+and it is too small to move any measured metric. The step stays enabled because it is cheap and principled, but it
+is **not** a win, and it is recorded as such rather than counted toward the loop's advantage.
