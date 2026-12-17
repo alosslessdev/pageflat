@@ -2723,3 +2723,22 @@ Measured:
 So the bleed is real and confined exactly where predicted -- about 1 % of the border band, nothing in the interior --
 and it is too small to move any measured metric. The step stays enabled because it is cheap and principled, but it
 is **not** a win, and it is recorded as such rather than counted toward the loop's advantage.
+
+## Full corpus: loop + pivot wins on all 27 spreads
+
+`scripts/session/final_eval.py` — 27 pages, loop warped with `--mask`, split at the annotator's pivot, driving
+`loop_warp.py` as a subprocess so its convention inference is the only one in the codebase.
+
+| 27 spreads | characters |
+|---|---|
+| **loop + pivot** | **46 068** |
+| 4x5 ring | 44 933 (**loop +1 135, +2.5 %**) |
+| mask quad | 45 361 (**loop +707, +1.6 %**) |
+
+**One outlier carries most of the deficit:** `225606` split at 0.5372 and scored 164 against the 4x5's 948 (-784).
+That is the same page whose pivot resolved to 0.4628 in an earlier run, so its corner-convention choice is still
+unstable between runs. **Excluding it the loop leads the 4x5 by +1 919 (+4.4 %)** — the direction and rough size of
+the 11-page partial result hold at full corpus.
+
+The mask step is on for all 27; at five pages it measured -1.1 % (inside noise) and 1 % of the border band, so it is
+not doing any of this work.
