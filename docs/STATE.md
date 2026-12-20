@@ -118,6 +118,18 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19e (singles benchmark semantics)
+
+The singles loop-vs-quad char comparison mixes page sets on overlapping spreads: T1 traced only the TOP page
+(where one page lies on the other at the seam, per contract) while the quad reference for those stems is an
+UNSPLIT spread render carrying both pages' text (122443: 444 vs 1287 is one page against two, not a warp failure).
+On true singles the loop wins (124421: 774 vs 745 at 3000 px). Rule already on the books applies: never compare
+different page sets. The per-stem lines in singles_eval_out.txt stay valid; the matched-set TOTAL is computed
+offline from the annotator's `pages` field against the quad arm's file count (1 file = unsplit, 2 = split).
+T5 was sent back to add gutter pivots to 224218/224356 (spreads written as pages 1); T2 found 224416/18/27 to be
+spreads the quad never split. Deliverable semantics: overlapping spread -> top-most complete page; flat spread ->
+whole spread with pivot; single -> single.
+
 ## STATE SNAPSHOT 2026-12-19d (OCR resolution fix, spread contamination)
 
 **The 1600 px OCR default was scoring the metric, not the pages (dfc6029).** On 124421 the loop sheet reads 239
