@@ -586,25 +586,30 @@ def ocr_quality(img_bgr: np.ndarray, max_side: int = 1600) -> float:
     with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as fh:
         tmp = fh.name
     cv2.imwrite(tmp, small)
-    try:
-        cmd = ["tesseract", tmp, "stdout", "--psm", "3"]
+    def _confs(psm: str) -> list[float]:
+        cmd = ["tesseract", tmp, "stdout", "--psm", psm]
         if orientation.ocr_lang():
             cmd += ["-l", orientation.ocr_lang()]
         out = subprocess.run(cmd + ["tsv"], capture_output=True, text=True, timeout=120).stdout
+        cs = []
+        for line in out.splitlines()[1:]:
+            parts = line.split("\t")
+            if len(parts) >= 12:
+                try:
+                    c = float(parts[10])
+                except ValueError:
+                    continue
+                if len(parts[11].strip()) > 2:
+                    cs.append(c)
+        return cs
+    try:
+        # Same fallback as ocr_text: psm 3 returns nothing on photo-heavy spreads, so without
+        # psm 11 this measured the layout analyser's silence and returned 0.0 for every image.
+        confs = _confs("3") or _confs("11")
     except Exception:
         return 0.0
     finally:
         Path(tmp).unlink(missing_ok=True)
-    confs = []
-    for line in out.splitlines()[1:]:
-        parts = line.split("\t")
-        if len(parts) >= 12:
-            try:
-                c = float(parts[10])
-            except ValueError:
-                continue
-            if len(parts[11].strip()) > 2:
-                confs.append(c)
     if not confs:
         return 0.0
     return float(np.mean(confs))

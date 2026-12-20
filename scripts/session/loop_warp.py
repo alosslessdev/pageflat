@@ -86,42 +86,19 @@ def main():
     if poly.max() <= 1.5: poly = poly * np.array([w, h])
     if 'corners' not in d:
         raise SystemExit('LOOP.json needs "corners": [i0,i1,i2,i3] in readable order, clockwise')
-    # The corner indices may be given in the readable frame while the points are listed in image order
-    # (several pages are photographed rotated). Try each rotation of the corner order and keep the one whose
-    # pivot lands nearest the stored fold -- that identifies the convention instead of assuming it.
-    # Choose the corner order whose RECTIFIED SHEET matches the readable aspect -- the 4x5 lattice's ring
-    # gives that aspect for free. Matching the photograph's aspect instead is wrong: for a page photographed
-    # rotated 90 degrees the two are transposes of each other, and the photo's is the wrong one.
-    ref = None
-    try:
-        lat = json.load(open('/home/asdf/pagedewarp/work/lat45_verified.json'))[stem]
-        ring = lat if isinstance(lat, list) else lat
-        lp = np.asarray(ring, float).reshape(-1, 2)
-        if lp.max() <= 1.5: lp = lp / np.array([w, h])
-        r = np.concatenate([lp[0:5], lp[5:10], lp[10:15], lp[15:20]])
-        ref = float((r[:, 0].max() - r[:, 0].min()) / max(r[:, 1].max() - r[:, 1].min(), 1e-9))
-    except Exception:
-        ref = None
-    cands = [list(d['corners'])[k:] + list(d['corners'])[:k] for k in range(4)]
-    best = None
-    for cs in cands:
-        try:
-            sd = sides_from_loop(poly, cs)
-        except Exception:
-            continue
-        o = np.concatenate([sd['top'], sd['right'], sd['bottom'], sd['left']])
-        asp = float((o[:, 0].max() - o[:, 0].min()) / max(o[:, 1].max() - o[:, 1].min(), 1e-9))
-        if ref is None:
-            score = -abs(asp - 1.0)
-        else:
-            score = -abs(asp / ref - 1.0)      # the sheet that matches the readable aspect wins
-        if best is None or score > best[0]:
-            best = (score, cs, sd)
-    sides = best[2] if best else sides_from_loop(poly, d['corners'])
     use_mask = '--mask' in sys.argv
     src = mask_outside(im, poly) if use_mask else im
-    sheet = dewarp_by_edges(src, sides, max_side=3000)
+    # The annotator's corner order IS the readable convention: on all 27 annotated pages the stored
+    # order produced the upright sheet, including 225606, whose breakage came from rotating away
+    # from it. Every orientation selector tried instead fails somewhere -- aspect cannot
+    # discriminate rotations at all (same point set), a fold near 0.5 ties the 0/180 pair exactly
+    # (u vs 1-u), character counts tie the same way, mean confidence INVERTS on price-heavy pages
+    # (digits read plausibly sideways: 30.7 upright vs 51.1 sideways on 225606) and tesseract OSD
+    # returns nothing or 0.07-confidence garbage on these spreads. Trust the contract: a loop that
+    # broke it shows up as ~0 characters in the per-page OCR, which is where such a break belongs.
+    sides = sides_from_loop(poly, d['corners'])
     if d.get('pivot'):
+        from pageflat.edges import coons_grid
         h0, w0 = im.shape[:2]
         pv = d['pivot']
         # Prefer the loop index: loop points are unambiguously in image fractions (they build the sides),
@@ -134,20 +111,20 @@ def main():
         else:
             i = int(np.argmin(np.linalg.norm(poly - np.array([pv['x'] * w0, pv['y'] * h0]), axis=1)))
         src_px = (float(poly[i][0]), float(poly[i][1]))
-        from pageflat.edges import coons_grid
         oh = max(8, int(round(3000 * h0 / w0)))
         mx, my = coons_grid(sides, 3000, oh)
         u, v = pivot_u_from_map(mx, my, src_px)
-        if abs(u - fold) > 0.12 and best is not None:
-            # the corner-order guess that makes the crease land near the stored fold is the right one
-            for cs in [list(d['corners'])[k:] + list(d['corners'])[:k] for k in range(4)]:
-                sd = sides_from_loop(poly, cs)
-                mx2, my2 = coons_grid(sd, 3000, max(8, int(round(3000 * h0 / w0))))
-                u2, _ = pivot_u_from_map(mx2, my2, src_px)
-                if abs(u2 - fold) < abs(u - fold):
-                    u = u2
-                    sheet = dewarp_by_edges(im, sd, max_side=3000)
-        fold = float(u)
+        # A pivot drives the split only from the gutter apex: on the top or bottom edge of the
+        # readable sheet, mid-width. 225606's pivot is a diagonal crease notch on a SIDE edge --
+        # a surface deformation, not a split line -- and splitting there cut the page to strips.
+        if min(v, 1 - v) < 0.06 and 0.2 <= u <= 0.8:
+            fold = float(u)
+        else:
+            try:
+                fold = float(json.load(open('/home/asdf/pagedewarp/work/lat45_derived.json'))[stem]['fold'])
+            except Exception:
+                pass
+    sheet = dewarp_by_edges(src, sides, max_side=3000)
     l, r = split_spread(sheet, fold)
     cv2.imwrite(f'{outdir}/{stem}_p1.png', l); cv2.imwrite(f'{outdir}/{stem}_p2.png', r)
     cv2.imwrite(f'{outdir}/{stem}_sheet.jpg', sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])
