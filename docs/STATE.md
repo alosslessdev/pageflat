@@ -118,6 +118,22 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-20d (ROUND CLOSED)
+
+Final post-QA numbers recorded in docs/RESULTS.md "Closing numbers": spreads loop 51958 (+2.4 % over 4x5,
+-4.5 % over quad), matched singles -1.7 % (parity), wobble gate met at 2.68 px median, OCR 151/151 zero errors,
+11 PDFs at native resolution in work/pdfs with work/pdf_manifest.json, grouping in work/documents.json +
+documents_report.md (11 documents, every page exactly once, duplicates recorded).
+
+Pipeline published: README rewritten (b01059f), all stages in scripts/session/, every measurement and dead end
+in docs/RESULTS.md, contract in docs/ANNOTATION.md. Repo pushed through c1ad935+.
+
+Open threads if work resumes: (1) accent/orthography restoration for doctr text belongs to an LLM flow stage
+not yet built; (2) the ~7000-page corpus beyond the 100-photo benchmark has not been run through this pipeline
+(the user's wider goal); (3) interior surface deformation (the 225048/225606 class) remains the open algorithmic
+frontier - boundary-only warps cannot reach it; (4) four pages return no judgeable text line to
+line_straightness (photo-only pages), which is a probe limit.
+
 ## STATE SNAPSHOT 2026-12-20c (gate met, OCR stage running, final rescore pending)
 
 **Standing gate MET (651461d):** line_straightness over all 151 flat pages: median-of-medians 2.68 px on 3000 px

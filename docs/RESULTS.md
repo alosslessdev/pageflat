@@ -2991,3 +2991,27 @@ The QA fixes are worth +546 characters over the pre-QA rescore (51 412), the lea
 +1.3 % to +2.4 %, and the quad gap narrows from -5.5 % to -4.5 % - the remainder being the quad's
 neighbouring-copy contamination and its renders' own defects (35 cut pages at baseline, unsplit spreads), which
 the character metric cannot see.
+
+## Closing numbers
+
+Final post-QA rescore of the 73 singles: loop 112 705 against quad 119 611 (-5.8 %). The deficit is dominated by
+six overlapping-spread stems (122443, 122456, 122507, 224123, 225234, 225242) where the contract delivers the
+TOP page alone while the quad's unsplit render carries both pages' text - a page-set confound, not a warp
+quality difference. Excluding them (matched set, 67 singles):
+
+| 67 matched singles | characters |
+|---|---|
+| loop | 103 643 |
+| quad | 105 466 (loop -1 823, -1.7 %) |
+
+which is parity within the noise of a metric that also counts the quad's neighbouring-copy text. Assembled
+closing picture at 3000 px OCR, post-QA:
+
+| set | loop | comparator | delta |
+|---|---|---|---|
+| 27 spreads | 51 958 | 4x5 50 740 | +2.4 % |
+| 27 spreads | 51 958 | quad 54 426 | -4.5 % (contamination + cut pages on the quad side) |
+| 67 matched singles | 103 643 | quad 105 466 | -1.7 % (parity) |
+| 151 pages, line wobble | median 2.68 px | gate: rectangular text blocks | MET |
+| 151 pages, OCR | 151/151, 0 errors | doctr PARSeq + EasyOCR CJK route | 6.75 min GPU |
+| deliverable | 11 PDFs, native resolution | grouping by session + printed evidence | complete |
