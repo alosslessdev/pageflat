@@ -2928,3 +2928,26 @@ Adopted: doctr PARSeq primary for Spanish, EasyOCR ch_sim+en routed for Chinese-
 sentence/calendar almost fully, 173 CJK chars), tesseract spa fallback for plain single-column text. Accent and
 orthography restoration deferred to the LLM flow stage rather than patched at OCR time. The OCR stage
 (scripts/session/ocr_stage.py) routes per page by a recorded tesseract spa+chi_sim CJK-ratio test (>5 % CJK).
+
+## QA wave tally (batches 1-9 plus second opinions)
+
+Per-page VLM evaluation covered every finished sheet in nine batches plus two second-opinion passes and one
+integrity sweep:
+
+| batch | pass | fixed | dominant defect |
+|---|---|---|---|
+| 1 | 7 | 5 | spreads mis-marked single, blind 0.50 split |
+| 2 | 10 | 2 | same class |
+| 3 | 4 | 8 | under-copy QR slivers, wood/table wedges at edges |
+| 4 | 3 | 9 | copy slivers, shadow bands, upside-down copy banners above top edge |
+| 5 | 7 | 5 | black-bg slivers, corner notches, table-shadow bands |
+| 6 | 4 | 8 | background strips and wood bands along December spread edges |
+| 7 | (in flight) | | |
+| 8 | 0 | 10 | residual 12-48 px border strips on the original benchmark sheets; one 150-330 px re-trace |
+| 9 | 7 | 2 | dark shadow strips on spread edges; pivot moved to true fold apex |
+| 2nd opinion trims | 9 | 1 | a 12 px trim had shaved a torn text line (225734), pushed back |
+| sweep | - | 36 | mirror/batch mismatches resolved by warp comparison, mirror won every case |
+
+Fifty fixes in all. The systematic class (spread without a stated pivot splitting blind at 0.50) is now also
+checked by QA on every pages:1 stem, and the integrity sweep confirmed the final state: 100 mirrors equal their
+owning batch entries, 0 stale sheets, 51 spread splits all inside 0.4463-0.5647, none at the blind default.

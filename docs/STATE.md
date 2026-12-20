@@ -118,6 +118,23 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-20c (gate met, OCR stage running, final rescore pending)
+
+**Standing gate MET (651461d):** line_straightness over all 151 flat pages: median-of-medians 2.68 px on 3000 px
+sheets; 111/147 measurable under 5 px; all ten worst are photo/graphic merge artifacts (genuine text lines on
+those pages 0.6-2.9 px); no residual warp curvature or boundary defect among them.
+
+**QA wave:** 50 fixes across nine batches + second opinions + sweep (table in docs/RESULTS.md). In flight at
+snapshot: T13 (batch 7), T12 (batch-4 cross-check of sliced print), T11 (ocr_stage.py full 151-page run).
+
+**OCR stage (ef5bbfe pilot):** doctr PARSeq primary (F1 .94 accent-insensitive, 1.0 s/page GPU), EasyOCR ch_sim+en
+routed for CJK pages by a recorded tesseract spa+chi_sim >5 % CJK test, tesseract spa fallback; accents deferred
+to the LLM flow stage. ocr_stage.py writes work/ocr_text/<STEM>_p<N>.txt + work/ocr_manifest.json, idempotent.
+
+**After the three agents land:** final post-QA rescore of 27 spreads (final_eval.py, no args, 3000 px) and 73
+singles (singles_eval.py), refresh assemble_pages.py, commit+push, then the flow/grouping stage (LLM page order,
+one PDF per document) remains as the pipeline's last stage.
+
 ## STATE SNAPSHOT 2026-12-20b (QA wave, mirror incident, rescore running)
 
 **Mirror precedence incident and fix (b738934):** final_eval was reading stale-round mirrors - V0/V1 wrote pivots
