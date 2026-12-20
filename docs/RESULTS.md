@@ -2910,3 +2910,21 @@ the four nan pages simply carry no qualifying wide line component.
 The gate the user set for this work - text blocks rectangular, page edges straight - is therefore met at corpus
 scale, with the artifacts documented rather than hidden: the metric reads photo-heavy catalog pages as wavy
 because it cannot separate a photograph from a text line, which is a limit of the probe, not of the pages.
+
+## OCR pilot: doctr PARSeq primary, EasyOCR ch_sim+en for Chinese-Spanish
+
+scripts/session/ocr_pilot.py, ten pages (Spanish text-heavy, Chinese-Spanish, photo-heavy), GPU RTX 3060, warm
+per-page times, manual reference transcriptions on three pages (work/ocr_pilot_out.txt):
+
+| engine | s/page | mean words | verdict |
+|---|---|---|---|
+| tesseract spa | 2.03 | 256 | accents on plain body; collapses on flyers (CER .56); no CJK |
+| tesseract spa+chi_sim | 3.09 | 257 | only main engine emitting Chinese (23 % of CJK) but garbles mixed columns |
+| EasyOCR es+en | 3.13 | 332 | good recall+accents; word splitting and column order; slowest |
+| doctr CRNN | 0.50 | 344 | fastest, clean order; strips Spanish accents; no CJK |
+| doctr PARSeq | 1.04 | 343 | best accuracy (accent-insensitive F1 .91/.94, CER .16/.30); strips accents; no CJK |
+
+Adopted: doctr PARSeq primary for Spanish, EasyOCR ch_sim+en routed for Chinese-Spanish pages (read the Chinese
+sentence/calendar almost fully, 173 CJK chars), tesseract spa fallback for plain single-column text. Accent and
+orthography restoration deferred to the LLM flow stage rather than patched at OCR time. The OCR stage
+(scripts/session/ocr_stage.py) routes per page by a recorded tesseract spa+chi_sim CJK-ratio test (>5 % CJK).
