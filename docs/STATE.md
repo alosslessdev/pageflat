@@ -118,6 +118,35 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-20b (QA wave, mirror incident, rescore running)
+
+**Mirror precedence incident and fix (b738934):** final_eval was reading stale-round mirrors - V0/V1 wrote pivots
+only to batch files, so 20 of 27 spreads split at blind 0.5000. Mirrors rebuilt from the NEWEST batch entry per
+stem (a first sync that preferred "batch has pivot" over recency pulled stale spread pivots into verified singles
+and was replaced). Never run bulk mirror writes while QA agents edit (one QA agent caught a brief revert and
+re-applied; verified consistent afterwards).
+
+**3000 px totals so far:** spreads (pivots stale, pre-rescore): loop 50624, 4x5 50740, quad 54426. Rescore of the
+21 corrected spreads running as python3-14 (subset file work/final_eval_subset.txt when done; merge into the
+table then). Singles at 3000 px, ~55 scored: loop -3.7 % overall, 19 wins of 48; part of the quad edge is
+neighbouring-copy contamination (8fa868c: 60-86 quad-only words from stack copies on 224637/224619).
+
+**QA wave (per-page VLM evaluation, the user's standing request):** batches 1-5 done: 49 pass, 12 fixed (7 of them
+the systematic class: flat spreads mis-marked pages 1 splitting blind at 0.50; plus black-bg slivers, corner
+notches, table-shadow bands, yellow slivers, all with quantitative before/after). Batches 6-9 in flight (T7, T4,
+T11, T12, T8, T9) covering every remaining finished stem; T9 also re-verifies T8's refinements. After T10's
+repairs land, one last mini-batch for 224210/224351/225025/225029.
+
+**Deliverable:** work/flat_pages now holds 100 stems / 149 pages with work/flat_manifest.json; refresh with
+scripts/session/assemble_pages.py after QA fixes (copy-only; --warp-stale re-warps).
+
+**Dead-weight deleted:** the white-band gutter detector (third mechanical gutter attempt; its own positive case
+is a shadowed crease at grey ~170). Loop arc aspect verified correct (0.772 = letter paper) against the quad's
+stretched 0.855.
+
+Agent deaths at 1M ctx: T1, T3, T2, T5 (all respawned; mirrors made write-early by contract cb411df). T10 still
+repairing 224210/224351/225025/225029 (two traced and verified).
+
 ## STATE SNAPSHOT 2026-12-20 (corpus fully assigned, assembly step live)
 
 **The whole 100-page corpus is assigned or annotated.** Queue work/singles_rest.json is empty; in flight at the
