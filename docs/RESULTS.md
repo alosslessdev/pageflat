@@ -2803,3 +2803,20 @@ magnitude straighter than the 50 px bows this project was founded on, but on six
 homography keeps these particular lines straighter, because the residual wobble is interior surface deformation
 between boundary and crease, which no boundary-only warp can reach (the 225048 lesson). Interior constraints
 matched to surface features remain the open algorithmic frontier.
+
+## Per-page QA: the recurring failure is spreads mis-marked single
+
+Individual VLM evaluation of finished sheets (the user's standing request) runs in QA batches of twelve: full
+sheet view plus 1:1 corners and edges, p1/p2 for spreads, fix-what-fails by re-tracing or re-pivoting and
+re-warping.
+
+- **Batch 1:** 7 pass, 5 fixed - all five were flat two-page spreads carrying `pages: 1, pivot: null`, so the
+  split fell to the default 0.5000 and cut through a page (224440 clipped a GRATIS circle; 224412 split 0.026 left
+  of the gutter; 202334 cut the left page's border into p2). Pivots added at the gutter apex; splits moved to
+  0.5108-0.5609 and both pages verified complete.
+- **Batch 2:** 10 pass, 2 fixed - same class (224449, 224457: RAENCO spreads split at 0.5000 through products;
+  splits now 0.5552 and 0.5647 inside the measured white gutter bands).
+
+The class is systematic: annotators tracing a spread's outer boundary correctly sometimes omit the pivot, and the
+tooling then splits blind at 0.5. The gutter-apex rule cannot help a pivot that was never stated. QA is the
+control; batches 3-5 in flight cover the rest of the finished sheets.
