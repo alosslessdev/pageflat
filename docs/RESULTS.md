@@ -2820,3 +2820,11 @@ re-warping.
 The class is systematic: annotators tracing a spread's outer boundary correctly sometimes omit the pivot, and the
 tooling then splits blind at 0.5. The gutter-apex rule cannot help a pivot that was never stated. QA is the
 control; batches 3-5 in flight cover the rest of the finished sheets.
+
+## Third mechanical gutter detector, third failure - deleted
+
+A warning-only detector (full-height white vertical band near mid-width of the rectified sheet, fired when no
+pivot is stated) was built and tested against a known case: 224449 with its pivot stripped. It did not fire,
+because that gutter is a shadowed crease at grey ~170 with ink 0.66-0.78, not a white band - colour catalogs print
+through their gutters and full-width strips cross them. The contract already says the gutter is not always dark;
+it is not always white either. Deleted; the gutter stays the annotator's judgement and QA's checklist item.
