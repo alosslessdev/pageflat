@@ -2828,3 +2828,24 @@ pivot is stated) was built and tested against a known case: 224449 with its pivo
 because that gutter is a shadowed crease at grey ~170 with ink 0.66-0.78, not a white band - colour catalogs print
 through their gutters and full-width strips cross them. The contract already says the gutter is not always dark;
 it is not always white either. Deleted; the gutter stays the annotator's judgement and QA's checklist item.
+
+## Part of the quad's text advantage is neighbouring-copy contamination
+
+Word-set comparison at 3000 px on four stems where the quad out-scored the loop:
+
+| stem | loop words | quad words | quad-only | loop-only |
+|---|---|---|---|---|
+| 224637 | 225 | 262 | 86 | 49 |
+| 224643 | 225 | 226 | 70 | 69 |
+| 224619 | 194 | 225 | 60 | 29 |
+| 224629 | 230 | 241 | 35 | 24 |
+
+On 224637 and 224619 the quad-only excess matches the stack copies visible inside its render: text from other
+pages' copies, which a flatbed scan would never contain, counted for the quad by a character metric that cannot
+see provenance. 224643 is symmetric divergence (each warp loses different parts), a real difference. The loop's
+aspect was also checked and is the correct one: its arc-length aspect reproduces letter paper (0.772 against
+letter's 0.773) where the quad's homography stretches to 0.855.
+
+Deliverable stance unchanged and now better supported: the loop boundary with per-page VLM QA ships, because its
+failures (resample softness, occasional interior bow) are secondary to the quad's (cut pages, unsplit spreads,
+neighbouring-copy text inside the frame).
