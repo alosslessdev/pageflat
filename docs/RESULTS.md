@@ -2742,3 +2742,17 @@ the 11-page partial result hold at full corpus.
 
 The mask step is on for all 27; at five pages it measured -1.1 % (inside noise) and 1 % of the border band, so it is
 not doing any of this work.
+
+## Fold adjudication: the pivot wins where it disagrees with the stored fold
+
+`scripts/session/fold_adjudicate.py` splits the SAME rectified sheet at the pivot's u and at the stored lat45 fold
+and OCRs both halves. Only two of the 27 spreads disagree by more than 0.02:
+
+| page | pivot | chars | stored | chars | winner |
+|---|---|---|---|---|---|
+| 225038 | 0.4798 | 3 734 | 0.5039 | 984 | pivot |
+| 225112 | 0.5438 | 2 236 | 0.5060 | 2 113 | pivot |
+
+The December disagreement is closed: where the annotator's gutter apex and the earlier estimate point in different
+directions, the apex keeps the text. On 225038 the stored fold cut the sheet through a text column (984 chars against
+3 734), which is the failure mode the pivot rule exists to prevent.
