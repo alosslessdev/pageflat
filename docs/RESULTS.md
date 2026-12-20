@@ -2951,3 +2951,28 @@ integrity sweep:
 Fifty fixes in all. The systematic class (spread without a stated pivot splitting blind at 0.50) is now also
 checked by QA on every pages:1 stem, and the integrity sweep confirmed the final state: 100 mirrors equal their
 owning batch entries, 0 stale sheets, 51 spread splits all inside 0.4463-0.5647, none at the blind default.
+
+## The pipeline closes: 11 PDFs from 100 photographs
+
+scripts/session/make_pdfs.py assembles work/documents.json into one PDF per document at native resolution
+(img2pdf, JPEG q95 embed by default, --lossless for unchanged PNGs). 151 flat pages become 11 documents, ~194 MB:
+
+| document | pages |
+|---|---|
+| Magazine - Zambia/Kansanshi copper feature | 11 |
+| Chinese-Spanish calendar 2025 - Agencia Nuevo Hung Sheng | 7 |
+| Steren COM-680 keyboard manual | 2 |
+| Targus W575 mouse manual | 4 |
+| Exam worksheet - UTP Taller #3 Matematica III | 1 |
+| PANAFOTO catalog | 35 |
+| RAENCO catalog | 28 |
+| Do it center catalog | 13 |
+| DIA DIA / SENACYT Evolucion Tecnologica laminas | 29 |
+| DIA DIA Medio Ambiente posters | 19 |
+| Magazine loose pages | 2 |
+
+Grouping used shoot sessions first, printed page evidence second (corner page numbers, LAMINA No., POSTER numbers,
+calendar month pairs), LLM judgement on OCR text third; duplicates are recorded per document. OCR stage upstream:
+doctr PARSeq on 148 pages, EasyOCR ch_sim+en on the 3 Chinese-Spanish pages, 6.75 min for all 151, zero errors,
+zero pages under 42 words. The rendered first page of the calendar PDF is upright, straight, complete and
+paper-only - the flatbed look the project was founded on.
