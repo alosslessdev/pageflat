@@ -118,6 +118,31 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19 (225606 fixed, singles wave 1 running)
+
+**225606 fixed and pushed (e567a53).** The instability was never the annotation: the stored corner order was
+upright on all 27 pages. What broke the page was (a) rotating away from the stored order and (b) splitting at a
+pivot that is not a gutter apex. Measured failures of every selector tried: aspect score cannot discriminate
+rotations at all (same point set); a fold near 0.5 ties the 0/180 pair exactly (u vs 1-u, iteration order decided:
+the 0.4628/0.5372 flip); mean word confidence INVERTS on price-heavy pages (30.7 upright vs 51.1 sideways on
+225606 - digits read plausibly sideways); tesseract OSD returns nothing or 0.07-confidence garbage; a readability
+guard flipped 225038 upside-down (at 900 px its upright small print reads 6 words vs 34 garbage words at 180).
+Now: sides = stored corner order, always; a pivot drives the split only from the top/bottom edge mid-width
+(gutter apex); otherwise the stored fold. 225606: 164 -> 761 chars (4x5 948; remainder is its diagonal fold, a
+surface deformation no boundary-only warp reaches).
+
+**ocr_quality got the psm 11 fallback ocr_text has** - without it, psm 3 silence on photo-heavy spreads made
+every confidence 0.0 (which is how the confidence experiment looked broken before it looked inverted).
+
+**In flight:** full 27-page rerun of scripts/session/final_eval.py (job python-final, log work/final_eval_log2.txt,
+results work/final_eval_out.txt). Singles wave 1: agents S1-2, S2, S3, S4, S5, S6 annotating 18 of the 73 single
+pages (loop = top-most page, corners readable, pivot null, pages 1), each writing work/loops_<name>.json plus
+per-stem work/loop_<STEM>.json. 55 singles remain for later waves.
+
+**Next after the rerun lands:** record the 27-page totals (expect 225606 +597 vs the previous run); adjudicate the
+December folds by OCR at pivot-split vs stored-fold on the pages where they differ by >0.02; score singles from
+loop_out/<STEM>_sheet.jpg (singles are ONE page - never p1/p2); commit and push.
+
 ## STATE SNAPSHOT 2026-12-17 (blockers cleared, round resuming)
 
 **Blockers:** corpus volume reconnected (readable again), both providers back, disk 12 GB free.
