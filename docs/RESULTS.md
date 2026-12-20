@@ -2873,3 +2873,27 @@ The pivot correction is worth +788 characters on the 21 alone against the stale-
 loop remains behind on raw characters; the measured caveats stand (quad-only words include neighbouring-copy text
 on at least two stems, quad cuts 35 pages at baseline and leaves spreads unsplit), and the loop's deliverable is
 the one that crops and splits correctly. 225025 printed no split: it is one of the four stale stems under repair.
+
+## Singles complete at 3000 px: a tie, and the corpus picture
+
+All 73 singles scored at 3000 px, loop sheet against the quad render:
+
+| 73 singles | characters |
+|---|---|
+| loop | 112 648 |
+| quad | 113 244 (loop -596, -0.5 %) |
+
+The intermediate -3.7 % (48 scored) was measured before the QA fixes and the mirror rebuild; the finished wave is
+a tie. Corpus-wide at fair resolution:
+
+| arm | 73 singles | 27 spreads | total |
+|---|---|---|---|
+| loop + pivot | 112 648 | 51 412 | 164 060 |
+| quad | 113 244 | 54 426 | 167 670 (loop -2.2 %) |
+| 4x5 | - | 50 740 | - |
+
+The loop route ties the quad on singles and leads the 4x5 on spreads while delivering what the quad cannot:
+correct crops (the quad baseline cuts 35 pages), split spreads (the quad leaves them unsplit, and its char count
+on those stems includes neighbouring-copy text - 60-86 quad-only words measured on two stems), and boundaries that
+follow the paper through its curls. The residual spread deficit is interior surface deformation plus resample
+softness, both secondary to cutting pages.
