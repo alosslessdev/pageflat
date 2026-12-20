@@ -2756,3 +2756,27 @@ and OCRs both halves. Only two of the 27 spreads disagree by more than 0.02:
 The December disagreement is closed: where the annotator's gutter apex and the earlier estimate point in different
 directions, the apex keeps the text. On 225038 the stored fold cut the sheet through a text column (984 chars against
 3 734), which is the failure mode the pivot rule exists to prevent.
+
+## Singles, first scored eight at 3000 px: the loop and the quad trade wins
+
+| stem | loop | quad | delta |
+|---|---|---|---|
+| 124421 | 774 | 745 | +29 |
+| 124434 | 743 | 774 | -31 |
+| 124452 | 795 | 875 | -80 |
+| 124522 | 561 | 995 | -434 |
+| 124541 | 880 | 869 | +11 |
+| 124612 | 742 | 895 | -153 |
+| 124615 | 958 | 758 | +200 |
+| 202334 | 4 284 | 4 228 | +56 |
+
+Four wins, four losses. 124522 is a Chinese-Spanish calendar poster: the sheet is upright, complete and
+paper-only, but `ocr_lang` is `spa`, so the Chinese half is invisible to the metric and the Spanish blocks'
+render sharpness decides the score - a language-coverage artifact, not a warp failure. The benchmark stays `spa`
+for cross-wave consistency; `chi_sim` (tessdata_fast, verified reading this sheet: 643 chars of Chinese+Spanish
+against the spa-only fraction) is staged at `/home/asdf/pagedewarp/tessdata` for the OCR stage, where the corpus
+needs it anyway.
+
+Note the comparison mixes page sets where the annotator's deliverable differs from the quad's (top page of an
+overlapping spread against an unsplit spread render); the matched-set total is computed offline from the
+annotators' `pages` field against the quad arm's file count.
