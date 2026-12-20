@@ -2976,3 +2976,18 @@ calendar month pairs), LLM judgement on OCR text third; duplicates are recorded 
 doctr PARSeq on 148 pages, EasyOCR ch_sim+en on the 3 Chinese-Spanish pages, 6.75 min for all 151, zero errors,
 zero pages under 42 words. The rendered first page of the calendar PDF is upright, straight, complete and
 paper-only - the flatbed look the project was founded on.
+
+## Final post-QA rescore: the loop's lead over the lattice widens, the quad gap narrows
+
+After the whole QA wave (54 fixes) and the deliverable refresh, both arms rescored at 3000 px on an idle machine:
+
+| 27 spreads | characters |
+|---|---|
+| loop + pivot | 51 958 |
+| 4x5 ring | 50 740 (loop +1 218, +2.4 %) |
+| quad | 54 426 (loop -2 468, -4.5 %) |
+
+The QA fixes are worth +546 characters over the pre-QA rescore (51 412), the lead over the lattice widens from
++1.3 % to +2.4 %, and the quad gap narrows from -5.5 % to -4.5 % - the remainder being the quad's
+neighbouring-copy contamination and its renders' own defects (35 cut pages at baseline, unsplit spreads), which
+the character metric cannot see.
