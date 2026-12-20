@@ -32,9 +32,9 @@ for stem in singles:
     sheet = cv2.imread(f'{out}/{stem}_sheet.jpg')
     if sheet is None:
         emit(f'{stem[-6:]:8} warp failed'); continue
-    cl = len(ocr_text(sheet)[0])
+    cl = len(ocr_text(sheet, max_side=3000)[0])
     qs = sorted(glob.glob(f'{W}/final_mask/{stem}_p*.png')) or sorted(glob.glob(f'{W}/final_mask/{stem}.png'))
-    cq = sum(len(ocr_text(cv2.imread(x))[0]) for x in qs)
+    cq = sum(len(ocr_text(cv2.imread(x), max_side=3000)[0]) for x in qs)
     tl += cl; tq += cq
     emit(f'{stem[-6:]:8} loop {cl:5}  quad {cq:5}  (loop-quad {cl-cq:+5})')
 emit(f'TOTAL {sum(1 for r in rows if "loop " in r)} singles: loop {tl}  quad {tq} ({tl-tq:+})')

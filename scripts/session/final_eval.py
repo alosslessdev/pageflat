@@ -35,11 +35,11 @@ for stem in spreads:
     a = cv2.imread(f'{out}/{stem}_p1.png'); b = cv2.imread(f'{out}/{stem}_p2.png')
     if a is None or b is None:
         rows.append(f'{stem[-6:]:8} warp failed: {line[:80]}'); continue
-    cl = len(ocr_text(a)[0]) + len(ocr_text(b)[0])
+    cl = len(ocr_text(a, max_side=3000)[0]) + len(ocr_text(b, max_side=3000)[0])
     a4 = cv2.imread(f'{W}/final_pages/{stem}_p1.png'); b4 = cv2.imread(f'{W}/final_pages/{stem}_p2.png')
-    c4 = (len(ocr_text(a4)[0]) + len(ocr_text(b4)[0])) if a4 is not None and b4 is not None else 0
+    c4 = (len(ocr_text(a4, max_side=3000)[0]) + len(ocr_text(b4, max_side=3000)[0])) if a4 is not None and b4 is not None else 0
     qs = sorted(glob.glob(f'{W}/final_mask/{stem}_p*.png'))
-    cq = sum(len(ocr_text(cv2.imread(x))[0]) for x in qs)
+    cq = sum(len(ocr_text(cv2.imread(x), max_side=3000)[0]) for x in qs)
     tl += cl; t4 += c4; tq += cq
     split = ''
     if 'split at' in line:
