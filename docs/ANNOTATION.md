@@ -109,6 +109,10 @@ gutter are meant to increase.
 
 ## Output
 
+**Write the per-stem mirror file as soon as a pass verifies.** Two agents died at their context ceiling with
+pages fully traced and nothing on disk; everything not mirrored at death is lost. The batch file at the end is a
+summary, not the deliverable - the mirror is.
+
 ```json
 {"<STEM>": {"points": [[x, y], ...], "corners": [i0, i1, i2, i3], "pivot": {"x": 0.51, "y": 0.55, "at": [i, j]},
  "note": "orientation, where the density went, what remains"}}
