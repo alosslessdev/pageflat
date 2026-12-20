@@ -118,6 +118,21 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19c (singles wave progress)
+
+Singles wave 1 on alibaba deepseek (T agents): T2 done (124421/124434/124452), T6 done (224359/224404/224412),
+both reassigned to follow-up slices (T2: 224416/224418/224427 - 224416 looks like a spread, contract covers it;
+T6: 224440/224449/224457). T1/T3/T4/T5 mid-wave. Queue of unassigned singles: work/singles_rest.json (49 left;
+next 224505, 224508, 224512). Reassign each finisher to the next three from that file and remove them from it.
+
+The 27-page rerun (python-final) died at its 3400 s deadline under CPU contention with six annotators; relaunched
+as python-final-2 with no deadline. singles_eval (python-singles) scores the singles whose loops are on disk from
+_sheet.jpg against the quad; it writes work/singles_eval_out.txt only at the end, so a deadline hit loses it -
+if it timed out, relaunch once contention drops.
+
+Contract check on disk loops: all satisfy 16-40 pts, valid corners, pivot null, pages 1, order present (the one
+44-point file was an in-progress pass).
+
 ## STATE SNAPSHOT 2026-12-19b (adjudication closed, model switch, disk freed)
 
 **Fold adjudication closed (0047500):** only 225038 and 225112 disagree by >0.02 between pivot and stored fold;
