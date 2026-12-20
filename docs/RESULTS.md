@@ -2849,3 +2849,27 @@ letter's 0.773) where the quad's homography stretches to 0.855.
 Deliverable stance unchanged and now better supported: the loop boundary with per-page VLM QA ships, because its
 failures (resample softness, occasional interior bow) are secondary to the quad's (cut pages, unsplit spreads,
 neighbouring-copy text inside the frame).
+
+## Rescore with correct pivots: the loop leads the 4x5 at fair resolution
+
+The 21 spreads whose mirrors had carried stale, pivot-less loops (splitting blind at 0.5000) rescored at 3000 px
+after the mirror rebuild:
+
+| 21 spreads | characters |
+|---|---|
+| loop + pivot | 42 528 |
+| 4x5 ring | 42 114 (loop +414, +1.0 %) |
+| quad | 43 382 (loop -854, -2.0 %) |
+
+Merged with the six pages whose pivots were already correct (225038, 225112, 225343, 225430, 225556, 225606):
+
+| 27 spreads @3000 px | characters |
+|---|---|
+| loop + pivot | 51 412 |
+| 4x5 ring | 50 740 (loop +672, +1.3 %) |
+| quad | 54 426 (loop -3 014, -5.5 %) |
+
+The pivot correction is worth +788 characters on the 21 alone against the stale-pivot run. Against the quad the
+loop remains behind on raw characters; the measured caveats stand (quad-only words include neighbouring-copy text
+on at least two stems, quad cuts 35 pages at baseline and leaves spreads unsplit), and the loop's deliverable is
+the one that crops and splits correctly. 225025 printed no split: it is one of the four stale stems under repair.
