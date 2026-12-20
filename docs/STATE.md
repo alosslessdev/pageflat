@@ -118,6 +118,22 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19d (OCR resolution fix, spread contamination)
+
+**The 1600 px OCR default was scoring the metric, not the pages (dfc6029).** On 124421 the loop sheet reads 239
+chars at max_side 1600 vs the quad's 654, and 774 vs 745 at 3000: Coons-resampled small print falls below
+tesseract's threshold at half resolution. Both scorers now OCR every arm at 3000 px; the biased runs were killed
+and relaunched (python-final-3, python-singles-3, no deadline). The old +1135/+707 totals are a LOWER BOUND for
+the loop, not an estimate.
+
+**The singles list is contaminated with unsplit spreads.** It was derived from what the quad split
+(final_mask/<STEM>_p1.png exists => spread); 224416/224418/224427 are two-page spreads the quad never split, and
+T2 annotated them as spreads with pivots (pages 2) per contract. The final corpus partition must come from the
+annotators' `pages` field, not the quad's output. Expect more of these as the wave proceeds; they are not errors.
+
+Wave status: done T2 (3 singles) + T2b (3 spreads), T3 (3), T4 (3), T6 (3) + T6b (3); in flight T1, T3b, T4b, T5,
+T6c, T2c. Queue work/singles_rest.json: 37 unassigned.
+
 ## STATE SNAPSHOT 2026-12-19c (singles wave progress)
 
 Singles wave 1 on alibaba deepseek (T agents): T2 done (124421/124434/124452), T6 done (224359/224404/224412),
