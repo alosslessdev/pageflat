@@ -118,6 +118,18 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19g (singles partials, CJK stems)
+
+Singles at 3000 px, first eight scored: loop wins 4 (124421 +29, 124541 +11, 124615 +200, 202334 +56), loses 4
+(124434 -31, 124452 -80, 124612 -153, 124522 -434). 124522 inspected: a Chinese-Spanish calendar poster, sheet
+upright/complete/paper-only; the deficit is language coverage (ocr_lang is spa, the Chinese half is invisible to
+it) plus render sharpness on the Spanish blocks - not a warp failure. Decision: the benchmark stays spa for
+cross-wave consistency; chi_sim joins at the OCR stage, where the corpus needs it anyway (this calendar and the
+Chinese-in-Panama book).
+
+T6 died at 1M ctx mid-slice leaving nothing; T7 respawned on 224637/224643/224646 with a context-leaniness clause
+added to the contract. T3b came back as three correct spreads with pivots. Queue: 25 unassigned.
+
 ## STATE SNAPSHOT 2026-12-19f (pivot drops, detector rejected)
 
 Agents keep writing spreads with pivot null (T5: 224218/224356, T6: 224517); both were sent back to add the
