@@ -118,6 +118,32 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19b (adjudication closed, model switch, disk freed)
+
+**Fold adjudication closed (0047500):** only 225038 and 225112 disagree by >0.02 between pivot and stored fold;
+splitting the same sheet at each and OCRing, the pivot keeps 3734 vs 984 and 2236 vs 2113. The pivot rule is right
+where it diverges from the old estimate.
+
+**Model switch, persisted globally:** annotation was silently landing on alibaba-token-plan/qwen3.8-max because
+retry.fallbackChains mapped every primary (minimax, opencode, deepseek, default) to it. Now
+task.agentModelOverrides.task = alibaba-token-plan/deepseek-v4.1-flash-1214:high and every fallback chain points at
+the same deepseek; qwen3.8-max is unreachable as a fallback. The six S annotators were killed mid-pass and
+respawned as T1-T6 on the same 18 singles; verified in T4/T6 session records that they run the alibaba deepseek.
+T agents continue per-stem loop files the S wave left on disk.
+
+**Contract updated (5022bfd):** the rotation-search section replaced by the measured truth (stored corner order
+upright on 27/27; every selector fails somewhere, listed with its numbers) plus the single-page contract
+(pivot null, pages 1, sheet is the deliverable) and the 225343 single->spread correction.
+
+**Disk:** root hit 100 % with 2.6 G free while three jobs write there - the same condition that once made
+cv2.imwrite fail silently. Freed ~0.9 G (band_b, r4, sheets, mask_* experiment dirs, fix606 diagnostics, stale
+nest/view/tmp3 files); 3.8 G free. final_mask (quad reference) and final_pages (4x5 reference) kept; loop_out and
+final_loop_out are live write targets, never delete.
+
+**In flight:** final_eval rerun (python-final), singles_eval on the 12 loops already on disk (python-singles),
+T1-T6 annotators. Next: record rerun totals, record singles totals, spawn wave 2 on the next 18 singles
+(IMG_20260506_224416 onward), commit+push.
+
 ## STATE SNAPSHOT 2026-12-19 (225606 fixed, singles wave 1 running)
 
 **225606 fixed and pushed (e567a53).** The instability was never the annotation: the stored corner order was
