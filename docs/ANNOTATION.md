@@ -116,21 +116,44 @@ gutter are meant to increase.
 
 Coordinates are fractions of the original image. Corners are indices into `points`, in readable clockwise order.
 
-## The corner convention is inferred, not assumed
+## The corner convention is the annotator's, and the search for it was removed
 
-Several pages are photographed rotated (90° or 180°), so a loop can be listed in image order while its corners
-are labelled in the readable order. `scripts/session/loop_warp.py` therefore tries each rotation of the corner
-order and keeps the one whose **pivot lands nearest the stored fold** -- it identifies the convention from the
-data instead of trusting the annotation's wording. On `225606` that flipped the sheet from 3000x1961 to
-1961x3000, i.e. it corrected a 90-degree error, and put the split at 0.4628 against a stored 0.4986.
+Several pages are photographed rotated (90° or 180°), so the contract puts the burden on the annotator: points are
+listed clockwise in **readable** orientation (original-image fractions, rotation stated in `note`). Measured on all
+27 annotated spreads, the stored corner order was upright every time -- including 225606, whose breakage came from
+rotating *away* from it. Every automatic selector tried instead fails somewhere:
 
-**The split comes from the pivot**, found by searching the warp map for the pixel that samples the pivot's own
-source position. That makes the crease's position in the output a consequence of the annotation rather than a
-stored number -- which matters, because the stored fold values are known to be stale on some pages (the crease
-falls between the stored value and an independently measured estimate).
+- an aspect score cannot discriminate rotations at all (every rotation sees the same point set);
+- a fold near 0.5 ties the 0/180 pair exactly (u vs 1-u), and iteration order decided -- the 0.4628/0.5372 flip;
+- mean word confidence INVERTS on price-heavy pages, because digits read plausibly sideways (30.7 upright against
+  51.1 sideways on 225606); tesseract OSD returns nothing, or 0.07-confidence garbage, on these spreads;
+- a readability guard flipped 225038 upside-down: at 900 px its upright small print reads 6 words against 34
+  garbage words at 180°.
+
+So `loop_warp.py` takes the stored order as given. A loop that broke the contract shows up as ~0 characters in the
+per-page OCR, which is where such a break belongs.
+
+**The split comes from the pivot, but only from the gutter apex**: the pivot must land on the top or bottom edge
+of the readable sheet, mid-width (v within 0.06 of an edge, u in [0.2, 0.8]). 225606's pivot is a diagonal crease
+notch on a SIDE edge -- a surface deformation, not a split line -- and splitting there cut the page into strips
+(164 characters). Where the pivot is not a gutter apex, the stored fold splits instead. Adjudicated by OCR on the
+two spreads where pivot and stored fold disagree by more than 0.02: the pivot keeps 3 734 chars against 984 on
+225038 and 2 236 against 2 113 on 225112.
 
 So annotators should still state the convention they used, and it is worth adding to the output:
 
 ```json
 "order": "image"          // or "readable"
 ```
+
+## Single pages
+
+A photograph may carry one page instead of a spread. The contract is the same loop, with two differences:
+
+- `"pivot": null` and `"pages": 1` -- there is no hinge, and nothing to split;
+- the deliverable is the rectified **sheet** itself (`loop_out/<STEM>_sheet.jpg`), never a split half.
+
+Everything else holds: outer paper edge of the top-most complete page, density at the curves, global pass before
+local passes, acceptance judged on content. If a photograph turns out to carry two pages after all, annotate it as
+a spread with a pivot instead -- 225343 was believed single and is a spread (RAENCO page 36 and "Terrazas" page 37
+meeting at a white inner-margin band); the annotator that looked at the content was right against the earlier note.
