@@ -118,6 +118,26 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-20 (corpus fully assigned, assembly step live)
+
+**The whole 100-page corpus is assigned or annotated.** Queue work/singles_rest.json is empty; in flight at the
+snapshot: T4 (224741 done, 225042 spread, 225057), T5 (225125 mirrored, 225234/225242), T7 (225339/46/50 +
+225734), T8 (verifying T1's mid-pass 224729/31/35), T9 (225624/32/49), T10 (repairing the four stale skipped
+loops 224210/224351/225025/225029 whose pivots resolved to the frame edge), T2 on QA batch 1 (twelve finished
+sheets, fix-what-fails), T3 dead at 1M ctx after writing nothing of its tail slice (T9 respawned it).
+
+**assemble_pages.py is the deliverable step** (scripts/session/): copies each stem's rectified sheet (pages 1) or
+split halves (pages 2) from loop_out into work/flat_pages with work/flat_manifest.json (pages, order, pivot,
+files). First run: 96 stems, 118 flat pages; incomplete = the four stale stems (T10) plus T9's in-progress 225624.
+Re-warp with --warp-stale when mirrors are newer than outputs.
+
+**line_straightness.py** (771f5c2): probe-free wobble gate on rectified sheets; loop sheets 2-8 px median on
+3000 px, quad straighter on 6 of 8 - residual is interior surface deformation, the open frontier (225048 lesson).
+Cross-arm deltas carry a comparability caveat (different component sets per arm).
+
+Contract now requires writing the per-stem mirror as each pass verifies (cb411df) - two agents died at 1M ctx
+with traced pages and nothing on disk.
+
 ## STATE SNAPSHOT 2026-12-19g (singles partials, CJK stems)
 
 Singles at 3000 px, first eight scored: loop wins 4 (124421 +29, 124541 +11, 124615 +200, 202334 +56), loses 4
