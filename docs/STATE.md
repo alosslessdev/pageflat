@@ -118,6 +118,16 @@ In flight: S0 (225048, 225112, 225358, 202806) and S1 (225025, 225318, 225556, 2
   solves the preimage by Newton. All earlier straightness numbers are void.
 - `gate.py` crashed on any shape but 9x9; now derives the shape (4x4/4x5/5x17/9x9) and splits at cf[cols//2].
 
+## STATE SNAPSHOT 2026-12-19f (pivot drops, detector rejected)
+
+Agents keep writing spreads with pivot null (T5: 224218/224356, T6: 224517); both were sent back to add the
+gutter apex and pages 2. A mechanical detector (notch points at matching u on top and bottom edges of pages:1
+loops) was tried as a gate: it flagged 1 stem (233715) which is a FALSE POSITIVE - a single physical worksheet
+folded in four, correctly one landscape sheet on a flatbed - and missed all three real spreads. Rejected as a
+gate, third rejection of mechanical gutter detection on this task; correction stays with report review. Rule of
+thumb now in the reassignment messages: fold notches/V on top+bottom edge = spread with pivot; seam with one page
+ON the other = single top page; one physical sheet however folded = single.
+
 ## STATE SNAPSHOT 2026-12-19e (singles benchmark semantics)
 
 The singles loop-vs-quad char comparison mixes page sets on overlapping spreads: T1 traced only the TOP page
