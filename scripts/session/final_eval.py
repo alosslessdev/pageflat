@@ -14,6 +14,9 @@ out = f'{W}/final_loop_out'
 os.makedirs(out, exist_ok=True)
 bench = json.load(open(f'{W}/bench_stems.json'))
 spreads = [s for s in bench if os.path.exists(f'{W}/final_mask/{s}_p1.png')]
+if len(sys.argv) > 1 and os.path.exists(sys.argv[1]):
+    keep = set(json.load(open(sys.argv[1])))
+    spreads = [s for s in spreads if s[-6:] in keep or s in keep]
 
 rows = []
 tl = t4 = tq = 0
@@ -46,5 +49,6 @@ for stem in spreads:
         split = line.split('split at')[1].split()[0]
     rows.append(f'{stem[-6:]:8} split {split:6}  loop {cl:5}  4x5 {c4:5}  quad {cq:5}  (loop-4x5 {cl-c4:+5})')
 rows.append(f'TOTAL {len(spreads)} pages: loop+pivot {tl}  4x5 {t4} ({tl-t4:+})  quad {tq} ({tl-tq:+})')
-open(f'{W}/final_eval_out.txt', 'w').write('\n'.join(rows))
+out_txt = f'{W}/final_eval_out.txt' if len(sys.argv) <= 1 else f'{W}/final_eval_subset.txt'
+open(out_txt, 'w').write('\n'.join(rows))
 print('\n'.join(rows[-3:]))
