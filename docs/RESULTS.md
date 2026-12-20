@@ -2780,3 +2780,26 @@ needs it anyway.
 Note the comparison mixes page sets where the annotator's deliverable differs from the quad's (top page of an
 overlapping spread against an unsplit spread render); the matched-set total is computed offline from the
 annotators' `pages` field against the quad arm's file count.
+
+## Line straightness on the rectified sheets (probe-free gate)
+
+`scripts/session/line_straightness.py`: binarise ink, merge words into lines, fit a straight line to each line's
+top-edge profile, residual RMS = wobble. First eight scored singles, loop sheet against the quad render:
+
+| stem | loop median px | quad median px |
+|---|---|---|
+| 124421 | 7.63 | 1.85 |
+| 124434 | 7.95 | 2.33 |
+| 124452 | 2.29 | 1.09 |
+| 124522 | 5.30 | 3.43 |
+| 124541 | 5.02 | 2.46 |
+| 124612 | 7.84 | 2.39 |
+| 124615 | 2.49 | 9.15 |
+| 202334 | 2.37 | 2.92 |
+
+Caveat: the arms judge different component sets (7 lines against 12 on 124421), so cross-arm deltas are indicative,
+not a paired test. What the absolutes say: loop sheets carry 2-8 px median wobble on a 3000 px sheet - an order of
+magnitude straighter than the 50 px bows this project was founded on, but on six of eight the quad's global
+homography keeps these particular lines straighter, because the residual wobble is interior surface deformation
+between boundary and crease, which no boundary-only warp can reach (the 225048 lesson). Interior constraints
+matched to surface features remain the open algorithmic frontier.
