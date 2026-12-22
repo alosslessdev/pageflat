@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -126,6 +127,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--resume", action="store_true",
                     help="skip sources that already have output in --out, so an "
                          "interrupted long run can be restarted without duplicating pages")
+    ap.add_argument("--jpeg-quality", type=int, default=0,
+                    help="write pages as JPEG at this quality instead of PNG (0, the default, "
+                         "keeps lossless PNG; 92+ is visually lossless and ~5x smaller)")
     args = ap.parse_args(argv)
 
     settings = Settings(
@@ -153,15 +157,17 @@ def main(argv: list[str] | None = None) -> int:
         save_debug=args.debug,
         gpu_path=args.gpu_path,
         gpu_batch=max(1, args.gpu_batch),
+        jpeg_quality=args.jpeg_quality,
     )
 
     files = collect_inputs(args.inputs)
     if args.resume:
         out_dir = Path(args.out)
         if out_dir.exists():
-            # a source's pages are written as `<stem>.png` or `<stem>_pN.png`, so the
-            # stem before the page suffix is what marks the source as done
-            done = {q.name.split("_p")[0] for q in out_dir.glob("*.png")}
+            # a source's pages are written as `<stem>[_sN][_pN].<ext>`, so the stem with the
+            # sheet and page suffixes stripped is what marks the source as done
+            done = {re.sub(r"(_[ps]\d+)+$", "", q.stem)
+                    for ext in ("*.png", "*.jpg") for q in out_dir.glob(ext)}
             before = len(files)
             files = [f for f in files if f.stem not in done]
             if before != len(files):

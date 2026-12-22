@@ -47,6 +47,9 @@ class Settings:
                                     # worse on 13 of 30 pages
     dewarp: str = "doctr"               # doctr | uvdoc | best | none
     illum_mode: str = "classical"       # classical | doctr | none
+    jpeg_quality: int = 0               # 0 writes PNG (default, lossless); 1-100 writes JPEG at
+                                        # that quality - a 4 260-page corpus does not fit any
+                                        # volume as PNG, and q92+ is visually lossless for print
     split_spreads: bool = True
     auto_orient: bool = True
     deskew: bool = True
@@ -72,6 +75,24 @@ class Settings:
     max_intermediate: int = 3508
     gpu_path: bool = False              # keep the pixel stages on the device
     gpu_batch: int = 1                  # images per GPU batch on that path
+
+
+def _write_page(out_dir: Path, stem: str, suffix: str, page, settings: Settings) -> Path:
+    """Write one rectified page as PNG (default) or JPEG at settings.jpeg_quality.
+
+    Keeps the collision tag behaviour of the old inline writes: a stem that already owns a
+    file in out_dir gets a hash suffix so two sources never overwrite each other.
+    """
+    ext = ".png" if settings.jpeg_quality <= 0 else ".jpg"
+    out_path = out_dir / f"{stem}{suffix}{ext}"
+    if out_path.exists():
+        tag = hashlib.sha1(str(out_dir / f"{stem}{suffix}").encode()).hexdigest()[:6]
+        out_path = out_dir / f"{stem}_{tag}{suffix}{ext}"
+    if settings.jpeg_quality <= 0:
+        cv2.imwrite(str(out_path), page, [cv2.IMWRITE_PNG_COMPRESSION, 1])
+    else:
+        cv2.imwrite(str(out_path), page, [cv2.IMWRITE_JPEG_QUALITY, settings.jpeg_quality])
+    return out_path
 
 
 @dataclass
@@ -1051,11 +1072,7 @@ def process_batch_gpu(paths, out_dir: str | Path, detector,
                             res.pick["deskew_final"] = round(_sk, 2)
                     page = _apply_trim(page, str(s["path"]), settings.trim_file)
                     suffix = "" if len(kept) == 1 else f"_p{i + 1}"
-                    out_path = out_dir / f"{s['path'].stem}{suffix}.png"
-                    if out_path.exists():
-                        tag = hashlib.sha1(str(s["path"]).encode()).hexdigest()[:6]
-                        out_path = out_dir / f"{s['path'].stem}_{tag}{suffix}.png"
-                    cv2.imwrite(str(out_path), page, [cv2.IMWRITE_PNG_COMPRESSION, 1])
+                    out_path = _write_page(out_dir, s["path"].stem, suffix, page, settings)
                     res.outputs.append(str(out_path))
                     if settings.save_debug and s["img"] is not None:
                         dbg = s["img"].copy()
@@ -1315,11 +1332,7 @@ def process_image(path: str | Path, out_dir: str | Path, detector,
                 suffix += f"_s{s_idx + 1}"
             if p_idx >= 0:
                 suffix += f"_p{p_idx + 1}"
-            out_path = out_dir / f"{path.stem}{suffix}.png"
-            if out_path.exists():
-                tag = hashlib.sha1(str(path).encode()).hexdigest()[:6]
-                out_path = out_dir / f"{path.stem}_{tag}{suffix}.png"
-            cv2.imwrite(str(out_path), page, [cv2.IMWRITE_PNG_COMPRESSION, 1])
+            out_path = _write_page(out_dir, path.stem, suffix, page, settings)
             res.outputs.append(str(out_path))
             if settings.save_debug:
                 dbg = img.copy()
