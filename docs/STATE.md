@@ -353,6 +353,34 @@ edge. **Next action: measure it** on the 11 working pages (frame-edge gradient +
 - All subagent kinds were pinned to the exhausted `opencode-go` account; the `task` kind is now overridden to
   minimax-code (persisted). Both providers have since hit limits at various points -- check before long rounds.
 
+## PAUSE 2026-12-22 (after showing examples; corpus route decided)
+
+**User decision on resume:** the automatic pipeline is OBSOLETE as the corpus route - it is the baseline the
+deliverable is measured against (35/127 cut, unsplit spreads), nothing more. The wide automatic run launched
+earlier today was killed at ~130/4260; `work/wide/` holds its superseded sheets (comparison arm only).
+The corpus route is the annotation route: detector gatekeeper -> per-page VLM annotation waves (contract in
+docs/ANNOTATION.md) -> loop_warp --mask -> QA waves -> ocr_stage -> grouping -> make_pdfs. Examples of that
+route's output: work/loop_out/exA.jpg, exB.jpg (shown to the user 2026-12-22).
+
+**Detector (stage 0 gatekeeper) state:** llama-server BUILT at /home/asdf/llama.cpp/build/bin/llama-server
+(CUDA, took 25 min; rebuild only if the tree changes). Model /home/asdf/pagedewarp/vlm/Qwen3.5-4B-Q4_K_M.gguf
++ mmproj-F16.gguf. Client scripts/session/page_detect.py (parser now accepts yes/no anywhere in the reply).
+Validation list work/detect_val.txt = 40 probe rejects + 10 accepted pages (first 40 expect no except the two
+known missed pages; last 10 expect yes). NOT yet validated: the CPU 4-slot server gave garbage answers and
+slot-corruption 500s; the fix (GPU, --slots 1) was started but stopped for this pause.
+Resume command:
+  llama-server -m .../Qwen3.5-4B-Q4_K_M.gguf --mmproj .../mmproj-F16.gguf --port 8091 --ctx-size 4096
+               --n-gpu-layers 99 --slots 1 --image-min-tokens 1024 --jinja
+then page_detect.py over detect_val.txt, score it, then over work/wide_list.txt (4260 photos).
+
+**Fixed and pushed this resume:** --jpeg-quality + resume glob incl. _sN/_pN (e17ba1f); GPU batch-shape
+fallback (8075eeb). Probe numbers: 200 photos, 154 accepted, 40 gate-rejected (of 6 sampled, 4 true non-pages,
+2 missed real pages), 6 batch-shape errors (4 recovered by the fallback, 2 need a --gpu-batch 1 sweep).
+
+**To resume:** mount sda4 if needed; start the detector as above; validate; detect all 4260; then annotation
+waves over the YES set (6 agents x 3 pages, mirrors written per verified pass), QA waves after, then the
+OCR/grouping/PDF stages already built. Benchmark deliverable (151 pages, 11 PDFs) untouched throughout.
+
 ## PAUSE 2026-12-21 (corpus drive undergoing partition move)
 
 **Why:** the TOSHIBA EXT volume (`94d5d3c6-83b3-4220-acb2-7dfd199fe2af`, source of `work/pages100/*.jpg`) is
