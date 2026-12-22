@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.171,
+   0.8105
+  ],
+  [
+   0.1835,
+   0.72
+  ],
+  [
+   0.2,
+   0.64
+  ],
+  [
+   0.211,
+   0.56
+  ],
+  [
+   0.215,
+   0.5
+  ],
+  [
+   0.2265,
+   0.43
+  ],
+  [
+   0.237,
+   0.401
+  ],
+  [
+   0.2335,
+   0.393
+  ],
+  [
+   0.2275,
+   0.38
+  ],
+  [
+   0.2195,
+   0.35
+  ],
+  [
+   0.2195,
+   0.3
+  ],
+  [
+   0.2355,
+   0.25
+  ],
+  [
+   0.2555,
+   0.2
+  ],
+  [
+   0.2705,
+   0.15
+  ],
+  [
+   0.283,
+   0.078
+  ],
+  [
+   0.42,
+   0.076
+  ],
+  [
+   0.58,
+   0.0745
+  ],
+  [
+   0.72,
+   0.07
+  ],
+  [
+   0.8,
+   0.0675
+  ],
+  [
+   0.8565,
+   0.089
+  ],
+  [
+   0.8565,
+   0.14
+  ],
+  [
+   0.8745,
+   0.28
+  ],
+  [
+   0.8762,
+   0.36
+  ],
+  [
+   0.86,
+   0.42
+  ],
+  [
+   0.865,
+   0.5
+  ],
+  [
+   0.8645,
+   0.6
+  ],
+  [
+   0.8595,
+   0.8465
+  ],
+  [
+   0.62,
+   0.84
+  ],
+  [
+   0.5,
+   0.831
+  ],
+  [
+   0.26,
+   0.8185
+  ]
+ ],
+ "corners": [
+  0,
+  14,
+  19,
+  26
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.237,
+  "y": 0.401,
+  "at": [
+   6
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "dense on the red top arc, fold notch at top, convex bottom edge and B/R corner arcs; sparse on the long slanted left edge and near-straight right edge",
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page 'L\u00ednea Blanca' green header, right page red arc header; sheet is tilted clockwise in the photo; fold notch at top readable u~0.599; stack copies along right and bottom edges and table shadow excluded. Loop set ~15-20 px inside the paper silhouette; verified clean on all four sides and corners. QA fix: flat two-page RAENCO catalog spread, not single; explicit gutter pivot set at top-edge V apex (loop idx 6); pages 2."
+}

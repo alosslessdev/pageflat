@@ -1,0 +1,143 @@
+{
+ "points": [
+  [
+   0.84533,
+   0.0958
+  ],
+  [
+   0.84605,
+   0.21583
+  ],
+  [
+   0.84605,
+   0.33542
+  ],
+  [
+   0.84749,
+   0.45513
+  ],
+  [
+   0.84717,
+   0.51147
+  ],
+  [
+   0.84865,
+   0.57472
+  ],
+  [
+   0.84893,
+   0.69431
+  ],
+  [
+   0.84793,
+   0.81391
+  ],
+  [
+   0.84605,
+   0.93372
+  ],
+  [
+   0.76911,
+   0.93491
+  ],
+  [
+   0.67813,
+   0.93578
+  ],
+  [
+   0.58715,
+   0.93651
+  ],
+  [
+   0.49611,
+   0.93436
+  ],
+  [
+   0.40524,
+   0.9335
+  ],
+  [
+   0.31423,
+   0.93317
+  ],
+  [
+   0.22314,
+   0.93876
+  ],
+  [
+   0.22243,
+   0.81709
+  ],
+  [
+   0.22241,
+   0.6973
+  ],
+  [
+   0.2228,
+   0.57752
+  ],
+  [
+   0.22343,
+   0.45773
+  ],
+  [
+   0.22411,
+   0.33795
+  ],
+  [
+   0.22469,
+   0.21816
+  ],
+  [
+   0.22477,
+   0.09657
+  ],
+  [
+   0.31291,
+   0.0946
+  ],
+  [
+   0.40111,
+   0.09462
+  ],
+  [
+   0.48931,
+   0.09472
+  ],
+  [
+   0.5775,
+   0.09488
+  ],
+  [
+   0.6657,
+   0.09505
+  ],
+  [
+   0.75389,
+   0.09518
+  ]
+ ],
+ "corners": [
+  0,
+  8,
+  15,
+  22
+ ],
+ "gradients": {
+  "top": 7.9,
+  "bottom": 58.9,
+  "left": 34.1,
+  "right": 59.0
+ },
+ "passes": 9,
+ "note": "90-degree CCW readable orientation. Three sides on crisp paper edges (image left/top/bottom). Readable top (image right edge) is white paper against the light wood table: a ~100 px soft ramp, gradient median ~8 at every offset searched, so it cannot reach 15. Loop otherwise follows the paper edge including the slight curl at the bottom corners.",
+ "pivot": {
+  "x": 0.84717,
+  "y": 0.51147,
+  "at": [
+   4
+  ]
+ },
+ "order": "image",
+ "density_note": "Gutter/crease: one vertex added exactly where the fold meets the outer edge (the V apex), with its neighbours kept close on either side; the outer edges were re-sampled against the paper edge (curled top edge and corners got the points), long straight runs left sparse."
+}

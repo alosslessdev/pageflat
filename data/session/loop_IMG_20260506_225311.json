@@ -1,1 +1,143 @@
-{"points": [[0.20632, 0.12324], [0.29566, 0.12137], [0.38463, 0.11927], [0.4736, 0.117], [0.56258, 0.11467], [0.65154, 0.11237], [0.74052, 0.11022], [0.83153, 0.10869], [0.83145, 0.22772], [0.83107, 0.34635], [0.83128, 0.46498], [0.832, 0.58361], [0.83319, 0.70224], [0.83478, 0.82088], [0.83016, 0.93958], [0.73792, 0.94074], [0.6522, 0.94173], [0.56649, 0.94263], [0.48077, 0.94348], [0.39505, 0.9443], [0.30933, 0.94515], [0.22178, 0.94574], [0.21815, 0.82794], [0.21597, 0.71052], [0.21375, 0.59309], [0.21154, 0.47567], [0.20937, 0.35824], [0.20724, 0.2408]], "corners": [7, 14, 21, 0], "gradients": {"top": 17.9, "bottom": 30.9, "left": 22.2, "right": 70.3}, "passes": 3, "note": "90-degree CCW readable orientation. All four sides on the paper edge; warp upright and complete. Built from the shared session quad plus edge snap/optimise (fewer visual passes than the other pages)."}
+{
+ "points": [
+  [
+   0.8205,
+   0.1023
+  ],
+  [
+   0.8259,
+   0.2277
+  ],
+  [
+   0.8255,
+   0.3464
+  ],
+  [
+   0.8257,
+   0.465
+  ],
+  [
+   0.8252,
+   0.5241
+  ],
+  [
+   0.8264,
+   0.5836
+  ],
+  [
+   0.8276,
+   0.7023
+  ],
+  [
+   0.8292,
+   0.8209
+  ],
+  [
+   0.8244,
+   0.9323
+  ],
+  [
+   0.7378,
+   0.9335
+  ],
+  [
+   0.6521,
+   0.9344
+  ],
+  [
+   0.5664,
+   0.9353
+  ],
+  [
+   0.4806,
+   0.9362
+  ],
+  [
+   0.3949,
+   0.937
+  ],
+  [
+   0.3092,
+   0.9379
+  ],
+  [
+   0.2272,
+   0.9384
+  ],
+  [
+   0.2237,
+   0.8279
+  ],
+  [
+   0.2216,
+   0.7105
+  ],
+  [
+   0.2193,
+   0.593
+  ],
+  [
+   0.2171,
+   0.4756
+  ],
+  [
+   0.215,
+   0.3582
+  ],
+  [
+   0.2128,
+   0.2408
+  ],
+  [
+   0.2153,
+   0.1148
+  ],
+  [
+   0.2959,
+   0.1101
+  ],
+  [
+   0.3849,
+   0.1076
+  ],
+  [
+   0.4739,
+   0.1061
+  ],
+  [
+   0.5629,
+   0.1057
+  ],
+  [
+   0.6519,
+   0.1051
+  ],
+  [
+   0.7407,
+   0.1037
+  ]
+ ],
+ "corners": [
+  0,
+  8,
+  15,
+  22
+ ],
+ "gradients": {
+  "top": 17.9,
+  "bottom": 30.9,
+  "left": 22.2,
+  "right": 70.3
+ },
+ "passes": 4,
+ "note": "90-degree CCW readable orientation. All four sides on the paper edge; warp upright and complete. Built from the shared session quad plus edge snap/optimise (fewer visual passes than the other pages).",
+ "pivot": {
+  "x": 0.83077,
+  "y": 0.52412,
+  "at": [
+   4
+  ]
+ },
+ "order": "image",
+ "density_note": "Gutter/crease: one vertex added exactly where the fold meets the outer edge (the V apex), with its neighbours kept close on either side; the outer edges were re-sampled against the paper edge (curled top edge and corners got the points), long straight runs left sparse."
+}

@@ -1,118 +1,141 @@
 {
  "points": [
   [
-   0.78734,
-   0.13018
+   0.7849,
+   0.126
   ],
   [
-   0.78901,
-   0.22034
+   0.7874,
+   0.2379
   ],
   [
-   0.78803,
-   0.30967
+   0.7899,
+   0.3568
   ],
   [
-   0.79267,
-   0.39892
+   0.7923,
+   0.465
   ],
   [
-   0.80813,
-   0.48756
+   0.7935,
+   0.515
   ],
   [
-   0.82847,
-   0.57548
+   0.7971,
+   0.5331
   ],
   [
-   0.82946,
-   0.66496
+   0.8101,
+   0.5488
   ],
   [
-   0.82978,
-   0.75432
+   0.8213,
+   0.5709
   ],
   [
-   0.82995,
-   0.84367
+   0.8288,
+   0.5893
   ],
   [
-   0.8268,
-   0.93222
+   0.8302,
+   0.7353
   ],
   [
-   0.7255,
-   0.93536
+   0.8306,
+   0.9067
   ],
   [
-   0.62294,
-   0.93681
+   0.72,
+   0.9083
   ],
   [
-   0.52052,
-   0.93218
+   0.6192,
+   0.9121
   ],
   [
-   0.41796,
-   0.93393
+   0.5328,
+   0.9164
   ],
   [
-   0.31551,
-   0.9304
+   0.432,
+   0.9224
   ],
   [
-   0.21272,
-   0.92912
+   0.3312,
+   0.9272
   ],
   [
-   0.21241,
-   0.7955
+   0.2359,
+   0.931
   ],
   [
-   0.21005,
-   0.662
+   0.2355,
+   0.8975
   ],
   [
-   0.21201,
-   0.52847
+   0.235,
+   0.838
   ],
   [
-   0.20682,
-   0.395
+   0.2283,
+   0.7461
   ],
   [
-   0.2021,
-   0.26151
+   0.2203,
+   0.638
   ],
   [
-   0.202,
-   0.128
+   0.2131,
+   0.5407
   ],
   [
-   0.2993,
-   0.12754
+   0.2088,
+   0.4542
   ],
   [
-   0.39661,
-   0.12592
+   0.2048,
+   0.3352
   ],
   [
-   0.49398,
-   0.12657
+   0.2009,
+   0.2163
   ],
   [
-   0.59136,
-   0.12694
+   0.1984,
+   0.133
   ],
   [
-   0.68873,
-   0.12761
+   0.3168,
+   0.1276
+  ],
+  [
+   0.4608,
+   0.1262
+  ],
+  [
+   0.5904,
+   0.1266
+  ],
+  [
+   0.72,
+   0.1244
   ]
  ],
  "corners": [
   0,
-  9,
-  15,
-  21
- ]
+  10,
+  16,
+  25
+ ],
+ "pivot": {
+  "x": 0.79709,
+  "y": 0.53309,
+  "at": [
+   5
+  ]
+ },
+ "passes": 5,
+ "density_note": "Top edge: sparse on the left page's straight run, then points either side of the gutter where the right page's top steps up (~0.213 -> ~0.175); bottom edge densified at the gutter step (left ~0.79, right ~0.785 -> 0.772); corners kept on the rounded paper corners.",
+ "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bg] index into that list. Spread: left RAENCO/RALI bicycles page | right 'VENTANAS / PERSIANAS' page; gutter at readable x~0.50 with the top-edge apex on the photo right side. QA re-trace: readable right (photo bottom) moved inward ~150-330px from the under-copy strip to the top sheet edge; readable bottom (photo left) moved onto the paper edge (was ~40-70px outside in black); readable left (photo top) re-traced to the sloped paper edge (loop was outside in black on the left half and inside the margin on the right half); readable top (photo right) placed on the paper edge and fold step.",
+ "order": "readable"
 }

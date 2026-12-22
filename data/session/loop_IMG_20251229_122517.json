@@ -1,0 +1,138 @@
+{
+ "points": [
+  [
+   0.85266,
+   0.12199
+  ],
+  [
+   0.86211,
+   0.2139
+  ],
+  [
+   0.86726,
+   0.31796
+  ],
+  [
+   0.8735,
+   0.41813
+  ],
+  [
+   0.87594,
+   0.46007
+  ],
+  [
+   0.87038,
+   0.502
+  ],
+  [
+   0.88816,
+   0.5858
+  ],
+  [
+   0.89022,
+   0.67349
+  ],
+  [
+   0.88945,
+   0.75403
+  ],
+  [
+   0.89332,
+   0.85012
+  ],
+  [
+   0.89928,
+   0.92787
+  ],
+  [
+   0.71771,
+   0.92762
+  ],
+  [
+   0.53413,
+   0.92437
+  ],
+  [
+   0.35055,
+   0.92113
+  ],
+  [
+   0.17798,
+   0.91188
+  ],
+  [
+   0.16901,
+   0.82412
+  ],
+  [
+   0.16658,
+   0.72517
+  ],
+  [
+   0.16455,
+   0.63803
+  ],
+  [
+   0.16573,
+   0.55784
+  ],
+  [
+   0.16492,
+   0.51701
+  ],
+  [
+   0.1721,
+   0.47618
+  ],
+  [
+   0.17178,
+   0.38693
+  ],
+  [
+   0.16902,
+   0.29448
+  ],
+  [
+   0.16045,
+   0.21347
+  ],
+  [
+   0.16485,
+   0.13616
+  ],
+  [
+   0.3349,
+   0.13235
+  ],
+  [
+   0.50651,
+   0.12401
+  ],
+  [
+   0.69451,
+   0.12102
+  ]
+ ],
+ "corners": [
+  0,
+  10,
+  14,
+  24
+ ],
+ "gradients": {
+  "top": 70.5,
+  "bottom": 30.6,
+  "left": 47.8,
+  "right": 25.7
+ },
+ "passes": 6,
+ "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
+ "note": "Rotated 90 CCW. Traced with a coherent-edge DP (smoothed along each side to reject print) plus corner intersection of adjacent sides, then checked side by side. Left/right sides sit on the page's outer cut edge, the right one ~100 px outside on the sheet's own shadow (thin 1 % rim). The visible gutter is at ~0.52 of the width, a few % right of the given fold 0.486. 4 passes. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y off the background strip below the gold border, trimmed right edge ~0.003 and rounded BR / top corners.",
+ "pivot": {
+  "x": 0.87038,
+  "y": 0.502,
+  "at": [
+   5
+  ]
+ }
+}

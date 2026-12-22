@@ -1,0 +1,104 @@
+{
+ "points": [
+  [
+   0.834,
+   0.88
+  ],
+  [
+   0.7,
+   0.8789
+  ],
+  [
+   0.5,
+   0.8772
+  ],
+  [
+   0.3,
+   0.8755
+  ],
+  [
+   0.146,
+   0.8705
+  ],
+  [
+   0.146,
+   0.78
+  ],
+  [
+   0.147,
+   0.66
+  ],
+  [
+   0.147,
+   0.58
+  ],
+  [
+   0.148,
+   0.48
+  ],
+  [
+   0.149,
+   0.36
+  ],
+  [
+   0.151,
+   0.26
+  ],
+  [
+   0.153,
+   0.1905
+  ],
+  [
+   0.24,
+   0.1935
+  ],
+  [
+   0.36,
+   0.198
+  ],
+  [
+   0.48,
+   0.202
+  ],
+  [
+   0.6,
+   0.204
+  ],
+  [
+   0.72,
+   0.206
+  ],
+  [
+   0.811,
+   0.2045
+  ],
+  [
+   0.815,
+   0.3
+  ],
+  [
+   0.823,
+   0.4
+  ],
+  [
+   0.828,
+   0.55
+  ],
+  [
+   0.832,
+   0.7
+  ]
+ ],
+ "corners": [
+  0,
+  4,
+  11,
+  17
+ ],
+ "order": "readable",
+ "pivot": null,
+ "pages": 1,
+ "passes": 6,
+ "density_note": "dense at four corners; sparse/even along near-straight edges",
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 17 LAS TELECOMUNICACIONES Parte III) on top of a fanned stack of copies; copies fan out above the top edge and below the bottom edge. Loop traces the top sheet outer paper edge. QA batch5: pulled right edge/TR corner in to the top lamina edge (removed table shadow + fanned copy wedge at top-right) and lower-left edge in to the lamina edge (removed yellow underlying-sheet sliver)."
+}

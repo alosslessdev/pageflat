@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.11,
+   0.875
+  ],
+  [
+   0.11768,
+   0.69428
+  ],
+  [
+   0.1115,
+   0.54112
+  ],
+  [
+   0.11783,
+   0.48505
+  ],
+  [
+   0.12486,
+   0.46475
+  ],
+  [
+   0.12667,
+   0.45696
+  ],
+  [
+   0.12212,
+   0.44705
+  ],
+  [
+   0.10614,
+   0.35723
+  ],
+  [
+   0.12556,
+   0.23467
+  ],
+  [
+   0.13959,
+   0.11214
+  ],
+  [
+   0.14276,
+   0.07839
+  ],
+  [
+   0.29682,
+   0.07843
+  ],
+  [
+   0.50115,
+   0.08194
+  ],
+  [
+   0.70545,
+   0.08776
+  ],
+  [
+   0.77345,
+   0.09228
+  ],
+  [
+   0.77627,
+   0.19366
+  ],
+  [
+   0.78432,
+   0.27537
+  ],
+  [
+   0.79182,
+   0.34686
+  ],
+  [
+   0.79133,
+   0.39789
+  ],
+  [
+   0.78259,
+   0.43875
+  ],
+  [
+   0.7773,
+   0.45309
+  ],
+  [
+   0.7733,
+   0.46635
+  ],
+  [
+   0.77445,
+   0.47476
+  ],
+  [
+   0.77937,
+   0.50012
+  ],
+  [
+   0.78121,
+   0.57155
+  ],
+  [
+   0.77144,
+   0.67369
+  ],
+  [
+   0.76409,
+   0.83694
+  ],
+  [
+   0.75255,
+   0.87494
+  ],
+  [
+   0.70636,
+   0.87657
+  ],
+  [
+   0.55308,
+   0.87932
+  ]
+ ],
+ "corners": [
+  0,
+  10,
+  14,
+  27
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.7733,
+  "y": 0.46635,
+  "at": [
+   21
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "readable = photo rotated 90deg CW. Dense at top-edge wave and top gutter V-dip (pts 3-6), V apex and shoulder at bottom gutter (18-23), bottom-right lift and bottom wave (14-18), bottom-left corner; sparse on right edge and left edge middle",
+ "note": "open catalog two-page spread (left NISATO page, right mabe page) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the right edge (red/white/yellow strip at R u~0.925-0.95) and bottom-right is excluded; top edge is the page border edge (no binding roll). Gutter is vertical in readable orientation at R u~0.54; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 5). Right edge pulled ~0.002 inside the outer red border to exclude the under-copy peeking along it. QA: tightened right groove, left/bottom shadow strips; re-warped and checked."
+}

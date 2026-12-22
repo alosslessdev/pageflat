@@ -1,0 +1,112 @@
+{
+ "points": [
+  [
+   0.847,
+   0.828
+  ],
+  [
+   0.70217,
+   0.82997
+  ],
+  [
+   0.55059,
+   0.8295
+  ],
+  [
+   0.399,
+   0.829
+  ],
+  [
+   0.24742,
+   0.829
+  ],
+  [
+   0.15647,
+   0.829
+  ],
+  [
+   0.11525,
+   0.829
+  ],
+  [
+   0.11714,
+   0.8031
+  ],
+  [
+   0.11726,
+   0.70205
+  ],
+  [
+   0.11429,
+   0.55047
+  ],
+  [
+   0.11127,
+   0.39889
+  ],
+  [
+   0.11025,
+   0.27763
+  ],
+  [
+   0.11031,
+   0.19679
+  ],
+  [
+   0.1112,
+   0.13613
+  ],
+  [
+   0.24744,
+   0.13612
+  ],
+  [
+   0.44955,
+   0.13903
+  ],
+  [
+   0.60114,
+   0.13906
+  ],
+  [
+   0.75273,
+   0.14199
+  ],
+  [
+   0.842,
+   0.14199
+  ],
+  [
+   0.84205,
+   0.27774
+  ],
+  [
+   0.84777,
+   0.33838
+  ],
+  [
+   0.85196,
+   0.44953
+  ],
+  [
+   0.85197,
+   0.60111
+  ],
+  [
+   0.84988,
+   0.75269
+  ]
+ ],
+ "corners": [
+  0,
+  6,
+  13,
+  18
+ ],
+ "order": "readable",
+ "pivot": null,
+ "pages": 1,
+ "passes": 3,
+ "density_note": "readable = photo rotated 180deg. Dense at top-right corner and right edge (5-13), bottom-right corner and bottom edge; moderate bottom-left corner and left edge; sparse on top edge",
+ "note": "single poster (LAMINA No. 5 EL CINE Parte III, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: the copy behind peeking above showed as a thin DIA DIA banner sliver on the first warp, so the top edge was lowered to the overlap line at v~0.146-0.172; stack copies peeking right of the right edge (u~0.895-0.915, incl. white corner tab) and left are excluded. Right edge ~0.886-0.893; bottom edge 0.861-0.867; left edge ~0.148-0.158. No gutter/spread (single page on stack). QA: trimmed right stack strip and bottom table shadow; edges re-warped and checked."
+}

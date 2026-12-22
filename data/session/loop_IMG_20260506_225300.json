@@ -1,0 +1,143 @@
+{
+ "points": [
+  [
+   0.82733,
+   0.12349
+  ],
+  [
+   0.82098,
+   0.22789
+  ],
+  [
+   0.821,
+   0.34673
+  ],
+  [
+   0.82102,
+   0.46556
+  ],
+  [
+   0.82017,
+   0.52607
+  ],
+  [
+   0.82104,
+   0.5844
+  ],
+  [
+   0.82106,
+   0.70324
+  ],
+  [
+   0.82108,
+   0.82208
+  ],
+  [
+   0.8211,
+   0.94092
+  ],
+  [
+   0.734,
+   0.94145
+  ],
+  [
+   0.6469,
+   0.94199
+  ],
+  [
+   0.5598,
+   0.94254
+  ],
+  [
+   0.4727,
+   0.94309
+  ],
+  [
+   0.38561,
+   0.94364
+  ],
+  [
+   0.29851,
+   0.94417
+  ],
+  [
+   0.21141,
+   0.9447
+  ],
+  [
+   0.20449,
+   0.82775
+  ],
+  [
+   0.20449,
+   0.71096
+  ],
+  [
+   0.20377,
+   0.59407
+  ],
+  [
+   0.20377,
+   0.47718
+  ],
+  [
+   0.21115,
+   0.36039
+  ],
+  [
+   0.21109,
+   0.24353
+  ],
+  [
+   0.21241,
+   0.10813
+  ],
+  [
+   0.2981,
+   0.10792
+  ],
+  [
+   0.38522,
+   0.11332
+  ],
+  [
+   0.47235,
+   0.11873
+  ],
+  [
+   0.55948,
+   0.11949
+  ],
+  [
+   0.6466,
+   0.12165
+  ],
+  [
+   0.73373,
+   0.11894
+  ]
+ ],
+ "corners": [
+  0,
+  8,
+  15,
+  22
+ ],
+ "gradients": {
+  "top": 9.1,
+  "bottom": 15.5,
+  "left": 19.1,
+  "right": 9.2
+ },
+ "passes": 10,
+ "note": "90-degree CCW readable orientation. Image top and left edges are clean and score 19/15; readable top (image right) and readable right (image bottom) face the light wooden table. Image bottom edge is a white paper -> dark shadow step that only lines up over part of the width; best straight placement reached ~39 but the sheet edge itself is soft where it curls.",
+ "pivot": {
+  "x": 0.82017,
+  "y": 0.52607,
+  "at": [
+   4
+  ]
+ },
+ "order": "image",
+ "density_note": "Gutter/crease: one vertex added exactly where the fold meets the outer edge (the V apex), with its neighbours kept close on either side; the outer edges were re-sampled against the paper edge (curled top edge and corners got the points), long straight runs left sparse."
+}

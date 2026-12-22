@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.115,
+   0.857
+  ],
+  [
+   0.11604,
+   0.80335
+  ],
+  [
+   0.12519,
+   0.70229
+  ],
+  [
+   0.12805,
+   0.49008
+  ],
+  [
+   0.1362,
+   0.44969
+  ],
+  [
+   0.14464,
+   0.43147
+  ],
+  [
+   0.12913,
+   0.399
+  ],
+  [
+   0.12417,
+   0.35866
+  ],
+  [
+   0.13013,
+   0.29806
+  ],
+  [
+   0.1465,
+   0.23742
+  ],
+  [
+   0.16069,
+   0.17675
+  ],
+  [
+   0.171,
+   0.088
+  ],
+  [
+   0.2176,
+   0.088
+  ],
+  [
+   0.56118,
+   0.08453
+  ],
+  [
+   0.69254,
+   0.08563
+  ],
+  [
+   0.75214,
+   0.08837
+  ],
+  [
+   0.75718,
+   0.13622
+  ],
+  [
+   0.76466,
+   0.19687
+  ],
+  [
+   0.77592,
+   0.25754
+  ],
+  [
+   0.78535,
+   0.31818
+  ],
+  [
+   0.78564,
+   0.37878
+  ],
+  [
+   0.77219,
+   0.43127
+  ],
+  [
+   0.7748,
+   0.43969
+  ],
+  [
+   0.78161,
+   0.49002
+  ],
+  [
+   0.78338,
+   0.57087
+  ],
+  [
+   0.78551,
+   0.70227
+  ],
+  [
+   0.78784,
+   0.80335
+  ],
+  [
+   0.79018,
+   0.85805
+  ],
+  [
+   0.60172,
+   0.86097
+  ],
+  [
+   0.29856,
+   0.85898
+  ]
+ ],
+ "corners": [
+  0,
+  11,
+  15,
+  27
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.77219,
+  "y": 0.43127,
+  "at": [
+   21
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "readable = photo rotated 90deg CW. Dense at left-page top slope and top gutter V-dip (pts 3-7), right-page top arc (8-11), right-page bottom arc (15-20), bottom gutter V apex and shoulders (20-23), bottom-left corner; sparse on right edge and left edge",
+ "note": "open catalog two-page spread (left FRIGIDAIRE page 64, right ARISTON page 65) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the upper right edge (orange/white/red strip at R u~0.912-0.940) excluded by keeping right edge ~0.002-0.003 inside the top page red border; under-copy absent at bottom-right. Top edge is the page border edge (no binding roll). Gutter vertical in readable orientation at R u~0.568; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 5). QA: trimmed bottom shadow and left edge shadow; re-warped and checked."
+}

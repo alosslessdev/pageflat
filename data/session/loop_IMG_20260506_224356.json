@@ -1,0 +1,138 @@
+{
+ "points": [
+  [
+   0.142,
+   0.9015
+  ],
+  [
+   0.1402,
+   0.77
+  ],
+  [
+   0.137,
+   0.67
+  ],
+  [
+   0.1298,
+   0.575
+  ],
+  [
+   0.1416,
+   0.495
+  ],
+  [
+   0.152,
+   0.481
+  ],
+  [
+   0.1341,
+   0.45
+  ],
+  [
+   0.1278,
+   0.36
+  ],
+  [
+   0.1405,
+   0.27
+  ],
+  [
+   0.1492,
+   0.18
+  ],
+  [
+   0.153,
+   0.0765
+  ],
+  [
+   0.8218,
+   0.079
+  ],
+  [
+   0.8222,
+   0.18
+  ],
+  [
+   0.8245,
+   0.24
+  ],
+  [
+   0.8309,
+   0.31
+  ],
+  [
+   0.8353,
+   0.42
+  ],
+  [
+   0.8237,
+   0.47
+  ],
+  [
+   0.8158,
+   0.485
+  ],
+  [
+   0.8148,
+   0.495
+  ],
+  [
+   0.821,
+   0.505
+  ],
+  [
+   0.8251,
+   0.55
+  ],
+  [
+   0.8162,
+   0.65
+  ],
+  [
+   0.8079,
+   0.71
+  ],
+  [
+   0.7998,
+   0.78
+  ],
+  [
+   0.7944,
+   0.87
+  ],
+  [
+   0.7942,
+   0.898
+  ],
+  [
+   0.787,
+   0.9025
+  ],
+  [
+   0.58,
+   0.91
+  ],
+  [
+   0.33,
+   0.9055
+  ]
+ ],
+ "corners": [
+  0,
+  10,
+  11,
+  26
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.152,
+  "y": 0.481,
+  "at": [
+   5
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "dense along the entire bottom edge (thin bottom margin, gutter fold notch) and gutter top V; sparse on straight top/right runs and left border",
+ "note": "photo rotated 90deg CCW (readable upright after 90 CW); open catalog spread (pages 50-51) on a wood table, outer paper edge of the top sheet with explicit gutter pivot at the fold apex on the readable top edge; right edge stops at the red/dark groove (~x=0.9225) so the stacked copies beneath (green/yellow/white/red edges to x=0.96) are excluded; bottom edge follows the top page's own margin above the shadow gap/lip"
+}

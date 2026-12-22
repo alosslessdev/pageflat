@@ -1,122 +1,141 @@
 {
  "points": [
   [
-   0.79656,
-   0.12422
+   0.7953,
+   0.0707
   ],
   [
-   0.79671,
-   0.20168
+   0.7963,
+   0.2379
   ],
   [
-   0.7975,
-   0.27936
+   0.797,
+   0.3893
   ],
   [
-   0.79495,
-   0.35703
+   0.7964,
+   0.4758
   ],
   [
-   0.79738,
-   0.43472
+   0.7961,
+   0.4931
   ],
   [
-   0.79393,
-   0.5124
+   0.7964,
+   0.5083
   ],
   [
-   0.79332,
-   0.59009
+   0.7973,
+   0.5948
   ],
   [
-   0.79893,
-   0.6677
+   0.7991,
+   0.6921
   ],
   [
-   0.79862,
-   0.74541
+   0.802,
+   0.7894
   ],
   [
-   0.79853,
-   0.8231
+   0.8052,
+   0.891
   ],
   [
-   0.81367,
-   0.898
+   0.72,
+   0.888
   ],
   [
-   0.71554,
-   0.89884
+   0.4896,
+   0.8906
   ],
   [
-   0.61512,
-   0.89667
+   0.3167,
+   0.8936
   ],
   [
-   0.51476,
-   0.89352
+   0.2139,
+   0.8959
   ],
   [
-   0.41444,
-   0.89622
+   0.2074,
+   0.8001
   ],
   [
-   0.31424,
-   0.90006
+   0.201,
+   0.6379
   ],
   [
-   0.21394,
-   0.90003
+   0.1988,
+   0.5406
   ],
   [
-   0.20245,
-   0.77461
+   0.1988,
+   0.5081
   ],
   [
-   0.19813,
-   0.64889
+   0.1981,
+   0.4962
   ],
   [
-   0.19187,
-   0.52326
+   0.1909,
+   0.4887
   ],
   [
-   0.17618,
-   0.39891
+   0.1858,
+   0.4108
   ],
   [
-   0.1851,
-   0.27324
+   0.1844,
+   0.3568
   ],
   [
-   0.18601,
-   0.14768
+   0.1863,
+   0.2919
   ],
   [
-   0.28793,
-   0.13988
+   0.1906,
+   0.227
   ],
   [
-   0.38973,
-   0.13626
+   0.192,
+   0.1297
   ],
   [
-   0.49144,
-   0.13142
+   0.1928,
+   0.0941
   ],
   [
-   0.59324,
-   0.12778
+   0.2067,
+   0.0884
   ],
   [
-   0.69511,
-   0.12561
+   0.2799,
+   0.0787
+  ],
+  [
+   0.4181,
+   0.0765
+  ],
+  [
+   0.6629,
+   0.0724
   ]
  ],
  "corners": [
   0,
-  10,
-  16,
-  22
- ]
+  9,
+  13,
+  25
+ ],
+ "order": "image",
+ "pivot": {
+  "x": 0.19297,
+  "y": 0.49632,
+  "at": [
+   18
+  ]
+ },
+ "passes": 4,
+ "density_note": "Clockwise in image space from the image's top-right corner (0); readable = image rotated 90 deg CCW. 10 pts down the image-right edge (readable top edge, through the crease at y=4545), 5 along the bottom, 13 up the image-left edge (readable bottom edge) with the step at the crease y~4560 held by 4 points (17-20), 6 along the top (readable left edge) incl. the rounded TL corner. Crease at v=0.4914.",
+ "note": "225430: catalog spread, 2 pages, photographed rotated: readable is image rotated 90 deg CCW (turn the image CCW: 'Construccion/10' left page, 'Azulejos/Construccion/Mejores ofertas' right page). Gutter is horizontal in the image at y~4545 (white inner-margin band 4430-4560); the two pages' outer edges are offset by a ~40-60 px step where the crease crosses the image-left edge, apex at point 18 (1340,4590). Pivot reported at that apex on the readable bottom edge. Warp split 0.5038, sheet 3000x1671, text upright, paper only inside the frame (gutter band at u~0.50-0.516)."
 }

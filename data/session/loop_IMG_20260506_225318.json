@@ -1,118 +1,137 @@
 {
  "points": [
   [
-   0.79875,
-   0.10222
+   0.7914,
+   0.137
   ],
   [
-   0.805,
-   0.19674
+   0.7964,
+   0.2201
   ],
   [
-   0.80334,
-   0.28856
+   0.7974,
+   0.3201
   ],
   [
-   0.80655,
-   0.3803
+   0.7994,
+   0.4201
   ],
   [
-   0.81056,
-   0.47206
+   0.7974,
+   0.5001
   ],
   [
-   0.81913,
-   0.56376
+   0.7954,
+   0.5181
   ],
   [
-   0.81875,
-   0.65566
+   0.8024,
+   0.5351
   ],
   [
-   0.81493,
-   0.74747
+   0.8064,
+   0.5701
   ],
   [
-   0.82376,
-   0.83917
+   0.8044,
+   0.6601
   ],
   [
-   0.8206,
-   0.93099
+   0.8034,
+   0.7601
   ],
   [
-   0.71907,
-   0.92968
+   0.8054,
+   0.8401
   ],
   [
-   0.61818,
-   0.932
+   0.8044,
+   0.9001
   ],
   [
-   0.51722,
-   0.93501
+   0.8052,
+   0.9237
   ],
   [
-   0.41619,
-   0.93386
+   0.6998,
+   0.9256
   ],
   [
-   0.31532,
-   0.93119
+   0.5498,
+   0.9246
   ],
   [
-   0.21605,
-   0.9275
+   0.3998,
+   0.9266
   ],
   [
-   0.21205,
-   0.79397
+   0.2314,
+   0.9294
   ],
   [
-   0.20627,
-   0.65861
+   0.2276,
+   0.8597
   ],
   [
-   0.20347,
-   0.5232
+   0.2236,
+   0.6997
   ],
   [
-   0.19701,
-   0.38784
+   0.2186,
+   0.5497
   ],
   [
-   0.19225,
-   0.25244
+   0.2176,
+   0.4497
   ],
   [
-   0.18887,
-   0.11615
+   0.2136,
+   0.2997
   ],
   [
-   0.29176,
-   0.11311
+   0.2076,
+   0.1797
   ],
   [
-   0.39243,
-   0.10869
+   0.2017,
+   0.1387
   ],
   [
-   0.49334,
-   0.1077
+   0.24,
+   0.1279
   ],
   [
-   0.59399,
-   0.11209
+   0.38,
+   0.1219
   ],
   [
-   0.69462,
-   0.11016
+   0.5,
+   0.1289
+  ],
+  [
+   0.62,
+   0.1339
+  ],
+  [
+   0.72,
+   0.1359
   ]
  ],
  "corners": [
   0,
-  9,
-  15,
-  21
- ]
+  12,
+  16,
+  23
+ ],
+ "pivot": {
+  "x": 0.804,
+  "y": 0.518,
+  "at": [
+   5
+  ]
+ },
+ "passes": 4,
+ "density_note": "Dense points through the gutter bend on the top edge (green 'brother' page top rises from ~0.196 at the fold to ~0.185 by x=0.57); straight runs kept sparse; corners at the sheet's rounded corners; bottom/left/right tightened from the old chords to the paper edge.",
+ "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bl] index into that list. Spread: left 'Indurama Inspira' (RAENCO) page | right 'brother / LONCHERTA' page; vertical gutter/fold at readable x~0.518, apex where it meets the top edge. A separate sheet (upside-down ad strip) shows above the right page and is excluded.",
+ "order": "readable"
 }

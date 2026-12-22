@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.11449,
+   0.83056
+  ],
+  [
+   0.11305,
+   0.80526
+  ],
+  [
+   0.12212,
+   0.72956
+  ],
+  [
+   0.1358,
+   0.62684
+  ],
+  [
+   0.13969,
+   0.57277
+  ],
+  [
+   0.15207,
+   0.41166
+  ],
+  [
+   0.16273,
+   0.40647
+  ],
+  [
+   0.1682,
+   0.40495
+  ],
+  [
+   0.15769,
+   0.40247
+  ],
+  [
+   0.13825,
+   0.36192
+  ],
+  [
+   0.13566,
+   0.31866
+  ],
+  [
+   0.1466,
+   0.2646
+  ],
+  [
+   0.16561,
+   0.21053
+  ],
+  [
+   0.17699,
+   0.16728
+  ],
+  [
+   0.1888,
+   0.07537
+  ],
+  [
+   0.19369,
+   0.06942
+  ],
+  [
+   0.37442,
+   0.06737
+  ],
+  [
+   0.69124,
+   0.06791
+  ],
+  [
+   0.74885,
+   0.07331
+  ],
+  [
+   0.76109,
+   0.08294
+  ],
+  [
+   0.77103,
+   0.1024
+  ],
+  [
+   0.77909,
+   0.16187
+  ],
+  [
+   0.80645,
+   0.32407
+  ],
+  [
+   0.80012,
+   0.37814
+  ],
+  [
+   0.78759,
+   0.40517
+  ],
+  [
+   0.78744,
+   0.41079
+  ],
+  [
+   0.79306,
+   0.4322
+  ],
+  [
+   0.8076,
+   0.83499
+  ],
+  [
+   0.64804,
+   0.83596
+  ],
+  [
+   0.40323,
+   0.83294
+  ]
+ ],
+ "corners": [
+  0,
+  15,
+  19,
+  27
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.1682,
+  "y": 0.40495,
+  "at": [
+   7
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "spread of two pages; sparse on left edge (27-29) and right edge mid (16-18); dense on red top swoosh (8-15), gutter V notches (5-8 and 24-26), right-page bottom sag (19-23) and curled bottom-right corner (17-20)",
+ "note": "catalog spread (pages 82-83), 2 pages; photo rolled 90 deg CCW from readable: readable orientation = original rotated 90 CW (upright copy traced); points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-left). Pivot at top gutter V apex (readable top edge, idx 7); bottom gutter V notch also traced (idx 25). Right page red/orange border included as page; left page top-left rounded; table/shadow excluded; top edge biased slightly inside paper to avoid table."
+}

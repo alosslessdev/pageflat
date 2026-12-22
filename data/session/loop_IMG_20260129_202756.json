@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.28289,
+   0.79992
+  ],
+  [
+   0.29214,
+   0.73873
+  ],
+  [
+   0.32554,
+   0.64775
+  ],
+  [
+   0.324,
+   0.5487
+  ],
+  [
+   0.33,
+   0.514
+  ],
+  [
+   0.324,
+   0.50484
+  ],
+  [
+   0.312,
+   0.46099
+  ],
+  [
+   0.29473,
+   0.39942
+  ],
+  [
+   0.28627,
+   0.33246
+  ],
+  [
+   0.27654,
+   0.26646
+  ],
+  [
+   0.26985,
+   0.19422
+  ],
+  [
+   0.27468,
+   0.13215
+  ],
+  [
+   0.36699,
+   0.11358
+  ],
+  [
+   0.49301,
+   0.09913
+  ],
+  [
+   0.63941,
+   0.0868
+  ],
+  [
+   0.78775,
+   0.07957
+  ],
+  [
+   0.79322,
+   0.17298
+  ],
+  [
+   0.79652,
+   0.26999
+  ],
+  [
+   0.79777,
+   0.35822
+  ],
+  [
+   0.79578,
+   0.43843
+  ],
+  [
+   0.79131,
+   0.48557
+  ],
+  [
+   0.79483,
+   0.5327
+  ],
+  [
+   0.80005,
+   0.64134
+  ],
+  [
+   0.801,
+   0.71734
+  ],
+  [
+   0.799,
+   0.78742
+  ],
+  [
+   0.7945,
+   0.85734
+  ],
+  [
+   0.70589,
+   0.85658
+  ],
+  [
+   0.54016,
+   0.84754
+  ],
+  [
+   0.40575,
+   0.83082
+  ]
+ ],
+ "corners": [
+  0,
+  11,
+  15,
+  25
+ ],
+ "gradients": {
+  "top": 32.2,
+  "bottom": 115.4,
+  "left": 35.0,
+  "right": 40.7
+ },
+ "passes": 7,
+ "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
+ "note": "Booklet on a dark table, rotated ~90 CW (readable up = -x). The booklet's cut edges are low-contrast and micro-wavy, so a smooth side misses them; traced with a fine normal DP (3 px spacing) and then the bottom side snapped onto the booklet's own cut line (x=0.80), which removed the table band a coarse trace left inside the frame. Thin (<2 %) background rim left at the top/left frame sides. Visible gutter 0.49 matches the given fold. 5 passes. R0: densified near gutter. QA: inset all four sides (~0.003-0.004 readable) to remove the wood-table bands, deepened the top V notch at the fold apex (added a point at the fold), updated pivot loop index after insertion and re-warped; split now 0.4782.",
+ "pivot": {
+  "x": 0.79131,
+  "y": 0.48557,
+  "at": [
+   20
+  ]
+ }
+}

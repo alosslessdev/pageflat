@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.133,
+   0.831
+  ],
+  [
+   0.1495,
+   0.72
+  ],
+  [
+   0.1645,
+   0.62
+  ],
+  [
+   0.1735,
+   0.52
+  ],
+  [
+   0.182,
+   0.43
+  ],
+  [
+   0.1885,
+   0.415
+  ],
+  [
+   0.1915,
+   0.4105
+  ],
+  [
+   0.1785,
+   0.39
+  ],
+  [
+   0.1705,
+   0.36
+  ],
+  [
+   0.1725,
+   0.32
+  ],
+  [
+   0.1885,
+   0.26
+  ],
+  [
+   0.2105,
+   0.2
+  ],
+  [
+   0.2235,
+   0.15
+  ],
+  [
+   0.2305,
+   0.11
+  ],
+  [
+   0.232,
+   0.0905
+  ],
+  [
+   0.45,
+   0.0895
+  ],
+  [
+   0.65,
+   0.0885
+  ],
+  [
+   0.78,
+   0.0882
+  ],
+  [
+   0.802,
+   0.0905
+  ],
+  [
+   0.8125,
+   0.12
+  ],
+  [
+   0.8205,
+   0.2
+  ],
+  [
+   0.8362,
+   0.3
+  ],
+  [
+   0.8362,
+   0.36
+  ],
+  [
+   0.8257,
+   0.4
+  ],
+  [
+   0.8175,
+   0.42
+  ],
+  [
+   0.8247,
+   0.44
+  ],
+  [
+   0.8285,
+   0.55
+  ],
+  [
+   0.832,
+   0.8525
+  ],
+  [
+   0.66,
+   0.8495
+  ],
+  [
+   0.24,
+   0.8345
+  ]
+ ],
+ "corners": [
+  0,
+  14,
+  18,
+  27
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.8175,
+  "y": 0.42,
+  "at": [
+   24
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "dense on the red top arc, top fold notch, bottom fold notch, bottom-right corner arc and curved bottom edge; sparse on the straight slanted left edge and near-vertical right edge",
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page Waring PRO/KitchenAid, right page PHILIPS extractor/AirFryer; fold notch at top readable u~0.590 and bottom u~0.58; stack copies and their red borders along the right edge are excluded (top sheet right edge at readable u~0.911); bottom-right corner rounded. Loop set ~15-20 px inside the paper silhouette; verified clean on all four sides and corners. QA fix: flat two-page RAENCO catalog spread, not single; explicit gutter pivot set at bottom-edge V apex (loop idx 24); pages 2."
+}

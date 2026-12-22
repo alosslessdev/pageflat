@@ -1,0 +1,112 @@
+{
+ "points": [
+  [
+   0.85,
+   0.832
+  ],
+  [
+   0.72,
+   0.832
+  ],
+  [
+   0.55,
+   0.831
+  ],
+  [
+   0.4,
+   0.83
+  ],
+  [
+   0.25,
+   0.829
+  ],
+  [
+   0.175,
+   0.826
+  ],
+  [
+   0.145,
+   0.81
+  ],
+  [
+   0.132,
+   0.7
+  ],
+  [
+   0.139,
+   0.55
+  ],
+  [
+   0.144,
+   0.4
+  ],
+  [
+   0.142,
+   0.28
+  ],
+  [
+   0.1422,
+   0.186
+  ],
+  [
+   0.25,
+   0.1855
+  ],
+  [
+   0.4,
+   0.1855
+  ],
+  [
+   0.55,
+   0.1855
+  ],
+  [
+   0.7,
+   0.1855
+  ],
+  [
+   0.819,
+   0.1855
+  ],
+  [
+   0.819,
+   0.24
+  ],
+  [
+   0.819,
+   0.295
+  ],
+  [
+   0.819,
+   0.328
+  ],
+  [
+   0.842,
+   0.365
+  ],
+  [
+   0.842,
+   0.45
+  ],
+  [
+   0.843,
+   0.6
+  ],
+  [
+   0.848,
+   0.75
+  ]
+ ],
+ "corners": [
+  0,
+  6,
+  11,
+  16
+ ],
+ "order": "readable",
+ "pivot": null,
+ "pages": 1,
+ "passes": 2,
+ "density_note": "dense at top-right corner/fan cut, right-edge keystone and BL transition; sparse along straight top/bottom runs",
+ "note": "photo rotated 180 (upside down); single DIA a DIA / SENACYT leaflet (Lamina No. 20) on a fanned stack of copies; loop follows the top sheet's trapezoid/keystone paper edge inside the beige border, cutting inside the white bottom panel blank edge at lower-left to exclude the yellow copy sheet; points mapped from upright to original image fractions"
+}

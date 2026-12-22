@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.1015,
+   0.814
+  ],
+  [
+   0.101,
+   0.78
+  ],
+  [
+   0.1255,
+   0.64
+  ],
+  [
+   0.136,
+   0.52
+  ],
+  [
+   0.141,
+   0.42
+  ],
+  [
+   0.145,
+   0.4
+  ],
+  [
+   0.1505,
+   0.3955
+  ],
+  [
+   0.1455,
+   0.388
+  ],
+  [
+   0.137,
+   0.375
+  ],
+  [
+   0.1325,
+   0.36
+  ],
+  [
+   0.1295,
+   0.34
+  ],
+  [
+   0.1295,
+   0.3
+  ],
+  [
+   0.1455,
+   0.24
+  ],
+  [
+   0.166,
+   0.18
+  ],
+  [
+   0.174,
+   0.14
+  ],
+  [
+   0.1815,
+   0.0745
+  ],
+  [
+   0.45,
+   0.068
+  ],
+  [
+   0.62,
+   0.064
+  ],
+  [
+   0.7,
+   0.0625
+  ],
+  [
+   0.725,
+   0.068
+  ],
+  [
+   0.739,
+   0.0765
+  ],
+  [
+   0.7475,
+   0.0915
+  ],
+  [
+   0.7525,
+   0.14
+  ],
+  [
+   0.767,
+   0.24
+  ],
+  [
+   0.777,
+   0.34
+  ],
+  [
+   0.764,
+   0.398
+  ],
+  [
+   0.7745,
+   0.48
+  ],
+  [
+   0.7805,
+   0.822
+  ],
+  [
+   0.62,
+   0.8235
+  ],
+  [
+   0.3,
+   0.8155
+  ]
+ ],
+ "corners": [
+  0,
+  15,
+  21,
+  27
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.1505,
+  "y": 0.3955,
+  "at": [
+   6
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "dense on the red top arc, top fold notch, bottom fold notch and rounded bottom-right corner; sparse on straight left and right runs",
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Two-page catalog spread on one sheet; pivot at the top-edge fold V apex (readable u~0.605), where the two pages' outer edges meet: left page Panasonic/Wahl (green header), right page Omron (red arc header); fold notches at top readable u~0.605 and bottom u~0.602; pivot = top apex; table background is wood above/right and dark below-left; rounded bottom-right corner traced. Verified upright, paper only on all sides and corners."
+}

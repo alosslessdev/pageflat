@@ -1,122 +1,325 @@
 {
  "points": [
   [
-   0.8644,
+   0.8645,
    0.1
   ],
   [
-   0.8615,
-   0.19
+   0.865,
+   0.13
   ],
   [
-   0.8607,
-   0.3
+   0.8648,
+   0.18
   ],
   [
-   0.8603,
+   0.862,
+   0.35
+  ],
+  [
+   0.863,
    0.41
   ],
   [
-   0.8617,
-   0.5
+   0.8665,
+   0.44
   ],
   [
-   0.8665,
-   0.56
+   0.87,
+   0.46
+  ],
+  [
+   0.8698,
+   0.476
+  ],
+  [
+   0.8653,
+   0.487
+  ],
+  [
+   0.8632,
+   0.497
+  ],
+  [
+   0.8625,
+   0.508
+  ],
+  [
+   0.861,
+   0.52
+  ],
+  [
+   0.8568,
+   0.5336
+  ],
+  [
+   0.8578,
+   0.536
+  ],
+  [
+   0.8635,
+   0.545
+  ],
+  [
+   0.8675,
+   0.554
+  ],
+  [
+   0.87,
+   0.562
+  ],
+  [
+   0.8744,
+   0.573
+  ],
+  [
+   0.877,
+   0.6
+  ],
+  [
+   0.8785,
+   0.63
+  ],
+  [
+   0.878,
+   0.655
   ],
   [
    0.874,
-   0.62
+   0.68
   ],
   [
-   0.8725,
-   0.69
+   0.87,
+   0.715
   ],
   [
-   0.8643,
-   0.77
+   0.8666,
+   0.75
   ],
   [
-   0.8605,
-   0.85
+   0.8635,
+   0.79
   ],
   [
-   0.8633,
-   0.91
+   0.8618,
+   0.835
   ],
   [
-   0.8673,
-   0.947
+   0.8616,
+   0.86
   ],
   [
-   0.78,
-   0.95
+   0.8625,
+   0.88
+  ],
+  [
+   0.867,
+   0.94
+  ],
+  [
+   0.8665,
+   0.945
+  ],
+  [
+   0.8655,
+   0.9475
+  ],
+  [
+   0.8615,
+   0.949
+  ],
+  [
+   0.858,
+   0.9508
+  ],
+  [
+   0.8577,
+   0.9585
+  ],
+  [
+   0.83,
+   0.9585
+  ],
+  [
+   0.77,
+   0.957
+  ],
+  [
+   0.7,
+   0.9563
   ],
   [
    0.6,
-   0.952
+   0.956
   ],
   [
-   0.4,
+   0.5,
+   0.9565
+  ],
+  [
+   0.42,
+   0.9538
+  ],
+  [
+   0.34,
    0.955
   ],
   [
-   0.235,
+   0.29,
    0.9572
   ],
   [
    0.2325,
-   0.89
+   0.955
   ],
   [
-   0.228,
-   0.78
+   0.2323,
+   0.92
   ],
   [
-   0.2215,
-   0.68
+   0.23,
+   0.84
   ],
   [
-   0.2165,
+   0.225,
+   0.74
+  ],
+  [
+   0.2156,
+   0.65
+  ],
+  [
+   0.214,
+   0.62
+  ],
+  [
+   0.214,
    0.6
   ],
   [
-   0.2265,
-   0.535
-  ],
-  [
-   0.219,
-   0.48
+   0.2155,
+   0.58
   ],
   [
    0.2188,
-   0.38
+   0.56
   ],
   [
-   0.2195,
-   0.26
+   0.2213,
+   0.55
   ],
   [
-   0.2255,
+   0.2265,
+   0.5342
+  ],
+  [
+   0.2228,
+   0.53
+  ],
+  [
+   0.2193,
+   0.52
+  ],
+  [
+   0.2171,
+   0.51
+  ],
+  [
+   0.2154,
+   0.5
+  ],
+  [
+   0.2139,
+   0.48
+  ],
+  [
+   0.2136,
+   0.46
+  ],
+  [
+   0.2157,
+   0.4
+  ],
+  [
+   0.2186,
+   0.35
+  ],
+  [
+   0.2193,
+   0.3
+  ],
+  [
+   0.2185,
+   0.23
+  ],
+  [
+   0.2197,
+   0.13
+  ],
+  [
+   0.2226,
    0.125
   ],
   [
-   0.25,
-   0.103
+   0.231,
+   0.1155
   ],
   [
-   0.42,
-   0.0995
+   0.243,
+   0.1045
+  ],
+  [
+   0.27,
+   0.1015
+  ],
+  [
+   0.32,
+   0.099
+  ],
+  [
+   0.38,
+   0.099
+  ],
+  [
+   0.44,
+   0.0977
+  ],
+  [
+   0.5,
+   0.0984
   ],
   [
    0.62,
-   0.0995
+   0.0989
+  ],
+  [
+   0.68,
+   0.0985
+  ],
+  [
+   0.79,
+   0.0985
+  ],
+  [
+   0.852,
+   0.0988
   ]
  ],
  "corners": [
   0,
-  11,
-  15,
-  24
- ]
+  33,
+  42,
+  66
+ ],
+ "order": "readable",
+ "pages": 2,
+ "pivot": {
+  "x": 0.2265,
+  "y": 0.5342,
+  "at": [
+   52
+  ]
+ },
+ "density_note": "Readable orientation is the photo rotated 90 deg CCW. Loop runs clockwise in readable order: TL readable (photo ~(0.8645,0.100)) down the photo-right edge (readable top) to TR (~(0.8577,0.9585)), left along the photo-bottom edge (readable right) to BR (~(0.2325,0.955)), up the photo-left edge (readable bottom) to BL (~(0.243,0.1045)), right along the photo-top edge (readable left) back to TL. Density sits at both gutter ends: 12 points trace the top-edge V notch (apex 0.8568 at y~0.5336) and 12 points trace the bottom-edge crease bump (apex/pivot 0.2265 at y~0.5342); 3-4 points hold each rounded corner; straight runs kept to 2-5 points.",
+ "note": "225606: top-most complete spread, both pages ('Recamara' headers left and right, bottom '50 / 19 sucursales / H' and 'Doit center / Mejores ofertas' banners). The old loop's false notch (photo bottom edge points cutting to y~0.83 over the pillow photo) is removed and the paper's straight bottom edge at y~0.955-0.959 traced instead. The old loop also cut the printed pine-print border off the readable left edge (photo top) by ~0.025 of the photo; the loop now follows the true paper edge at y~0.098-0.10 across the width, with the rounded BL corner traced. The readable top edge (photo right) follows the paper/wood boundary out to x~0.878 on the right page (old loop sat ~70px inside at x~0.855-0.860, which tilted the right page). Pivot is the readable-bottom-edge (photo left) crease apex at (0.2265, 0.5342); warp split 0.5082 lands in the gutter. Sheet 3000x1629, both pages upright and rectangular."
 }

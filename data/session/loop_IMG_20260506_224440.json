@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.0975,
+   0.8855
+  ],
+  [
+   0.109,
+   0.7
+  ],
+  [
+   0.1135,
+   0.5
+  ],
+  [
+   0.1165,
+   0.47
+  ],
+  [
+   0.122,
+   0.459
+  ],
+  [
+   0.1265,
+   0.4515
+  ],
+  [
+   0.1245,
+   0.444
+  ],
+  [
+   0.109,
+   0.42
+  ],
+  [
+   0.103,
+   0.4
+  ],
+  [
+   0.101,
+   0.35
+  ],
+  [
+   0.109,
+   0.3
+  ],
+  [
+   0.133,
+   0.22
+  ],
+  [
+   0.142,
+   0.14
+  ],
+  [
+   0.1435,
+   0.1175
+  ],
+  [
+   0.25,
+   0.1152
+  ],
+  [
+   0.55,
+   0.109
+  ],
+  [
+   0.68,
+   0.1065
+  ],
+  [
+   0.7275,
+   0.1075
+  ],
+  [
+   0.7345,
+   0.14
+  ],
+  [
+   0.741,
+   0.2
+  ],
+  [
+   0.759,
+   0.27
+  ],
+  [
+   0.77,
+   0.32
+  ],
+  [
+   0.774,
+   0.39
+  ],
+  [
+   0.7695,
+   0.427
+  ],
+  [
+   0.7595,
+   0.444
+  ],
+  [
+   0.768,
+   0.463
+  ],
+  [
+   0.7745,
+   0.55
+  ],
+  [
+   0.7955,
+   0.8745
+  ],
+  [
+   0.6,
+   0.8815
+  ],
+  [
+   0.24,
+   0.887
+  ]
+ ],
+ "corners": [
+  0,
+  13,
+  17,
+  27
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.1265,
+  "y": 0.4515,
+  "at": [
+   5
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "dense on the red top arc, fold notches top and bottom, and the curved bottom-right edge; sparse on straight green top run and near-vertical right edge",
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page 'L\u00ednea Blanca' green header, right page red arc header; fold notch at top readable u~0.549 and bottom u~0.556; stack copies along left/right/bottom edges excluded. Loop set ~15-19 px inside the paper silhouette so the rectified frame contains paper only; verified clean on all four sides and corners. Split fixed in QA: two-page flat spread, explicit gutter pivot at top-edge V apex (loop idx 5)."
+}

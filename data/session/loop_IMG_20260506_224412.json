@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.1125,
+   0.8495
+  ],
+  [
+   0.1185,
+   0.695
+  ],
+  [
+   0.1137,
+   0.53
+  ],
+  [
+   0.1275,
+   0.453
+  ],
+  [
+   0.1318,
+   0.4465
+  ],
+  [
+   0.138,
+   0.4442
+  ],
+  [
+   0.121,
+   0.426
+  ],
+  [
+   0.111,
+   0.4
+  ],
+  [
+   0.108,
+   0.36
+  ],
+  [
+   0.1135,
+   0.3
+  ],
+  [
+   0.12,
+   0.26
+  ],
+  [
+   0.13,
+   0.22
+  ],
+  [
+   0.137,
+   0.18
+  ],
+  [
+   0.1405,
+   0.12
+  ],
+  [
+   0.141,
+   0.0835
+  ],
+  [
+   0.45,
+   0.0865
+  ],
+  [
+   0.7805,
+   0.0905
+  ],
+  [
+   0.7788,
+   0.18
+  ],
+  [
+   0.7825,
+   0.26
+  ],
+  [
+   0.7905,
+   0.34
+  ],
+  [
+   0.7915,
+   0.38
+  ],
+  [
+   0.785,
+   0.42
+  ],
+  [
+   0.7735,
+   0.45
+  ],
+  [
+   0.7695,
+   0.457
+  ],
+  [
+   0.7745,
+   0.48
+  ],
+  [
+   0.775,
+   0.55
+  ],
+  [
+   0.7635,
+   0.65
+  ],
+  [
+   0.755,
+   0.75
+  ],
+  [
+   0.7485,
+   0.8605
+  ],
+  [
+   0.6,
+   0.86
+  ]
+ ],
+ "corners": [
+  0,
+  14,
+  16,
+  28
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.138,
+  "y": 0.4442,
+  "at": [
+   5
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "dense on the red top arc, fold notches top and bottom, and the bowed bottom edge; sparse on the near-straight right edge",
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page Banco General/iRobot, right page DAEWOO; fold notch at top readable u~0.555 and bottom u~0.543; stack copies along the right edge excluded. Loop set ~15-20 px inside the paper silhouette; verified paper only on all four sides and corners. Split fixed in QA: two-page flat spread, explicit gutter pivot at top-edge V apex (loop idx 5)."
+}

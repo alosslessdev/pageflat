@@ -1,0 +1,142 @@
+{
+ "points": [
+  [
+   0.8194,
+   0.1488
+  ],
+  [
+   0.81793,
+   0.18883
+  ],
+  [
+   0.82309,
+   0.34362
+  ],
+  [
+   0.82339,
+   0.47777
+  ],
+  [
+   0.82095,
+   0.55799
+  ],
+  [
+   0.82986,
+   0.59948
+  ],
+  [
+   0.83008,
+   0.7054
+  ],
+  [
+   0.82718,
+   0.86023
+  ],
+  [
+   0.83032,
+   0.94272
+  ],
+  [
+   0.8339,
+   0.96339
+  ],
+  [
+   0.80551,
+   0.96383
+  ],
+  [
+   0.59868,
+   0.96407
+  ],
+  [
+   0.44356,
+   0.96502
+  ],
+  [
+   0.30911,
+   0.96398
+  ],
+  [
+   0.25741,
+   0.96287
+  ],
+  [
+   0.24335,
+   0.96239
+  ],
+  [
+   0.24179,
+   0.95252
+  ],
+  [
+   0.2389,
+   0.89069
+  ],
+  [
+   0.23294,
+   0.75649
+  ],
+  [
+   0.22531,
+   0.6223
+  ],
+  [
+   0.22999,
+   0.56083
+  ],
+  [
+   0.23036,
+   0.55685
+  ],
+  [
+   0.23128,
+   0.47781
+  ],
+  [
+   0.22954,
+   0.41589
+  ],
+  [
+   0.22942,
+   0.27137
+  ],
+  [
+   0.22941,
+   0.15783
+  ],
+  [
+   0.22942,
+   0.15275
+  ],
+  [
+   0.39548,
+   0.15087
+  ],
+  [
+   0.55025,
+   0.15169
+  ],
+  [
+   0.70503,
+   0.14883
+  ]
+ ],
+ "corners": [
+  0,
+  9,
+  15,
+  26
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.22999,
+  "y": 0.56083,
+  "at": [
+   20
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "readable = photo rotated 90deg CCW. Dense at top gutter diagonal fold and right page top-left corner (4-6), bottom-right corner (14-16), bottom gutter step/pivot (19-22); sparse on top/left/right edges",
+ "note": "open catalog two-page spread (left RAENCO/SAMSUNG page 32, right RAENCO/REC page 33) on a stack of copies; readable = photo rotated 90deg CCW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: wood table wedge at top gutter excluded; the copy behind peeking to the right of the front page right seam (u~0.985-0.998) excluded by tracing the front page edge at u~0.983-0.985. Left page top edge ~0.174-0.180, right page top edge ~0.135-0.139, right edge ~0.982-0.985, bottom edge left 0.775 to right 0.765, gutter fold slants from right page top-left corner (0.597,0.135) down-left to (0.558,0.172) then gutter ~0.558-0.560 down to bottom step (left page corner 0.557,0.772; right page corner 0.560,0.776). Pivot is the bottom-edge gutter step apex (0.560,0.776). QA: trimmed top label/copy sliver above right page, right under-copy stack strip and left stack edge; re-warped and checked."
+}

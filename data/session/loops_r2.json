@@ -1,0 +1,724 @@
+{
+ "IMG_20260506_225038": {
+  "points": [
+   [
+    0.88468,
+    0.80501
+   ],
+   [
+    0.67984,
+    0.81455
+   ],
+   [
+    0.4799,
+    0.8264
+   ],
+   [
+    0.38004,
+    0.83402
+   ],
+   [
+    0.27999,
+    0.83356
+   ],
+   [
+    0.18003,
+    0.83894
+   ],
+   [
+    0.11508,
+    0.83873
+   ],
+   [
+    0.10228,
+    0.7997
+   ],
+   [
+    0.09811,
+    0.7399
+   ],
+   [
+    0.10512,
+    0.66009
+   ],
+   [
+    0.10622,
+    0.5
+   ],
+   [
+    0.11288,
+    0.42016
+   ],
+   [
+    0.10727,
+    0.26987
+   ],
+   [
+    0.11858,
+    0.21059
+   ],
+   [
+    0.135,
+    0.198
+   ],
+   [
+    0.155,
+    0.1705
+   ],
+   [
+    0.175,
+    0.149
+   ],
+   [
+    0.195,
+    0.1456
+   ],
+   [
+    0.245,
+    0.1525
+   ],
+   [
+    0.305,
+    0.163
+   ],
+   [
+    0.35,
+    0.16679
+   ],
+   [
+    0.50001,
+    0.16578
+   ],
+   [
+    0.65,
+    0.1765
+   ],
+   [
+    0.77998,
+    0.17106
+   ],
+   [
+    0.868,
+    0.17422
+   ],
+   [
+    0.86434,
+    0.25983
+   ],
+   [
+    0.86689,
+    0.42001
+   ],
+   [
+    0.87337,
+    0.49976
+   ],
+   [
+    0.88057,
+    0.66003
+   ],
+   [
+    0.89019,
+    0.79022
+   ]
+  ],
+  "corners": [
+   0,
+   7,
+   13,
+   24
+  ],
+  "pivot": {
+   "x": 0.50001,
+   "y": 0.14378,
+   "at": [
+    21
+   ]
+  },
+  "density_note": "five points through the curl of the readable-bottom edge between x 0.116 and 0.35 (measured topmost paper .210@.12, .165@.14, .149@.155, .127@.175, .124@.195, .131@.245, .141@.305) - the old single chord both cut the curl and left background above it; two points at the gutter apex x 0.50; straight runs keep two.",
+  "gradients": {
+   "top": 16.7,
+   "bottom": 11.9,
+   "left": 37.1,
+   "right": 21.2
+  },
+  "passes": 5,
+  "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 12 header, y 0.81-0.84), readable bottom = image top. Readable left = image right, readable right = image left. Thick stack: the whole readable-bottom side sits on copies, so it was moved 0.022 lower than round 1 and the duplicate DIA-a-DIA band that reached the frame edge is gone from the rectified sheet; the gutter apex at x 0.50 is the pivot. Left/right sides unchanged (copies touch them there)."
+ },
+ "IMG_20260506_225045": {
+  "points": [
+   [
+    0.88308,
+    0.865
+   ],
+   [
+    0.79999,
+    0.865
+   ],
+   [
+    0.71995,
+    0.866
+   ],
+   [
+    0.64004,
+    0.887
+   ],
+   [
+    0.56003,
+    0.880
+   ],
+   [
+    0.509,
+    0.8785
+   ],
+   [
+    0.48003,
+    0.8775
+   ],
+   [
+    0.22,
+    0.8755
+   ],
+   [
+    0.14992,
+    0.878
+   ],
+   [
+    0.136,
+    0.878
+   ],
+   [
+    0.12609,
+    0.79998
+   ],
+   [
+    0.13515,
+    0.70028
+   ],
+   [
+    0.13342,
+    0.60002
+   ],
+   [
+    0.13854,
+    0.40004
+   ],
+   [
+    0.13671,
+    0.29993
+   ],
+   [
+    0.13844,
+    0.24414
+   ],
+   [
+    0.14934,
+    0.22217
+   ],
+   [
+    0.21985,
+    0.21289
+   ],
+   [
+    0.50002,
+    0.21895
+   ],
+   [
+    0.56,
+    0.2158
+   ],
+   [
+    0.59998,
+    0.2137
+   ],
+   [
+    0.78005,
+    0.20874
+   ],
+   [
+    0.87183,
+    0.21697
+   ],
+   [
+    0.88415,
+    0.29973
+   ],
+   [
+    0.888,
+    0.52
+   ],
+   [
+    0.89495,
+    0.63991
+   ],
+   [
+    0.89011,
+    0.76
+   ],
+   [
+    0.88985,
+    0.83994
+   ]
+  ],
+  "corners": [
+   0,
+   9,
+   16,
+   22
+  ],
+  "pivot": {
+   "x": 0.50002,
+   "y": 0.21895,
+   "at": [
+    18
+   ]
+  },
+  "gradients": {
+   "top": 9.0,
+   "bottom": 28.6,
+   "left": 26.5,
+   "right": 16.2
+  },
+  "passes": 5,
+  "density_note": "one point on each side of the gutter at x 0.50, both landing on the existing chord, so the boundary is unchanged and only the resolution at the hinge goes up; the two straight sides keep their sparse sampling.",
+  "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 01 header), readable bottom = image top (white bevel against the table at y 0.21). Readable right = image left, where the white neighbour sheet 'EL REC' lies under the target; the loop stays on the target's own edge and the thin light strip it leaves at the readable-right of the frame is the target's white margin in shadow, not the neighbour. Gutter at x 0.50. QA: readable top edge (image bottom) moved from y~0.89-0.905 onto the target paper edge at y~0.865-0.888, removing the stacked duplicate DIA DIA sliver and table band; bottom-left corner tightened to x 0.136 to drop the white undercopy sliver."
+ },
+ "IMG_20260506_225048": {
+  "points": [
+   [
+    0.86006,
+    0.872
+   ],
+   [
+    0.78001,
+    0.8775
+   ],
+   [
+    0.66025,
+    0.8625
+   ],
+   [
+    0.54006,
+    0.868
+   ],
+   [
+    0.478,
+    0.874
+   ],
+   [
+    0.42011,
+    0.875
+   ],
+   [
+    0.3,
+    0.877
+   ],
+   [
+    0.18008,
+    0.881
+   ],
+   [
+    0.10803,
+    0.880
+   ],
+   [
+    0.101,
+    0.874
+   ],
+   [
+    0.101,
+    0.82
+   ],
+   [
+    0.101,
+    0.72
+   ],
+   [
+    0.101,
+    0.60
+   ],
+   [
+    0.101,
+    0.47
+   ],
+   [
+    0.101,
+    0.36
+   ],
+   [
+    0.103,
+    0.236
+   ],
+   [
+    0.22018,
+    0.229
+   ],
+   [
+    0.33995,
+    0.2185
+   ],
+   [
+    0.46,
+    0.217
+   ],
+   [
+    0.52,
+    0.216
+   ],
+   [
+    0.69994,
+    0.210
+   ],
+   [
+    0.80021,
+    0.1994
+   ],
+   [
+    0.843,
+    0.196
+   ],
+   [
+    0.84291,
+    0.25976
+   ],
+   [
+    0.84338,
+    0.34018
+   ],
+   [
+    0.85764,
+    0.50041
+   ],
+   [
+    0.86837,
+    0.5797
+   ],
+   [
+    0.87062,
+    0.65996
+   ]
+  ],
+  "corners": [
+   0,
+   9,
+   15,
+   22
+  ],
+  "pivot": {
+   "x": 0.478,
+   "y": 0.874,
+   "at": [
+    4
+   ]
+  },
+  "gradients": {
+   "top": 20.5,
+   "bottom": 82.3,
+   "left": 15.2,
+   "right": 27.6
+  },
+  "passes": 5,
+  "density_note": "one point on each side of the gutter at x 0.478, where the readable-top edge changes slope hardest (-0.084 -> -0.128 -> -0.038 per unit x); straight runs unchanged.",
+  "note": "Photo rotated 180, same LA BIOSFERA/erosion spread as 225045 shot closer. Readable top = image bottom, readable bottom = image top. The old bl corner sat 460 px inside the paper on the right-hand edge; it is moved onto the measured paper corner (0.843, 0.196). A sliver of the neighbouring page still shows at the readable-right of the frame: pulling that side further in costs the target's own margin, so the paper edge was kept. Gutter at x 0.478. QA: readable top edge (image bottom) raised from y~0.89-0.93 onto the target paper edge (green/yellow header edge y~0.862-0.883), removing the stacked yellow undercopy wedge; readable-right edge (image left) moved onto the target paper edge x~0.076-0.105 to drop the EL REC neighbour sheet; pivot moved to the gutter apex on the target top edge (0.478,0.874)."
+ },
+ "IMG_20260506_225101": {
+  "points": [
+   [
+    0.1238,
+    0.2545
+   ],
+   [
+    0.19986,
+    0.2495
+   ],
+   [
+    0.40011,
+    0.235
+   ],
+   [
+    0.477,
+    0.229
+   ],
+   [
+    0.60002,
+    0.2215
+   ],
+   [
+    0.78996,
+    0.2055
+   ],
+   [
+    0.827,
+    0.2005
+   ],
+   [
+    0.841,
+    0.285
+   ],
+   [
+    0.848,
+    0.36
+   ],
+   [
+    0.860,
+    0.44
+   ],
+   [
+    0.872,
+    0.52
+   ],
+   [
+    0.878,
+    0.60
+   ],
+   [
+    0.889,
+    0.68
+   ],
+   [
+    0.899,
+    0.76
+   ],
+   [
+    0.902,
+    0.841
+   ],
+   [
+    0.84997,
+    0.850
+   ],
+   [
+    0.76999,
+    0.864
+   ],
+   [
+    0.69005,
+    0.872
+   ],
+   [
+    0.61035,
+    0.886
+   ],
+   [
+    0.5297,
+    0.897
+   ],
+   [
+    0.52,
+    0.899
+   ],
+   [
+    0.515,
+    0.899
+   ],
+   [
+    0.48958,
+    0.903
+   ],
+   [
+    0.477,
+    0.906
+   ],
+   [
+    0.445,
+    0.910
+   ],
+   [
+    0.40978,
+    0.903
+   ],
+   [
+    0.24,
+    0.877
+   ],
+   [
+    0.128,
+    0.878
+   ],
+   [
+    0.12298,
+    0.78026
+   ],
+   [
+    0.12022,
+    0.58
+   ],
+   [
+    0.11968,
+    0.29999
+   ]
+  ],
+  "corners": [
+   0,
+   6,
+   14,
+   27
+  ],
+  "pivot": {
+   "x": 0.52,
+   "y": 0.899,
+   "at": [
+    20
+   ]
+  },
+  "gradients": {
+   "top": 25.0,
+   "bottom": 18.8,
+   "left": 35.1,
+   "right": 17.7
+  },
+  "passes": 5,
+  "density_note": "four points added around the gutter x 0.477: one on the top edge and three inside the bulge of the lower margin (0.515/0.4896/0.477/0.445), which is where the lower edge's slope breaks from -0.16 to -0.25 and back to -0.06; 30 points total, the contract maximum.",
+  "note": "Upright in the photo. Readable top = image top (green MEDIO AMBIENTE header), readable bottom = image bottom (yellow footer). The lower margin BULGES at the gutter: the edge runs 0.895 @x0.61, dips through 0.907 @x0.477 and 0.911 @x0.445 before flattening to 0.937 @x0.25, so three points now sit inside that bulge and one on the top edge at the same x. Two handle groups remain stacked at the readable-bottom-left of the frame - a copy under the target whose own edge the loop cannot reach without cutting the target's newspaper. QA fix: pivot moved from loop vertex 22 (u~0.477, left of gutter) to the actual gutter fold at the bottom edge u~0.520 (new vertex 20); corners adjusted. QA: readable bottom edge (image bottom) moved off the stacked copy/table onto the target paper edge (y~0.879 at x0.13 rising to ~0.91 at the gutter bulge, ~0.886 at x0.61, ~0.842 at x0.90), removing the duplicate @DiaDiaPa/www strip and table band; readable top edge (image top) moved down onto the paper edge (y~0.254 at x0.12 to ~0.2005 corner) removing the background strip; right edge moved inward to the measured paper edge x~0.827-0.902 removing the dark table sliver; pivot at gutter apex y0.899."
+ },
+ "IMG_20260506_225112": {
+  "points": [
+   [
+    0.901,
+    0.831
+   ],
+   [
+    0.58006,
+    0.81768
+   ],
+   [
+    0.52,
+    0.8185
+   ],
+   [
+    0.38,
+    0.81635
+   ],
+   [
+    0.27998,
+    0.8165
+   ],
+   [
+    0.18004,
+    0.816
+   ],
+   [
+    0.149,
+    0.816
+   ],
+   [
+    0.146,
+    0.790
+   ],
+   [
+    0.130,
+    0.72
+   ],
+   [
+    0.131,
+    0.65
+   ],
+   [
+    0.132,
+    0.58
+   ],
+   [
+    0.132,
+    0.50
+   ],
+   [
+    0.135,
+    0.42
+   ],
+   [
+    0.136,
+    0.35
+   ],
+   [
+    0.138,
+    0.28
+   ],
+   [
+    0.142,
+    0.225
+   ],
+   [
+    0.140,
+    0.190
+   ],
+   [
+    0.220,
+    0.172
+   ],
+   [
+    0.280,
+    0.175
+   ],
+   [
+    0.300,
+    0.200
+   ],
+   [
+    0.420,
+    0.178
+   ],
+   [
+    0.503,
+    0.164
+   ],
+   [
+    0.600,
+    0.157
+   ],
+   [
+    0.720,
+    0.153
+   ],
+   [
+    0.800,
+    0.153
+   ],
+   [
+    0.889,
+    0.150
+   ],
+   [
+    0.894,
+    0.300
+   ],
+   [
+    0.898,
+    0.450
+   ],
+   [
+    0.899,
+    0.600
+   ],
+   [
+    0.900,
+    0.740
+   ],
+   [
+    0.90286,
+    0.82062
+   ]
+  ],
+  "corners": [
+   0,
+   7,
+   16,
+   25
+  ],
+  "pivot": {
+   "x": 0.503,
+   "y": 0.164,
+   "at": [
+    21
+   ]
+  },
+  "gradients": {
+   "top": 18.0,
+   "bottom": 20.6,
+   "left": 13.9,
+   "right": 61.4
+  },
+  "passes": 6,
+  "density_note": "two points added around the gutter x 0.48-0.52, one on each side of the sheet, inside the bulge of the lower margin (0.440/0.480/0.560); 30 points total.",
+  "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 10 header), readable bottom = image top (yellow footer). The lower margin BULGES at the gutter: the edge 0.1495 @x0.28 runs through 0.1516 @x0.48 and 0.1559 @x0.44 to 0.1601 @x0.56, so the gutter side now has three points inside the bulge. Round 1 left the readable-bottom-right corner 130-330 px inside the paper and the warp cut the footer's www.diaadia.com.pa line; those three points are back on the measured edge (0.1545@0.72, 0.1518@0.80, 0.1495@0.878) and the whole footer now reaches the frame edge intact. QA fix: pivot moved from loop vertex 19 (off the gutter at u~0.52) to the actual gutter fold at the bottom edge u~0.497 (new vertex 20); corners adjusted. QA: readable bottom edge (image top) moved off the stacked copy/green wedge onto the target paper edge (corner .140,.190, edge through .172-.200 around the wedge, .157-.150 right); readable top edge (image bottom) moved onto target green/yellow edge y~.816-.831 (corner x .149 not .139, removing the wood/table wedge); readable right edge (image left) moved right onto target edge x~.131-.150 (corner .146 at y .79) removing background sliver; readable left edge (image right) expanded to target edge x~.889-.901 (was .876-.878, cutting margin); pivot moved to gutter apex on target top edge (.503,.164)."
+ }
+}

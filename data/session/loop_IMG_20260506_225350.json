@@ -1,0 +1,138 @@
+{
+ "points": [
+  [
+   0.798,
+   0.151
+  ],
+  [
+   0.798,
+   0.2
+  ],
+  [
+   0.799,
+   0.32
+  ],
+  [
+   0.799,
+   0.44
+  ],
+  [
+   0.799,
+   0.548
+  ],
+  [
+   0.832,
+   0.551
+  ],
+  [
+   0.835,
+   0.65
+  ],
+  [
+   0.835,
+   0.76
+  ],
+  [
+   0.834,
+   0.88
+  ],
+  [
+   0.832,
+   0.971
+  ],
+  [
+   0.75,
+   0.972
+  ],
+  [
+   0.6,
+   0.972
+  ],
+  [
+   0.45,
+   0.972
+  ],
+  [
+   0.35,
+   0.972
+  ],
+  [
+   0.28,
+   0.972
+  ],
+  [
+   0.231,
+   0.972
+  ],
+  [
+   0.23,
+   0.9
+  ],
+  [
+   0.225,
+   0.8
+  ],
+  [
+   0.22,
+   0.7
+  ],
+  [
+   0.214,
+   0.6
+  ],
+  [
+   0.213,
+   0.48
+  ],
+  [
+   0.213,
+   0.36
+  ],
+  [
+   0.213,
+   0.25
+  ],
+  [
+   0.213,
+   0.145
+  ],
+  [
+   0.32,
+   0.143
+  ],
+  [
+   0.5,
+   0.142
+  ],
+  [
+   0.68,
+   0.142
+  ],
+  [
+   0.793,
+   0.143
+  ],
+  [
+   0.793,
+   0.151
+  ]
+ ],
+ "corners": [
+  0,
+  9,
+  15,
+  23
+ ],
+ "order": "readable",
+ "pages": 2,
+ "pivot": {
+  "x": 0.832,
+  "y": 0.551,
+  "at": [
+   5
+  ]
+ },
+ "passes": 4,
+ "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled edge at the bottom and the page corners; sparse along the straight top, left and right runs",
+ "note": "Photo content rotated 90 deg (readable upright after rotating the photo 90 deg CCW); points in original-image fractions, listed clockwise in readable orientation from readable top-left. Single physical RAENCO/DIA DIA two-page spread (left page La-Z-Boy salas, right page Camas) lying open on a stack of copies; the gutter is a vertical fold in readable orientation and the whole spread is annotated as one outer boundary with pages: 2 and an explicit gutter pivot at the step/apex where the two page top edges meet on the readable top edge (photo right edge at the fold, y~0.550). The decorative Christmas border strip along the readable right edge is part of the top sheet and included; stack copies and the wood table are excluded. QA batch5: traced the top-left corner notch (page corner cut/curled revealing shadow) to remove the black corner wedge."
+}

@@ -1,0 +1,146 @@
+{
+ "points": [
+  [
+   0.87225,
+   0.10286
+  ],
+  [
+   0.88192,
+   0.19392
+  ],
+  [
+   0.88797,
+   0.28603
+  ],
+  [
+   0.891,
+   0.37824
+  ],
+  [
+   0.89087,
+   0.47048
+  ],
+  [
+   0.89472,
+   0.5166
+  ],
+  [
+   0.89056,
+   0.56271
+  ],
+  [
+   0.89636,
+   0.65484
+  ],
+  [
+   0.90002,
+   0.74704
+  ],
+  [
+   0.90324,
+   0.83924
+  ],
+  [
+   0.90769,
+   0.92734
+  ],
+  [
+   0.72484,
+   0.92566
+  ],
+  [
+   0.53994,
+   0.92403
+  ],
+  [
+   0.35562,
+   0.9135
+  ],
+  [
+   0.18172,
+   0.90711
+  ],
+  [
+   0.17479,
+   0.82396
+  ],
+  [
+   0.17578,
+   0.73282
+  ],
+  [
+   0.17774,
+   0.64169
+  ],
+  [
+   0.18036,
+   0.55057
+  ],
+  [
+   0.17716,
+   0.50502
+  ],
+  [
+   0.18195,
+   0.45947
+  ],
+  [
+   0.18051,
+   0.36833
+  ],
+  [
+   0.1796,
+   0.27719
+  ],
+  [
+   0.17725,
+   0.18605
+  ],
+  [
+   0.1758,
+   0.097
+  ],
+  [
+   0.28635,
+   0.09632
+  ],
+  [
+   0.40383,
+   0.0994
+  ],
+  [
+   0.52139,
+   0.09912
+  ],
+  [
+   0.63894,
+   0.09826
+  ],
+  [
+   0.75647,
+   0.09997
+  ]
+ ],
+ "corners": [
+  0,
+  10,
+  14,
+  24
+ ],
+ "gradients": {
+  "top": 47.6,
+  "bottom": 39.1,
+  "left": 24.6,
+  "right": 48.6
+ },
+ "passes": 6,
+ "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
+ "note": "Photo rotated 90 CCW (readable up = +x); corners in readable order. The sheet lies on copies of the same paper, so the left page's outer edge is only a soft shadow on white backing; the loop follows that rim. The top edge steps ~180 px at the fold (right half of the sheet is bent up), so it has a step of points there. The bottom frame side sits on the printed gold border at the page foot. The visible gutter of the sheet is at ~0.48 of the width, matching the given fold. Thin (<0.7 %) shadow rim at the left/right frame sides. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y (to the printed gold border bottom, removing the ~12-15px background strip below it), trimmed right edge ~0.002 and rounded the BR corner / top corners.",
+ "pivot": {
+  "x": 0.890875,
+  "y": 0.470478,
+  "at": [
+   4
+  ]
+ }
+}

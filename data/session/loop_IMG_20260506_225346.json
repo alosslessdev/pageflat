@@ -1,0 +1,138 @@
+{
+ "points": [
+  [
+   0.798,
+   0.156
+  ],
+  [
+   0.8,
+   0.22
+  ],
+  [
+   0.8,
+   0.34
+  ],
+  [
+   0.8,
+   0.46
+  ],
+  [
+   0.799,
+   0.55
+  ],
+  [
+   0.847,
+   0.554
+  ],
+  [
+   0.848,
+   0.66
+  ],
+  [
+   0.848,
+   0.78
+  ],
+  [
+   0.849,
+   0.88
+  ],
+  [
+   0.851,
+   0.977
+  ],
+  [
+   0.68,
+   0.978
+  ],
+  [
+   0.5,
+   0.979
+  ],
+  [
+   0.35,
+   0.981
+  ],
+  [
+   0.237,
+   0.982
+  ],
+  [
+   0.235,
+   0.9
+  ],
+  [
+   0.23,
+   0.8
+  ],
+  [
+   0.225,
+   0.7
+  ],
+  [
+   0.217,
+   0.6
+  ],
+  [
+   0.219,
+   0.52
+  ],
+  [
+   0.219,
+   0.4
+  ],
+  [
+   0.217,
+   0.28
+  ],
+  [
+   0.215,
+   0.2
+  ],
+  [
+   0.214,
+   0.153
+  ],
+  [
+   0.3,
+   0.155
+  ],
+  [
+   0.45,
+   0.153
+  ],
+  [
+   0.6,
+   0.149
+  ],
+  [
+   0.74,
+   0.146
+  ],
+  [
+   0.793,
+   0.148
+  ],
+  [
+   0.793,
+   0.156
+  ]
+ ],
+ "corners": [
+  0,
+  9,
+  13,
+  22
+ ],
+ "order": "readable",
+ "pages": 2,
+ "pivot": {
+  "x": 0.847,
+  "y": 0.554,
+  "at": [
+   5
+  ]
+ },
+ "passes": 4,
+ "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled edge at the bottom and the bottom-right corner; sparse along the straight top, left and bottom runs",
+ "note": "Photo content rotated 90 deg (readable upright after rotating the photo 90 deg CCW); points in original-image fractions, listed clockwise in readable orientation from readable top-left. Single physical RAENCO/DIA DIA two-page spread (left page Comedores, right page Salas Importadas) lying open on a stack of copies; the gutter is a vertical fold in readable orientation and the whole spread is annotated as one outer boundary with pages: 2 and an explicit gutter pivot at the step/apex where the two page top edges meet on the readable top edge (photo right edge at the fold, y~0.552). The decorative border strip along the readable right edge is part of the top sheet and included; the black plastic strap/handle lying on the top-right margin is not paper but is inside the sheet boundary; stack copies and the wood table are excluded. QA batch5: traced the top-left corner notch (page corner cut/curled revealing shadow) to remove the black corner wedge."
+}

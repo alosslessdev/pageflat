@@ -1,0 +1,108 @@
+{
+ "points": [
+  [
+   0.8514,
+   0.8539
+  ],
+  [
+   0.7283,
+   0.8574
+  ],
+  [
+   0.4896,
+   0.8616
+  ],
+  [
+   0.2612,
+   0.8705
+  ],
+  [
+   0.1207,
+   0.8737
+  ],
+  [
+   0.1141,
+   0.8326
+  ],
+  [
+   0.1069,
+   0.6488
+  ],
+  [
+   0.0969,
+   0.5046
+  ],
+  [
+   0.0904,
+   0.4325
+  ],
+  [
+   0.068,
+   0.2163
+  ],
+  [
+   0.0629,
+   0.1089
+  ],
+  [
+   0.156,
+   0.1142
+  ],
+  [
+   0.36,
+   0.1243
+  ],
+  [
+   0.4032,
+   0.1282
+  ],
+  [
+   0.4834,
+   0.1266
+  ],
+  [
+   0.648,
+   0.1174
+  ],
+  [
+   0.8521,
+   0.1153
+  ],
+  [
+   0.9035,
+   0.1127
+  ],
+  [
+   0.8906,
+   0.2163
+  ],
+  [
+   0.8744,
+   0.4325
+  ],
+  [
+   0.8625,
+   0.5046
+  ],
+  [
+   0.8602,
+   0.6488
+  ],
+  [
+   0.8606,
+   0.8326
+  ]
+ ],
+ "corners": [
+  0,
+  4,
+  10,
+  17
+ ],
+ "order": "readable",
+ "pivot": null,
+ "pages": 1,
+ "passes": 3,
+ "density_note": "dense at the finger press dip on the top edge (12-14) and the bottom-left curl (3-5); sparse on the straight right edge",
+ "note": "photo rotated 180deg; points are original-image fractions listed clockwise from readable top-left (= image bottom-right). Bottom edge is the rolled/lifted page edge above the pad backing band (excluded); stack edge band above top edge excluded. Verified at zoom: all edges on paper edge, warp upright with full margins."
+}

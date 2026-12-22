@@ -5,16 +5,8 @@
    0.80501
   ],
   [
-   0.77998,
-   0.80942
-  ],
-  [
    0.67984,
    0.81455
-  ],
-  [
-   0.57978,
-   0.82039
   ],
   [
    0.4799,
@@ -49,20 +41,12 @@
    0.66009
   ],
   [
-   0.10478,
-   0.58
-  ],
-  [
    0.10622,
    0.5
   ],
   [
    0.11288,
    0.42016
-  ],
-  [
-   0.10927,
-   0.34
   ],
   [
    0.10727,
@@ -73,48 +57,52 @@
    0.21059
   ],
   [
-   0.11584,
-   0.1392
+   0.135,
+   0.198
   ],
   [
-   0.22001,
-   0.14162
+   0.155,
+   0.1705
+  ],
+  [
+   0.175,
+   0.149
+  ],
+  [
+   0.195,
+   0.1456
+  ],
+  [
+   0.245,
+   0.1525
+  ],
+  [
+   0.305,
+   0.163
   ],
   [
    0.35,
-   0.14479
+   0.16679
   ],
   [
    0.50001,
-   0.14378
+   0.16578
   ],
   [
    0.65,
-   0.1545
+   0.1765
   ],
   [
    0.77998,
-   0.14906
+   0.17106
   ],
   [
-   0.8719,
-   0.15376
-  ],
-  [
-   0.88054,
-   0.15222
-  ],
-  [
-   0.87286,
-   0.20077
+   0.868,
+   0.17422
   ],
   [
    0.86434,
    0.25983
-  ],
-  [
-   0.86632,
-   0.33999
   ],
   [
    0.86689,
@@ -125,16 +113,8 @@
    0.49976
   ],
   [
-   0.87686,
-   0.57993
-  ],
-  [
    0.88057,
    0.66003
-  ],
-  [
-   0.88627,
-   0.73986
   ],
   [
    0.89019,
@@ -143,8 +123,24 @@
  ],
  "corners": [
   0,
-  9,
-  18,
-  25
- ]
+  7,
+  13,
+  24
+ ],
+ "pivot": {
+  "x": 0.50001,
+  "y": 0.14378,
+  "at": [
+   21
+  ]
+ },
+ "density_note": "five points through the curl of the readable-bottom edge between x 0.116 and 0.35 (measured topmost paper .210@.12, .165@.14, .149@.155, .127@.175, .124@.195, .131@.245, .141@.305) - the old single chord both cut the curl and left background above it; two points at the gutter apex x 0.50; straight runs keep two.",
+ "gradients": {
+  "top": 16.7,
+  "bottom": 11.9,
+  "left": 37.1,
+  "right": 21.2
+ },
+ "passes": 5,
+ "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 12 header, y 0.81-0.84), readable bottom = image top. Readable left = image right, readable right = image left. Thick stack: the whole readable-bottom side sits on copies, so it was moved 0.022 lower than round 1 and the duplicate DIA-a-DIA band that reached the frame edge is gone from the rectified sheet; the gutter apex at x 0.50 is the pivot. Left/right sides unchanged (copies touch them there)."
 }

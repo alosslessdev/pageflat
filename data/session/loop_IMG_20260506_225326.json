@@ -1,0 +1,138 @@
+{
+ "points": [
+  [
+   0.80392,
+   0.10882
+  ],
+  [
+   0.79914,
+   0.29292
+  ],
+  [
+   0.80299,
+   0.44767
+  ],
+  [
+   0.80648,
+   0.52207
+  ],
+  [
+   0.8286,
+   0.53864
+  ],
+  [
+   0.8164,
+   0.65502
+  ],
+  [
+   0.81924,
+   0.8096
+  ],
+  [
+   0.82172,
+   0.91261
+  ],
+  [
+   0.82276,
+   0.93022
+  ],
+  [
+   0.80948,
+   0.93022
+  ],
+  [
+   0.60271,
+   0.9295
+  ],
+  [
+   0.44762,
+   0.92862
+  ],
+  [
+   0.31333,
+   0.92692
+  ],
+  [
+   0.25378,
+   0.91643
+  ],
+  [
+   0.22681,
+   0.89365
+  ],
+  [
+   0.22202,
+   0.88247
+  ],
+  [
+   0.22127,
+   0.86718
+  ],
+  [
+   0.21509,
+   0.71113
+  ],
+  [
+   0.20838,
+   0.55508
+  ],
+  [
+   0.21048,
+   0.53631
+  ],
+  [
+   0.21177,
+   0.53065
+  ],
+  [
+   0.21191,
+   0.50318
+  ],
+  [
+   0.20848,
+   0.3992
+  ],
+  [
+   0.20573,
+   0.24315
+  ],
+  [
+   0.2066,
+   0.11966
+  ],
+  [
+   0.27226,
+   0.11886
+  ],
+  [
+   0.39611,
+   0.11406
+  ],
+  [
+   0.55088,
+   0.11368
+  ],
+  [
+   0.70568,
+   0.10885
+  ]
+ ],
+ "corners": [
+  0,
+  8,
+  15,
+  24
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.21048,
+  "y": 0.53631,
+  "at": [
+   19
+  ]
+ },
+ "pages": 2,
+ "passes": 3,
+ "density_note": "readable = photo rotated 90deg CCW. Dense at top gutter step (3-4), right edge and rounded bottom-right corner (13-15), bottom gutter step/pivot (18-20); sparse on top/left edges",
+ "note": "open catalog two-page spread (left RAENCO/Westinghouse-Parker page, right American Sleep/Dr Dream page) on a stack of copies; readable = photo rotated 90deg CCW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: wood table wedge at top gutter excluded; left page top edge ~0.190-0.197, right page top edge ~0.138-0.147, right edge ~0.953-0.956 with rounded BR corner, bottom edge left 0.801 to right 0.779, gutter step at bottom (left page corner 0.528,0.789; right page corner 0.531,0.797). Pivot is the bottom-edge gutter step apex (0.531,0.797). QA: trimmed top upside-down copy band above right page, right stack strip and left stack edge; re-warped and checked."
+}

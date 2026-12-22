@@ -1,0 +1,138 @@
+{
+ "points": [
+  [
+   0.832,
+   0.14586
+  ],
+  [
+   0.83762,
+   0.22265
+  ],
+  [
+   0.8393,
+   0.32534
+  ],
+  [
+   0.84264,
+   0.41485
+  ],
+  [
+   0.84658,
+   0.45837
+  ],
+  [
+   0.84252,
+   0.50189
+  ],
+  [
+   0.8478,
+   0.57785
+  ],
+  [
+   0.84948,
+   0.6713
+  ],
+  [
+   0.8473,
+   0.75681
+  ],
+  [
+   0.84556,
+   0.84347
+  ],
+  [
+   0.8467,
+   0.93081
+  ],
+  [
+   0.67974,
+   0.93222
+  ],
+  [
+   0.4944,
+   0.93025
+  ],
+  [
+   0.31974,
+   0.93474
+  ],
+  [
+   0.1448,
+   0.92671
+  ],
+  [
+   0.13849,
+   0.84231
+  ],
+  [
+   0.14035,
+   0.74635
+  ],
+  [
+   0.14263,
+   0.65226
+  ],
+  [
+   0.14548,
+   0.55864
+  ],
+  [
+   0.13689,
+   0.51889
+  ],
+  [
+   0.13631,
+   0.47913
+  ],
+  [
+   0.13649,
+   0.3901
+  ],
+  [
+   0.14209,
+   0.31053
+  ],
+  [
+   0.14789,
+   0.23382
+  ],
+  [
+   0.15758,
+   0.14114
+  ],
+  [
+   0.31593,
+   0.13978
+  ],
+  [
+   0.48402,
+   0.14534
+  ],
+  [
+   0.65997,
+   0.1457
+  ]
+ ],
+ "corners": [
+  0,
+  10,
+  14,
+  24
+ ],
+ "gradients": {
+  "top": 52.4,
+  "bottom": 53.0,
+  "left": 111.4,
+  "right": 17.7
+ },
+ "passes": 6,
+ "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
+ "note": "Rotated 90 CCW. Left side lands on a very strong printed frame line just inside the paper edge (score 111 - the strongest of the set, a print edge rather than the cut edge). Right side is the right page's full-bleed photo, where only a soft shadow marks the paper edge: score 17.7, the weakest side. Visible gutter ~0.53 of the width vs given fold 0.49. 4 passes. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y off the background strip below the gold border, trimmed right edge ~0.004 and rounded BR / top corners.",
+ "pivot": {
+  "x": 0.84252,
+  "y": 0.50189,
+  "at": [
+   5
+  ]
+ }
+}

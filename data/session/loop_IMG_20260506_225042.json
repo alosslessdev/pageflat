@@ -1,0 +1,130 @@
+{
+ "points": [
+  [
+   0.87424,
+   0.83828
+  ],
+  [
+   0.68631,
+   0.84404
+  ],
+  [
+   0.496,
+   0.85412
+  ],
+  [
+   0.11321,
+   0.85757
+  ],
+  [
+   0.1011,
+   0.85513
+  ],
+  [
+   0.11165,
+   0.67567
+  ],
+  [
+   0.10985,
+   0.49582
+  ],
+  [
+   0.11396,
+   0.32301
+  ],
+  [
+   0.11862,
+   0.23661
+  ],
+  [
+   0.12619,
+   0.21913
+  ],
+  [
+   0.12375,
+   0.2214
+  ],
+  [
+   0.13484,
+   0.20925
+  ],
+  [
+   0.32402,
+   0.2026
+  ],
+  [
+   0.38894,
+   0.19596
+  ],
+  [
+   0.42679,
+   0.18952
+  ],
+  [
+   0.47783,
+   0.18678
+  ],
+  [
+   0.48628,
+   0.19043
+  ],
+  [
+   0.5079,
+   0.19499
+  ],
+  [
+   0.53493,
+   0.18923
+  ],
+  [
+   0.58901,
+   0.18721
+  ],
+  [
+   0.69724,
+   0.18759
+  ],
+  [
+   0.75126,
+   0.18461
+  ],
+  [
+   0.84349,
+   0.18269
+  ],
+  [
+   0.85608,
+   0.40222
+  ],
+  [
+   0.85932,
+   0.42382
+  ],
+  [
+   0.86689,
+   0.62543
+  ],
+  [
+   0.87013,
+   0.63983
+  ]
+ ],
+ "corners": [
+  0,
+  4,
+  10,
+  22
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.47783,
+  "y": 0.18678,
+  "at": [
+   15
+  ]
+ },
+ "pages": 2,
+ "passes": 7,
+ "density_note": "dense at the gutter apex on the bottom edge (4828,5646) and along the top seam at the fold, and the rounded BR corner; sparse on straight runs",
+ "note": "photo upside down (readable after 180 rotation); flat two-page spread (MEDIO AMBIENTE POSTER 15) lying on a stack of copies; loop traces the front spread's own outer paper edge (top edge on the seam y~1000-1120 beneath the fanned stack copies, right edge down the paper edge, bottom edge and left edge), excluding stack copies, table and dark background; pivot is the gutter/fold meeting the readable bottom edge; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right) QA batch9 decimate: Douglas-Peucker per side (eps=10.0px readable), corners + pivot kept, dropped straight-run points; max dropped-point deviation 9.0px."
+}

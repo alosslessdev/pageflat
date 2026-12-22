@@ -1,0 +1,126 @@
+{
+ "points": [
+  [
+   0.135,
+   0.2825
+  ],
+  [
+   0.156,
+   0.2775
+  ],
+  [
+   0.2487,
+   0.2673
+  ],
+  [
+   0.3785,
+   0.2469
+  ],
+  [
+   0.4325,
+   0.2402
+  ],
+  [
+   0.4758,
+   0.2382
+  ],
+  [
+   0.5044,
+   0.2364
+  ],
+  [
+   0.6055,
+   0.2225
+  ],
+  [
+   0.7353,
+   0.208
+  ],
+  [
+   0.806,
+   0.2035
+  ],
+  [
+   0.8183,
+   0.3567
+  ],
+  [
+   0.8361,
+   0.5281
+  ],
+  [
+   0.8667,
+   0.8727
+  ],
+  [
+   0.7137,
+   0.877
+  ],
+  [
+   0.5515,
+   0.8839
+  ],
+  [
+   0.3568,
+   0.9055
+  ],
+  [
+   0.292,
+   0.9101
+  ],
+  [
+   0.1622,
+   0.9253
+  ],
+  [
+   0.152,
+   0.9185
+  ],
+  [
+   0.129,
+   0.896
+  ],
+  [
+   0.1188,
+   0.855
+  ],
+  [
+   0.1188,
+   0.7489
+  ],
+  [
+   0.1225,
+   0.576
+  ],
+  [
+   0.1162,
+   0.4176
+  ],
+  [
+   0.1215,
+   0.3744
+  ],
+  [
+   0.1345,
+   0.3024
+  ]
+ ],
+ "corners": [
+  0,
+  9,
+  12,
+  18
+ ],
+ "order": "readable",
+ "pivot": {
+  "x": 0.4758,
+  "y": 0.2382,
+  "at": [
+   5
+  ]
+ },
+ "pages": 2,
+ "passes": 9,
+ "density_note": "dense at the gutter fold apex on the readable top edge (4165,1621) with neighbours close on either side, and along the top-left seam; sparse on the long straight edges",
+ "note": "upright photo; points in original-image fractions, corners in readable clockwise order. Flat two-page spread (MEDIO AMBIENTE POSTER 11) tilted on the desk, lying on a stack of copies; loop traces outer paper edge of the top spread, excluding the fanned mastheads above-left, the underlying POSTER 12 copy visible to the right (blue strip with R 12) and below, plus the dark desk; pivot is the gutter/fold meeting the readable top edge. QA batch9 decimate: Douglas-Peucker per side (eps=8.0px readable), corners + pivot kept, dropped straight-run points; max dropped-point deviation 7.0px."
+}

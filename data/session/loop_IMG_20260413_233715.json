@@ -1,0 +1,116 @@
+{
+ "points": [
+  [
+   0.0639,
+   0.0763
+  ],
+  [
+   0.2808,
+   0.091
+  ],
+  [
+   0.504,
+   0.0773
+  ],
+  [
+   0.7056,
+   0.0628
+  ],
+  [
+   0.8357,
+   0.0526
+  ],
+  [
+   0.8436,
+   0.2433
+  ],
+  [
+   0.8528,
+   0.492
+  ],
+  [
+   0.8804,
+   0.6488
+  ],
+  [
+   0.8949,
+   0.811
+  ],
+  [
+   0.9079,
+   0.9191
+  ],
+  [
+   0.9146,
+   0.9873
+  ],
+  [
+   0.7776,
+   0.9805
+  ],
+  [
+   0.576,
+   0.9785
+  ],
+  [
+   0.4752,
+   0.968
+  ],
+  [
+   0.3384,
+   0.976
+  ],
+  [
+   0.2088,
+   0.9822
+  ],
+  [
+   0.1008,
+   0.9889
+  ],
+  [
+   0.0815,
+   0.9896
+  ],
+  [
+   0.0888,
+   0.9083
+  ],
+  [
+   0.0944,
+   0.7569
+  ],
+  [
+   0.1055,
+   0.5731
+  ],
+  [
+   0.112,
+   0.5082
+  ],
+  [
+   0.1027,
+   0.4271
+  ],
+  [
+   0.0852,
+   0.2649
+  ],
+  [
+   0.0687,
+   0.1081
+  ]
+ ],
+ "corners": [
+  0,
+  4,
+  10,
+  17
+ ],
+ "order": "readable",
+ "pivot": null,
+ "pages": 1,
+ "passes": 5,
+ "density_note": "dense at the top-edge dip (pts 1-4), the center-fold bottom step (pts 27-29), the left-edge horizontal-fold kink (pts 44-47), and the right-edge fold kink (pts 13-16); sparse on straight runs",
+ "note": "single exam sheet, text upright in photo; sheet has a vertical center fold (step in bottom edge) and a horizontal crease (kinks on left and right edges); loop traces outer paper edge, excluding the envelope/tablecloth/chair. QA: trimmed each side ~0.003 inward to remove background/edge band and decimated the 53-pt DP trace to 25 pts keeping corners and crease/fold kinks (vertical center fold step on bottom, horizontal crease kinks on sides)."
+}
