@@ -3015,3 +3015,27 @@ closing picture at 3000 px OCR, post-QA:
 | 151 pages, line wobble | median 2.68 px | gate: rectangular text blocks | MET |
 | 151 pages, OCR | 151/151, 0 errors | doctr PARSeq + EasyOCR CJK route | 6.75 min GPU |
 | deliverable | 11 PDFs, native resolution | grouping by session + printed evidence | complete |
+
+## 225606 re-annotation: a false interior notch sheared the right page
+
+The example sheet for IMG_20260506_225606 (a Doit Center spread) had its right page severely sheared
+while the left was clean. Cause, found by overlaying the loop on the source and tracing the paper edge:
+
+1. A **false notch**: loop points 8-12 dove ~1,000 px into the page interior on the sheet's readable
+   right edge (apex (0.53, 0.833), on the pillow photo, no paper edge there) and the stored "pivot" sat at
+   its apex. It inflated that side's arc length, stretching the sheet ~25 % vertically (aspect 1.53 -> 1.92)
+   and shearing the whole right page. The paper's bottom edge there is straight at y ~ 0.945-0.955.
+2. **No pivot at the gutter**: the crease runs at photo y ~ 0.52-0.54, ending at the photo's left edge
+   (readable bottom apex, ~(0.225, 0.534)) and right edge (readable top apex, ~(0.86, 0.53)). The loop
+   ran straight through both ends; the paper edge curves at both (background wedge intrudes at the left
+   end; the edge steps out to x ~ 0.878 below the crease at the right end).
+3. The readable bottom edge sat 70-85 px inside the paper for most of its length, and the readable-left
+   (photo top) edge cut ~0.025 into the pine-print border.
+
+Re-annotated by subagent Fix606: 76 points, corners [0,33,42,66] in readable order, pivot at index 52
+(0.2265, 0.5342) = readable-bottom crease apex, pages 2; split 0.5082; sheet 3000x1629. Measured banner
+slopes in the new sheet: p1 header 0.0007 px/px, p2 header -0.0004 px/px.
+
+Lesson for QA: the line-straightness sweep cannot judge this page (2-5 text-line components detected
+among the photo blocks; the old sheared sheet scored 2.15 px median on the right half). Photo-heavy
+catalogue pages need visual QA on block/banner squareness, which is what caught it here.
