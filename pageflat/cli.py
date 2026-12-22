@@ -37,11 +37,20 @@ def _work(item) -> list[dict]:
 
 
 def _work_batch(group) -> list[dict]:
-    """One GPU batch: the pixel stages of several images go to the device together."""
+    """One GPU batch: the pixel stages of several images go to the device together.
+
+    A batch mixes source shapes; two of the device kernels assume a uniform one and
+    raise TypeError/ValueError on some pairs (measured 6/200 on the wide corpus).
+    Those groups fall back to per-image processing, which is always shape-safe.
+    """
     group = list(group)
     out_dir, settings = group[0][1], group[0][2]
     paths = [path for path, _, _ in group]
-    return [res.__dict__ for res in process_batch_gpu(paths, out_dir, _DETECTOR, settings)]
+    try:
+        return [res.__dict__ for res in process_batch_gpu(paths, out_dir, _DETECTOR, settings)]
+    except (TypeError, ValueError):
+        return [res.__dict__ for res in process_batch_gpu([p], out_dir, _DETECTOR, settings)
+                for p in paths]
 
 
 def collect_inputs(inputs: list[str], recursive: bool = True) -> list[Path]:
