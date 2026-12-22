@@ -353,6 +353,28 @@ edge. **Next action: measure it** on the 11 working pages (frame-edge gradient +
 - All subagent kinds were pinned to the exhausted `opencode-go` account; the `task` kind is now overridden to
   minimax-code (persisted). Both providers have since hit limits at various points -- check before long rounds.
 
+## PAUSE 2026-12-21 (corpus drive undergoing partition move)
+
+**Why:** the TOSHIBA EXT volume (`94d5d3c6-83b3-4220-acb2-7dfd199fe2af`, source of `work/pages100/*.jpg`) is
+being repartitioned by the user. Do NOT mount, probe or read it until the user says the move is done.
+
+**State at pause - everything else is closed and pushed (`9732e5d`):**
+- 100/100 stems annotated, QA'd (54 fixes), integrity-swept (100/100 mirrors consistent, 0 stale sheets).
+- Deliverable: 151 flat pages in `work/flat_pages`, 151/151 OCR'd (`work/ocr_text`, manifest `work/ocr_manifest.json`),
+  11 documents (`work/documents.json`), 11 PDFs in `work/pdfs`.
+- Gate met: median line wobble 2.68 px over all 151 pages; spreads loop 51 958 vs lattice 50 740 (+2.4 %),
+  matched singles at parity (-1.7 %).
+- Session transcript published via git-lfs at `archive/omp-archive-2026-12-20_*.zip` (refreshed `9732e5d`).
+
+**To resume after the partition move:**
+1. Wait for the user's word; then `lsblk -o NAME,UUID,MOUNTPOINT` and mount the volume (UUID may have changed
+   with the new partition table - re-point `work/pages100` symlinks if the mount path changed).
+2. Verify: `test -e work/pages100/IMG_20260506_225343.jpg`.
+3. Open threads, in order: (a) the ~7 000-page corpus beyond the 100-page benchmark through the same pipeline;
+   (b) accent restoration for doctr text at the LLM flow stage; (c) interior surface deformation (225048/225606
+   bulge class) - the only remaining warp frontier; (d) re-run `assemble_pages.py` + `make_pdfs.py` if any
+   mirror changed meanwhile.
+
 ## CURRENT ROUND: contract annotation (Q0-Q5, 26 pages)
 
 Running the round specified by `docs/ANNOTATION.md`: annotate the **top-most complete page(s) as one boundary
