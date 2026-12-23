@@ -3039,3 +3039,43 @@ slopes in the new sheet: p1 header 0.0007 px/px, p2 header -0.0004 px/px.
 Lesson for QA: the line-straightness sweep cannot judge this page (2-5 text-line components detected
 among the photo blocks; the old sheared sheet scored 2.15 px median on the right half). Photo-heavy
 catalogue pages need visual QA on block/banner squareness, which is what caught it here.
+
+## Local Qwen4-35B-A3B (Unsloth llama.cpp) as annotator: measured
+
+Runtime: Unsloth prebuilt llama.cpp b13171-mix-ed41b12 (CUDA 13) in /mnt/vmroot/unsloth-llama,
+`llama-server` with **no tuning flags** (its auto fit ladder decides placement); model unsloth/Qwen4-35B-A3B-GGUF,
+vision via mmproj-BF16. Box: RTX 3060 Laptop 6 GiB VRAM, 19 GiB RAM.
+
+| quant | load | prompt eval | decode | one page-image question (1131 prompt, 200 completion) |
+|---|---|---|---|---|
+| BF16 (112.8 GB) | ~98 s | 8.0 tok/s | 0.70 tok/s | 425.7 s |
+| UD-Q8_K_XL (62.3 GB) | ~100 s | 11.7 tok/s | ~1.2 tok/s | 286.0 s |
+| **UD-Q4_K_XL (36.2 GB)** | ~65 s | 29.5 tok/s | 11.4 tok/s | **56.0 s** |
+
+At Q4 the model loads (GPU 4.85/6.1 GiB) and answers; `chat_template_kwargs: {enable_thinking: false}`
+disables its reasoning block (a 2-token reply: 4.2 s). One-shot annotation call (view side 1400): 132-166 s.
+
+### Quality, one-shot (no zoom tools, no passes)
+
+- `IMG_20260104_124421` (single page, photo rotated 180): "printed" label correct; 16 points, boundary
+  mean distance 1.89% of image side to the subagent loop (max 5.8%); **points in image orientation
+  though the contract requires readable orientation** - deterministic fix: reorder corners from the
+  model's own "printed" label. After reorder the sheet is upright but edges sit off the paper
+  (gradient scores 8.6/8.1/7.4/4.0 vs subagent 12.3/13.6/17.6/24.1; right margin cut, table at top).
+  A refine pass showing it the loop overlay returned identical points.
+- `IMG_20260506_225606` (two-page spread, rotated 90° CCW): printed label correct; 35 points, mean
+  distance 0.41% (max 1.2%) to the subagent loop - good boundary; but **pivot: null, pages: 1** - no
+  split. Asked separately "is this a spread?" it said spread=true, pages=2, pivot (0.54, 0.09) - the
+  spread was recognised but the apex coordinate is wrong (real apex ~(0.2265, 0.5342)).
+  After orientation fix (no split) the sheet is a clean full spread; side scores 11.6/12.1/31.2/27.3
+  vs the subagent split sheet 20.9/102.4/49.7/53.2.
+
+### Conclusion
+
+Q4 is the only practical quant on this box (BF16/Q8 exceed RAM+VRAM and thrash). One-shot quality is
+close on the boundary but not subagent level: the orientation convention has to be repaired from its
+own "printed" label, and the pivot/spread split is not produced reliably in the same answer. Matching
+the subagent result locally needs a scripted multi-pass loop (zoom crops + overlay refinements + an
+explicit pivot question), not a single request.
+
+Test scripts: `scripts/session/qwen4_local_annotate.py`, `scripts/session/qwen4_refine.py`.
