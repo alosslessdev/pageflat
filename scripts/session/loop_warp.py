@@ -79,7 +79,8 @@ def main():
     fold = float(sys.argv[sys.argv.index('--fold') + 1]) if '--fold' in sys.argv else 0.5
     outdir = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else '/home/asdf/pagedewarp/work/loop_out'
     os.makedirs(outdir, exist_ok=True)
-    im = cv2.imread(f'/home/asdf/pagedewarp/work/pages100/{stem}.jpg')
+    src_path = f'/home/asdf/pagedewarp/work/pages100/{stem}.jpg'
+    im = cv2.imread(src_path)
     h, w = im.shape[:2]
     d = json.load(open(lp))
     poly = np.asarray(d['points'], float).reshape(-1, 2)
@@ -128,6 +129,27 @@ def main():
     l, r = split_spread(sheet, fold)
     cv2.imwrite(f'{outdir}/{stem}_p1.png', l); cv2.imwrite(f'{outdir}/{stem}_p2.png', r)
     cv2.imwrite(f'{outdir}/{stem}_sheet.jpg', sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])
+
+    # Provenance: the deliverable must be ONE resample of the original photograph. Multi-pass
+    # viewing is fine (each pass is a throwaway preview), but a preview may never be warped again
+    # and fed to the next pass: that resamples an already-resampled image and the blur compounds.
+    # This stamp records the sha256 of the pixels actually sampled, so a chained render is
+    # detectable rather than invisible.
+    import hashlib
+    digest = hashlib.sha256(im.tobytes()).hexdigest()[:16]
+    prev = os.path.join(outdir, f'{stem}_provenance.json')
+    if os.path.exists(prev):
+        try:
+            old = json.load(open(prev))
+            if old.get('source_sha') != digest:
+                raise SystemExit(f'{stem}: REFUSING to render - the source image changed since the '
+                                 f'last render in {outdir}. Render from the original, not from a preview.')
+        except (json.JSONDecodeError, KeyError):
+            pass
+    json.dump({'stem': stem, 'source_path': src_path, 'source_sha': digest,
+               'render_depth': 1, 'resamples_of_original': 1,
+               'note': 'one cv2.remap of the original photograph; previews are never re-warped'},
+              open(prev, 'w'), indent=1)
 
     # frame-edge gradient, evaluated through the same map
     from pageflat.edges import coons_grid
