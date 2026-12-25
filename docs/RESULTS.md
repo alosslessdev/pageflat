@@ -3079,3 +3079,30 @@ the subagent result locally needs a scripted multi-pass loop (zoom crops + overl
 explicit pivot question), not a single request.
 
 Test scripts: `scripts/session/qwen4_local_annotate.py`, `scripts/session/qwen4_refine.py`.
+
+## MiniMax M3.1 (token plan) as the subagent model — pilot on the benchmark corpus
+
+The `task` agent override is `minimax-code/MiniMax-M3.1-Flash:high`; the pilot ran two agents over four
+benchmark pages, writing to `work/m3_out/` so the verified reference loops were untouched.
+
+**Result: same quality as the reference on the two pages it finished; the plan ran out before the rest.**
+
+| 2 pages finished by M3PilotB (2h53m, 193 requests) | M3.1 loop vs verified loop |
+|---|---|
+| IMG_20260104_124421 (poster, 180° rotated, single) | boundary deviation mean 0.32 %, max 1.88 % |
+| IMG_20260506_224123 (article page, 90°, single) | boundary deviation mean 0.43 %, max 1.68 % |
+| contract fields | `pivot:null, pages:1, order:readable` both — correct |
+
+The two M3.1 sheets viewed: upright, whole page, paper only. OCR reads slightly more text on the M3.1 sheets
+(928 vs 774 chars; 2954 vs 2537) — a small boundary difference, not a defect.
+
+**Two blockers found on the way (both fixed):**
+- the minimax token plan hit its usage limit (`429 ... 2056`) after ~2.5 h of M3.1 work — the same limit as
+  the Dec 17 round; it is a plan quota, not a model failure;
+- the automatic fallback to `alibaba-token-plan/deepseek-v4.1-flash-1214` failed because the agent ran at
+  effort `low` (deepseek accepts high/max only). The override now carries `:high`, so the fallback works.
+
+**M3PilotA** (225606 + 225038, the hard spreads) ran 2h32m on M3.1, produced detailed edge profiles but no
+loop JSON before the 429; after the effort fix it continues on the deepseek fallback. The lesson from the
+previous rounds applies: the contract says write the mirror as soon as a page verifies — M3.1 does not
+follow that instruction spontaneously.
