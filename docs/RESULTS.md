@@ -3106,3 +3106,22 @@ The two M3.1 sheets viewed: upright, whole page, paper only. OCR reads slightly 
 loop JSON before the 429; after the effort fix it continues on the deepseek fallback. The lesson from the
 previous rounds applies: the contract says write the mirror as soon as a page verifies — M3.1 does not
 follow that instruction spontaneously.
+
+### M3.1 pilot completed: all four pages, parity with the verified loops
+
+After the effort fix (fallback to deepseek high) M3PilotA finished its two hard spreads too.
+
+| page | boundary vs verified loop (mean / max) | pivot (M3.1 vs ref) | OCR chars (M3.1 vs ref) |
+|---|---|---|---|
+| 124421 single, 180° | 0.32 % / 1.88 % | null / null | 928 vs 774 |
+| 224123 single, 90° | 0.43 % / 1.68 % | null / null | 2 954 vs 2 537 |
+| 225606 spread, 90° CW | 0.28 % / 1.92 % | (0.2224,0.537) vs (0.2265,0.5342) | 890 vs 867 |
+| 225038 spread, 180° | 0.80 % / 2.50 % | (0.50,0.17) vs (0.50001,0.14378) | 3 750 vs 3 571 |
+
+All four M3.1 sheets viewed: upright, whole, paper-only, split at the gutter.
+
+Caveat from the agent itself: it read the 225038 reference loop early while checking conventions, so 225038 is not
+a blind independent trace; the other three were traced from the agent's own measurements.
+
+Cost: 2h53m (193 requests) for the first two pages on M3.1; the second agent ran 2h32m on M3.1, hit the token
+plan limit, then continued on the deepseek fallback after the `:high` effort fix.
