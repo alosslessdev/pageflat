@@ -198,3 +198,22 @@ Two measured defect classes this loop exists to catch:
   loop to the last version that rendered clean and say so.
 - a loop snapped to the printed-area boundary where the paper margin is hidden under blown-out
   material: extrapolate, do not snap (224412 class).
+
+## Residual-warp-driven edge correction (added 2026-12-26)
+
+Second iteration strategy, user-proposed: when a warp still shows curved text or tilted
+blocks, the residual warp pattern in the SHEET is evidence about where the page edge really
+is. Use it instead of guessing from the photo alone:
+
+1. warp, then run `line_straightness.py` on the sheet; keep the per-line wobble profile
+   (where along each line the deviation peaks, and which way it bows).
+2. map each residual curve to the nearest boundary segment of the loop: a line that bows
+   toward an edge means that edge is misplaced there (too tight if content is compressed or
+   cut, too loose if foreign material inside stretches the interior).
+3. adjust the points of that segment - prefer moving the edge OUTWARD onto the true paper
+   edge; NEVER crop printed content to make lines straight.
+4. re-warp from the pristine source and repeat until the profile is flat.
+
+This turns "annotate the remaining warps in the page" into edge estimation: the sheet's own
+distortion localises the boundary error, so the fix stays an edge adjustment and the page
+stays uncropped.
