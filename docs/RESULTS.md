@@ -3179,3 +3179,20 @@ variance on the text column) remains the only objective discriminator there.
 Correct pre-wave baseline saved at work/wave_ocr_before.json (chars per stem at
 max_side 1600): 202756 1090, 224412 312, 224625 1673, 224633 1757, 224649 1786,
 224658 1355, 224716 1778, 225339 799, 122456 56.
+
+## Acceptance-loop wave, delivered stems (2026-12-26)
+
+- 224412: user-verified loop; single vertex replaced by a 2-point curve (30 -> 32 points).
+  Reference sheet: work/annotation_examples/06_reference_perfect_sheet_224412.jpg.
+- 122456: AccA pass 7. Top edge onto paper (+ bow and corner curl), bottom set on the gold
+  band's outer trim then 5 px into the gold (the white strip beyond it is an UNDERLYING
+  sheet, not margin), left edge restored to fold-shadow/blue-band measurements after a bad
+  inward "repair", all sides pulled 5-8 px inside the paper for boundary replication.
+  Straightness median 1.56 px (sheet), 1.52 px over 8 lines on p1; worst line 9.68 px is the
+  source's own glare. Gradients 19.7/24.9/17.2/25.9.
+- 202756: AccD2 pass 12, 40 points. Corner cut and right-edge wood sliver removed; fold V
+  and bottom cusp traced. 12 lines, median 2.73 px, worst 3.79 px; 0 wood px and 0 dark runs
+  in all four 15 px borders.
+New systematic finding: coons_grid clamps ~16 output rows/cols to the boundary curve, so a
+loop 1-3 px outside the paper prints a 12-16 px background band - final placement is a few px
+inside the paper (contract updated).

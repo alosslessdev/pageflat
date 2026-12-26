@@ -9,8 +9,20 @@
    0.695
   ],
   [
-   0.1113,
-   0.5025
+   0.1122,
+   0.53
+  ],
+  [
+   0.11477,
+   0.49611
+  ],
+  [
+   0.11722,
+   0.48097
+  ],
+  [
+   0.12097,
+   0.46475
   ],
   [
    0.1275,
@@ -123,20 +135,20 @@
  ],
  "corners": [
   0,
-  14,
-  16,
-  28
+  17,
+  19,
+  31
  ],
  "order": "readable",
  "pivot": {
   "x": 0.138,
   "y": 0.4442,
   "at": [
-   5
+   8
   ]
  },
  "pages": 2,
  "passes": 3,
  "density_note": "dense on the red top arc, fold notches top and bottom, and the bowed bottom edge; sparse on the near-straight right edge",
- "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page Banco General/iRobot, right page DAEWOO; fold notch at top readable u~0.555 and bottom u~0.543; stack copies along the right edge excluded. Loop set ~15-20 px inside the paper silhouette; verified paper only on all four sides and corners. Split fixed in QA: two-page flat spread, explicit gutter pivot at top-edge V apex (loop idx 5).  QA: top-edge point 2 sat in the blown-out plastic bag; moved onto the visible paper top edge (readable cw90 4600,773)."
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page Banco General/iRobot, right page DAEWOO; fold notch at top readable u~0.555 and bottom u~0.543; stack copies along the right edge excluded. Loop set ~15-20 px inside the paper silhouette; verified paper only on all four sides and corners. Split fixed in QA: two-page flat spread, explicit gutter pivot at top-edge V apex (loop idx 5).  QA: top-edge point 2 sat in the blown-out plastic bag; moved onto the visible paper top edge (readable cw90 4600,773).  Vertex fix: idx2 [0.1113,0.5025] replaced by 3 points tracing the smooth visible paper edge curve (readable px 4660,797; 4800,814; 4950,840); corners/pivot re-indexed (+2).  Pass 2 (AccB2): added point idx2 (readable 0.4700,0.1122 = orig 0.1122,0.5300) on the left-line continuation and hidden-curve smooth join; convex slope progression -0.04,+0.08,+0.16,+0.23,+0.55 along the top edge."
 }

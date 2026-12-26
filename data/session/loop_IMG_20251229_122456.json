@@ -1,132 +1,136 @@
 {
  "points": [
   [
-   0.893,
-   0.076
+   0.89372,
+   0.07926
   ],
   [
-   0.8923,
-   0.195
+   0.89343,
+   0.10997
   ],
   [
-   0.8938,
-   0.26
+   0.89156,
+   0.20502
   ],
   [
-   0.898,
-   0.33
+   0.89358,
+   0.25995
   ],
   [
-   0.9021,
+   0.89819,
+   0.33002
+  ],
+  [
+   0.9015,
    0.395
   ],
   [
-   0.8965,
-   0.44
+   0.89963,
+   0.41998
   ],
   [
-   0.8945,
-   0.4675
+   0.89646,
+   0.43999
+  ],
+  [
+   0.89761,
+   0.46745
   ],
   [
    0.5,
-   0.4608
+   0.46075
   ],
   [
-   0.1775,
+   0.17684,
    0.4548
   ],
   [
-   0.1758,
-   0.4522
+   0.17627,
+   0.45221
   ],
   [
    0.1705,
-   0.44
+   0.43999
   ],
   [
-   0.1649,
-   0.42
+   0.16518,
+   0.41998
   ],
   [
-   0.1622,
+   0.16114,
    0.395
   ],
   [
-   0.1618,
-   0.36
+   0.16172,
+   0.35997
   ],
   [
-   0.1712,
-   0.26
+   0.17151,
+   0.25995
   ],
   [
-   0.1731,
-   0.2
+   0.17353,
+   0.19994
   ],
   [
-   0.1753,
-   0.17
+   0.17785,
+   0.13992
   ],
   [
-   0.1777,
-   0.14
+   0.18059,
+   0.10997
   ],
   [
-   0.1803,
-   0.11
+   0.18404,
+   0.08997
   ],
   [
-   0.1843,
-   0.09
+   0.18865,
+   0.06347
   ],
   [
-   0.189,
-   0.0635
+   0.25504,
+   0.07321
   ],
   [
-   0.255,
-   0.07656
+   0.29997,
+   0.07559
   ],
   [
-   0.3,
-   0.07591
+   0.36002,
+   0.07407
   ],
   [
-   0.36,
+   0.41993,
+   0.07148
+  ],
+  [
+   0.52002,
+   0.07191
+  ],
+  [
+   0.59994,
+   0.07353
+  ],
+  [
+   0.74006,
    0.07396
   ],
   [
-   0.42,
-   0.07234
-  ],
-  [
-   0.52,
-   0.07288
-  ],
-  [
-   0.6,
-   0.07396
-  ],
-  [
-   0.78,
-   0.07591
-  ],
-  [
-   0.88,
-   0.07915
+   0.88004,
+   0.07526
   ]
  ],
  "corners": [
   0,
-  6,
   8,
-  20
+  10,
+  21
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 4,
- "density_note": "dense at the bottom-right corner curl (Y 0.42-0.455), the curved bottom edge (bow at Y 0.30-0.42), the top-edge bow (Y 0.33-0.44) and the curved bottom-left corner; sparse on the straight seam and left edge",
- "note": "Photo rotated 90 CCW (readable up = +x); points in original-image fractions, corners in readable clockwise order. Same loose two-page spread as 122443: left page ('Lecciones de Lusaka', page 4) on top of the right page at the tilted seam (Y~0.455 at bottom to 0.4675 at top); loop traces only the left page. An underlying white sheet protrudes below the gold band at bottom-left (Y 0.064-0.16): bottom edge follows the gold band's bottom edge (trim edge), not the protruding sheet. [repair: left-edge points 21-28 each sat 10-25 px left of the real sheet edge (inside the underlying crossword page's shadow/cover), so the rectified sheet carried a thin band of that page down its left border; moved them onto the paper edge (point 21 was the flagged suspect).]"
+ "passes": 7,
+ "density_note": "dense at the bottom-right corner curl, the curved bottom edge, the readable-top-edge bow and corner curl, and the readable-left-edge corner curl; sparse on the straight seam and edges",
+ "note": "Photo rotated 90 CCW (readable coords: readable_x = image_y, readable_y = 1 - image_x). The left page ('Lecciones de Lusaka', page 4) lies on top of the right page at the tilted seam (Y~0.455-0.4675) and on top of a crossword page; loop traces only the left page. PASS 7 (all measured at native res): readable TOP edge (idx 0-8, image x~0.89) moved OUTWARD onto the paper edge (white margin vs table/background), up to 11 px in the middle, plus the top-right corner curl traced to the page edge (idx 7-8); readable BOTTOM edge (idx 10-21) set 5 px inside the gold footer band's outer trim edge - the white strip outside the gold band is an UNDERLYING sheet (the crossword page's corner, separated by a shadow gap and ending at readable x~0.24), NOT the page's margin, so the gold band's outer edge IS the paper's bottom edge; readable LEFT edge (idx 22-29) restored onto the paper edge: the blue printed border band (image y 0.0731-0.0756, x 0.74-0.88) had been cropped by the pass-4 repair, all edges pulled a further 5-8 px into the paper to eliminate the 16-row replicated boundary band of background; idx 22 (x=0.255) sits on the extrapolated fold-shadow line at y=0.0726 (pass-4 value 0.0766 was ~35 px inside the edge and widened the glare)."
 }
