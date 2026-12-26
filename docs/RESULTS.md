@@ -3232,3 +3232,14 @@ Negative result (2026-12-26): a global hue+darkness border classifier over sheet
 16 px flags 91/101 sheets because the corpus's printed content is yellow (banners, gold
 footers, garlands) with the same hue/saturation as the wood table. Border audits need
 per-stem judgement with crops (AccD2 method), not global colour thresholds. Table void.
+
+## Border-band fix wave (2026-12-26, after AccD2 audit of 100 sheets)
+
+Audit: 38 stems / 62 borders carried 8-16 px foreign or replicated bands (loop a few px
+outside the paper); 61 stems clean; 224351 excluded as stale (re-render first).
+FixB1 delivered its 10 stems (122443,122504,122507,122517,122522,122528,124421,124434,
+124452,124522): segment pulls of 4-44 px onto the paper edge; outer 16 px now paper or
+full-bleed print; weak 0->0; straightness held or improved (e.g. 124522 5.30->4.09,
+124434 7.95->7.14); mirrors=batch verified 10/10. Residuals documented: full-bleed gold
+trim (122443), fingertips at bottom edge (124434/124452/124522), print-to-edge sides
+(122504/122507/122517/122522/122528).
