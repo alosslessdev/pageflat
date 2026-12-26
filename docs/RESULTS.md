@@ -3218,3 +3218,12 @@ i.e. the 1600 px deltas were noise-floor churn on small print, not content loss.
   rule. Straightness medians 2.28/2.44/2.45 px (19/12/11 lines). 224716 keeps one zero-
   gradient point on the extrapolated hidden edge and a 10.2 px worst line at the physically
   folded top-right corner (interior crease, 225048 class, not a boundary error).
+
+- 224625: AccA2 - handoff extrapolation REJECTED with margin-norm evidence (page norm
+  0.006-0.02 frac vs extrapolated 0.024-0.036 on the stack/bag curve; LAB b/sat separates
+  page margin from cream copies); boundary moved onto the top sheet edge on all four sides
+  incl. the folded bottom-banner flap steps; 27 lines median 2.34 px, worst genuine 4.01 px
+  (39.86 px peak = stylised CIENTIFICA display lettering, straight at native res);
+  boundary-replication pull applied, outer rows/cols sample paper colour.
+Wave complete: all nine stems delivered, audit-clean or with documented invisible-edge
+points, straightness-gated, content-preserving.
