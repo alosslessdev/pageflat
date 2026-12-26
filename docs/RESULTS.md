@@ -3290,3 +3290,10 @@ the pull. Revert REJECTED; fix kept. 224716's 460 px left re-anchor verified no 
 (banners and margins intact in the post sheet; worst-line tear present in the source).
 Remaining micro-pulls assigned to FixB3b: 224218 R, 224418 top, 224427 top, 225128 L,
 225346 R, 225632 L.
+
+FixB2 second opinion on FixB1's ten stems: straightness re-measured identical (0.00 px),
+weak 0->0, no leftover background band (post dRGB <=8 vs pre 19-60), no cut content;
+documented full-bleed rim trims (122443 bottom gold 5-12 px, 122504/122517/122522 sky-photo
+rims <=18 px) and one outward margin repair (124421 pt20 +42 px). Four pre-existing shadow
+rims found on borders outside the audit list (122443 right, 124434 top, 124452 top,
+124522 right) - queued to FixB3b as extra micro-pulls.
