@@ -217,3 +217,15 @@ is. Use it instead of guessing from the photo alone:
 This turns "annotate the remaining warps in the page" into edge estimation: the sheet's own
 distortion localises the boundary error, so the fix stays an edge adjustment and the page
 stays uncropped.
+
+## Boundary replication and final loop placement (measured 2026-12-26, AccA pass 7)
+
+`coons_grid` clamps the last ~16 output rows/cols to the boundary curve, so a loop sitting
+1-3 px OUTSIDE the paper prints a 12-16 px background band in the sheet even though the
+overshoot is tiny. Final loop placement is therefore a few px (measured 5-8) INSIDE the
+paper edge on every side. "The foreground page uncropped" means no PRINTED content cut -
+not the loop on the outermost paper pixel. Verify after the inward pull: outer rows/cols of
+the sheet sample paper colour, and no printed band (footer, border) lost.
+Also measured: a white strip beyond a printed footer band can be an UNDERLYING sheet, not
+the page margin (122456: strip beyond the gold band carries the crossword page and ends in
+its own corner) - check for a shadow gap and foreign print before calling it margin.
