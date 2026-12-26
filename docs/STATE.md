@@ -22,7 +22,14 @@ DELIVERED (mirror final, loop_out render fresh, data/session synced, RESULTS rec
 IN FLIGHT:
 - AccA2 -> 224625 (handoff: top edge vs fanned cream stack; bag x0.64-0.90; extrapolation ~18px short unverified; worst line 37px points at left/right sides; margin cross-check + zoom verify required before shipping).
 - AccD2 -> border audit of ALL 100 loop_out sheets (background colour + coons replicated bands), report-only to work/border_audit.md; fixes need my authorisation per stem.
-IDLE (first responders for authorised fixes): AccB2, AccC2.
+FIX WAVE (launched after border audit, 39 stems, disjoint ownership):
+- FixB1: 122443,122504,122507,122517,122522,122528,124421,124434,124452,124522
+- FixB2: 124541,124612,124615,224210,224218,224416,224418,224427,224505,224512
+- FixB3: 224547,224551,224559,224602,224643,224716,225038,225045,225112,225128
+- FixB4: 225252,225339,225346,225350,225358,225606,225624,225632,224351(re-render first)
+Method: pull only affected border segments inward until outer 16px sample paper; exceptions
+for full-bleed print (never crop); re-warp --mask into work/loop_out; batch loops_FixB*.json.
+Audit: work/border_audit.md (38 stems/62 borders; hue-only classifier VOID, see RESULTS).
 
 ## After the wave
 1. wave_check.py over all nine stems (verified parsing).
