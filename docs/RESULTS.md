@@ -3281,3 +3281,12 @@ Deliverable rebuilt 2026-12-26 17:58 from border-fixed loops: 100 stems, 151 fla
 151 OCR texts (doctr PARSeq routing, 3 CJK via EasyOCR), 11 PDFs, 187 MiB, q95 JPEG embed.
 rebuild_deliverable.sh ran end-to-end (assemble --warp-stale found nothing stale; ocr_stage
 re-ran the 48 changed pages; make_pdfs re-embedded all).
+
+225624 adjudication (2026-12-26): FixB1's second opinion recommended reverting the left
+pull citing straightness 4.07->20.27 px. Interior-only probe (crop excluding the decorative
+garland/footer bands) gives pre 0.52 px vs post 0.48 px - text straight in both; the 20.27/
+35.77 px components on the full sheet are the wavy printed bands becoming judgeable after
+the pull. Revert REJECTED; fix kept. 224716's 460 px left re-anchor verified no print lost
+(banners and margins intact in the post sheet; worst-line tear present in the source).
+Remaining micro-pulls assigned to FixB3b: 224218 R, 224418 top, 224427 top, 225128 L,
+225346 R, 225632 L.
