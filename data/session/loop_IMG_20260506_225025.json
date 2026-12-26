@@ -49,8 +49,8 @@
    0.919
   ],
   [
-   0.099,
-   0.88
+   0.123873,
+   0.878935
   ],
   [
    0.098,
@@ -113,6 +113,6 @@
  ],
  "pages": 1,
  "order": "readable",
- "note": "IMG_20260506_225025: readable = original rotated 90 CCW (text rotated 90 CW in image). Single physical poster sheet (folded/creased, one printed sheet), pages 1, pivot null. Underlying poster copies excluded on all sides; top sheet outer edge traced (yellow/green header top, blue body, yellow footer bottom; right edge white line; left edge at u~0.061). Dense points at top-edge slope, gutter-side bends, bottom-edge kink/step and bottom-right corner. order readable.",
+ "note": "IMG_20260506_225025: readable = original rotated 90 CCW (text rotated 90 CW in image). Single physical poster sheet (folded/creased, one printed sheet), pages 1, pivot null. Underlying poster copies excluded on all sides; top sheet outer edge traced (yellow/green header top, blue body, yellow footer bottom; right edge white line; left edge at u~0.061). Dense points at top-edge slope, gutter-side bends, bottom-edge kink/step and bottom-right corner. order readable. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point).",
  "pivot": null
 }

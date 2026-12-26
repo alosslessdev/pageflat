@@ -1,150 +1,150 @@
 {
-  "points": [
-    [
-      0.1238,
-      0.2545
-    ],
-    [
-      0.19986,
-      0.2495
-    ],
-    [
-      0.40011,
-      0.235
-    ],
-    [
-      0.477,
-      0.229
-    ],
-    [
-      0.60002,
-      0.2215
-    ],
-    [
-      0.78996,
-      0.2055
-    ],
-    [
-      0.827,
-      0.2005
-    ],
-    [
-      0.841,
-      0.285
-    ],
-    [
-      0.848,
-      0.36
-    ],
-    [
-      0.860,
-      0.44
-    ],
-    [
-      0.872,
-      0.52
-    ],
-    [
-      0.878,
-      0.60
-    ],
-    [
-      0.889,
-      0.68
-    ],
-    [
-      0.899,
-      0.76
-    ],
-    [
-      0.902,
-      0.841
-    ],
-    [
-      0.84997,
-      0.850
-    ],
-    [
-      0.76999,
-      0.864
-    ],
-    [
-      0.69005,
-      0.872
-    ],
-    [
-      0.61035,
-      0.886
-    ],
-    [
-      0.5297,
-      0.897
-    ],
-    [
-      0.52,
-      0.899
-    ],
-    [
-      0.515,
-      0.899
-    ],
-    [
-      0.48958,
-      0.903
-    ],
-    [
-      0.477,
-      0.906
-    ],
-    [
-      0.445,
-      0.910
-    ],
-    [
-      0.40978,
-      0.903
-    ],
-    [
-      0.24,
-      0.877
-    ],
-    [
-      0.128,
-      0.878
-    ],
-    [
-      0.12298,
-      0.78026
-    ],
-    [
-      0.12022,
-      0.58
-    ],
-    [
-      0.11968,
-      0.29999
-    ]
+ "points": [
+  [
+   0.1238,
+   0.2545
   ],
-  "corners": [
-    0,
-    6,
-    14,
-    27
+  [
+   0.19986,
+   0.2495
   ],
-  "pivot": {
-    "x": 0.52,
-    "y": 0.899,
-    "at": [
-      20
-    ]
-  },
-  "gradients": {
-    "top": 25.0,
-    "bottom": 18.8,
-    "left": 35.1,
-    "right": 17.7
-  },
-  "passes": 5,
-  "density_note": "four points added around the gutter x 0.477: one on the top edge and three inside the bulge of the lower margin (0.515/0.4896/0.477/0.445), which is where the lower edge's slope breaks from -0.16 to -0.25 and back to -0.06; 30 points total, the contract maximum.",
-  "note": "Upright in the photo. Readable top = image top (green MEDIO AMBIENTE header), readable bottom = image bottom (yellow footer). The lower margin BULGES at the gutter: the edge runs 0.895 @x0.61, dips through 0.907 @x0.477 and 0.911 @x0.445 before flattening to 0.937 @x0.25, so three points now sit inside that bulge and one on the top edge at the same x. Two handle groups remain stacked at the readable-bottom-left of the frame - a copy under the target whose own edge the loop cannot reach without cutting the target's newspaper. QA fix: pivot moved from loop vertex 22 (u~0.477, left of gutter) to the actual gutter fold at the bottom edge u~0.520 (new vertex 20); corners adjusted. QA: readable bottom edge (image bottom) moved off the stacked copy/table onto the target paper edge (y~0.879 at x0.13 rising to ~0.91 at the gutter bulge, ~0.886 at x0.61, ~0.842 at x0.90), removing the duplicate @DiaDiaPa/www strip and table band; readable top edge (image top) moved down onto the paper edge (y~0.254 at x0.12 to ~0.2005 corner) removing the background strip; right edge moved inward to the measured paper edge x~0.827-0.902 removing the dark table sliver; pivot at gutter apex y0.899."
+  [
+   0.40011,
+   0.235
+  ],
+  [
+   0.477,
+   0.229
+  ],
+  [
+   0.60002,
+   0.2215
+  ],
+  [
+   0.78996,
+   0.2055
+  ],
+  [
+   0.827,
+   0.2005
+  ],
+  [
+   0.841,
+   0.285
+  ],
+  [
+   0.848,
+   0.36
+  ],
+  [
+   0.86,
+   0.44
+  ],
+  [
+   0.872,
+   0.52
+  ],
+  [
+   0.878,
+   0.6
+  ],
+  [
+   0.889,
+   0.68
+  ],
+  [
+   0.899,
+   0.76
+  ],
+  [
+   0.902,
+   0.841
+  ],
+  [
+   0.84997,
+   0.85
+  ],
+  [
+   0.76999,
+   0.864
+  ],
+  [
+   0.69005,
+   0.872
+  ],
+  [
+   0.61035,
+   0.886
+  ],
+  [
+   0.5297,
+   0.897
+  ],
+  [
+   0.52,
+   0.899
+  ],
+  [
+   0.515,
+   0.899
+  ],
+  [
+   0.48958,
+   0.903
+  ],
+  [
+   0.477,
+   0.906
+  ],
+  [
+   0.445,
+   0.91
+  ],
+  [
+   0.408327,
+   0.919012
+  ],
+  [
+   0.24,
+   0.877
+  ],
+  [
+   0.128,
+   0.878
+  ],
+  [
+   0.12298,
+   0.78026
+  ],
+  [
+   0.12022,
+   0.58
+  ],
+  [
+   0.11968,
+   0.29999
+  ]
+ ],
+ "corners": [
+  0,
+  6,
+  14,
+  27
+ ],
+ "pivot": {
+  "x": 0.52,
+  "y": 0.899,
+  "at": [
+   20
+  ]
+ },
+ "gradients": {
+  "top": 25.0,
+  "bottom": 18.8,
+  "left": 35.1,
+  "right": 17.7
+ },
+ "passes": 5,
+ "density_note": "four points added around the gutter x 0.477: one on the top edge and three inside the bulge of the lower margin (0.515/0.4896/0.477/0.445), which is where the lower edge's slope breaks from -0.16 to -0.25 and back to -0.06; 30 points total, the contract maximum.",
+ "note": "Upright in the photo. Readable top = image top (green MEDIO AMBIENTE header), readable bottom = image bottom (yellow footer). The lower margin BULGES at the gutter: the edge runs 0.895 @x0.61, dips through 0.907 @x0.477 and 0.911 @x0.445 before flattening to 0.937 @x0.25, so three points now sit inside that bulge and one on the top edge at the same x. Two handle groups remain stacked at the readable-bottom-left of the frame - a copy under the target whose own edge the loop cannot reach without cutting the target's newspaper. QA fix: pivot moved from loop vertex 22 (u~0.477, left of gutter) to the actual gutter fold at the bottom edge u~0.520 (new vertex 20); corners adjusted. QA: readable bottom edge (image bottom) moved off the stacked copy/table onto the target paper edge (y~0.879 at x0.13 rising to ~0.91 at the gutter bulge, ~0.886 at x0.61, ~0.842 at x0.90), removing the duplicate @DiaDiaPa/www strip and table band; readable top edge (image top) moved down onto the paper edge (y~0.254 at x0.12 to ~0.2005 corner) removing the background strip; right edge moved inward to the measured paper edge x~0.827-0.902 removing the dark table sliver; pivot at gutter apex y0.899. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
 }

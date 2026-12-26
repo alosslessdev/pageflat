@@ -25,8 +25,8 @@
    0.5083
   ],
   [
-   0.7973,
-   0.5948
+   0.804068,
+   0.594744
   ],
   [
    0.7991,
@@ -137,5 +137,5 @@
  },
  "passes": 4,
  "density_note": "Clockwise in image space from the image's top-right corner (0); readable = image rotated 90 deg CCW. 10 pts down the image-right edge (readable top edge, through the crease at y=4545), 5 along the bottom, 13 up the image-left edge (readable bottom edge) with the step at the crease y~4560 held by 4 points (17-20), 6 along the top (readable left edge) incl. the rounded TL corner. Crease at v=0.4914.",
- "note": "225430: catalog spread, 2 pages, photographed rotated: readable is image rotated 90 deg CCW (turn the image CCW: 'Construccion/10' left page, 'Azulejos/Construccion/Mejores ofertas' right page). Gutter is horizontal in the image at y~4545 (white inner-margin band 4430-4560); the two pages' outer edges are offset by a ~40-60 px step where the crease crosses the image-left edge, apex at point 18 (1340,4590). Pivot reported at that apex on the readable bottom edge. Warp split 0.5038, sheet 3000x1671, text upright, paper only inside the frame (gutter band at u~0.50-0.516)."
+ "note": "225430: catalog spread, 2 pages, photographed rotated: readable is image rotated 90 deg CCW (turn the image CCW: 'Construccion/10' left page, 'Azulejos/Construccion/Mejores ofertas' right page). Gutter is horizontal in the image at y~4545 (white inner-margin band 4430-4560); the two pages' outer edges are offset by a ~40-60 px step where the crease crosses the image-left edge, apex at point 18 (1340,4590). Pivot reported at that apex on the readable bottom edge. Warp split 0.5038, sheet 3000x1671, text upright, paper only inside the frame (gutter band at u~0.50-0.516). | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
 }

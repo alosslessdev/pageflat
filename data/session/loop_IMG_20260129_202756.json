@@ -1,120 +1,120 @@
 {
  "points": [
   [
-   0.28289,
-   0.79992
+   0.2791,
+   0.8025
   ],
   [
-   0.29214,
-   0.73873
+   0.2907,
+   0.7385
   ],
   [
-   0.32554,
-   0.64775
+   0.3204,
+   0.6473
   ],
   [
-   0.324,
-   0.5487
+   0.3194,
+   0.5486
   ],
   [
-   0.33,
+   0.3185,
    0.514
   ],
   [
-   0.324,
-   0.50484
+   0.3179,
+   0.506
   ],
   [
-   0.312,
-   0.46099
+   0.3027,
+   0.4625
   ],
   [
-   0.29473,
-   0.39942
+   0.2896,
+   0.4
   ],
   [
-   0.28627,
-   0.33246
+   0.2809,
+   0.3329
   ],
   [
-   0.27654,
-   0.26646
+   0.2716,
+   0.2668
   ],
   [
-   0.26985,
-   0.19422
+   0.2643,
+   0.1942
   ],
   [
-   0.27468,
-   0.13215
+   0.2702,
+   0.1292
   ],
   [
-   0.36699,
-   0.11358
+   0.3664,
+   0.1115
   ],
   [
-   0.49301,
-   0.09913
+   0.4925,
+   0.0961
   ],
   [
-   0.63941,
-   0.0868
+   0.6375,
+   0.0709
   ],
   [
-   0.78775,
-   0.07957
+   0.7922,
+   0.0751
   ],
   [
-   0.79322,
-   0.17298
+   0.7961,
+   0.1729
   ],
   [
-   0.79652,
-   0.26999
+   0.8046,
+   0.2699
   ],
   [
-   0.79777,
-   0.35822
+   0.8001,
+   0.3582
   ],
   [
-   0.79578,
-   0.43843
+   0.7981,
+   0.4385
   ],
   [
-   0.79131,
-   0.48557
+   0.795,
+   0.4856
   ],
   [
-   0.79483,
-   0.5327
+   0.7974,
+   0.5326
   ],
   [
-   0.80005,
-   0.64134
+   0.8026,
+   0.6413
   ],
   [
-   0.801,
-   0.71734
+   0.8137,
+   0.7173
   ],
   [
-   0.799,
-   0.78742
+   0.8263,
+   0.7881
   ],
   [
-   0.7945,
-   0.85734
+   0.7977,
+   0.8598
   ],
   [
-   0.70589,
-   0.85658
+   0.7058,
+   0.8581
   ],
   [
-   0.54016,
-   0.84754
+   0.54,
+   0.849
   ],
   [
-   0.40575,
-   0.83082
+   0.4054,
+   0.8321
   ]
  ],
  "corners": [
@@ -133,8 +133,8 @@
  "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
  "note": "Booklet on a dark table, rotated ~90 CW (readable up = -x). The booklet's cut edges are low-contrast and micro-wavy, so a smooth side misses them; traced with a fine normal DP (3 px spacing) and then the bottom side snapped onto the booklet's own cut line (x=0.80), which removed the table band a coarse trace left inside the frame. Thin (<2 %) background rim left at the top/left frame sides. Visible gutter 0.49 matches the given fold. 5 passes. R0: densified near gutter. QA: inset all four sides (~0.003-0.004 readable) to remove the wood-table bands, deepened the top V notch at the fold apex (added a point at the fold), updated pivot loop index after insertion and re-warped; split now 0.4782.",
  "pivot": {
-  "x": 0.79131,
-  "y": 0.48557,
+  "x": 0.795,
+  "y": 0.4856,
   "at": [
    20
   ]

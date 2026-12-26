@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.7964,
-   0.817
+   0.804016,
+   0.821959
   ],
   [
    0.7056,
@@ -13,12 +13,12 @@
    0.8164
   ],
   [
-   0.4752,
-   0.8127
+   0.475161,
+   0.818755
   ],
   [
-   0.3456,
-   0.8106
+   0.345477,
+   0.815465
   ],
   [
    0.216,
@@ -124,5 +124,5 @@
  "pages": 1,
  "passes": 6,
  "density_note": "dense at four corners and along the curved/slanted photo edges; sparse on straight runs",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 1 LA IMPRENTA Parte II) on top of a stack of offset copies; copies fan out to photo right/bottom. Refined pass 5: all four edges placed on the tilted top-sheet outer paper edge, inset slightly from the shadow/bevel so no under-copy, table or background sliver is included."
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 1 LA IMPRENTA Parte II) on top of a stack of offset copies; copies fan out to photo right/bottom. Refined pass 5: all four edges placed on the tilted top-sheet outer paper edge, inset slightly from the shadow/bevel so no under-copy, table or background sliver is included. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
 }

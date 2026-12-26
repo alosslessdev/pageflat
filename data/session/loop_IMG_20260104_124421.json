@@ -2,23 +2,23 @@
  "points": [
   [
    0.8514,
-   0.8539
+   0.8545
   ],
   [
    0.7283,
-   0.8574
+   0.8591
   ],
   [
    0.4896,
-   0.8616
+   0.8672
   ],
   [
    0.2612,
-   0.8705
+   0.8736
   ],
   [
    0.1207,
-   0.8737
+   0.877
   ],
   [
    0.1141,
@@ -69,7 +69,7 @@
    0.1153
   ],
   [
-   0.9035,
+   0.905,
    0.1127
   ],
   [
@@ -81,11 +81,11 @@
    0.4325
   ],
   [
-   0.8625,
+   0.8702,
    0.5046
   ],
   [
-   0.8602,
+   0.862,
    0.6488
   ],
   [
@@ -104,5 +104,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "dense at the finger press dip on the top edge (12-14) and the bottom-left curl (3-5); sparse on the straight right edge",
- "note": "photo rotated 180deg; points are original-image fractions listed clockwise from readable top-left (= image bottom-right). Bottom edge is the rolled/lifted page edge above the pad backing band (excluded); stack edge band above top edge excluded. Verified at zoom: all edges on paper edge, warp upright with full margins."
+ "note": "photo rotated 180deg; points are original-image fractions listed clockwise from readable top-left (= image bottom-right). Bottom edge is the rolled/lifted page edge above the pad backing band (excluded); stack edge band above top edge excluded. Verified at zoom: all edges on paper edge, warp upright with full margins. [repair: point 20 sat ~54 px inside the flat white top margin; moved onto the sheet's top paper edge (readable row ~902).]"
 }

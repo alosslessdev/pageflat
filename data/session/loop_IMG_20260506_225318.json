@@ -5,15 +5,15 @@
    0.137
   ],
   [
-   0.7964,
-   0.2201
+   0.8122,
+   0.2198
   ],
   [
    0.7974,
    0.3201
   ],
   [
-   0.7994,
+   0.7899,
    0.4201
   ],
   [
@@ -124,14 +124,14 @@
   23
  ],
  "pivot": {
-  "x": 0.804,
-  "y": 0.518,
+  "x": 0.7954,
+  "y": 0.5181,
   "at": [
    5
   ]
  },
  "passes": 4,
  "density_note": "Dense points through the gutter bend on the top edge (green 'brother' page top rises from ~0.196 at the fold to ~0.185 by x=0.57); straight runs kept sparse; corners at the sheet's rounded corners; bottom/left/right tightened from the old chords to the paper edge.",
- "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bl] index into that list. Spread: left 'Indurama Inspira' (RAENCO) page | right 'brother / LONCHERTA' page; vertical gutter/fold at readable x~0.518, apex where it meets the top edge. A separate sheet (upside-down ad strip) shows above the right page and is excluded.",
+ "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bl] index into that list. Spread: left 'Indurama Inspira' (RAENCO) page | right 'brother / LONCHERTA' page; vertical gutter/fold at readable x~0.518, apex where it meets the top edge. A separate sheet (upside-down ad strip) shows above the right page and is excluded. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point).",
  "order": "readable"
 }

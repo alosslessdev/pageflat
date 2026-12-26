@@ -13,8 +13,8 @@
    0.86019
   ],
   [
-   0.65423,
-   0.86451
+   0.667915,
+   0.903114
   ],
   [
    0.49611,
@@ -140,5 +140,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "single page; sparse on bottom edge (18-23) and left edge (23-29); dense along right edge bow (8-18), top edge/corner (0-8), bottom-right corner (16-19)",
- "note": "single physical sheet (L\u00c1MINA No. 10 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: loop follows the top sheet; top edge is the subtle step line below the sticking-up copy; right edge at the top-sheet cool-surface/margin boundary (warm copy-beneath strip excluded); bottom edge inside the yellow banner bottom (grey/white stack strips beneath excluded); left edge at the top-sheet edge line (copy yellow sliver at lower left excluded); pivot null. | repaired: idx4 -> right paper edge (8301,3499), idx31 -> top paper edge (7557,1323)"
+ "note": "single physical sheet (L\u00c1MINA No. 10 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: loop follows the top sheet; top edge is the subtle step line below the sticking-up copy; right edge at the top-sheet cool-surface/margin boundary (warm copy-beneath strip excluded); bottom edge inside the yellow banner bottom (grey/white stack strips beneath excluded); left edge at the top-sheet edge line (copy yellow sliver at lower left excluded); pivot null. | repaired: idx4 -> right paper edge (8301,3499), idx31 -> top paper edge (7557,1323) | Repaired idx3: moved onto the real paper edge at readable (8352,2306) - white margin ends at the wood table edge."
 }
