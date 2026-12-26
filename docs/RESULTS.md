@@ -3206,3 +3206,8 @@ inside the paper (contract updated).
   residual ~20 px dark sliver at p1 bottom (sheet beneath) queued for the border audit.
 - 224412 final: vertex replaced by a 4-point curve; straightness p1 3.20/7.55, p2 1.09/2.35,
   sheet 0.79 px - equal or better than the user-approved reference.
+
+Content preservation of the five delivered stems (chars, ocr_text): at 1600 px 224412 showed
+-101 and 202756 -22 against the pre-wave baseline; at 3000 px both reverse (+195 and +13),
+i.e. the 1600 px deltas were noise-floor churn on small print, not content loss. Final:
+224412 1145->1340, 202756 1112->1125, 224633 1757->2097, 225339 799->1015, 122456 56->57.
