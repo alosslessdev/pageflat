@@ -181,6 +181,14 @@ Finish criterion, stated explicitly per sheet in the report: **all text lines st
 horizontal, all image blocks rectangular, paper only inside the frame, nothing cut** — plus
 the probe's median wobble on genuine text lines under ~5 px.
 
+Priority of corrections (user-confirmed 2026-12-26): straightness of page elements is
+achieved FIRST by adjusting the page edges so the foreground page is uncropped and nothing
+foreign is inside - the boundary drives the interior stretch, so a boundary that sits exactly
+on the foreground paper edge straightens text and images with it. Interior constraint curves
+are a LAST resort, only when elements remain curved after the boundary is verified correct:
+that is the measured 225048 class (a bulge 300-500 px inside the frame, between boundary and
+crease, which no boundary-only warp can reach).
+
 Two measured defect classes this loop exists to catch:
 - a boundary point placed on featureless material (blown-out bag, paper-on-paper fold): its
   position is a guess and the guess shows up as a stretch artefact in the sheet interior
