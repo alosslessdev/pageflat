@@ -3227,3 +3227,8 @@ i.e. the 1600 px deltas were noise-floor churn on small print, not content loss.
   boundary-replication pull applied, outer rows/cols sample paper colour.
 Wave complete: all nine stems delivered, audit-clean or with documented invisible-edge
 points, straightness-gated, content-preserving.
+
+Negative result (2026-12-26): a global hue+darkness border classifier over sheet outer
+16 px flags 91/101 sheets because the corpus's printed content is yellow (banners, gold
+footers, garlands) with the same hue/saturation as the wood table. Border audits need
+per-stem judgement with crops (AccD2 method), not global colour thresholds. Table void.
