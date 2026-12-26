@@ -161,3 +161,32 @@ Everything else holds: outer paper edge of the top-most complete page, density a
 local passes, acceptance judged on content. If a photograph turns out to carry two pages after all, annotate it as
 a spread with a pivot instead -- 225343 was believed single and is a spread (RAENCO page 36 and "Terrazas" page 37
 meeting at a white inner-margin band); the annotator that looked at the content was right against the earlier note.
+
+## Acceptance loop (multi-pass, added 2026-12-26)
+
+A loop is not finished when it is written; it is finished when the **rendered sheet passes
+inspection**. Every annotation therefore runs as a loop of passes until the sheet is clean
+or the turn budget is nearly gone (then write the best loop plus a note):
+
+1. warp: `TMPDIR=... python scripts/session/loop_warp.py <STEM> <loop.json> --fold 0.5 --out <dir> --mask`
+2. inspect the sheet: full view, four quadrant zooms at native resolution, and the objective
+   probe `python scripts/session/line_straightness.py <sheet>` (median wobble in px;
+   > ~5 px on genuine text lines means a line is not straight).
+3. list every defect you can see: curved or tilted text lines, non-rectangular image blocks,
+   foreign material bands, cut margins/footers/banners, glare or stretch artefacts that were
+   not in the source.
+4. edit only the loop points responsible, write the loop, go to 1.
+
+Finish criterion, stated explicitly per sheet in the report: **all text lines straight and
+horizontal, all image blocks rectangular, paper only inside the frame, nothing cut** — plus
+the probe's median wobble on genuine text lines under ~5 px.
+
+Two measured defect classes this loop exists to catch:
+- a boundary point placed on featureless material (blown-out bag, paper-on-paper fold): its
+  position is a guess and the guess shows up as a stretch artefact in the sheet interior
+  (122456's widened glare). Guides for such points: fold shadows, the underlying page's edge,
+  extrapolation of the adjacent straight edge segments to their intersection (margin width is
+  constant per sheet). If a point cannot be located confidently after two passes, revert the
+  loop to the last version that rendered clean and say so.
+- a loop snapped to the printed-area boundary where the paper margin is hidden under blown-out
+  material: extrapolate, do not snap (224412 class).
