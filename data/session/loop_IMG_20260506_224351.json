@@ -61,56 +61,56 @@
    0.0779
   ],
   [
-   0.80374,
+   0.79942,
    0.08782
   ],
   [
-   0.8037,
-   0.26005
+   0.79938,
+   0.26012
   ],
   [
-   0.8121,
-   0.37008
+   0.80778,
+   0.37023
   ],
   [
-   0.8121,
-   0.39992
+   0.80778,
+   0.39978
   ],
   [
-   0.80763,
-   0.44972
+   0.80336,
+   0.44922
   ],
   [
-   0.79362,
-   0.48977
+   0.78933,
+   0.48936
   ],
   [
-   0.7974,
-   0.51009
+   0.79309,
+   0.51025
   ],
   [
-   0.7983,
-   0.55992
+   0.79398,
+   0.55978
   ],
   [
-   0.7901,
-   0.6399
+   0.78579,
+   0.63973
   ],
   [
-   0.7899,
-   0.67991
+   0.78558,
+   0.67976
   ],
   [
-   0.7815,
-   0.77991
+   0.77718,
+   0.77976
   ],
   [
-   0.7775,
-   0.87992
+   0.77318,
+   0.87981
   ],
   [
-   0.77703,
-   0.8821
+   0.77277,
+   0.88158
   ],
   [
    0.50003,
@@ -129,7 +129,7 @@
  ],
  "pages": 2,
  "order": "readable",
- "note": "IMG_20260506_224351: readable = original rotated 90 CW (text rotated 90 CCW in image). Spread, 2 pages, gutter vertical in readable at u~0.51; pivot is top-edge fold apex. Underlying copy visible left and right is excluded; top page edges traced (its own green left border, red right border). Dense points at top edge bends, gutter apex, bottom gutter V, left-edge lean, rounded corners. order readable.",
+ "note": "IMG_20260506_224351: readable = original rotated 90 CW (text rotated 90 CCW in image). Spread, 2 pages, gutter vertical in readable at u~0.51; pivot is top-edge fold apex. Underlying copy visible left and right is excluded; top page edges traced (its own green left border, red right border). Dense points at top edge bends, gutter apex, bottom gutter V, left-edge lean, rounded corners. order readable. FixB4 border pull (src px): bottom=30.",
  "pivot": {
   "x": 0.14178,
   "y": 0.48607,

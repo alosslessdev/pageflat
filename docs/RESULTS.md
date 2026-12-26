@@ -3258,3 +3258,10 @@ the poster edge (u_readable 0.2250-0.0093v +10 px) cleared them and the grey sta
 and was moved to the poster edge with the BL clip corner trimmed. Residuals: shadowed edge
 bands on 224643 right band6, 225112 bottom, 225128 left/right (slightly darker than paper,
 no print cut). No full-bleed exceptions taken.
+
+FixB4 delivered its 9 stems: pulls 10-15 px on shallow bands and 135-370 px where loops ran
+outside the foreground page onto under-copy stacks (225346, 225350); weak 0 on all 9;
+225339 wobble 54.15->5.77 px (garland line artifact resolved by the top/right pulls);
+224351 re-rendered then only its bottom pulled (top/left/right are DIA A DIA full-bleed
+printed frames = content). Exceptions: 225252 bottom red full-bleed footer.
+Open flag: 225624 wobble median 4.07->20.27 px (2 lines judged) - under investigation.

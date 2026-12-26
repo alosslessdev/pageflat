@@ -1,92 +1,92 @@
 {
  "points": [
   [
-   0.82,
-   0.158
+   0.81784,
+   0.15804
   ],
   [
-   0.822,
-   0.22
+   0.81984,
+   0.22003
   ],
   [
-   0.824,
-   0.32
+   0.82184,
+   0.32004
   ],
   [
-   0.829,
-   0.42
+   0.82684,
+   0.42007
   ],
   [
-   0.834,
-   0.5
+   0.83184,
+   0.50008
   ],
   [
-   0.838,
-   0.55
+   0.83585,
+   0.54988
   ],
   [
-   0.8286,
-   0.5558
+   0.82692,
+   0.55478
   ],
   [
-   0.82834,
-   0.55904
+   0.82646,
+   0.55984
   ],
   [
-   0.84173,
-   0.5731
+   0.83975,
+   0.57374
   ],
   [
-   0.84893,
-   0.59472
+   0.84679,
+   0.59493
   ],
   [
-   0.85196,
-   0.63257
-  ],
-  [
-   0.84965,
-   0.68123
-  ],
-  [
-   0.84663,
-   0.73529
+   0.8498,
+   0.63258
   ],
   [
    0.84749,
-   0.78936
+   0.68117
   ],
   [
-   0.85095,
-   0.84343
+   0.84447,
+   0.73527
   ],
   [
-   0.85426,
-   0.89749
+   0.84533,
+   0.78941
   ],
   [
-   0.85829,
-   0.94615
+   0.84879,
+   0.84351
   ],
   [
-   0.85527,
-   0.95458
+   0.8521,
+   0.89758
   ],
   [
-   0.75518,
-   0.95804
+   0.85613,
+   0.94617
   ],
   [
-   0.61118,
-   0.96302
+   0.85308,
+   0.95254
   ],
   [
-   0.39516,
-   0.96972
+   0.75508,
+   0.95642
   ],
   [
-   0.25115,
-   0.97372
+   0.61109,
+   0.9614
+  ],
+  [
+   0.39507,
+   0.9681
+  ],
+  [
+   0.25107,
+   0.9721
   ],
   [
    0.251,
@@ -154,5 +154,5 @@
  },
  "passes": 4,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled/torn edge at the bottom and the page corners; sparse along the straight slanted top, left and bottom runs",
- "note": "Pivot (index 6) sat on the blown-out plastic bag ~180px outward of the paper: the left page's top edge ends on the cream paper at readable (5086,1125) and the right page's top edge only starts at its rounded corner readable (5375,935); the bag/mat fills the gap, so the two top edges do not meet at the bag. Moved pivot onto the paper apex where the left page's top edge meets the fold/right page edge at readable (5140,1190) = orig frac (0.8286, 0.5558).  Segment re-trace: right page top edge re-traced from the pivot along the visible pine-garland top margin (garland top minus ~12 px) to the foreground page top-right corner (readable 8828,1005); readable RIGHT edge moved onto the foreground page own right edge line (readable x 8860 at ry 1700 -> 9005 at ry 5200), away from the sheet beneath.  AccB2 verified: kept the 10-point foreground top-edge trace (fold dip then pine-garland margin top) and the right-edge re-trace onto the foreground page own right edge (u 0.958-0.974); removed duplicate straight-segment points; re-warped and inspected."
+ "note": "Pivot (index 6) sat on the blown-out plastic bag ~180px outward of the paper: the left page's top edge ends on the cream paper at readable (5086,1125) and the right page's top edge only starts at its rounded corner readable (5375,935); the bag/mat fills the gap, so the two top edges do not meet at the bag. Moved pivot onto the paper apex where the left page's top edge meets the fold/right page edge at readable (5140,1190) = orig frac (0.8286, 0.5558).  Segment re-trace: right page top edge re-traced from the pivot along the visible pine-garland top margin (garland top minus ~12 px) to the foreground page top-right corner (readable 8828,1005); readable RIGHT edge moved onto the foreground page own right edge line (readable x 8860 at ry 1700 -> 9005 at ry 5200), away from the sheet beneath.  AccB2 verified: kept the 10-point foreground top-edge trace (fold dip then pine-garland margin top) and the right-edge re-trace onto the foreground page own right edge (u 0.958-0.974); removed duplicate straight-segment points; re-warped and inspected. FixB4 border pull (src px): top=15, right=15."
 }

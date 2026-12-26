@@ -1,47 +1,47 @@
 {
  "points": [
   [
-   0.7849,
-   0.126
+   0.78267,
+   0.12765
   ],
   [
-   0.7874,
-   0.2379
+   0.78524,
+   0.23793
   ],
   [
-   0.7899,
-   0.3568
+   0.78774,
+   0.35683
   ],
   [
-   0.7923,
-   0.465
+   0.79014,
+   0.46503
   ],
   [
-   0.7935,
-   0.515
+   0.79134,
+   0.51509
   ],
   [
-   0.7971,
-   0.5331
+   0.79507,
+   0.53366
   ],
   [
-   0.8101,
-   0.5488
+   0.80815,
+   0.5495
   ],
   [
-   0.8213,
-   0.5709
+   0.81926,
+   0.57143
   ],
   [
-   0.8288,
-   0.5893
+   0.82664,
+   0.58937
   ],
   [
-   0.8302,
-   0.7353
+   0.82804,
+   0.73531
   ],
   [
-   0.8306,
+   0.82844,
    0.9067
   ],
   [
@@ -101,24 +101,24 @@
    0.2163
   ],
   [
-   0.1984,
-   0.133
+   0.19853,
+   0.13462
   ],
   [
-   0.3168,
-   0.1276
+   0.31687,
+   0.12922
   ],
   [
-   0.4608,
-   0.1262
+   0.46081,
+   0.12782
   ],
   [
-   0.5904,
-   0.1266
+   0.59042,
+   0.12822
   ],
   [
-   0.72,
-   0.1244
+   0.72001,
+   0.12602
   ]
  ],
  "corners": [
@@ -136,6 +136,6 @@
  },
  "passes": 5,
  "density_note": "Top edge: sparse on the left page's straight run, then points either side of the gutter where the right page's top steps up (~0.213 -> ~0.175); bottom edge densified at the gutter step (left ~0.79, right ~0.785 -> 0.772); corners kept on the rounded paper corners.",
- "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bg] index into that list. Spread: left RAENCO/RALI bicycles page | right 'VENTANAS / PERSIANAS' page; gutter at readable x~0.50 with the top-edge apex on the photo right side. QA re-trace: readable right (photo bottom) moved inward ~150-330px from the under-copy strip to the top sheet edge; readable bottom (photo left) moved onto the paper edge (was ~40-70px outside in black); readable left (photo top) re-traced to the sloped paper edge (loop was outside in black on the left half and inside the margin on the right half); readable top (photo right) placed on the paper edge and fold step.",
+ "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bg] index into that list. Spread: left RAENCO/RALI bicycles page | right 'VENTANAS / PERSIANAS' page; gutter at readable x~0.50 with the top-edge apex on the photo right side. QA re-trace: readable right (photo bottom) moved inward ~150-330px from the under-copy strip to the top sheet edge; readable bottom (photo left) moved onto the paper edge (was ~40-70px outside in black); readable left (photo top) re-traced to the sloped paper edge (loop was outside in black on the left half and inside the margin on the right half); readable top (photo right) placed on the paper edge and fold step. FixB4 border pull (src px): top=15, left=15.",
  "order": "readable"
 }

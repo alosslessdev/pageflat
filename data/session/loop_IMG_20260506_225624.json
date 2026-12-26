@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.849,
-   0.067
+   0.84888,
+   0.06862
   ],
   [
    0.852,
@@ -105,20 +105,20 @@
    0.11
   ],
   [
-   0.181,
-   0.094
+   0.18117,
+   0.09562
   ],
   [
-   0.28,
-   0.088
+   0.28016,
+   0.08962
   ],
   [
-   0.45,
-   0.079
+   0.45013,
+   0.08062
   ],
   [
-   0.8,
-   0.065
+   0.80009,
+   0.06662
   ]
  ],
  "corners": [
@@ -137,5 +137,5 @@
  },
  "pages": 2,
  "passes": 4,
- "note": "spread; readable = photo rotated 90 CCW; pass 4 tightened corners"
+ "note": "spread; readable = photo rotated 90 CCW; pass 4 tightened corners FixB4 border pull (src px): left=15."
 }

@@ -1,68 +1,68 @@
 {
  "points": [
   [
-   0.84533,
-   0.0958
+   0.84315,
+   0.09743
   ],
   [
-   0.84605,
+   0.84389,
    0.21583
   ],
   [
-   0.84605,
-   0.33542
+   0.84389,
+   0.33543
   ],
   [
-   0.84749,
-   0.45513
+   0.84533,
+   0.45514
   ],
   [
-   0.84717,
-   0.51147
+   0.84501,
+   0.51148
   ],
   [
-   0.84865,
-   0.57472
+   0.84649,
+   0.57473
   ],
   [
-   0.84893,
+   0.84677,
    0.69431
   ],
   [
-   0.84793,
-   0.81391
+   0.84577,
+   0.8139
   ],
   [
-   0.84605,
-   0.93372
+   0.84385,
+   0.9324
   ],
   [
-   0.76911,
-   0.93491
+   0.76908,
+   0.93361
   ],
   [
-   0.67813,
-   0.93578
+   0.67811,
+   0.93448
   ],
   [
-   0.58715,
-   0.93651
+   0.58717,
+   0.93521
   ],
   [
-   0.49611,
-   0.93436
+   0.49615,
+   0.93306
   ],
   [
-   0.40524,
-   0.9335
+   0.40526,
+   0.9322
   ],
   [
-   0.31423,
-   0.93317
+   0.31416,
+   0.93187
   ],
   [
-   0.22314,
-   0.93876
+   0.223,
+   0.93747
   ],
   [
    0.22243,
@@ -89,32 +89,32 @@
    0.21816
   ],
   [
-   0.22477,
-   0.09657
+   0.22483,
+   0.09819
   ],
   [
-   0.31291,
-   0.0946
+   0.31294,
+   0.09622
   ],
   [
    0.40111,
-   0.09462
+   0.09624
   ],
   [
    0.48931,
-   0.09472
+   0.09634
   ],
   [
-   0.5775,
-   0.09488
+   0.57749,
+   0.0965
   ],
   [
    0.6657,
-   0.09505
+   0.09667
   ],
   [
-   0.75389,
-   0.09518
+   0.75388,
+   0.0968
   ]
  ],
  "corners": [
@@ -130,7 +130,7 @@
   "right": 59.0
  },
  "passes": 9,
- "note": "90-degree CCW readable orientation. Three sides on crisp paper edges (image left/top/bottom). Readable top (image right edge) is white paper against the light wood table: a ~100 px soft ramp, gradient median ~8 at every offset searched, so it cannot reach 15. Loop otherwise follows the paper edge including the slight curl at the bottom corners.",
+ "note": "90-degree CCW readable orientation. Three sides on crisp paper edges (image left/top/bottom). Readable top (image right edge) is white paper against the light wood table: a ~100 px soft ramp, gradient median ~8 at every offset searched, so it cannot reach 15. Loop otherwise follows the paper edge including the slight curl at the bottom corners. FixB4 border pull (src px): top=15, left=15, right=12.",
  "pivot": {
   "x": 0.84717,
   "y": 0.51147,
