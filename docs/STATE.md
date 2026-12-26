@@ -31,6 +31,17 @@ Method: pull only affected border segments inward until outer 16px sample paper;
 for full-bleed print (never crop); re-warp --mask into work/loop_out; batch loops_FixB*.json.
 Audit: work/border_audit.md (38 stems/62 borders; hue-only classifier VOID, see RESULTS).
 
+## Border fix wave: COMPLETE on disk (2026-12-26)
+Audit (AccD2): 38 stems/62 borders with 8-16px foreign/replicated bands; 61 clean; 224351
+stale->re-rendered. FixB1-4 fixed all 39 owned stems (mirrors==batches, sheets fresh,
+weak 0 except documented invisible-edge points 224716 idx0 / 224412 curve pt / 122456 fold
+11.0). Exceptions with evidence (print reaches paper edge, NOT pulled): 224210 L+R, 224218 R,
+224418 top, 224427 top, 225252 bottom. Deep pulls: 225346/225350 (135-370px under-copy),
+224716 left (~400px under-copy fan), 224602 left (~300px, audit-missed). 225624 20.27px
+wobble = detector artifact (garland band + display lettering), eye-verified straight.
+Content: acceptance wave 10606->11759 chars; 224412 at 3000px 1145->1340.
+IN FLIGHT: FixB1 + FixB2 cross second-opinions (read-only) -> work/second_opinion_fixwave.md.
+
 ## After the wave
 1. wave_check.py over all nine stems (verified parsing).
 2. rebuild_deliverable.sh (assemble --warp-stale -> ocr_stage -> make_pdfs).
