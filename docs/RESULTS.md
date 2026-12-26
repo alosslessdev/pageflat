@@ -3125,3 +3125,37 @@ a blind independent trace; the other three were traced from the agent's own meas
 
 Cost: 2h53m (193 requests) for the first two pages on M3.1; the second agent ran 2h32m on M3.1, hit the token
 plan limit, then continued on the deepseek fallback after the `:high` effort fix.
+
+## Loop points that sat off the paper edge, and the repair round
+
+A user review of one delivered sheet (`IMG_20260506_225339`) found an uncropped grey band above the gutter.
+Diagnosis: the loop's pivot sat on a **blown-out plastic bag** (pixel BGR 255,255,255) about 200 px above the
+real paper edge (cream, BGR ~209,204,205), so the loop jumped 180 px outward there and dragged the bag into
+the frame.
+
+That made it a checkable defect class. A loop point must sit on the sheet's boundary, so a strong image edge
+must be near it. `scripts/session/check_loop_edges.py` takes, for each point, the strongest gradient within
++-40 px along its local perpendicular.
+
+| audit | stems with a point off an edge |
+|---|---|
+| before the repair | **35** of 100 |
+| after the repair | **2** (accepted as low-contrast: paper-on-paper edge, over-exposed corner) |
+
+Of the 35, 13 had a point on blown-out plastic. Repair agents (FixEdges1-4) moved 33 loops' suspect points onto
+the visible paper edge — 0 weak points each, weakest gradient 12.2-33.6 against a threshold of 12 — and
+re-warped each sheet. 225339 was the reference: its pivot moved from `[0.864, 0.554]` to `[0.8286, 0.5558]`
+(readable (5123,944) -> (5140,1190)), the grey band above the gutter is gone and the sheet is clean paper.
+
+Several sheets revealed defects the gradient audit could not see, and the agents fixed them in the same pass:
+224522 carried a green band of the magazine lying under the flyer; 225346 dragged a strip of wooden table from
+its right-side points; 202756's loop was uniformly inset 20-200 px inside the booklet; 122456 had a blue/dark
+band down its left border from an underlying crossword page.
+
+Caveat recorded by the agents: on 224412, 224625, 224633, 224649, 224658, 224716 the true paper edge is locally
+hidden under a blown-out plastic bag (no contrast, hence gradient 0), so the moved points sit on the nearest
+visible paper edge rather than the exact corner; the sheets' corner shapes are unchanged.
+
+The deliverable was rebuilt from the repaired loops: `assemble_pages.py --warp-stale` (100 stems, 151 flat
+pages), `ocr_stage.py` (151 pages; one CUDA OOM because the idle Qwen4 server held 4.8 GiB — the server was
+stopped and the page re-run), `make_pdfs.py` (11 PDFs, 151 pages).
