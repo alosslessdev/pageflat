@@ -3211,3 +3211,10 @@ Content preservation of the five delivered stems (chars, ocr_text): at 1600 px 2
 -101 and 202756 -22 against the pre-wave baseline; at 3000 px both reverse (+195 and +13),
 i.e. the 1600 px deltas were noise-floor churn on small print, not content loss. Final:
 224412 1145->1340, 202756 1112->1125, 224633 1757->2097, 225339 799->1015, 122456 56->57.
+
+- 224649/224658/224716: AccC2 - hidden-margin extrapolations onto the paper's own outer
+  edge (fits and intersections recorded in the report; margins cross-checked against the
+  opposite edge), then trimmed a few px inside the edge shadow per the boundary-replication
+  rule. Straightness medians 2.28/2.44/2.45 px (19/12/11 lines). 224716 keeps one zero-
+  gradient point on the extrapolated hidden edge and a 10.2 px worst line at the physically
+  folded top-right corner (interior crease, 225048 class, not a boundary error).

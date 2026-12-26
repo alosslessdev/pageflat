@@ -1,136 +1,135 @@
 {
  "points": [
   [
-   0.808,
-   0.8942
+   0.7732,
+   0.8908
   ],
   [
-   0.7,
-   0.886
+   0.71,
+   0.8886
+  ],
+  [
+   0.63,
+   0.8854
   ],
   [
    0.55,
-   0.883
+   0.8826
   ],
   [
-   0.4,
-   0.884
+   0.47,
+   0.8836
   ],
   [
-   0.25,
-   0.885
+   0.39,
+   0.8848
+  ],
+  [
+   0.31,
+   0.8858
+  ],
+  [
+   0.23,
+   0.886
   ],
   [
    0.15,
-   0.885
-  ],
-  [
-   0.113,
-   0.885
-  ],
-  [
-   0.11,
-   0.78
-  ],
-  [
-   0.11,
-   0.65
-  ],
-  [
-   0.113,
-   0.5
+   0.886
   ],
   [
    0.112,
-   0.38
+   0.886
   ],
   [
-   0.116,
-   0.3
+   0.113,
+   0.75
   ],
   [
-   0.12,
-   0.25
-  ],
-  [
-   0.12,
-   0.196
-  ],
-  [
-   0.22,
-   0.196
-  ],
-  [
-   0.35,
-   0.199
-  ],
-  [
-   0.5,
-   0.204
-  ],
-  [
-   0.65,
-   0.217
-  ],
-  [
-   0.776,
-   0.231
-  ],
-  [
-   0.781,
-   0.229
-  ],
-  [
-   0.781,
-   0.252
-  ],
-  [
-   0.797,
-   0.259
-  ],
-  [
-   0.813,
-   0.264
-  ],
-  [
-   0.827,
-   0.27
-  ],
-  [
-   0.836,
-   0.28
-  ],
-  [
-   0.828,
-   0.32
-  ],
-  [
-   0.812,
-   0.4
-  ],
-  [
-   0.804,
-   0.5
-  ],
-  [
-   0.802,
+   0.1145,
    0.65
   ],
   [
-   0.806,
-   0.8
+   0.1156,
+   0.55
+  ],
+  [
+   0.1169,
+   0.45
+  ],
+  [
+   0.1192,
+   0.28
+  ],
+  [
+   0.12,
+   0.17
+  ],
+  [
+   0.2,
+   0.1778
+  ],
+  [
+   0.3,
+   0.1877
+  ],
+  [
+   0.4,
+   0.1977
+  ],
+  [
+   0.5,
+   0.2076
+  ],
+  [
+   0.6,
+   0.2175
+  ],
+  [
+   0.7,
+   0.2274
+  ],
+  [
+   0.78,
+   0.2355
+  ],
+  [
+   0.8423,
+   0.2414
+  ],
+  [
+   0.8385,
+   0.28
+  ],
+  [
+   0.8303,
+   0.36
+  ],
+  [
+   0.818,
+   0.48
+  ],
+  [
+   0.808,
+   0.58
+  ],
+  [
+   0.7988,
+   0.68
+  ],
+  [
+   0.7875,
+   0.78
   ]
  ],
  "corners": [
   0,
-  6,
-  13,
-  19
+  9,
+  15,
+  23
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
- "density_note": "readable = photo rotated 180deg. Dense at bottom-right corner and bottom edge (12-19), left edge lower bow (19-22); sparse on straight top edge and right edge",
- "note": "single poster (LAMINA No. 9 LA PUBLICIDAD Parte II, DIA DIA) lying on top of a fanned stack of other lamina sheets; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack sheets peeking left, right (stepped copy edges u~0.89-0.93), and at bottom-right below the poster bottom margin are excluded. Top edge ~0.111-0.114; right edge ~0.880-0.890; bottom edge slopes 0.778 at left to 0.804 at right; left edge bows from 0.192 at top to 0.164 at bottom-left. No gutter/spread (single page, one sheet on top of stack).  QA: readable top-left corner sat in the blown-out plastic bag above the real top edge; moved onto the visible paper top edge at readable (1332,977)."
+ "passes": 2,
+ "note": "single poster (LAMINA No. 9 LA PUBLICIDAD Parte II) on a fanned stack of copies; readable = photo rotated 180deg; points are fractions of ORIGINAL image, clockwise from readable TL. Pass2 (hidden-margin class repair): the left paper edge was hidden under the blown-out bag and the previous loop mixed a bag/stack sliver (upper) with margin (middle) and cut the poster's own yellow bottom-left banner corner; right edge verified on the stack-copy boundary, bottom edge was ~0.01-0.03 inside the paper on the right. EXTRAPOLATION GEOMETRY: (1) LEFT edge fitted to the visible straight left edge of the poster's own yellow bottom banner, v 0.64-0.72 (u 0.1698->0.1616, du/dv=-0.1025); extrapolated up, intersected with the visible top-edge line near the TL (u 0.19-0.45, v=0.1054+0.0365(u-0.19)) -> TL=(0.2241,0.1067); the same left line \u2229 bottom edge line -> BL=(0.1572,0.7620). (2) BOTTOM = poster margin edge above stack strip, visible straight u 0.20-0.86 (v 0.766->0.830, v=0.766+0.099(u-0.20)); BR = bottom \u2229 right edge (stack-copy boundary, unchanged) -> (0.8809,0.8337). TOP = wood/paper edge visible u 0.29-0.89 (bow 0.109->0.1149->0.1115), bag-hidden left of 0.29 extrapolated. RIGHT = boundary vs the stack copies' margins (0.887-0.880), retains the poster's full beige right margin. Frame trimmed ~0.0025 inside the top/bottom edge shadow."
 }

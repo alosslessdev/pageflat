@@ -1,136 +1,135 @@
 {
  "points": [
   [
-   0.7563,
-   0.9
+   0.814,
+   0.8985
   ],
   [
-   0.71184,
-   0.89825
+   0.7,
+   0.8972
   ],
   [
-   0.63983,
-   0.89825
+   0.57,
+   0.8954
   ],
   [
-   0.56783,
-   0.89846
+   0.43,
+   0.9013
   ],
   [
-   0.49582,
-   0.90106
+   0.3,
+   0.9058
   ],
   [
-   0.42382,
-   0.90365
+   0.18,
+   0.9093
   ],
   [
-   0.35181,
-   0.90647
+   0.15,
+   0.9116
   ],
   [
-   0.27981,
-   0.90906
+   0.143,
+   0.9095
   ],
   [
-   0.20781,
-   0.908
+   0.142,
+   0.893
   ],
   [
-   0.1646,
-   0.909
+   0.128,
+   0.8915
   ],
   [
-   0.1495,
-   0.912
+   0.117,
+   0.8795
   ],
   [
-   0.1453,
-   0.911
+   0.1125,
+   0.8635
   ],
   [
-   0.1448,
-   0.891
+   0.114,
+   0.75
   ],
   [
-   0.1275,
-   0.89
+   0.123,
+   0.6
   ],
   [
-   0.1299,
-   0.82688
+   0.133,
+   0.44
   ],
   [
-   0.13494,
-   0.72956
+   0.142,
+   0.28
   ],
   [
-   0.14055,
-   0.62143
+   0.146,
+   0.201
   ],
   [
-   0.14617,
-   0.5133
+   0.25,
+   0.2083
   ],
   [
-   0.15193,
-   0.39436
+   0.4,
+   0.219
   ],
   [
-   0.15783,
-   0.30785
+   0.55,
+   0.23
   ],
   [
-   0.16115,
-   0.22567
+   0.7,
+   0.2408
   ],
   [
-   0.22221,
-   0.22891
+   0.8,
+   0.248
   ],
   [
-   0.35181,
-   0.23486
+   0.848,
+   0.255
   ],
   [
-   0.49582,
-   0.24189
+   0.845,
+   0.3
   ],
   [
-   0.63983,
-   0.2473
+   0.841,
+   0.38
   ],
   [
-   0.76944,
-   0.25216
+   0.836,
+   0.48
   ],
   [
-   0.77736,
-   0.2527
+   0.828,
+   0.56
   ],
   [
-   0.7716,
-   0.39436
+   0.822,
+   0.68
   ],
   [
-   0.76368,
-   0.56737
+   0.819,
+   0.76
   ],
   [
-   0.75864,
-   0.72956
+   0.8155,
+   0.86
   ]
  ],
  "corners": [
   0,
-  13,
-  20,
-  26
+  11,
+  16,
+  22
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
- "density_note": "single page; sparse on right edge (13-20) and bottom edge (20-26); dense on top edge (0-13) through curled/folded top-right corner and left edge upper/mid (26-29)",
- "note": "single physical sheet (L\u00c1MINA No. 12 newspaper pull-out page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Top-right corner is folded/curled inward: loop follows fold line and excludes the dark table notch; sheets of the stack beneath (yellow/white edges at left/right/bottom) excluded; bottom edge placed at lavender/beige boundary to avoid stack slivers.  QA: readable top-left corner sat in the flat blown-out bag above the real top edge; moved onto the paper top edge at readable (1691,924)."
+ "passes": 2,
+ "note": "single physical sheet (LAMINA No. 12 newspaper pull-out, 1 page); readable = photo rotated 180deg; photo is upside-down in the ORIGINAL frame, points are fractions of ORIGINAL image, clockwise from readable TL (= orig bottom-right). Pass2 (hidden-margin class repair): previous loop followed the printed-area boundary on left/right/bottom and lost the beige margin band. Re-placed on the paper's own edge, then trimmed ~0.0025-0.004 inside the edge-shadow so the frame contains clean paper only. EXTRAPOLATION GEOMETRY: (1) LEFT edge hidden under the blown-out bag above v~0.61; visible straight segment = the poster's own yellow bottom-banner left edge at v 0.62-0.72 (u 0.1586->0.1535, du/dv=-0.051); extrapolated up and intersected with the visible top-edge line (fit u 0.25-0.43, v=0.0998+0.0113(u-0.25)) -> TL=(0.1863,0.0990); the same line \u2229 bottom edge line -> BL=(0.1515,0.7520). (2) RIGHT edge = shadow gap vs the stack copies, visible straight v 0.18-0.78 (u 0.889->0.859), moved 0.0035 inward; TR from the curled top-right step (fold edge at u~0.857, flap top v~0.107) -> TR=(0.8875,0.1365); BR = right line \u2229 bottom -> (0.8540,0.7990). TOP = paper/wood edge (u 0.25-0.85, bow 0.100->0.102->0.086), hidden under bag left of 0.25, extrapolated. BOTTOM = poster margin above stack strip: v=0.7485+0.0723(u-0.152). Dense points at the curled top-right step and corners."
 }
