@@ -3265,3 +3265,10 @@ outside the foreground page onto under-copy stacks (225346, 225350); weak 0 on a
 224351 re-rendered then only its bottom pulled (top/left/right are DIA A DIA full-bleed
 printed frames = content). Exceptions: 225252 bottom red full-bleed footer.
 Open flag: 225624 wobble median 4.07->20.27 px (2 lines judged) - under investigation.
+
+225624 flag closed: eye check of the sheet shows all text lines straight; the probe's two
+judged components are the wavy printed pine-garland top band and the Mejores ofertas display
+lettering (graphics, not text). All four borders are the page's own full-bleed printed bands.
+No regression; detector artifact.
+Fix wave complete on disk: 39/39 mirrors == batches, sheets fresh, weak 0 except the three
+documented invisible-edge points (224716 idx0, 224412 curve point, 122456 fold point 11.0).
