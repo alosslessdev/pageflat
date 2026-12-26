@@ -3243,3 +3243,10 @@ full-bleed print; weak 0->0; straightness held or improved (e.g. 124522 5.30->4.
 124434 7.95->7.14); mirrors=batch verified 10/10. Residuals documented: full-bleed gold
 trim (122443), fingertips at bottom edge (124434/124452/124522), print-to-edge sides
 (122504/122507/122517/122522/122528).
+
+FixB2 delivered its 10 stems: 8 border pulls (4-8 px) onto paper, outer 16 px now paper;
+weak 0->0 everywhere; straightness held (sub-pixel deltas). Five exception borders NOT
+pulled with evidence that printed borders reach the paper edge (224210 left green and right
+red, 224218 right red, 224418 top, 224427 top green/red) - pulling would crop print.
+224210 BL corner keeps a small residual: pre-existing corner point sits ~100 px outside the
+rounded paper corner in shadow; left for a corner-level fix, not a pull.
