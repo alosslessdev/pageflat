@@ -3167,3 +3167,15 @@ text lines, rectangular product blocks, printed green sidebars with 56/55 tabs i
 gutter split at pivot u=0.5268, single remap of the pristine source. Copied to
 work/annotation_examples/06_reference_perfect_* as the acceptance-loop target quality.
 The loop is frozen: no further edits (AccB instructed to inspect only).
+
+## Measurement bug withdrawn (2026-12-26)
+
+Two ad-hoc comparison scripts called `len(ocr_text(im))`; `ocr_text` returns a
+(text, confidence, words) tuple, so every sheet scored "3 chars". Affected and void:
+the 122456 pre/post "3 vs 3" verdict and the first nine-stem "baseline" (all 3).
+Re-run correctly: 122456 pre vs post is 56 vs 56 chars (8 words each) - OCR genuinely
+cannot adjudicate that glossy page; the sharpness probe (post 54.9 vs pre 47.8 Laplacian
+variance on the text column) remains the only objective discriminator there.
+Correct pre-wave baseline saved at work/wave_ocr_before.json (chars per stem at
+max_side 1600): 202756 1090, 224412 312, 224625 1673, 224633 1757, 224649 1786,
+224658 1355, 224716 1778, 225339 799, 122456 56.
