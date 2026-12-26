@@ -3159,3 +3159,11 @@ visible paper edge rather than the exact corner; the sheets' corner shapes are u
 The deliverable was rebuilt from the repaired loops: `assemble_pages.py --warp-stale` (100 stems, 151 flat
 pages), `ocr_stage.py` (151 pages; one CUDA OOM because the idle Qwen4 server held 4.8 GiB — the server was
 stopped and the page re-run), `make_pdfs.py` (11 PDFs, 151 pages).
+
+## 224412 closed as the reference (2026-12-26)
+
+User judged the last-attempt sheet for IMG_20260506_224412 perfect: upright spread, straight
+text lines, rectangular product blocks, printed green sidebars with 56/55 tabs intact, clean
+gutter split at pivot u=0.5268, single remap of the pristine source. Copied to
+work/annotation_examples/06_reference_perfect_* as the acceptance-loop target quality.
+The loop is frozen: no further edits (AccB instructed to inspect only).
