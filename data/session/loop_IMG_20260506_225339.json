@@ -29,48 +29,64 @@
    0.5558
   ],
   [
-   0.865,
-   0.65
+   0.82834,
+   0.55904
   ],
   [
-   0.865,
-   0.78
+   0.84173,
+   0.5731
   ],
   [
-   0.865,
-   0.9
+   0.84893,
+   0.59472
   ],
   [
-   0.864,
-   0.978
+   0.85196,
+   0.63257
   ],
   [
-   0.78,
-   0.979
+   0.84965,
+   0.68123
   ],
   [
-   0.7,
-   0.98
+   0.84663,
+   0.73529
   ],
   [
-   0.6,
-   0.982
+   0.84749,
+   0.78936
   ],
   [
-   0.5,
-   0.985
+   0.85095,
+   0.84343
   ],
   [
-   0.4,
-   0.99
+   0.85426,
+   0.89749
   ],
   [
-   0.3,
-   0.993
+   0.85829,
+   0.94615
   ],
   [
-   0.252,
-   0.993
+   0.85527,
+   0.95458
+  ],
+  [
+   0.75518,
+   0.95804
+  ],
+  [
+   0.61118,
+   0.96302
+  ],
+  [
+   0.39516,
+   0.96972
+  ],
+  [
+   0.25115,
+   0.97372
   ],
   [
    0.251,
@@ -123,9 +139,9 @@
  ],
  "corners": [
   0,
-  10,
   17,
-  26
+  21,
+  30
  ],
  "order": "readable",
  "pages": 2,
@@ -138,5 +154,5 @@
  },
  "passes": 4,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled/torn edge at the bottom and the page corners; sparse along the straight slanted top, left and bottom runs",
- "note": "Pivot (index 6) sat on the blown-out plastic bag ~180px outward of the paper: the left page's top edge ends on the cream paper at readable (5086,1125) and the right page's top edge only starts at its rounded corner readable (5375,935); the bag/mat fills the gap, so the two top edges do not meet at the bag. Moved pivot onto the paper apex where the left page's top edge meets the fold/right page edge at readable (5140,1190) = orig frac (0.8286, 0.5558)."
+ "note": "Pivot (index 6) sat on the blown-out plastic bag ~180px outward of the paper: the left page's top edge ends on the cream paper at readable (5086,1125) and the right page's top edge only starts at its rounded corner readable (5375,935); the bag/mat fills the gap, so the two top edges do not meet at the bag. Moved pivot onto the paper apex where the left page's top edge meets the fold/right page edge at readable (5140,1190) = orig frac (0.8286, 0.5558).  Segment re-trace: right page top edge re-traced from the pivot along the visible pine-garland top margin (garland top minus ~12 px) to the foreground page top-right corner (readable 8828,1005); readable RIGHT edge moved onto the foreground page own right edge line (readable x 8860 at ry 1700 -> 9005 at ry 5200), away from the sheet beneath.  AccB2 verified: kept the 10-point foreground top-edge trace (fold dip then pine-garland margin top) and the right-edge re-trace onto the foreground page own right edge (u 0.958-0.974); removed duplicate straight-segment points; re-warped and inspected."
 }

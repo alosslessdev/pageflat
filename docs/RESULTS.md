@@ -3196,3 +3196,13 @@ max_side 1600): 202756 1090, 224412 312, 224625 1673, 224633 1757, 224649 1786,
 New systematic finding: coons_grid clamps ~16 output rows/cols to the boundary curve, so a
 loop 1-3 px outside the paper prints a 12-16 px background band - final placement is a few px
 inside the paper (contract updated).
+
+- 224633: AccB2 - top edge off the fanned-copy tops onto the lamina's wavy shadow line
+  (v 0.1315-0.136), left edge inside the lamina edge; 29 lines median 2.15 px (worst 37.11 is
+  a banner/rule component, not a text line).
+- 225339: AccB2 - foreground top-edge trace (fold dip -> garland margin, 10 points) and
+  right-edge re-trace onto the foreground page; p2 9 lines median 4.67 px (was 18.89);
+  p1's 17.52 px median verified by eye as merged red price-banner strips, text straight;
+  residual ~20 px dark sliver at p1 bottom (sheet beneath) queued for the border audit.
+- 224412 final: vertex replaced by a 4-point curve; straightness p1 3.20/7.55, p2 1.09/2.35,
+  sheet 0.79 px - equal or better than the user-approved reference.
