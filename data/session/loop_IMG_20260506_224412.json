@@ -9,8 +9,8 @@
    0.695
   ],
   [
-   0.1137,
-   0.53
+   0.1113,
+   0.5025
   ],
   [
    0.1275,
@@ -138,5 +138,5 @@
  "pages": 2,
  "passes": 3,
  "density_note": "dense on the red top arc, fold notches top and bottom, and the bowed bottom edge; sparse on the near-straight right edge",
- "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page Banco General/iRobot, right page DAEWOO; fold notch at top readable u~0.555 and bottom u~0.543; stack copies along the right edge excluded. Loop set ~15-20 px inside the paper silhouette; verified paper only on all four sides and corners. Split fixed in QA: two-page flat spread, explicit gutter pivot at top-edge V apex (loop idx 5)."
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single spread sheet treated as one page (pivot null): left page Banco General/iRobot, right page DAEWOO; fold notch at top readable u~0.555 and bottom u~0.543; stack copies along the right edge excluded. Loop set ~15-20 px inside the paper silhouette; verified paper only on all four sides and corners. Split fixed in QA: two-page flat spread, explicit gutter pivot at top-edge V apex (loop idx 5).  QA: top-edge point 2 sat in the blown-out plastic bag; moved onto the visible paper top edge (readable cw90 4600,773)."
 }

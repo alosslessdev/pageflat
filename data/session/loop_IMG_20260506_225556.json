@@ -21,11 +21,11 @@
    0.5083
   ],
   [
-   0.8088,
-   0.5361
+   0.82503,
+   0.53611
   ],
   [
-   0.8106,
+   0.84087,
    0.584
   ],
   [
@@ -133,5 +133,5 @@
  },
  "passes": 4,
  "density_note": "Clockwise in image space from the image's top-right corner (0); readable = image rotated 90 deg CCW. 10 pts down the image-right edge (readable top edge), 4 along the bottom, 11 up the image-left edge (readable bottom edge) with the crease kink at point 18 (1385,4950) surrounded by 4 points (16-19: 1365/5300, 1385/4950, 1336/4600), 5 along the top incl. TL corner. Crease at v=0.536.",
- "note": "225556: catalog spread, 2 pages, photographed rotated: readable is image rotated 90 deg CCW ('Organizacion/46/Forma parte de nuestra gran familia' left page, 'Organizacion/Mejores ofertas' right page). Gutter is horizontal in the image at y~4957 (white margin band 4890-4960). The image-left edge has a clear sharp corner where the two pages' outer edges meet at the crease (apex 1385,4950, point 18); pivot reported there. Warp split 0.5118, sheet 3000x1668, text upright, paper only inside the frame."
+ "note": "225556: catalog spread, 2 pages, photographed rotated: readable is image rotated 90 deg CCW ('Organizacion/46/Forma parte de nuestra gran familia' left page, 'Organizacion/Mejores ofertas' right page). Gutter is horizontal in the image at y~4957 (white margin band 4890-4960). The image-left edge has a clear sharp corner where the two pages' outer edges meet at the crease (apex 1385,4950, point 18); pivot reported there. Warp split 0.5118, sheet 3000x1668, text upright, paper only inside the frame. Suspect points 5 and 6 sat in the flat white top margin of the spread (no edge within 40px): the loop's top side ran at readable rows 1328/1315 while the mat-to-paper edge sits at rows 1215 (col 4958) and 1105 (col 5401). Moved 5: readable (4958,1328)->(4958,1215) = orig frac (0.8088,0.5361)->(0.82503,0.53611); moved 6: readable (5401,1315)->(5401,1105) = orig frac (0.8106,0.584)->(0.84087,0.584)."
 }

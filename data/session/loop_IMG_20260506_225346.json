@@ -13,7 +13,7 @@
    0.34
   ],
   [
-   0.8,
+   0.8082,
    0.46
   ],
   [
@@ -21,8 +21,8 @@
    0.55
   ],
   [
-   0.847,
-   0.554
+   0.8485,
+   0.5699
   ],
   [
    0.848,
@@ -126,13 +126,13 @@
  "order": "readable",
  "pages": 2,
  "pivot": {
-  "x": 0.847,
-  "y": 0.554,
+  "x": 0.8485,
+  "y": 0.5699,
   "at": [
    5
   ]
  },
  "passes": 4,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled edge at the bottom and the bottom-right corner; sparse along the straight top, left and bottom runs",
- "note": "Photo content rotated 90 deg (readable upright after rotating the photo 90 deg CCW); points in original-image fractions, listed clockwise in readable orientation from readable top-left. Single physical RAENCO/DIA DIA two-page spread (left page Comedores, right page Salas Importadas) lying open on a stack of copies; the gutter is a vertical fold in readable orientation and the whole spread is annotated as one outer boundary with pages: 2 and an explicit gutter pivot at the step/apex where the two page top edges meet on the readable top edge (photo right edge at the fold, y~0.552). The decorative border strip along the readable right edge is part of the top sheet and included; the black plastic strap/handle lying on the top-right margin is not paper but is inside the sheet boundary; stack copies and the wood table are excluded. QA batch5: traced the top-left corner notch (page corner cut/curled revealing shadow) to remove the black corner wedge."
+ "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699)."
 }

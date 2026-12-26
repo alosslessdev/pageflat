@@ -5,19 +5,19 @@
    0.705
   ],
   [
-   0.047,
+   0.0541,
    0.66
   ],
   [
-   0.05,
+   0.0732,
    0.62
   ],
   [
-   0.055,
+   0.0631,
    0.58
   ],
   [
-   0.065,
+   0.0654,
    0.5
   ],
   [
@@ -33,23 +33,23 @@
    0.26
   ],
   [
-   0.075,
+   0.1401,
    0.22
   ],
   [
-   0.077,
+   0.1421,
    0.211
   ],
   [
-   0.08,
+   0.1452,
    0.204
   ],
   [
-   0.086,
+   0.1227,
    0.2005
   ],
   [
-   0.1,
+   0.1498,
    0.201
   ],
   [
@@ -132,5 +132,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "dense on the rounded top-right corner and the curled bottom-left corner; sparse on the long slanted left/right edges and gently curved bottom edge",
- "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single PANAFOTO flyer page (pivot null) lying on a wooden table; glossy wrinkles/glare on the paper are not seams; rounded top-right corner traced; the peeled/curled bottom-left corner is pulled inward to the paper fold so no table wedge is included; wood table excluded. Verified upright, paper only on all sides and corners."
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single PANAFOTO flyer page (pivot null) lying on a wooden table; glossy wrinkles/glare on the paper are not seams; rounded top-right corner traced; the peeled/curled bottom-left corner is pulled inward to the paper fold so no table wedge is included; wood table excluded. Verified upright, paper only on all sides and corners.  QA: the top edge rode on the green magazine lying under the flyer, leaving a green band in the rectified sheet; lowered the top-edge points onto the flyer's own white edge to keep the sheet paper-only."
 }

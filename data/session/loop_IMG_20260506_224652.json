@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.822,
-   0.87814
+   0.82503,
+   0.89641
   ],
   [
    0.71184,
@@ -128,5 +128,5 @@
  "pages": 1,
  "passes": 4,
  "density_note": "single page; sparse along left edge (23-28) and bottom edge (16-23); dense along right edge (6-16) following its inward bow and the bottom-right corner, and top edge/corners (0-6)",
- "note": "single physical sheet (L\u00c1MINA No. 11 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: right edge placed at the top sheet cool-surface edge (warm/shadowed copy-beneath strip excluded; loop trimmed ~100-130px left after pass 2 showed copy sliver); top edge is the subtle step line below the sticking-up copy; bottom edge at yellow banner bottom; bottom-right corner where right edge meets bottom edge; pivot null."
+ "note": "single physical sheet (L\u00c1MINA No. 11 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: right edge placed at the top sheet cool-surface edge (warm/shadowed copy-beneath strip excluded; loop trimmed ~100-130px left after pass 2 showed copy sliver); top edge is the subtle step line below the sticking-up copy; bottom edge at yellow banner bottom; bottom-right corner where right edge meets bottom edge; pivot null. | repaired: idx0 moved from readable (8121,1236) to paper edge (8290,1215)"
 }

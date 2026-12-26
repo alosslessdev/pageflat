@@ -1,12 +1,16 @@
 {
  "points": [
   [
-   0.8488,
-   0.84
+   0.8489,
+   0.83
   ],
   [
-   0.7696,
-   0.8406
+   0.8141,
+   0.8409
+  ],
+  [
+   0.7637,
+   0.8445
   ],
   [
    0.712,
@@ -227,14 +231,14 @@
  ],
  "corners": [
   0,
-  20,
-  39,
-  47
+  21,
+  40,
+  48
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
  "passes": 5,
  "density_note": "dense at the stepped/torn top-right corner (pts 10-20) and along the wavy right edge; sparse on the straight left and bottom runs",
- "note": "photo upside down (readable after 180 rotation); single newspaper page (DIA a DIA, Evolucion Tecnologica, La Television Parte III) on a stack of copies; loop traces outer paper edge of top page, excluding underlying stack sheets, wood table and black background; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right)"
+ "note": "photo upside down (readable after 180 rotation); single newspaper page (DIA a DIA, Evolucion Tecnologica, La Television Parte III) on a stack of copies; loop traces outer paper edge of top page, excluding underlying stack sheets, wood table and black background; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right)  QA: corner 0 and the first top-edge point sat in blown-out plastic bag; moved the corner onto the real paper corner (readable 1048,1571 = where the left edge meets the diagonal top edge), re-pointed the next point onto the edge and added one point along the diagonal top edge."
 }

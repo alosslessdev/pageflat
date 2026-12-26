@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.83,
-   0.898
+   0.8141,
+   0.8951
   ],
   [
    0.7,
@@ -124,5 +124,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "readable = photo rotated 180deg. Dense at top-right corner and rounded top-right step (5-9), right edge (9-15); moderate bottom edge and bottom-left corner (15-22); sparse on top edge middle and left edge",
- "note": "single poster (LAMINA No. 7 EL TRANSPORTE Parte II, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking right (u~0.91-0.94), bottom-right, top-left and left (u<0.14) are excluded. Top edge ~0.088-0.107 with rounded top-right corner; right edge ~0.900-0.912; bottom edge 0.832-0.853; left edge ~0.139-0.170. No gutter/spread (single page on stack)."
+ "note": "single poster (LAMINA No. 7 EL TRANSPORTE Parte II, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking right (u~0.91-0.94), bottom-right, top-left and left (u<0.14) are excluded. Top edge ~0.088-0.107 with rounded top-right corner; right edge ~0.900-0.912; bottom edge 0.832-0.853; left edge ~0.139-0.170. No gutter/spread (single page on stack).  QA: readable TOP-LEFT corner sat in blown-out plastic bag above the real top edge (edge runs at readable y~970); moved the corner onto the visible paper top edge at readable (1290,969)."
 }

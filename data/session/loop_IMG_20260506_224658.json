@@ -2,7 +2,7 @@
  "points": [
   [
    0.808,
-   0.887
+   0.8942
   ],
   [
    0.7,
@@ -132,5 +132,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "readable = photo rotated 180deg. Dense at bottom-right corner and bottom edge (12-19), left edge lower bow (19-22); sparse on straight top edge and right edge",
- "note": "single poster (LAMINA No. 9 LA PUBLICIDAD Parte II, DIA DIA) lying on top of a fanned stack of other lamina sheets; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack sheets peeking left, right (stepped copy edges u~0.89-0.93), and at bottom-right below the poster bottom margin are excluded. Top edge ~0.111-0.114; right edge ~0.880-0.890; bottom edge slopes 0.778 at left to 0.804 at right; left edge bows from 0.192 at top to 0.164 at bottom-left. No gutter/spread (single page, one sheet on top of stack)."
+ "note": "single poster (LAMINA No. 9 LA PUBLICIDAD Parte II, DIA DIA) lying on top of a fanned stack of other lamina sheets; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack sheets peeking left, right (stepped copy edges u~0.89-0.93), and at bottom-right below the poster bottom margin are excluded. Top edge ~0.111-0.114; right edge ~0.880-0.890; bottom edge slopes 0.778 at left to 0.804 at right; left edge bows from 0.192 at top to 0.164 at bottom-left. No gutter/spread (single page, one sheet on top of stack).  QA: readable top-left corner sat in the blown-out plastic bag above the real top edge; moved onto the visible paper top edge at readable (1332,977)."
 }

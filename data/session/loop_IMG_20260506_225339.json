@@ -25,8 +25,8 @@
    0.55
   ],
   [
-   0.864,
-   0.554
+   0.8286,
+   0.5558
   ],
   [
    0.865,
@@ -130,13 +130,13 @@
  "order": "readable",
  "pages": 2,
  "pivot": {
-  "x": 0.864,
-  "y": 0.554,
+  "x": 0.8286,
+  "y": 0.5558,
   "at": [
    6
   ]
  },
  "passes": 4,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled/torn edge at the bottom and the page corners; sparse along the straight slanted top, left and bottom runs",
- "note": "Photo content rotated 90 deg (readable upright after rotating the photo 90 deg CCW); points in original-image fractions, listed clockwise in readable orientation from readable top-left. Single physical RAENCO/DIA DIA two-page spread (left page LG/Sankey air conditioners, right page Sankey/Westinghouse fans) lying open on a stack of copies; the gutter is a vertical fold in readable orientation and the whole spread is annotated as one outer boundary with pages: 2 and an explicit gutter pivot at the step/apex where the two page top edges meet on the readable top edge (photo right edge at the fold, y~0.552). The decorative Christmas border strip along the readable right edge is part of the top sheet and included; stack copies, the yellow neighbour tab and the wood table are excluded. QA batch5: pulled lower-left edge/BL corner to paper edge (removed black bg sliver); bottom-left points set on paper trim."
+ "note": "Pivot (index 6) sat on the blown-out plastic bag ~180px outward of the paper: the left page's top edge ends on the cream paper at readable (5086,1125) and the right page's top edge only starts at its rounded corner readable (5375,935); the bag/mat fills the gap, so the two top edges do not meet at the bag. Moved pivot onto the paper apex where the left page's top edge meets the fold/right page edge at readable (5140,1190) = orig frac (0.8286, 0.5558)."
 }

@@ -1,16 +1,16 @@
 {
  "points": [
   [
-   0.772,
-   0.89
+   0.7575,
+   0.8987
   ],
   [
    0.65,
    0.885
   ],
   [
-   0.5,
-   0.8785
+   0.4999,
+   0.899
   ],
   [
    0.35,
@@ -96,5 +96,5 @@
  "pages": 1,
  "passes": 5,
  "density_note": "dense at four corners; sparse/even along near-straight edges",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 16 LAS TELECOMUNICACIONES Parte II) on top of a fanned stack of copies; copies fan out above the top edge and at left/bottom-left. Loop traces the top sheet outer paper edge. QA batch5: pulled upper-right edge/TR corner in to the lamina edge (removed table shadow wedge)."
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 16 LAS TELECOMUNICACIONES Parte II) on top of a fanned stack of copies; copies fan out above the top edge and at left/bottom-left. Loop traces the top sheet outer paper edge. QA batch5: pulled upper-right edge/TR corner in to the lamina edge (removed table shadow wedge).  QA: top-edge points 0 and 2 sat in flat material; moved onto the real paper top edge (readable 1683,936 and 3472,933)."
 }

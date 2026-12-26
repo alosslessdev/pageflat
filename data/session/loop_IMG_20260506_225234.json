@@ -1,7 +1,7 @@
 {
  "points": [
   [
-   0.85,
+   0.8576,
    0.503
   ],
   [
@@ -128,5 +128,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "dense around bottom-right corner/curl and left seam/edge; sparse along straight top/right runs",
- "note": "photo rotated 90deg CW (readable upright after 90 CCW); two loose catalog pages on a table with the right LG page lying ON TOP of the left NSATO page; single top page annotated (pivot null, pages 1), loop follows the LG page outer paper edge inside its white margin, cutting inside the curled seam/edge to exclude the NSATO page strip, red edge label, yellow/black gap and detached sliver beneath; points mapped from upright to original image fractions"
+ "note": "Top-left corner (index 0) sat ~55px inside the flat white top margin; moved onto the sheet's real top edge where the table-to-paper boundary runs at readable row 988: readable (4652,1042)->(4652,989) = orig frac (0.85,0.503)->(0.8576,0.503)."
 }

@@ -1,16 +1,16 @@
 {
  "points": [
   [
-   0.796,
-   0.844
+   0.7959,
+   0.8514
   ],
   [
-   0.65,
-   0.839
+   0.6499,
+   0.8549
   ],
   [
-   0.5,
-   0.834
+   0.4999,
+   0.8604
   ],
   [
    0.35,
@@ -104,5 +104,5 @@
  "pages": 1,
  "passes": 5,
  "density_note": "dense at four corners and along the top edge; sparse on the straight trim edges and left edge",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 18 LA COMPUTADORA Parte I) on top of a fanned stack of copies; copies fan out above the top edge and to the left. Loop traces the top sheet outer paper edge; an underlying yellow sheet/strip protruding at lower left is excluded."
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 18 LA COMPUTADORA Parte I) on top of a fanned stack of copies; copies fan out above the top edge and to the left. Loop traces the top sheet outer paper edge; an underlying yellow sheet/strip protruding at lower left is excluded.  QA: top-edge points 0,1,2 sat in flat white margin; moved onto the real paper top edge (readable 1416,1373 / 2430,1341 / 3472,1290)."
 }

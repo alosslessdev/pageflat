@@ -13,8 +13,8 @@
    0.87
   ],
   [
-   0.46,
-   0.875
+   0.45997,
+   0.89208
   ],
   [
    0.32,
@@ -128,5 +128,5 @@
  "pages": 1,
  "passes": 4,
  "density_note": "dense at the stepped rounded top-left corner and lip, the QR/body seam step on the right (yellow tab exclusion), the stepped bottom-left and the curled lip edge; sparse on straight top/left/bottom runs",
- "note": "Photo rotated 180 (readable upright after 180 rotation); points in original-image fractions, listed clockwise in readable orientation from readable top-left (photo bottom-right). Single DIA a DIA / SENACYT lamina (LAMINA No. 13, La Reproduccion de la Musica Grabada Parte II) on a fanned stack of copies. Loop traces the top sheet outer paper edge: wide cream margin on readable left (photo right, x~0.79-0.858), narrow margin on readable right (photo left); header flap right edge at x~0.811 steps out to the body edge at y~0.386 (cuts inside to exclude the yellow neighbour tab at photo x~0.815-0.88, y~0.30-0.38); bottom (photo top) follows the curled lip edge; stack copies and table excluded. QA: right edge moved inside cream border (excludes dark edge sliver), bottom edge raised above page bottom edge inside cream border (old loop included stack sheet strips and black table), BL corner fixed."
+ "note": "Photo rotated 180 (readable upright after 180 rotation); points in original-image fractions, listed clockwise in readable orientation from readable top-left (photo bottom-right). Single DIA a DIA / SENACYT lamina (LAMINA No. 13, La Reproduccion de la Musica Grabada Parte II) on a fanned stack of copies. Loop traces the top sheet outer paper edge: wide cream margin on readable left (photo right, x~0.79-0.858), narrow margin on readable right (photo left); header flap right edge at x~0.811 steps out to the body edge at y~0.386 (cuts inside to exclude the yellow neighbour tab at photo x~0.815-0.88, y~0.30-0.38); bottom (photo top) follows the curled lip edge; stack copies and table excluded. QA: right edge moved inside cream border (excludes dark edge sliver), bottom edge raised above page bottom edge inside cream border (old loop included stack sheet strips and black table), BL corner fixed. | repaired: idx3 moved onto the paper/wood edge at readable (8272,3745)"
 }

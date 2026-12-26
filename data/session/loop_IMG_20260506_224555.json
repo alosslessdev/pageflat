@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.7765,
-   0.8527
+   0.7764,
+   0.858
   ],
   [
    0.7114,
@@ -236,5 +236,5 @@
  "pages": 1,
  "passes": 5,
  "density_note": "dense at the stepped top-right corner (pts 8-15) and the wavy left edge; sparse on the straight bottom and right runs",
- "note": "photo upside down (readable after 180 rotation); single newspaper page (DIA a DIA, Evolucion Tecnologica, Lamina No. 25, El Televisor Parte II) on a stack of copies; loop traces outer paper edge of top page (right edge along the shadow groove before the underlying stack sheets), excluding stack copies, wood table and dark background; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right)"
+ "note": "photo upside down (readable after 180 rotation); single newspaper page (DIA a DIA, Evolucion Tecnologica, Lamina No. 25, El Televisor Parte II) on a stack of copies; loop traces outer paper edge of top page (right edge along the shadow groove before the underlying stack sheets), excluding stack copies, wood table and dark background; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right)  QA: readable top-left corner sat ~50px inside the flat white margin instead of on the paper edge; moved up onto the real top edge (readable 1552,1312)."
 }
