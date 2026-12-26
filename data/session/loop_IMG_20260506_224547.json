@@ -1,48 +1,48 @@
 {
  "points": [
   [
-   0.8077,
-   0.8527
+   0.80624,
+   0.851403
   ],
   [
-   0.7264,
-   0.8534
+   0.726388,
+   0.852102
   ],
   [
-   0.6112,
-   0.8537
+   0.611162,
+   0.852403
   ],
   [
-   0.496,
-   0.8572
+   0.495918,
+   0.855904
   ],
   [
-   0.3808,
-   0.8619
+   0.380712,
+   0.860604
   ],
   [
-   0.2656,
-   0.866
+   0.265497,
+   0.864705
   ],
   [
-   0.2533,
-   0.8676
+   0.253614,
+   0.866324
   ],
   [
-   0.2476,
-   0.8635
+   0.247836,
+   0.862215
   ],
   [
-   0.2195,
-   0.8641
+   0.219673,
+   0.862809
   ],
   [
-   0.2159,
-   0.8611
+   0.217375,
+   0.860424
   ],
   [
-   0.2078,
-   0.8497
+   0.209325,
+   0.849089
   ],
   [
    0.2051,
@@ -125,44 +125,44 @@
    0.2062
   ],
   [
-   0.7944,
-   0.2063
+   0.79296,
+   0.206309
   ],
   [
-   0.7948,
-   0.2431
+   0.79336,
+   0.24311
   ],
   [
-   0.7959,
-   0.3296
+   0.79446,
+   0.329616
   ],
   [
-   0.7977,
-   0.3945
+   0.79626,
+   0.39452
   ],
   [
-   0.7991,
-   0.4593
+   0.79766,
+   0.459317
   ],
   [
-   0.8007,
-   0.5404
+   0.79926,
+   0.54042
   ],
   [
-   0.803,
-   0.6215
+   0.80156,
+   0.621525
   ],
   [
-   0.8057,
-   0.7026
+   0.80426,
+   0.702628
   ],
   [
-   0.8069,
-   0.7351
+   0.80546,
+   0.735118
   ],
   [
-   0.8077,
-   0.7946
+   0.80626,
+   0.794606
   ]
  ],
  "corners": [
@@ -174,7 +174,7 @@
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 4,
  "density_note": "dense at the torn/stepped top-right corner (pts 5-11), the wavy top edge, the bottom edge, and the left-edge bulge; sparse on straight runs",
- "note": "photo upside down (readable after 180 rotation); single newspaper page (DIA a DIA, Evolucion Tecnologica) on a stack of copies; loop traces outer paper edge of the top page, excluding the underlying stack sheets, plastic bag and table; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right)"
+ "note": "photo upside down (readable after 180 rotation); single newspaper page (DIA a DIA, Evolucion Tecnologica) on a stack of copies; loop traces outer paper edge of the top page, excluding the underlying stack sheets, plastic bag and table; points stored in original-image fractions, listed clockwise from readable top-left (original bottom-right) | FixB3: pulled top 12px, left 10px inward onto paper (was shadow/table clamp band)"
 }

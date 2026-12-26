@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.88468,
-   0.80501
+   0.8877,
+   0.8052
   ],
   [
    0.67984,
@@ -97,28 +97,28 @@
    0.17106
   ],
   [
-   0.868,
-   0.17422
+   0.851,
+   0.1744
   ],
   [
-   0.86434,
-   0.25983
+   0.8561,
+   0.26
   ],
   [
-   0.86689,
-   0.42001
+   0.8655,
+   0.4202
   ],
   [
-   0.87337,
-   0.49976
+   0.8702,
+   0.4999
   ],
   [
-   0.88057,
-   0.66003
+   0.8796,
+   0.6602
   ],
   [
-   0.89019,
-   0.79022
+   0.8873,
+   0.7904
   ]
  ],
  "corners": [
@@ -141,6 +141,6 @@
   "left": 37.1,
   "right": 21.2
  },
- "passes": 5,
- "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 12 header, y 0.81-0.84), readable bottom = image top. Readable left = image right, readable right = image left. Thick stack: the whole readable-bottom side sits on copies, so it was moved 0.022 lower than round 1 and the duplicate DIA-a-DIA band that reached the frame edge is gone from the rectified sheet; the gutter apex at x 0.50 is the pivot. Left/right sides unchanged (copies touch them there)."
+ "passes": 6,
+ "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 12 header, y 0.81-0.84), readable bottom = image top. Readable left = image right, readable right = image left. Thick stack: the whole readable-bottom side sits on copies, so it was moved 0.022 lower than round 1 and the duplicate DIA-a-DIA band that reached the frame edge is gone from the rectified sheet; the gutter apex at x 0.50 is the pivot. Left/right sides unchanged (copies touch them there). | FixB3: left side pulled onto top poster paper edge (u_edge~0.1174+0.0589*(v-0.31), 11px inside): removes dark shadow/under-copy fan strip, most at readable-BL corner where under-copy protruded ~150px"
 }

@@ -65,32 +65,32 @@
    0.24414
   ],
   [
-   0.14934,
-   0.22217
+   0.149446,
+   0.223603
   ],
   [
-   0.21985,
-   0.21289
+   0.219857,
+   0.21433
   ],
   [
-   0.50002,
-   0.21895
+   0.500013,
+   0.22039
   ],
   [
-   0.56,
-   0.2158
+   0.560043,
+   0.217239
   ],
   [
-   0.59998,
-   0.2137
+   0.600006,
+   0.21514
   ],
   [
-   0.78005,
-   0.20874
+   0.78004,
+   0.21018
   ],
   [
-   0.87183,
-   0.21697
+   0.871757,
+   0.218407
   ],
   [
    0.88415,
@@ -132,7 +132,7 @@
   "left": 26.5,
   "right": 16.2
  },
- "passes": 5,
+ "passes": 6,
  "density_note": "one point on each side of the gutter at x 0.50, both landing on the existing chord, so the boundary is unchanged and only the resolution at the hinge goes up; the two straight sides keep their sparse sampling.",
- "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 01 header), readable bottom = image top (white bevel against the table at y 0.21). Readable right = image left, where the white neighbour sheet 'EL REC' lies under the target; the loop stays on the target's own edge and the thin light strip it leaves at the readable-right of the frame is the target's white margin in shadow, not the neighbour. Gutter at x 0.50. QA: readable top edge (image bottom) moved from y~0.89-0.905 onto the target paper edge at y~0.865-0.888, removing the stacked duplicate DIA DIA sliver and table band; bottom-left corner tightened to x 0.136 to drop the white undercopy sliver. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
+ "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 01 header), readable bottom = image top (white bevel against the table at y 0.21). Readable right = image left, where the white neighbour sheet 'EL REC' lies under the target; the loop stays on the target's own edge and the thin light strip it leaves at the readable-right of the frame is the target's white margin in shadow, not the neighbour. Gutter at x 0.50. QA: readable top edge (image bottom) moved from y~0.89-0.905 onto the target paper edge at y~0.865-0.888, removing the stacked duplicate DIA DIA sliver and table band; bottom-left corner tightened to x 0.136 to drop the white undercopy sliver. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | FixB3: pulled bottom 10px inward onto yellow footer paper (was dark shadow clamp band)"
 }

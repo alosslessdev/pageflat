@@ -3250,3 +3250,11 @@ pulled with evidence that printed borders reach the paper edge (224210 left gree
 red, 224218 right red, 224418 top, 224427 top green/red) - pulling would crop print.
 224210 BL corner keeps a small residual: pre-existing corner point sits ~100 px outside the
 rounded paper corner in shadow; left for a corner-level fix, not a pull.
+
+FixB3 delivered its 10 stems. Two findings beyond the audit: 224716's left yellow tab/band
+were the UNDER-COPY fan's header/footer, not the poster's banner - a ~380-490 px pull onto
+the poster edge (u_readable 0.2250-0.0093v +10 px) cleared them and the grey stack steps;
+224602's left loop ran ~300 px outside the poster on the stack/wrap band (audit missed it)
+and was moved to the poster edge with the BL clip corner trimmed. Residuals: shadowed edge
+bands on 224643 right band6, 225112 bottom, 225128 left/right (slightly darker than paper,
+no print cut). No full-bleed exceptions taken.

@@ -37,64 +37,64 @@
    0.85965
   ],
   [
-   0.14084,
-   0.85889
+   0.142568,
+   0.85888
   ],
   [
-   0.13954,
-   0.72967
+   0.141268,
+   0.729669
   ],
   [
-   0.14055,
-   0.59991
+   0.142278,
+   0.599913
   ],
   [
-   0.14026,
-   0.51341
+   0.141988,
+   0.513418
   ],
   [
-   0.14199,
-   0.4269
+   0.143718,
+   0.426921
   ],
   [
-   0.14372,
-   0.35121
+   0.145448,
+   0.351223
   ],
   [
-   0.14387,
-   0.28633
+   0.145598,
+   0.286324
   ],
   [
-   0.143,
-   0.232482
+   0.144676,
+   0.233763
   ],
   [
-   0.22,
-   0.234213
+   0.219941,
+   0.23551
   ],
   [
-   0.32,
-   0.237024
+   0.319943,
+   0.238321
   ],
   [
-   0.44,
-   0.239619
+   0.439962,
+   0.240916
   ],
   [
-   0.56,
-   0.241025
+   0.559967,
+   0.242322
   ],
   [
-   0.68,
-   0.243078
+   0.67997,
+   0.244375
   ],
   [
-   0.76,
-   0.243621
+   0.759972,
+   0.244918
   ],
   [
-   0.77837,
-   0.24427
+   0.778289,
+   0.245566
   ],
   [
    0.77895,
@@ -130,7 +130,7 @@
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 4,
+ "passes": 5,
  "density_note": "dense along the top edge where the front poster cuts the fanned copy print (0-9), right seam, bottom-right corner, bottom edge; sparse on left edge",
- "note": "QA fix 2: photo rotated 180 (readable=rotated). Single DIA DIA poster (LAMINA No. 24 EL TELEVISOR Parte I) on a fanned stack of copies. Readable bottom edge (points 16-23, original top edge) retraced onto the slanted paper edge y=2150@x0.143 to y=2259@x0.778 (previously y~2242 cut ~80px of margin at one end and included black background at the other); readable right seam (points 9-16) and left edge kept (loop sits on the shadow line). Points original-image fractions, clockwise from readable top-left."
+ "note": "QA fix 2: photo rotated 180 (readable=rotated). Single DIA DIA poster (LAMINA No. 24 EL TELEVISOR Parte I) on a fanned stack of copies. Readable bottom edge (points 16-23, original top edge) retraced onto the slanted paper edge y=2150@x0.143 to y=2259@x0.778 (previously y~2242 cut ~80px of margin at one end and included black background at the other); readable right seam (points 9-16) and left edge kept (loop sits on the shadow line). Points original-image fractions, clockwise from readable top-left. | FixB3: pulled right and bottom sides 12px inward onto paper (was shadow/table clamp band)"
 }
