@@ -3276,3 +3276,8 @@ documented invisible-edge points (224716 idx0, 224412 curve point, 122456 fold p
 Final content table (acceptance wave, 1600 px): 10606 -> 11759 chars (+1153) over nine stems;
 only 224412 reads lower at 1600 px (312->211), adjudicated at 3000 px as 1145->1340 (+17%).
 Saved at work/wave_ocr_after.json.
+
+Deliverable rebuilt 2026-12-26 17:58 from border-fixed loops: 100 stems, 151 flat pages,
+151 OCR texts (doctr PARSeq routing, 3 CJK via EasyOCR), 11 PDFs, 187 MiB, q95 JPEG embed.
+rebuild_deliverable.sh ran end-to-end (assemble --warp-stale found nothing stale; ocr_stage
+re-ran the 48 changed pages; make_pdfs re-embedded all).
