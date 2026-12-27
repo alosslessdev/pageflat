@@ -5,28 +5,40 @@
    0.056
   ],
   [
-   0.12,
-   0.051
+   0.07187,
+   0.05855
   ],
   [
-   0.28,
-   0.05
+   0.12038,
+   0.05532
   ],
   [
-   0.45,
-   0.047
+   0.28009,
+   0.05432
   ],
   [
-   0.62,
-   0.042
+   0.45018,
+   0.05132
   ],
   [
-   0.8,
-   0.038
+   0.62019,
+   0.04632
   ],
   [
-   0.915,
-   0.041
+   0.79441,
+   0.04245
+  ],
+  [
+   0.80001,
+   0.04217
+  ],
+  [
+   0.89996,
+   0.04212
+  ],
+  [
+   0.91479,
+   0.04164
   ],
   [
    0.9255,
@@ -119,14 +131,14 @@
  ],
  "corners": [
   0,
-  7,
-  13,
-  22
+  10,
+  16,
+  25
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
  "passes": 3,
  "density_note": "dense along bottom edge wave and bottom-right lift (13-21) and bowed left edge (22-28); sparse on straighter right edge; extra points at TR roll notch/corner and BL corner",
- "note": "single calendar page upright as photographed; top edge is the crease at the base of the rolled-over binding (roll excluded); residual cloth notch at TR corner excluded by cutting corner at (0.9255,0.0445). Finger tip occludes bottom edge near u~0.50 (interpolated between pts 17-18). Beige edge rim and grey backing sheet below bottom edge excluded."
+ "note": "single calendar page upright as photographed; top edge is the crease at the base of the rolled-over binding (roll excluded); residual cloth notch at TR corner excluded by cutting corner at (0.9255,0.0445). Finger tip occludes bottom edge near u~0.50 (interpolated between pts 17-18). Beige edge rim and grey backing sheet below bottom edge excluded. | FixB3b: rolled-binding shadow: ~40 px pull onto unshadowed margin (taper to 14 near TR corner; uniform to avoid interior shear; print foot >99 px in)"
 }

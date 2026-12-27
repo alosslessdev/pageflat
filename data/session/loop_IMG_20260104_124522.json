@@ -21,44 +21,100 @@
    0.137
   ],
   [
-   0.87687,
-   0.15679
+   0.87584,
+   0.15687
   ],
   [
-   0.88148,
-   0.23789
+   0.87797,
+   0.19641
   ],
   [
-   0.87183,
-   0.34602
+   0.87938,
+   0.22627
   ],
   [
-   0.86895,
-   0.40549
+   0.88007,
+   0.23785
   ],
   [
-   0.86924,
-   0.43793
+   0.87067,
+   0.34598
   ],
   [
-   0.87414,
-   0.56769
+   0.86897,
+   0.37529
   ],
   [
-   0.87745,
-   0.64879
+   0.86751,
+   0.40548
   ],
   [
-   0.88378,
-   0.72989
+   0.86764,
+   0.42013
   ],
   [
-   0.88767,
-   0.78936
+   0.86729,
+   0.43795
   ],
   [
-   0.88681,
-   0.85424
+   0.86739,
+   0.45005
+  ],
+  [
+   0.86794,
+   0.47992
+  ],
+  [
+   0.87048,
+   0.55459
+  ],
+  [
+   0.87097,
+   0.56776
+  ],
+  [
+   0.87409,
+   0.64418
+  ],
+  [
+   0.87424,
+   0.64889
+  ],
+  [
+   0.87698,
+   0.68901
+  ],
+  [
+   0.87931,
+   0.71883
+  ],
+  [
+   0.881,
+   0.73
+  ],
+  [
+   0.88356,
+   0.74856
+  ],
+  [
+   0.88623,
+   0.78938
+  ],
+  [
+   0.88618,
+   0.79326
+  ],
+  [
+   0.88558,
+   0.83808
+  ],
+  [
+   0.88537,
+   0.85422
+  ],
+  [
+   0.88515,
+   0.86046
   ],
   [
    0.8858,
@@ -124,13 +180,13 @@
  "corners": [
   0,
   4,
-  15,
-  22
+  29,
+  36
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
  "passes": 3,
  "density_note": "sparse on straight top and left-middle runs; dense on right edge S-wave (idx 5-14), rounded TR corner (2-4), bowed bottom edge (15-21), and curved left upper/lower runs (22-29)",
- "note": "upright as photographed; top edge is crease where flat page leaves binding roll (roll and its dark shadow band excluded); fingers occlude bottom edge near x~0.47-0.62, edge interpolated; right edge follows top sheet face, stack edge beneath excluded"
+ "note": "upright as photographed; top edge is crease where flat page leaves binding roll (roll and its dark shadow band excluded); fingers occlude bottom edge near x~0.47-0.62, edge interpolated; right edge follows top sheet face, stack edge beneath excluded | FixB3b: per-segment pull 8-25 px (x 0.5-0.8 22-25 px, edges 8-10 px) onto white margin; print >170 px in"
 }

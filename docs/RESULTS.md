@@ -3314,3 +3314,12 @@ photos; outer band lighter than inner = optical blend over the underlying page, 
 crops print). Three over-guideline pulls authorised with print-foot evidence: 124434 top
 +13-24, 124452 top +35-45 mid / +12-18 / +10-15, 124522 right 5-10 / 18-25 per segment
 (margins 60-130 px, print feet verified).
+
+FixB3b final: nine pulls delivered (224218 R, 224418 top, 224427 top, 225128 L, 225346 R,
+225632 L, 124434 top 14-22, 124452 top ~40 near-uniform, 124522 R 8-25 per segment), each
+with a per-stem no-print-cut confirmation (print feet 59-147 src px inside the new edges);
+122443 R closed as exception (full-bleed photos, optical blend over the underlying page).
+124452 note: a non-uniform 14-42 px profile sheared the interior (straightness 2.35->3.65),
+so a near-uniform 40 px profile was used (2.64, +0.29) - evidence that non-uniform pulls on
+a side can shear the interior; keep pulls near-uniform or verify straightness after.
+Border fix wave complete: all 100 stems' loops final.

@@ -5,24 +5,76 @@
    0.083
   ],
   [
-   0.978,
-   0.3
+   0.97481,
+   0.11847
   ],
   [
-   0.98,
-   0.56
+   0.97522,
+   0.16277
   ],
   [
-   0.984,
-   0.7
+   0.97501,
+   0.19822
   ],
   [
-   0.988,
-   0.84
+   0.97536,
+   0.26025
   ],
   [
-   0.988,
-   0.93
+   0.97573,
+   0.30003
+  ],
+  [
+   0.97713,
+   0.48176
+  ],
+  [
+   0.97822,
+   0.52606
+  ],
+  [
+   0.97849,
+   0.56004
+  ],
+  [
+   0.97929,
+   0.58812
+  ],
+  [
+   0.98023,
+   0.63241
+  ],
+  [
+   0.98225,
+   0.70009
+  ],
+  [
+   0.98261,
+   0.7121
+  ],
+  [
+   0.98439,
+   0.77408
+  ],
+  [
+   0.985,
+   0.81839
+  ],
+  [
+   0.98562,
+   0.84007
+  ],
+  [
+   0.98562,
+   0.86256
+  ],
+  [
+   0.98627,
+   0.90686
+  ],
+  [
+   0.98628,
+   0.9298
   ],
   [
    0.979,
@@ -123,14 +175,14 @@
  ],
  "corners": [
   0,
-  6,
-  12,
-  22
+  19,
+  25,
+  35
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
  "passes": 3,
  "density_note": "dense along bowed left edge (23-29) and wavy bottom edge (13-21 incl finger occlusion at 16-17); sparse on right edge; top edge follows binding roll crease, TR curl and BL corner extra points",
- "note": "readable orientation is photo rotated 90deg CCW; points are original-image fractions in readable clockwise order from readable top-left (= original top-right). Top edge is the crease at the base of the rolled-over calendar binding (roll excluded); T-junction with roll curl at top-right. Bottom edge wave and BL corner captured; finger tip occludes bottom edge near u=0.53 (readable), interpolated between pts 16-17. Stack/backing band below bottom edge excluded."
+ "note": "readable orientation is photo rotated 90deg CCW; points are original-image fractions in readable clockwise order from readable top-left (= original top-right). Top edge is the crease at the base of the rolled-over calendar binding (roll excluded); T-junction with roll curl at top-right. Bottom edge wave and BL corner captured; finger tip occludes bottom edge near u=0.53 (readable), interpolated between pts 16-17. Stack/backing band below bottom edge excluded. | FixB3b: rolled-binding shadow: per-segment pull 14-22 px onto white margin just inside crease (corners untouched)"
 }
