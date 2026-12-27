@@ -42,6 +42,18 @@ wobble = detector artifact (garland band + display lettering), eye-verified stra
 Content: acceptance wave 10606->11759 chars; 224412 at 3000px 1145->1340.
 IN FLIGHT: FixB1 + FixB2 cross second-opinions (read-only) -> work/second_opinion_fixwave.md.
 
+## Straightness wave: CLOSED 10/10 (2026-12-26)
+StrA: 124421 7.96->1.07, 124434 7.19->1.18, 124541 5.33->1.01, 224522 6.04->1.77 (boundary
+pass 1); 124612 7.86->1.31 via traced 70-pt interior curve lam 1e-3 (aniso 1.25/area 1.33,
+calendar complete, weak 0). StrB: 224637 9.46->1.99 (boundary, one point off folded-margin
+tent); 225048 body 5.16->2.00 via ONE soft interior curve (bulge class CLOSED); 224655/
+225242/225246 closed as probe-artifact class with per-component evidence (genuine text
+1.2-3.0 px). Closing audit: edge defects 5 (documented), straightness p50 2.75 px.
+Deliverable current: 100 stems/151 pages/151 OCR/11 PDFs (rebuild3, flat pages fresh).
+Repo hygiene: soft_loop_warp+interior_curve MUST stay in loop_warp.py (restored f70caca).
+IN FLIGHT: StrB - check_loop_edges two-sided classifier (inside-margin vs defect) +
+refined 100-stem audit to work/final_audit_refined.md.
+
 ## After the wave
 1. wave_check.py over all nine stems (verified parsing).
 2. rebuild_deliverable.sh (assemble --warp-stale -> ocr_stage -> make_pdfs).
