@@ -11,11 +11,11 @@ $PY scripts/session/ocr_stage.py
 $PY scripts/session/make_pdfs.py
 echo "--- deliverable:"
 python3 -c "
-import json
+import json, glob
 m=json.load(open('/home/asdf/pagedewarp/work/flat_manifest.json'))
-pages=list(m['pages']) if isinstance(m,dict) and 'pages' in m else list(m)
-print('stems', len({p['stem'] for p in pages}), 'pages', len(pages))
-import glob; print('pdfs', len(glob.glob('/home/asdf/pagedewarp/work/pdfs/*.pdf')))
+pages=[f for v in m.values() for f in v['files']]
+print('stems', len(m), 'pages', len(pages))
+print('pdfs', len(glob.glob('/home/asdf/pagedewarp/work/pdfs/*.pdf')))
 t=json.load(open('/home/asdf/pagedewarp/work/ocr_manifest.json'))
-print('ocr entries', len(t))
+print('ocr entries', len(t['pages']))
 "
