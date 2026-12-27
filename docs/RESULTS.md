@@ -3332,3 +3332,12 @@ residual warp, 10 assigned to StrA/StrB (six single-line sheets adjudicated grap
 First result: 224637 23 lines @9.46 px -> 26 lines @1.99 px via residual-warp boundary
 correction (ladder step 2). Remaining: 124421, 124434, 124541, 124612, 224522 (StrA);
 224655, 225048, 225242, 225246 (StrB).
+
+StrA four stems independently verified (renders in work/strA_check/): 124421 6 lines
+1.07 px, 124434 9 lines 1.18, 124541 14 lines 1.01 (worst 44.63 = river/mountain photo,
+graphics), 224522 5 lines 1.77. Their weak audit points (3-7 per stem, min grad 7.6-8.9)
+are placements on smooth INTERIOR margin (inside the paper): foreign-material-safe, at
+worst trims blank margin. Audit-class refinement needed later: check_loop_edges should
+sample both sides of a point to separate featureless-inside (acceptable) from
+featureless-outside (defect). 124541 bottom-centre thumb is a source occlusion
+(documented unavoidable class).
