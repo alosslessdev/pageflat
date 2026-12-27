@@ -229,3 +229,25 @@ the sheet sample paper colour, and no printed band (footer, border) lost.
 Also measured: a white strip beyond a printed footer band can be an UNDERLYING sheet, not
 the page margin (122456: strip beyond the gold band carries the crossword page and ends in
 its own corner) - check for a shadow gap and foreign print before calling it margin.
+
+## Developable-surface prediction for hidden edge stretches (Ishikawa 2013 / BFS-Solo idea)
+
+Paper is a developable surface; a page curled into the gutter is a generalized cylinder
+whose rulings run parallel to the fold. Both readable-top and readable-bottom edges of a
+half-page then project the SAME cross-section curve, so their sag profiles (deviation along
+the fold direction vs position across) match pointwise up to an offset. Measured on this
+corpus: matching halves give rms 0.0002-0.0008 of readable height (~1-3 px at 3000 px);
+perspective-dominated flat pages (202756) give ~0.020 and are outside the model.
+
+Tools: `scripts/session/developable_check.py` (per-loop sag-match rms) and
+`scripts/session/developable_fix.py`:
+- `--check`: per-half (split at pivot) top/bottom sag-match rms; a half above ~0.002 either
+  is mis-traced or is not cylindrical - localise with the per-half split.
+- `--predict top|bottom LO HI [--write OUT]`: where one edge is hidden (blown-out bag,
+  white-on-white), predict its sag over [LO,HI] from the visible opposite edge, curvature
+  included - but ONLY if the visible overlap of that half validates the cylinder
+  (rms <= --tol, default 0.002); otherwise it refuses. Prefer this over straight-line
+  extrapolation for hidden stretches; cross-check: 224625's agent extrapolation and the
+  developable prediction agree within 2 src px.
+- A double pivot / kink near the gutter shows as a localised spike of one side's sag against
+  the opposite side's; smooth or re-place the offending points onto the predicted profile.

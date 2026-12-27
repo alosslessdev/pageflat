@@ -3297,3 +3297,11 @@ documented full-bleed rim trims (122443 bottom gold 5-12 px, 122504/122517/12252
 rims <=18 px) and one outward margin repair (124421 pt20 +42 px). Four pre-existing shadow
 rims found on borders outside the audit list (122443 right, 124434 top, 124452 top,
 124522 right) - queued to FixB3b as extra micro-pulls.
+
+Developable-surface invariant measured (2026-12-26): per-half top/bottom sag-match rms
+0.0002-0.0008 on curled pages (224625 0.0003, 224633 0.0006-0.0008, 225339 right 0.0005),
+0.0042-0.0068 on halves with mis-traces (225339 left pre-fix 0.0068), ~0.020 on
+perspective-dominated flat pages (202756) where the cylinder model does not apply.
+Global (whole-width) matching does NOT discriminate good from bad loops (perspective +
+fold); per-half matching localises defects and validates prediction. 224625 hidden top
+stretch: developable prediction vs agent extrapolation differ by <=2 src px.
