@@ -1,0 +1,2029 @@
+{
+ "IMG_20251229_122443": {
+  "stem": "IMG_20251229_122443",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.560218811035156,
+  "worst_idx": 17,
+  "worst_xy": [
+   1369.3567999999998,
+   4179.1712
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20251229_122456": {
+  "stem": "IMG_20251229_122456",
+  "pts": 30,
+  "weak": 0,
+  "margin": 1,
+  "min_grad": 11.045360565185547,
+  "worst_idx": 22,
+  "worst_xy": [
+   1770.99776,
+   677.04608
+  ],
+  "worst_class": "inside-margin",
+  "defect_indices": [],
+  "margin_indices": [
+   22
+  ],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 1,
+   "defect": 0
+  }
+ },
+ "IMG_20251229_122504": {
+  "stem": "IMG_20251229_122504",
+  "pts": 31,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 15.811387062072754,
+  "worst_idx": 28,
+  "worst_xy": [
+   3620.53216,
+   916.66176
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 31,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20251229_122507": {
+  "stem": "IMG_20251229_122507",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.560218811035156,
+  "worst_idx": 1,
+  "worst_xy": [
+   6211.407999999999,
+   5363.839999999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20251229_122517": {
+  "stem": "IMG_20251229_122517",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 28.284273147583008,
+  "worst_idx": 16,
+  "worst_xy": [
+   1156.73152,
+   6706.37216
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20251229_122522": {
+  "stem": "IMG_20251229_122522",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 17.262676239013672,
+  "worst_idx": 26,
+  "worst_xy": [
+   3234.93184,
+   1262.25952
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20251229_122528": {
+  "stem": "IMG_20251229_122528",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.0,
+  "worst_idx": 14,
+  "worst_xy": [
+   1005.4912,
+   8570.21408
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124421": {
+  "stem": "IMG_20260104_124421",
+  "pts": 23,
+  "weak": 0,
+  "margin": 4,
+  "min_grad": 8.9442720413208,
+  "worst_idx": 16,
+  "worst_xy": [
+   5445.203124517546,
+   1211.6186832942299
+  ],
+  "worst_class": "inside-margin",
+  "defect_indices": [],
+  "margin_indices": [
+   11,
+   12,
+   14,
+   16
+  ],
+  "classes": {
+   "ok": 19,
+   "inside-margin": 4,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124434": {
+  "stem": "IMG_20260104_124434",
+  "pts": 43,
+  "weak": 0,
+  "margin": 3,
+  "min_grad": 7.615773677825928,
+  "worst_idx": 32,
+  "worst_xy": [
+   1385.583591457221,
+   2178.360334891499
+  ],
+  "worst_class": "inside-margin",
+  "defect_indices": [],
+  "margin_indices": [
+   27,
+   28,
+   32
+  ],
+  "classes": {
+   "ok": 40,
+   "inside-margin": 3,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124452": {
+  "stem": "IMG_20260104_124452",
+  "pts": 32,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 23.021728515625,
+  "worst_idx": 23,
+  "worst_xy": [
+   1249.9199999999998,
+   8069.804800000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 32,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124522": {
+  "stem": "IMG_20260104_124522",
+  "pts": 44,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 30.46309471130371,
+  "worst_idx": 1,
+  "worst_xy": [
+   3000.01632,
+   1200.02048
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 44,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124541": {
+  "stem": "IMG_20260104_124541",
+  "pts": 30,
+  "weak": 0,
+  "margin": 7,
+  "min_grad": 8.602325439453125,
+  "worst_idx": 14,
+  "worst_xy": [
+   1338.5421934673127,
+   5955.727649021269
+  ],
+  "worst_class": "inside-margin",
+  "defect_indices": [],
+  "margin_indices": [
+   14,
+   15,
+   16,
+   20,
+   21,
+   22,
+   23
+  ],
+  "classes": {
+   "ok": 23,
+   "inside-margin": 7,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124612": {
+  "stem": "IMG_20260104_124612",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 29.732135772705078,
+  "worst_idx": 2,
+  "worst_xy": [
+   2800.0291199999997,
+   1206.9564799999998
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260104_124615": {
+  "stem": "IMG_20260104_124615",
+  "pts": 44,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 30.528675079345703,
+  "worst_idx": 2,
+  "worst_xy": [
+   1699.8912,
+   695.4496
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 44,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260129_202334": {
+  "stem": "IMG_20260129_202334",
+  "pts": 40,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 71.38627624511719,
+  "worst_idx": 4,
+  "worst_xy": [
+   7653.6448,
+   2901.8976
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 40,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260129_202756": {
+  "stem": "IMG_20260129_202756",
+  "pts": 40,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.970561981201172,
+  "worst_idx": 21,
+  "worst_xy": [
+   4426.799999999999,
+   774.9824
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 40,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260129_202806": {
+  "stem": "IMG_20260129_202806",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 78.91767883300781,
+  "worst_idx": 13,
+  "worst_xy": [
+   2986.9615999999996,
+   8475.51456
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260413_233715": {
+  "stem": "IMG_20260413_233715",
+  "pts": 25,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 15.033295631408691,
+  "worst_idx": 7,
+  "worst_xy": [
+   6113.4976,
+   6000.102400000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 25,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224123": {
+  "stem": "IMG_20260506_224123",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 18.11077117919922,
+  "worst_idx": 6,
+  "worst_xy": [
+   496.496,
+   827.6959999999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224210": {
+  "stem": "IMG_20260506_224210",
+  "pts": 27,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 49.25444030761719,
+  "worst_idx": 2,
+  "worst_xy": [
+   995.70016,
+   8473.75744
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 27,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224218": {
+  "stem": "IMG_20260506_224218",
+  "pts": 34,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 56.51548767089844,
+  "worst_idx": 16,
+  "worst_xy": [
+   3511.16416,
+   428.36736
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 34,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224351": {
+  "stem": "IMG_20260506_224351",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 51.86520767211914,
+  "worst_idx": 0,
+  "worst_xy": [
+   889.0403200000001,
+   8004.606400000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224356": {
+  "stem": "IMG_20260506_224356",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 52.402286529541016,
+  "worst_idx": 1,
+  "worst_xy": [
+   973.5487999999999,
+   7120.96
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224359": {
+  "stem": "IMG_20260506_224359",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 41.400482177734375,
+  "worst_idx": 15,
+  "worst_xy": [
+   932.5792,
+   504.016
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224404": {
+  "stem": "IMG_20260506_224404",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 32.80244064331055,
+  "worst_idx": 16,
+  "worst_xy": [
+   5357.295999999999,
+   651.9839999999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224412": {
+  "stem": "IMG_20260506_224412",
+  "pts": 33,
+  "weak": 1,
+  "margin": 0,
+  "min_grad": 0.0,
+  "worst_idx": 2,
+  "worst_xy": [
+   779.1168,
+   4901.4400000000005
+  ],
+  "worst_class": "defect",
+  "defect_indices": [
+   2
+  ],
+  "margin_indices": [],
+  "classes": {
+   "ok": 32,
+   "inside-margin": 0,
+   "defect": 1
+  }
+ },
+ "IMG_20260506_224416": {
+  "stem": "IMG_20260506_224416",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 37.735923767089844,
+  "worst_idx": 14,
+  "worst_xy": [
+   5362.837312000001,
+   853.571904
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224418": {
+  "stem": "IMG_20260506_224418",
+  "pts": 35,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 59.41380310058594,
+  "worst_idx": 21,
+  "worst_xy": [
+   5208.48608,
+   824.73664
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 35,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224427": {
+  "stem": "IMG_20260506_224427",
+  "pts": 37,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 57.27128601074219,
+  "worst_idx": 1,
+  "worst_xy": [
+   802.24032,
+   7674.54528
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 37,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224440": {
+  "stem": "IMG_20260506_224440",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 50.0,
+  "worst_idx": 17,
+  "worst_xy": [
+   5051.76,
+   994.16
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224449": {
+  "stem": "IMG_20260506_224449",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 33.37663650512695,
+  "worst_idx": 5,
+  "worst_xy": [
+   1572.816,
+   3976.64
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224457": {
+  "stem": "IMG_20260506_224457",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 41.59326934814453,
+  "worst_idx": 8,
+  "worst_xy": [
+   1183.952,
+   3329.2799999999997
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224505": {
+  "stem": "IMG_20260506_224505",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 49.01020050048828,
+  "worst_idx": 16,
+  "worst_xy": [
+   5164.134752,
+   848.1988160000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224508": {
+  "stem": "IMG_20260506_224508",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 56.79788589477539,
+  "worst_idx": 17,
+  "worst_xy": [
+   4799.97056,
+   628.0316799999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224512": {
+  "stem": "IMG_20260506_224512",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 21.587032318115234,
+  "worst_idx": 16,
+  "worst_xy": [
+   5240.116,
+   688.273152
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224517": {
+  "stem": "IMG_20260506_224517",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 60.16643142700195,
+  "worst_idx": 5,
+  "worst_xy": [
+   1006.8799999999999,
+   3699.2000000000003
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224522": {
+  "stem": "IMG_20260506_224522",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 18.601076126098633,
+  "worst_idx": 8,
+  "worst_xy": [
+   877.229137893425,
+   2020.3421301468038
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224543": {
+  "stem": "IMG_20260506_224543",
+  "pts": 24,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 27.018512725830078,
+  "worst_idx": 0,
+  "worst_xy": [
+   5419.7919999999995,
+   7777.567999999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 24,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224547": {
+  "stem": "IMG_20260506_224547",
+  "pts": 41,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 13.038405418395996,
+  "worst_idx": 40,
+  "worst_xy": [
+   5598.66944,
+   7348.516288000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 41,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224551": {
+  "stem": "IMG_20260506_224551",
+  "pts": 57,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 24.73863410949707,
+  "worst_idx": 56,
+  "worst_xy": [
+   5896.1503999999995,
+   6748.2656
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 57,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224555": {
+  "stem": "IMG_20260506_224555",
+  "pts": 56,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.0,
+  "worst_idx": 54,
+  "worst_xy": [
+   5392.016,
+   6855.542399999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 56,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224559": {
+  "stem": "IMG_20260506_224559",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.492422103881836,
+  "worst_idx": 4,
+  "worst_xy": [
+   3444.01568,
+   7943.01472
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224602": {
+  "stem": "IMG_20260506_224602",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 18.11077117919922,
+  "worst_idx": 27,
+  "worst_xy": [
+   5492.704000000001,
+   6011.2
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224606": {
+  "stem": "IMG_20260506_224606",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 15.29705810546875,
+  "worst_idx": 4,
+  "worst_xy": [
+   1943.9727999999998,
+   7634.963839999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224611": {
+  "stem": "IMG_20260506_224611",
+  "pts": 24,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 17.029386520385742,
+  "worst_idx": 6,
+  "worst_xy": [
+   1027.712,
+   7851.552
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 24,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224615": {
+  "stem": "IMG_20260506_224615",
+  "pts": 24,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.142136573791504,
+  "worst_idx": 2,
+  "worst_xy": [
+   3819.2000000000003,
+   7685.088
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 24,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224619": {
+  "stem": "IMG_20260506_224619",
+  "pts": 22,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 13.038405418395996,
+  "worst_idx": 21,
+  "worst_xy": [
+   5832.96,
+   6658.5599999999995
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 22,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224625": {
+  "stem": "IMG_20260506_224625",
+  "pts": 25,
+  "weak": 0,
+  "margin": 1,
+  "min_grad": 10.770329475402832,
+  "worst_idx": 2,
+  "worst_xy": [
+   3472.0,
+   7632.374400000001
+  ],
+  "worst_class": "inside-margin",
+  "defect_indices": [],
+  "margin_indices": [
+   2
+  ],
+  "classes": {
+   "ok": 24,
+   "inside-margin": 1,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224629": {
+  "stem": "IMG_20260506_224629",
+  "pts": 22,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 28.60070037841797,
+  "worst_idx": 1,
+  "worst_xy": [
+   4860.799999999999,
+   8128.0672
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 22,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224633": {
+  "stem": "IMG_20260506_224633",
+  "pts": 21,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.124515533447266,
+  "worst_idx": 20,
+  "worst_xy": [
+   5343.407999999999,
+   6473.599999999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 21,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224637": {
+  "stem": "IMG_20260506_224637",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.212669372558594,
+  "worst_idx": 0,
+  "worst_xy": [
+   5680.192,
+   7786.816
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224643": {
+  "stem": "IMG_20260506_224643",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 13.34166431427002,
+  "worst_idx": 0,
+  "worst_xy": [
+   5860.736,
+   8092.0
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224646": {
+  "stem": "IMG_20260506_224646",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.806248664855957,
+  "worst_idx": 0,
+  "worst_xy": [
+   5839.9039999999995,
+   8008.768
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224649": {
+  "stem": "IMG_20260506_224649",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 20.880613327026367,
+  "worst_idx": 28,
+  "worst_xy": [
+   5687.1359999999995,
+   7028.4800000000005
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224652": {
+  "stem": "IMG_20260506_224652",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.806248664855957,
+  "worst_idx": 3,
+  "worst_xy": [
+   2943.0060799999997,
+   8058.984640000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224655": {
+  "stem": "IMG_20260506_224655",
+  "pts": 32,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.16552448272705,
+  "worst_idx": 5,
+  "worst_xy": [
+   2543.03168,
+   8005.9936
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 32,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224658": {
+  "stem": "IMG_20260506_224658",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 13.038405418395996,
+  "worst_idx": 9,
+  "worst_xy": [
+   777.7280000000001,
+   8193.728000000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224702": {
+  "stem": "IMG_20260506_224702",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.0,
+  "worst_idx": 0,
+  "worst_xy": [
+   5763.5199999999995,
+   8064.256
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224707": {
+  "stem": "IMG_20260506_224707",
+  "pts": 26,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.0,
+  "worst_idx": 2,
+  "worst_xy": [
+   3472.0,
+   7768.32
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 26,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224716": {
+  "stem": "IMG_20260506_224716",
+  "pts": 31,
+  "weak": 1,
+  "margin": 0,
+  "min_grad": 0.0,
+  "worst_idx": 0,
+  "worst_xy": [
+   5388.544,
+   8259.3888
+  ],
+  "worst_class": "defect",
+  "defect_indices": [
+   0
+  ],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 1
+  }
+ },
+ "IMG_20260506_224719": {
+  "stem": "IMG_20260506_224719",
+  "pts": 27,
+  "weak": 1,
+  "margin": 0,
+  "min_grad": 10.0,
+  "worst_idx": 0,
+  "worst_xy": [
+   5763.5199999999995,
+   8258.464
+  ],
+  "worst_class": "defect",
+  "defect_indices": [
+   0
+  ],
+  "margin_indices": [],
+  "classes": {
+   "ok": 26,
+   "inside-margin": 0,
+   "defect": 1
+  }
+ },
+ "IMG_20260506_224725": {
+  "stem": "IMG_20260506_224725",
+  "pts": 24,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.142136573791504,
+  "worst_idx": 4,
+  "worst_xy": [
+   1718.08448,
+   7666.592
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 24,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224729": {
+  "stem": "IMG_20260506_224729",
+  "pts": 27,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 17.72004508972168,
+  "worst_idx": 2,
+  "worst_xy": [
+   2499.8399999999997,
+   7513.0752
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 27,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224731": {
+  "stem": "IMG_20260506_224731",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 19.646883010864258,
+  "worst_idx": 5,
+  "worst_xy": [
+   1699.8912,
+   7461.2864
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224735": {
+  "stem": "IMG_20260506_224735",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.560218811035156,
+  "worst_idx": 2,
+  "worst_xy": [
+   4199.7312,
+   7550.0672
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_224741": {
+  "stem": "IMG_20260506_224741",
+  "pts": 37,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 22.360679626464844,
+  "worst_idx": 0,
+  "worst_xy": [
+   5733.6608,
+   7650.870400000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 37,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225025": {
+  "stem": "IMG_20260506_225025",
+  "pts": 26,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.0,
+  "worst_idx": 15,
+  "worst_xy": [
+   749.952,
+   7028.4800000000005
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 26,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225029": {
+  "stem": "IMG_20260506_225029",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.560218811035156,
+  "worst_idx": 2,
+  "worst_xy": [
+   742.3136,
+   7768.7824
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225038": {
+  "stem": "IMG_20260506_225038",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 17.262676239013672,
+  "worst_idx": 0,
+  "worst_xy": [
+   8209.4496,
+   5591.3088
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225042": {
+  "stem": "IMG_20260506_225042",
+  "pts": 27,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 19.235383987426758,
+  "worst_idx": 3,
+  "worst_xy": [
+   1046.9660800000001,
+   5954.96608
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 27,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225045": {
+  "stem": "IMG_20260506_225045",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 26.870058059692383,
+  "worst_idx": 3,
+  "worst_xy": [
+   5919.08992,
+   6159.328
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225048": {
+  "stem": "IMG_20260506_225048",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 22.135944366455078,
+  "worst_idx": 10,
+  "worst_xy": [
+   971.0399999999998,
+   5694.08
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225057": {
+  "stem": "IMG_20260506_225057",
+  "pts": 26,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 31.048349380493164,
+  "worst_idx": 10,
+  "worst_xy": [
+   7567.6384,
+   2476.9248000000002
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 26,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225101": {
+  "stem": "IMG_20260506_225101",
+  "pts": 31,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 37.65633773803711,
+  "worst_idx": 17,
+  "worst_xy": [
+   6381.5824,
+   6055.168
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 31,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225112": {
+  "stem": "IMG_20260506_225112",
+  "pts": 31,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 37.121421813964844,
+  "worst_idx": 5,
+  "worst_xy": [
+   1665.00992,
+   5666.304
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 31,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225125": {
+  "stem": "IMG_20260506_225125",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 13.038405418395996,
+  "worst_idx": 1,
+  "worst_xy": [
+   7601.856,
+   5964.896
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225128": {
+  "stem": "IMG_20260506_225128",
+  "pts": 31,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 20.099750518798828,
+  "worst_idx": 5,
+  "worst_xy": [
+   4004.384,
+   6105.8592
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 31,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225234": {
+  "stem": "IMG_20260506_225234",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 13.038405418395996,
+  "worst_idx": 5,
+  "worst_xy": [
+   5770.464,
+   8646.880000000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225242": {
+  "stem": "IMG_20260506_225242",
+  "pts": 26,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 15.811387062072754,
+  "worst_idx": 7,
+  "worst_xy": [
+   4652.4800000000005,
+   8711.616
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 26,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225246": {
+  "stem": "IMG_20260506_225246",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 18.11077117919922,
+  "worst_idx": 7,
+  "worst_xy": [
+   5669.15104,
+   6732.91392
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225252": {
+  "stem": "IMG_20260506_225252",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 19.84943389892578,
+  "worst_idx": 3,
+  "worst_xy": [
+   5869.97152,
+   4209.13472
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225300": {
+  "stem": "IMG_20260506_225300",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 27.166156768798828,
+  "worst_idx": 4,
+  "worst_xy": [
+   5695.26048,
+   4865.09536
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225304": {
+  "stem": "IMG_20260506_225304",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.0,
+  "worst_idx": 6,
+  "worst_xy": [
+   5689.9136,
+   6582.7264
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225311": {
+  "stem": "IMG_20260506_225311",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 18.439088821411133,
+  "worst_idx": 9,
+  "worst_xy": [
+   5123.2832,
+   8633.008
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225318": {
+  "stem": "IMG_20260506_225318",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.124515533447266,
+  "worst_idx": 4,
+  "worst_xy": [
+   5537.1456,
+   4624.9248
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225326": {
+  "stem": "IMG_20260506_225326",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 19.235383987426758,
+  "worst_idx": 4,
+  "worst_xy": [
+   5753.7984,
+   4981.34272
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225334": {
+  "stem": "IMG_20260506_225334",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.124515533447266,
+  "worst_idx": 6,
+  "worst_xy": [
+   5764.07552,
+   6523.5392
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225339": {
+  "stem": "IMG_20260506_225339",
+  "pts": 34,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 21.63330841064453,
+  "worst_idx": 4,
+  "worst_xy": [
+   5776.296960000001,
+   4624.739839999999
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 34,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225343": {
+  "stem": "IMG_20260506_225343",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 16.552946090698242,
+  "worst_idx": 1,
+  "worst_xy": [
+   5673.248,
+   1899.5392
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225346": {
+  "stem": "IMG_20260506_225346",
+  "pts": 31,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 31.304950714111328,
+  "worst_idx": 4,
+  "worst_xy": [
+   5548.256,
+   5086.400000000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 31,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225350": {
+  "stem": "IMG_20260506_225350",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 48.3735466003418,
+  "worst_idx": 9,
+  "worst_xy": [
+   5771.36672,
+   8609.888
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225358": {
+  "stem": "IMG_20260506_225358",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 12.0,
+  "worst_idx": 7,
+  "worst_xy": [
+   5688.94144,
+   5284.58464
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225419": {
+  "stem": "IMG_20260506_225419",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 14.560218811035156,
+  "worst_idx": 5,
+  "worst_xy": [
+   5705.1904,
+   4709.0815999999995
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225430": {
+  "stem": "IMG_20260506_225430",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 15.033295631408691,
+  "worst_idx": 4,
+  "worst_xy": [
+   5528.1184,
+   4560.1888
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225556": {
+  "stem": "IMG_20260506_225556",
+  "pts": 29,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 33.61547088623047,
+  "worst_idx": 19,
+  "worst_xy": [
+   1376.9952,
+   4599.030400000001
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 29,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225606": {
+  "stem": "IMG_20260506_225606",
+  "pts": 76,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 25.806976318359375,
+  "worst_idx": 5,
+  "worst_xy": [
+   6016.976000000001,
+   4069.12
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 76,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225624": {
+  "stem": "IMG_20260506_225624",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 22.80350685119629,
+  "worst_idx": 23,
+  "worst_xy": [
+   1388.8000000000002,
+   5012.416
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225632": {
+  "stem": "IMG_20260506_225632",
+  "pts": 30,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 48.02082824707031,
+  "worst_idx": 3,
+  "worst_xy": [
+   5909.344,
+   4956.928
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 30,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225649": {
+  "stem": "IMG_20260506_225649",
+  "pts": 26,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 33.61547088623047,
+  "worst_idx": 1,
+  "worst_xy": [
+   5944.064,
+   3699.2000000000003
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 26,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ },
+ "IMG_20260506_225734": {
+  "stem": "IMG_20260506_225734",
+  "pts": 28,
+  "weak": 0,
+  "margin": 0,
+  "min_grad": 18.439088821411133,
+  "worst_idx": 7,
+  "worst_xy": [
+   7655.4944,
+   6601.6608
+  ],
+  "worst_class": "ok",
+  "defect_indices": [],
+  "margin_indices": [],
+  "classes": {
+   "ok": 28,
+   "inside-margin": 0,
+   "defect": 0
+  }
+ }
+}
