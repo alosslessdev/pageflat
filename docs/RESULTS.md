@@ -3349,3 +3349,11 @@ the interior-bulge class (measured unreachable by boundary-only warps) is closed
 ladder's last resort; 224655/225242/225246 closed as probe-artifact class with per-component
 evidence (genuine text medians ~3.0/~1.5/~1.2 px; the >5 px components are logos, designed
 callouts, merged photo/text blocks). Evidence: work/strB_artifacts.md.
+
+StrA closed four of five: 124421 7.96->1.07, 124434 7.19->1.18, 124541 5.33->1.01,
+224522 6.04->1.77 px, all by boundary pass 1 (bottom-side straightening parallel to the
+corner chord, 40-165 src px inward; 224522 top-side dip and 464 px folded-corner detour
+removed). 124612 NOT closed: boundary-only cannot straighten the ~16 px body bow without
+cutting ~290 px of printed calendar (true bottom curl); a soft interior curve with
+lam 0.05 / boundary-projected stations distorted the calendar and was reverted per
+acceptance; retry authorised with StrB's 225048 recipe (traced body line, lam 1e-3).

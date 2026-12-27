@@ -74,124 +74,6 @@ def mask_outside(im, poly):
     return out
 
 
-def soft_loop_warp(img, poly, corners, probe_px, max_side=3000, lam_scale=1e-3):
-    """Loop boundary (hard) + one soft interior curve on a smooth thin-plate base.
-
-    Mirrors scripts/session/soft_curve.py for the 225048 bulge class: the loop boundary
-    is satisfied exactly (weight 1e4), while a traced printed line is pulled to a straight
-    output row at its boundary-projected v with weight 1 (soft, regularised TPS), so the
-    surface stays smooth instead of forming a hard knot.
-    """
-    sides = sides_from_loop(poly, corners)
-    top = np.asarray(sides['top'], float)
-    bottom = np.asarray(sides['bottom'], float)
-    width = 0.5 * (np.linalg.norm(np.diff(top, axis=0), axis=1).sum()
-                   + np.linalg.norm(np.diff(bottom, axis=0), axis=1).sum())
-    height = 0.5 * (np.linalg.norm(np.diff(sides['left'], axis=0), axis=1).sum()
-                    + np.linalg.norm(np.diff(sides['right'], axis=0), axis=1).sum())
-    scale = min(1.0, max_side / max(width, height, 1.0))
-    out_w = max(64, int(round(width * scale)))
-    out_h = max(64, int(round(height * scale)))
-
-    def resample(poly, n=21):
-        p = np.asarray(poly, float)
-        seg = np.linalg.norm(np.diff(p, axis=0), axis=1)
-        t = np.concatenate([[0.0], np.cumsum(seg)])
-        t /= max(t[-1], 1e-9)
-        u = np.linspace(0.0, 1.0, n)
-        return u, np.stack([np.interp(u, t, p[:, 0]), np.interp(u, t, p[:, 1])], 1)
-
-    def arc(poly):
-        p = np.asarray(poly, float)
-        seg = np.linalg.norm(np.diff(p, axis=0), axis=1)
-        t = np.concatenate([[0.0], np.cumsum(seg)])
-        return t / max(t[-1], 1e-9), p
-
-    def on_poly(poly, tarc, u):
-        return np.stack([np.interp(u, tarc, poly[:, 0]), np.interp(u, tarc, poly[:, 1])], -1)
-
-    def project_u(poly, tarc, q):
-        best_d, best_u = 1e18, 0.0
-        for k in range(len(poly) - 1):
-            a, b = poly[k], poly[k + 1]
-            ab = b - a
-            tt = float(np.clip(np.dot(q - a, ab) / max(np.dot(ab, ab), 1e-12), 0.0, 1.0))
-            d = float(np.linalg.norm(q - (a + tt * ab)))
-            if d < best_d:
-                best_d, best_u = d, tarc[k] + tt * (tarc[k + 1] - tarc[k])
-        return best_u
-
-    P, Q, W = [], [], []
-    for name, side in [('top', sides['top']), ('right', sides['right']),
-                       ('bottom', sides['bottom']), ('left', sides['left'])]:
-        u, pts = resample(side, 21)
-        for ui, p in zip(u, pts):
-            if name == 'top': d = (ui, 0.0)
-            elif name == 'right': d = (1.0, ui)
-            elif name == 'bottom': d = (1.0 - ui, 1.0)
-            else: d = (0.0, 1.0 - ui)
-            P.append(d); Q.append(p); W.append(1e4)
-
-    tt, top_p = arc(top)
-    bottom_lr = bottom[::-1]
-    tb, bot_p = arc(bottom_lr)
-    probe = np.asarray(probe_px, float).reshape(-1, 2)
-    pu = np.array([project_u(top_p, tt, q) for q in probe])
-    Tu = on_poly(top_p, tt, pu)
-    Bu = on_poly(bot_p, tb, pu)
-    den = np.maximum(((Bu - Tu) ** 2).sum(1), 1e-9)
-    pv = ((probe - Tu) * (Bu - Tu)).sum(1) / den
-    v_line = float(np.median(pv))
-    k = min(15, len(probe))
-    idx = np.linspace(0, len(probe) - 1, k).round().astype(int)
-    for i in idx:
-        P.append((float(pu[i]), v_line)); Q.append(probe[i]); W.append(1.0)
-    P = np.asarray(P, float); Q = np.asarray(Q, float); W = np.asarray(W, float)
-    _, keep = np.unique(np.round(P, 9), axis=0, return_index=True)
-    keep = np.sort(keep)
-    P, Q, W = P[keep], Q[keep], W[keep]
-
-    def phi(r2):
-        out = np.zeros_like(r2)
-        m = r2 > 0
-        out[m] = r2[m] * np.log(np.sqrt(r2[m]))
-        return out
-
-    n = len(P)
-    K0 = phi(np.maximum(((P[:, None, :] - P[None, :, :]) ** 2).sum(-1), 0.0))
-    iu = np.triu_indices(n, 1)
-    lam = lam_scale * float(np.median(np.abs(K0[iu])))
-    A = np.zeros((n + 3, n + 3))
-    A[:n, :n] = K0 + np.diag(lam / np.maximum(W, 1e-9)) + 1e-12 * np.eye(n)
-    Pm = np.hstack([np.ones((n, 1)), P])
-    A[:n, n:] = Pm; A[n:, :n] = Pm.T
-    b = np.zeros((n + 3, 2)); b[:n] = Q
-    sol = np.linalg.solve(A, b)
-    alpha, beta = sol[:n], sol[n:]
-
-    gx, gy = np.meshgrid(np.linspace(0, 1, out_w), np.linspace(0, 1, out_h))
-    uv = np.stack([gx.ravel(), gy.ravel()], 1)
-    M = np.empty((len(uv), 2))
-    block = max(1024, int(2_000_000 // max(n, 1)))
-    for s0 in range(0, len(uv), block):
-        e0 = min(len(uv), s0 + block)
-        q = uv[s0:e0]
-        K = phi(np.maximum(((q[:, None, :] - P[None, :, :]) ** 2).sum(-1), 0.0))
-        Qm = np.hstack([np.ones((len(q), 1)), q])
-        M[s0:e0] = K @ alpha + Qm @ beta
-    mx = M[:, 0].reshape(out_h, out_w).astype(np.float32)
-    my = M[:, 1].reshape(out_h, out_w).astype(np.float32)
-    du = np.stack([np.gradient(mx, axis=1), np.gradient(my, axis=1)], -1)
-    dv = np.stack([np.gradient(mx, axis=0), np.gradient(my, axis=0)], -1)
-    det = np.abs(du[..., 0] * dv[..., 1] - du[..., 1] * dv[..., 0])
-    s1 = np.maximum(np.linalg.norm(du, axis=-1), np.linalg.norm(dv, axis=-1))
-    s2 = np.where(s1 > 0, det / np.maximum(s1, 1e-12), 0)
-    aniso = float(np.percentile(np.where(s2 > 0, s1 / np.maximum(s2, 1e-12), np.inf), 95))
-    area = float(np.percentile(det, 95) / max(np.percentile(det, 5), 1e-12))
-    print(f"soft interior curve: v={v_line:.4f} lam={lam_scale:g} aniso {aniso:.2f} area {area:.2f}", flush=True)
-    return cv2.remap(img, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-
-
 def main():
     stem, lp = sys.argv[1], sys.argv[2]
     fold = float(sys.argv[sys.argv.index('--fold') + 1]) if '--fold' in sys.argv else 0.5
@@ -243,12 +125,7 @@ def main():
                 fold = float(json.load(open('/home/asdf/pagedewarp/work/lat45_derived.json'))[stem]['fold'])
             except Exception:
                 pass
-    if d.get('interior_curve'):
-        probe_px = np.asarray(d['interior_curve'], float) * np.array([w, h])
-        sheet = soft_loop_warp(src, poly, d['corners'], probe_px, max_side=3000,
-                               lam_scale=float(d.get('interior_lam', 1e-3)))
-    else:
-        sheet = dewarp_by_edges(src, sides, max_side=3000)
+    sheet = dewarp_by_edges(src, sides, max_side=3000)
     l, r = split_spread(sheet, fold)
     cv2.imwrite(f'{outdir}/{stem}_p1.png', l); cv2.imwrite(f'{outdir}/{stem}_p2.png', r)
     cv2.imwrite(f'{outdir}/{stem}_sheet.jpg', sheet, [cv2.IMWRITE_JPEG_QUALITY, 90])
