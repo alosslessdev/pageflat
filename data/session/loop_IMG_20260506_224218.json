@@ -53,6 +53,22 @@
    0.066
   ],
   [
+   0.12958,
+   0.06403
+  ],
+  [
+   0.15057,
+   0.06413
+  ],
+  [
+   0.48484,
+   0.04838
+  ],
+  [
+   0.50564,
+   0.04632
+  ],
+  [
    0.7842,
    0.0332
   ],
@@ -124,8 +140,8 @@
  "corners": [
   0,
   12,
-  13,
-  24
+  17,
+  28
  ],
  "order": "readable",
  "pivot": {
@@ -138,5 +154,5 @@
  "pages": 2,
  "passes": 4,
  "density_note": "dense at gutter top/bottom bends and BL curled corner; sparse on straight top/left/right runs",
- "note": "photo rotated 90deg CCW (readable upright after 90 CW); open catalog spread (pages 10-11) on a wood table, outer paper edge of the top sheet with explicit gutter pivot at the fold apex on the readable top edge; right edge is nearly straight; a thin white/blue sheet beneath peeks out along the upper-left edge (excluded); BL corner has a curled/lifted green border+red 10 badge, loop follows the badge/paper silhouette to keep it intact while excluding the table notch"
+ "note": "photo rotated 90deg CCW (readable upright after 90 CW); open catalog spread (pages 10-11) on a wood table, outer paper edge of the top sheet with explicit gutter pivot at the fold apex on the readable top edge; right edge is nearly straight; a thin white/blue sheet beneath peeks out along the upper-left edge (excluded); BL corner has a curled/lifted green border+red 10 badge, loop follows the badge/paper silhouette to keep it intact while excluding the table notch | FixB3b: pull 10 px on x 0.09-0.57 of right side only (taper 0.06-0.09, 0.57-0.60)"
 }

@@ -5,12 +5,24 @@
    0.857
   ],
   [
-   0.11604,
-   0.80335
+   0.11553,
+   0.82986
   ],
   [
-   0.12519,
-   0.70229
+   0.11863,
+   0.80345
+  ],
+  [
+   0.12778,
+   0.70237
+  ],
+  [
+   0.12925,
+   0.59355
+  ],
+  [
+   0.12697,
+   0.57026
   ],
   [
    0.12805,
@@ -37,12 +49,28 @@
    0.29806
   ],
   [
-   0.1465,
-   0.23742
+   0.13506,
+   0.27978
   ],
   [
-   0.16069,
-   0.17675
+   0.14376,
+   0.25736
+  ],
+  [
+   0.14905,
+   0.23778
+  ],
+  [
+   0.16327,
+   0.17697
+  ],
+  [
+   0.16999,
+   0.11908
+  ],
+  [
+   0.1701,
+   0.09573
   ],
   [
    0.171,
@@ -123,20 +151,20 @@
  ],
  "corners": [
   0,
-  11,
-  15,
-  27
+  18,
+  22,
+  34
  ],
  "order": "readable",
  "pivot": {
   "x": 0.77219,
   "y": 0.43127,
   "at": [
-   21
+   28
   ]
  },
  "pages": 2,
  "passes": 3,
  "density_note": "readable = photo rotated 90deg CW. Dense at left-page top slope and top gutter V-dip (pts 3-7), right-page top arc (8-11), right-page bottom arc (15-20), bottom gutter V apex and shoulders (20-23), bottom-left corner; sparse on right edge and left edge",
- "note": "open catalog two-page spread (left FRIGIDAIRE page 64, right ARISTON page 65) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the upper right edge (orange/white/red strip at R u~0.912-0.940) excluded by keeping right edge ~0.002-0.003 inside the top page red border; under-copy absent at bottom-right. Top edge is the page border edge (no binding roll). Gutter vertical in readable orientation at R u~0.568; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 5). QA: trimmed bottom shadow and left edge shadow; re-warped and checked."
+ "note": "open catalog two-page spread (left FRIGIDAIRE page 64, right ARISTON page 65) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the upper right edge (orange/white/red strip at R u~0.912-0.940) excluded by keeping right edge ~0.002-0.003 inside the top page red border; under-copy absent at bottom-right. Top edge is the page border edge (no binding roll). Gutter vertical in readable orientation at R u~0.568; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 5). QA: trimmed bottom shadow and left edge shadow; re-warped and checked. | FixB3b: pull 18 px on top beige stretches x 0.067-0.34 and 0.78-0.96 only"
 }

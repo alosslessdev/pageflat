@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.867995,
-   0.853693
+   0.86799,
+   0.85369
   ],
   [
    0.75941,
@@ -33,88 +33,96 @@
    0.89192
   ],
   [
-   0.108357,
-   0.897139
+   0.10836,
+   0.89714
   ],
   [
-   0.105917,
-   0.805003
+   0.10592,
+   0.805
   ],
   [
-   0.103057,
+   0.10306,
    0.71389
   ],
   [
-   0.100387,
-   0.622755
+   0.10039,
+   0.62275
   ],
   [
-   0.097907,
+   0.09791,
    0.53161
   ],
   [
-   0.095627,
-   0.440458
+   0.09563,
+   0.44046
   ],
   [
-   0.093748,
-   0.349237
+   0.09375,
+   0.34924
   ],
   [
    0.09712,
-   0.261023
+   0.26102
   ],
   [
-   0.187108,
-   0.249313
+   0.18711,
+   0.24931
   ],
   [
-   0.293997,
-   0.240995
+   0.294,
+   0.24099
   ],
   [
-   0.400928,
-   0.232445
+   0.40093,
+   0.23244
   ],
   [
-   0.507848,
-   0.223825
+   0.50785,
+   0.22382
   ],
   [
-   0.614776,
-   0.215305
+   0.61478,
+   0.2153
   ],
   [
-   0.721703,
-   0.207035
+   0.7217,
+   0.20703
   ],
   [
-   0.828339,
-   0.199283
+   0.82834,
+   0.19928
   ],
   [
-   0.834707,
-   0.290978
+   0.8294,
+   0.22553
   ],
   [
-   0.840317,
-   0.384547
+   0.83395,
+   0.29106
   ],
   [
-   0.845917,
-   0.478138
+   0.83956,
+   0.38463
   ],
   [
-   0.851567,
-   0.57173
+   0.84516,
+   0.47822
   ],
   [
-   0.857357,
-   0.665324
+   0.85081,
+   0.57181
   ],
   [
-   0.863326,
-   0.75892
+   0.8566,
+   0.66541
+  ],
+  [
+   0.86257,
+   0.759
+  ],
+  [
+   0.86595,
+   0.82755
   ]
  ],
  "corners": [
@@ -130,7 +138,7 @@
   "right": 59.8
  },
  "passes": 11,
- "note": "180-degree readable orientation. Top/left/right sit on the yellow band's crisp edge; the readable top edge (image bottom) is green band against a light wooden table: almost no luminance step, barely chroma, so that side cannot exceed ~11 with the gradient metric even when placed exactly on the paper edge (verified with offset sweeps). | FixB3: pulled left, bottom and right sides 12px inward onto paper/yellow band (was dark shadow clamp band)",
+ "note": "180-degree readable orientation. Top/left/right sit on the yellow band's crisp edge; the readable top edge (image bottom) is green band against a light wooden table: almost no luminance step, barely chroma, so that side cannot exceed ~11 with the gradient metric even when placed exactly on the paper edge (verified with offset sweeps). | FixB3: pulled left, bottom and right sides 12px inward onto paper/yellow band (was dark shadow clamp band) | FixB3b: further 7 px pull on left side (taper near corners, corners untouched)",
  "pivot": {
   "x": 0.46671,
   "y": 0.87649,

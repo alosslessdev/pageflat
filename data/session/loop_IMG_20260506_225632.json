@@ -113,8 +113,8 @@
    0.09729
   ],
   [
-   0.5801,
-   0.0873
+   0.58016,
+   0.08816
   ],
   [
    0.76002,
@@ -137,5 +137,5 @@
  },
  "pages": 2,
  "passes": 2,
- "note": "spread; readable = photo rotated 90 CCW; pass 2 tightened corners and right edge FixB4 border pull (src px): left=12, bottom=10."
+ "note": "spread; readable = photo rotated 90 CCW; pass 2 tightened corners and right edge FixB4 border pull (src px): left=12, bottom=10. | FixB3b: small 8 px pull on idx28 only (triangular over neighbours i29-i27, corners untouched)"
 }

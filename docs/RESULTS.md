@@ -3305,3 +3305,12 @@ perspective-dominated flat pages (202756) where the cylinder model does not appl
 Global (whole-width) matching does NOT discriminate good from bad loops (perspective +
 fold); per-half matching localises defects and validates prediction. 224625 hidden top
 stretch: developable prediction vs agent extrapolation differ by <=2 src px.
+
+FixB3b micro-pulls delivered (six): 224218 R 10px on the dark-rim stretch only, 224418 and
+224427 top 18px on the beige stack stretches only, 225128 L 7px, 225346 R 8px, 225632 L 8px
+at idx28 only (a wider pull there produced a probe segmentation artefact). All weak 0->0,
+straightness held, borders moved to paper/print. 122443 R closed as exception (full-bleed
+photos; outer band lighter than inner = optical blend over the underlying page, any pull
+crops print). Three over-guideline pulls authorised with print-foot evidence: 124434 top
++13-24, 124452 top +35-45 mid / +12-18 / +10-15, 124522 right 5-10 / 18-25 per segment
+(margins 60-130 px, print feet verified).

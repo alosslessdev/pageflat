@@ -41,16 +41,24 @@
    0.93905
   ],
   [
-   0.68154,
-   0.94493
+   0.83205,
+   0.93883
   ],
   [
-   0.5003,
-   0.95126
+   0.68149,
+   0.94407
   ],
   [
-   0.34828,
-   0.95655
+   0.50025,
+   0.9504
+  ],
+  [
+   0.34823,
+   0.95569
+  ],
+  [
+   0.25221,
+   0.95901
   ],
   [
    0.23376,
@@ -120,8 +128,8 @@
  "corners": [
   0,
   9,
-  13,
-  22
+  15,
+  24
  ],
  "order": "readable",
  "pages": 2,
@@ -134,5 +142,5 @@
  },
  "passes": 4,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled edge at the bottom and the bottom-right corner; sparse along the straight top, left and bottom runs",
- "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699). FixB4 border pull (src px): right=[351, 306, 153, 147, 200]."
+ "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699). FixB4 border pull (src px): right=[351, 306, 153, 147, 200]. | FixB3b: further 8 px pull on right side (taper near corners, corners untouched)"
 }

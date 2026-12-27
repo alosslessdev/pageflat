@@ -5,12 +5,24 @@
    0.864
   ],
   [
-   0.10557,
-   0.75277
+   0.1034,
+   0.77804
   ],
   [
-   0.11463,
-   0.66182
+   0.10816,
+   0.7529
+  ],
+  [
+   0.11722,
+   0.66191
+  ],
+  [
+   0.11671,
+   0.57474
+  ],
+  [
+   0.11398,
+   0.55126
   ],
   [
    0.11392,
@@ -37,12 +49,24 @@
    0.35863
   ],
   [
-   0.12862,
-   0.26771
+   0.12527,
+   0.28973
   ],
   [
-   0.15278,
-   0.17671
+   0.13104,
+   0.26798
+  ],
+  [
+   0.15534,
+   0.17701
+  ],
+  [
+   0.1619,
+   0.12765
+  ],
+  [
+   0.16243,
+   0.10408
   ],
   [
    0.1645,
@@ -119,20 +143,20 @@
  ],
  "corners": [
   0,
-  11,
-  15,
-  26
+  17,
+  21,
+  32
  ],
  "order": "readable",
  "pivot": {
   "x": 0.77071,
   "y": 0.43216,
   "at": [
-   20
+   26
   ]
  },
  "pages": 2,
  "passes": 3,
  "density_note": "readable = photo rotated 90deg CW. Dense at top-left rise and top gutter V-dip (pts 1-7), bottom gutter V apex and shoulders (17-22), right-page bottom arc (15-19), bottom-left lobe and corner (23-26); sparse on right edge and left edge middle",
- "note": "open catalog two-page spread (left NISATO page 60, right mabe page 61) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the right edge (white/red/yellow strip at R u~0.915-0.935) excluded by keeping right edge ~0.002-0.003 inside the top page red border/green band; under-copy absent at bottom-right. Top edge is the page border edge (no binding roll). Gutter vertical in readable orientation at R u~0.568; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 6). QA: trimmed bottom background shadow strip; re-warped and checked."
+ "note": "open catalog two-page spread (left NISATO page 60, right mabe page 61) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the right edge (white/red/yellow strip at R u~0.915-0.935) excluded by keeping right edge ~0.002-0.003 inside the top page red border/green band; under-copy absent at bottom-right. Top edge is the page border edge (no binding roll). Gutter vertical in readable orientation at R u~0.568; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 6). QA: trimmed bottom background shadow strip; re-warped and checked. | FixB3b: pull 18 px on top beige stretches x 0.14-0.37 and 0.77-0.95 only"
 }
