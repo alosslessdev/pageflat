@@ -3341,3 +3341,11 @@ worst trims blank margin. Audit-class refinement needed later: check_loop_edges 
 sample both sides of a point to separate featureless-inside (acceptable) from
 featureless-outside (defect). 124541 bottom-centre thumb is a source occlusion
 (documented unavoidable class).
+
+StrB closed: 224637 boundary (one point off the folded-margin tent onto the crease) 9.46 ->
+1.99 px; 225048 boundary passes then ONE soft interior intermediate curve (traced first
+body line, 70 pts, interior_lam 1e-3, aniso 1.09/area 1.15) body lines 5.16 -> 2.00 px -
+the interior-bulge class (measured unreachable by boundary-only warps) is closed by the
+ladder's last resort; 224655/225242/225246 closed as probe-artifact class with per-component
+evidence (genuine text medians ~3.0/~1.5/~1.2 px; the >5 px components are logos, designed
+callouts, merged photo/text blocks). Evidence: work/strB_artifacts.md.

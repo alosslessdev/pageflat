@@ -435,10 +435,10 @@
   "points": [
    [
     0.09361,
-    0.15084
+    0.15084000000000003
    ],
    [
-    0.23041,
+    0.23041000000000003,
     0.14263
    ],
    [
@@ -446,88 +446,88 @@
     0.13051
    ],
    [
-    0.88767,
-    0.10489
+    0.8877035519874126,
+    0.10492317943953695
    ],
    [
-    0.88882,
-    0.10813
+    0.8891841873751773,
+    0.10809106314276935
    ],
    [
-    0.89646,
-    0.11678
+    0.8922674489308624,
+    0.11702262238765578
    ],
    [
-    0.89747,
-    0.12435
+    0.8937599576855434,
+    0.12452790417759729
    ],
    [
-    0.90438,
-    0.14057
+    0.8968998934958337,
+    0.1410478328824734
    ],
    [
-    0.90726,
-    0.23789
+    0.9065496290410955,
+    0.23787944200532762
    ],
    [
-    0.92094,
-    0.42712
+    0.9204914423356526,
+    0.42718925115957823
    ],
    [
-    0.95118,
-    0.72448
+    0.9504360138185557,
+    0.7245674158512426
    ],
    [
-    0.95737,
-    0.77855
+    0.956554209673245,
+    0.7785478898990487
    ],
    [
-    0.969372,
-    0.843766
+    0.9673024267709275,
+    0.8438648155654722
    ],
    [
     0.935349,
     0.85741
    ],
    [
-    0.863358,
-    0.888975
+    0.8633580000000001,
+    0.8889750000000002
    ],
    [
     0.805837,
-    0.911652
+    0.9116519999999999
    ],
    [
-    0.79199,
+    0.7919899999999999,
     0.91425
    ],
    [
-    0.604805,
+    0.6048049999999999,
     0.917929
    ],
    [
-    0.431997,
+    0.43199699999999996,
     0.920959
    ],
    [
-    0.259183,
-    0.923879
+    0.25918300000000005,
+    0.9238790000000002
    ],
    [
     0.129595,
-    0.926688
+    0.9266880000000001
    ],
    [
-    0.105257,
-    0.925073
+    0.10525700000000002,
+    0.9250730000000001
    ],
    [
     0.11492,
-    0.89208
+    0.8920800000000001
    ],
    [
-    0.11866,
-    0.84883
+    0.11866000000000002,
+    0.8488300000000001
    ],
    [
     0.11838,
@@ -535,22 +535,22 @@
    ],
    [
     0.11161,
-    0.6596
+    0.6596000000000001
    ],
    [
-    0.11262,
+    0.11262000000000001,
     0.46497
    ],
    [
     0.10253,
-    0.30277
+    0.30277000000000004
    ],
    [
-    0.09044,
-    0.20545
+    0.09044000000000002,
+    0.20545000000000002
    ],
    [
-    0.09073,
+    0.09073000000000002,
     0.17301
    ]
   ],
@@ -563,9 +563,72 @@
   "order": "readable",
   "pivot": null,
   "pages": 1,
-  "passes": 3,
+  "passes": 4,
   "density_note": "sparse on straight top and left-middle runs; dense on rounded top-right corner (3-7), right lower curve (10-12), bottom-right curled edge (12-16), bowed bottom-left run (16-20), and left edge bends (22-29)",
-  "note": "upright as photographed; top edge is crease where flat page leaves the curled top binding roll (large roll excluded); bottom-right corner is curled upward (edge followed through the bend); no fingers occluding page; white paper margins included."
+  "note": "upright as photographed; top edge is crease where flat page leaves the curled top binding roll (large roll excluded); bottom-right corner is curled upward (edge followed through the bend); no fingers occluding page; white paper margins included. | StrA pass1: residual-warp right-side correction; right border carried fabric/sliver background (pt7 45px outside true paper edge, pts5-8 15-30px outside). Pulled right side pts 4-12 inward onto paper edge (8-15px inside): border right8 mean now paper 205/201/196 std27; body text med still 7.71 (16px bow remains; boundary-only cannot straighten the curved bottom edge without cutting calendar print). | StrA pass2 (interior soft curve, 225048 precedent): boundary-only failed (curved bottom paper edge is real and straightening it cuts calendar print; right-side cleanup alone leaves 16px body bow). Added ONE soft interior curve along the middle body text line (top edge, 15 stations traced in source, mapped to straight output row at boundary-projected v); boundary stays hard, curve weight 1, regularised TPS lam=1e-3.",
+  "interior_curve": [
+   [
+    0.4167432862180964,
+    0.6716898026716523
+   ],
+   [
+    0.4489669849855326,
+    0.6709586298711367
+   ],
+   [
+    0.48119068375296886,
+    0.6702274570706211
+   ],
+   [
+    0.513414382520405,
+    0.6694962842701057
+   ],
+   [
+    0.5456380812878412,
+    0.6687651114695902
+   ],
+   [
+    0.5778617800552774,
+    0.6680339386690748
+   ],
+   [
+    0.6100854788227136,
+    0.6673027658685593
+   ],
+   [
+    0.6423091775901498,
+    0.6665715930680438
+   ],
+   [
+    0.6745328763575861,
+    0.6658404202675282
+   ],
+   [
+    0.7067565751250221,
+    0.6651092474670127
+   ],
+   [
+    0.7389802738924584,
+    0.6643780746664971
+   ],
+   [
+    0.7712039726598944,
+    0.6636469018659816
+   ],
+   [
+    0.8034276714273308,
+    0.6629157290654661
+   ],
+   [
+    0.835651370194767,
+    0.6621845562649507
+   ],
+   [
+    0.8678750689622031,
+    0.6614533834644352
+   ]
+  ],
+  "interior_lam": 0.001
  },
  "IMG_20260506_224522": {
   "points": [
