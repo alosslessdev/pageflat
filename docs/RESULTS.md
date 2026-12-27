@@ -3323,3 +3323,12 @@ with a per-stem no-print-cut confirmation (print feet 59-147 src px inside the n
 so a near-uniform 40 px profile was used (2.64, +0.29) - evidence that non-uniform pulls on
 a side can shear the interior; keep pulls near-uniform or verify straightness after.
 Border fix wave complete: all 100 stems' loops final.
+
+## Straightness wave (launched 2026-12-26, in flight)
+
+Closing audit over 100 stems: edge defects 35 -> 5 (documented invisible-edge points);
+straightness p50 2.75 px over 101 sheets; 22 sheets >5 px of which 12 multi-line genuine
+residual warp, 10 assigned to StrA/StrB (six single-line sheets adjudicated graphics).
+First result: 224637 23 lines @9.46 px -> 26 lines @1.99 px via residual-warp boundary
+correction (ladder step 2). Remaining: 124421, 124434, 124541, 124612, 224522 (StrA);
+224655, 225048, 225242, 225246 (StrB).
