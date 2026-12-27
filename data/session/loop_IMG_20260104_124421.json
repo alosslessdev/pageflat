@@ -2,11 +2,11 @@
  "points": [
   [
    0.8493,
-   0.8524
+   0.8524000000000002
   ],
   [
    0.7282,
-   0.8569
+   0.8569000000000001
   ],
   [
    0.4894,
@@ -14,79 +14,79 @@
   ],
   [
    0.2611,
-   0.8714
+   0.8714000000000001
   ],
   [
-   0.1248,
-   0.8734
+   0.12479999999999998,
+   0.8734000000000001
   ],
   [
    0.1164,
-   0.8325
+   0.8325000000000001
   ],
   [
-   0.1089,
-   0.6487
+   0.10890000000000001,
+   0.6487000000000002
   ],
   [
-   0.0975,
-   0.5046
+   0.09749999999999996,
+   0.5046000000000002
   ],
   [
-   0.091,
-   0.4325
+   0.09099999999999997,
+   0.43250000000000005
   ],
   [
    0.0717,
-   0.2161
+   0.21610000000000001
   ],
   [
-   0.0629,
-   0.1089
+   0.06381657899158202,
+   0.126728416693333
   ],
   [
-   0.156,
-   0.1142
+   0.18387372184872489,
+   0.12744270240761874
   ],
   [
-   0.36,
-   0.1243
+   0.3039308647058677,
+   0.12815698812190446
   ],
   [
-   0.4032,
-   0.1282
+   0.42398800756301064,
+   0.1288712738361902
   ],
   [
-   0.4834,
-   0.1266
+   0.5440451504201534,
+   0.12958555955047593
   ],
   [
-   0.648,
-   0.1174
+   0.6641022932772962,
+   0.13029984526476165
   ],
   [
-   0.8521,
-   0.1153
+   0.7841594361344392,
+   0.13101413097904735
   ],
   [
-   0.9033,
-   0.1139
+   0.904216578991582,
+   0.13172841669333307
   ],
   [
-   0.8877,
-   0.2161
+   0.8876999999999998,
+   0.21610000000000001
   ],
   [
    0.8738,
-   0.4325
+   0.43250000000000005
   ],
   [
    0.8685,
    0.5045
   ],
   [
-   0.86,
-   0.6488
+   0.8599999999999999,
+   0.6488000000000002
   ],
   [
    0.8577,
@@ -102,7 +102,7 @@
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 4,
  "density_note": "dense at the finger press dip on the top edge (12-14) and the bottom-left curl (3-5); sparse on the straight right edge",
- "note": "photo rotated 180deg; points are original-image fractions listed clockwise from readable top-left (= image bottom-right). Bottom edge is the rolled/lifted page edge above the pad backing band (excluded); stack edge band above top edge excluded. Verified at zoom: all edges on paper edge, warp upright with full margins. [repair: point 20 sat ~54 px inside the flat white top margin; moved onto the sheet's top paper edge (readable row ~902).]"
+ "note": "photo rotated 180deg; points are original-image fractions listed clockwise from readable top-left (= image bottom-right). Bottom edge is the rolled/lifted page edge above the pad backing band (excluded); stack edge band above top edge excluded. Verified at zoom: all edges on paper edge, warp upright with full margins. [repair: point 20 sat ~54 px inside the flat white top margin; moved onto the sheet's top paper edge (readable row ~902).] | StrA pass1: residual-warp bottom-side correction; body text bowed toward bottom side (bottom-edge curl/finger). Replaced bottom side with straight line parallel to corner chord shifted 165 src px inward (up readable) to stay on paper; bottom corners moved inward with it. Judged text med 7.96->1.08 px, border paper only."
 }

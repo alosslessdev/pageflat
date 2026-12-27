@@ -1,88 +1,88 @@
 {
  "points": [
   [
-   0.05,
-   0.705
+   0.04999999999999999,
+   0.7050000000000001
   ],
   [
-   0.0541,
-   0.66
+   0.054099999999999974,
+   0.6600000000000001
   ],
   [
-   0.0732,
-   0.62
+   0.058775679179985725,
+   0.6184384072890157
   ],
   [
-   0.0631,
+   0.06309999999999999,
    0.58
   ],
   [
-   0.0654,
-   0.5
+   0.06539999999999996,
+   0.5000000000000001
   ],
   [
-   0.0665,
+   0.06649999999999999,
    0.42
   ],
   [
    0.068,
-   0.34
+   0.33999999999999997
   ],
   [
-   0.0705,
+   0.07049999999999998,
    0.26
   ],
   [
-   0.1401,
-   0.22
+   0.12632908091783193,
+   0.21846260057815786
   ],
   [
-   0.1421,
-   0.211
+   0.1371083365869753,
+   0.2104427256162479
   ],
   [
-   0.1452,
-   0.204
+   0.14569371338747075,
+   0.20405511866505965
   ],
   [
-   0.1227,
-   0.2005
+   0.14684847973254106,
+   0.2031959608547299
   ],
   [
-   0.1498,
-   0.201
+   0.14979999999999996,
+   0.20100000000000007
   ],
   [
-   0.25,
-   0.203
+   0.24999999999999997,
+   0.20300000000000007
   ],
   [
-   0.42,
-   0.2105
+   0.41999999999999993,
+   0.21050000000000005
   ],
   [
-   0.56,
-   0.2145
+   0.5599999999999999,
+   0.21450000000000002
   ],
   [
-   0.7,
-   0.22
+   0.6999999999999998,
+   0.22000000000000006
   ],
   [
-   0.8,
-   0.222
+   0.8000000000000002,
+   0.22200000000000011
   ],
   [
-   0.865,
+   0.8650000000000001,
    0.224
   ],
   [
    0.859,
-   0.38
+   0.38000000000000006
   ],
   [
-   0.856,
-   0.45
+   0.8559999999999999,
+   0.45000000000000007
   ],
   [
    0.848,
@@ -90,35 +90,35 @@
   ],
   [
    0.844,
-   0.64
+   0.6400000000000001
   ],
   [
-   0.844,
+   0.8439999999999999,
    0.685
   ],
   [
    0.8435,
-   0.698
+   0.6980000000000001
   ],
   [
    0.834,
-   0.719
+   0.7190000000000001
   ],
   [
-   0.82,
-   0.717
+   0.8199999999999998,
+   0.7170000000000001
   ],
   [
-   0.7,
-   0.7135
+   0.6999999999999998,
+   0.7135000000000001
   ],
   [
-   0.4,
+   0.4000000000000001,
    0.71
   ],
   [
-   0.2,
-   0.706
+   0.20000000000000007,
+   0.7060000000000001
   ]
  ],
  "corners": [
@@ -130,7 +130,7 @@
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 4,
  "density_note": "dense on the rounded top-right corner and the curled bottom-left corner; sparse on the long slanted left/right edges and gently curved bottom edge",
- "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single PANAFOTO flyer page (pivot null) lying on a wooden table; glossy wrinkles/glare on the paper are not seams; rounded top-right corner traced; the peeled/curled bottom-left corner is pulled inward to the paper fold so no table wedge is included; wood table excluded. Verified upright, paper only on all sides and corners.  QA: the top edge rode on the green magazine lying under the flyer, leaving a green band in the rectified sheet; lowered the top-edge points onto the flyer's own white edge to keep the sheet paper-only."
+ "note": "Photo rotated 90 CCW relative to readable (upright = image rotated 90 CW). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single PANAFOTO flyer page (pivot null) lying on a wooden table; glossy wrinkles/glare on the paper are not seams; rounded top-right corner traced; the peeled/curled bottom-left corner is pulled inward to the paper fold so no table wedge is included; wood table excluded. Verified upright, paper only on all sides and corners.  QA: the top edge rode on the green magazine lying under the flyer, leaving a green band in the rectified sheet; lowered the top-edge points onto the flyer's own white edge to keep the sheet paper-only. | StrA pass1: residual-warp top-side correction; body text bowed toward top side (top edge had inward dip at pt2 and a deep folded-corner detour through pts 8-11). Moved pt2 up onto white-paper top edge line (p1-p3), replaced pts 8-11 with straight run p7->p12 inside white paper margin (no print cut). Judged text med 6.04->1.78 px, border paper/print."
 }

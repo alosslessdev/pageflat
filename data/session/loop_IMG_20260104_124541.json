@@ -1,47 +1,47 @@
 {
  "points": [
   [
-   0.854003,
-   0.124555
+   0.8540030000000001,
+   0.12455499999999997
   ],
   [
-   0.85673,
-   0.20161
+   0.8567300000000001,
+   0.20160999999999996
   ],
   [
    0.86721,
    0.41763
   ],
   [
-   0.87316,
-   0.56164
+   0.8731600000000002,
+   0.5616399999999999
   ],
   [
    0.87446,
-   0.63364
+   0.6336399999999999
   ],
   [
    0.87878,
-   0.74165
+   0.7416499999999999
   ],
   [
-   0.8816,
+   0.8816000000000002,
    0.84965
   ],
   [
-   0.88224,
+   0.8822400000000001,
    0.86204
   ],
   [
    0.84851,
-   0.8678
+   0.8677999999999999
   ],
   [
-   0.54574,
-   0.88969
+   0.5457400000000001,
+   0.8896899999999996
   ],
   [
-   0.39436,
+   0.39436000000000004,
    0.90366
   ],
   [
@@ -49,76 +49,76 @@
    0.9123
   ],
   [
-   0.17809,
-   0.93001
+   0.17809000000000003,
+   0.9300099999999999
   ],
   [
-   0.13971,
-   0.93318
+   0.14510955898219216,
+   0.9328133093217684
   ],
   [
-   0.137,
-   0.86406
+   0.14473855898219212,
+   0.8576796729581321
   ],
   [
-   0.13592,
-   0.77765
+   0.14436755898219214,
+   0.7825460365944958
   ],
   [
-   0.13733,
-   0.69124
+   0.14399655898219216,
+   0.7074124002308595
   ],
   [
-   0.14057,
-   0.60484
+   0.1436255589821922,
+   0.6322787638672231
   ],
   [
-   0.14241,
-   0.56164
+   0.14325455898219222,
+   0.5571451275035867
   ],
   [
-   0.14187,
-   0.49683
+   0.14288355898219218,
+   0.48201149113995034
   ],
   [
-   0.13354,
-   0.38882
+   0.1425125589821922,
+   0.406877854776314
   ],
   [
-   0.13116,
-   0.34562
+   0.14214155898219222,
+   0.33174421841267754
   ],
   [
-   0.12943,
-   0.25922
+   0.14177055898219226,
+   0.2566105820490412
   ],
   [
-   0.13019,
-   0.21601
+   0.1413995589821922,
+   0.18147694568540484
   ],
   [
-   0.135629,
-   0.10671
+   0.14102855898219224,
+   0.1063433093217685
   ],
   [
    0.178024,
-   0.110592
+   0.11059199999999998
   ],
   [
    0.286171,
-   0.117802
+   0.11780199999999999
   ],
   [
-   0.459214,
-   0.126154
+   0.45921400000000007,
+   0.12615399999999996
   ],
   [
-   0.718763,
-   0.125724
+   0.7187630000000002,
+   0.12572399999999997
   ],
   [
    0.826887,
-   0.120684
+   0.12068399999999997
   ]
  ],
  "corners": [
@@ -130,7 +130,7 @@
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 4,
  "density_note": "sparse on straight top and left runs; dense on bowed bottom edge (idx 14-23), curved left upper/lower corners (24-29), and right edge; top corner arc (6-8)",
- "note": "photo is rotated 90 deg CCW from readable orientation (upright = original rotated 90 CCW); points are fractions of the ORIGINAL image, listed clockwise in readable orientation from readable TL (= original TR). Top edge is crease where flat page leaves binding roll (roll excluded); one finger occludes bottom edge near upright x~0.51-0.54, edge interpolated there; white paper margins included."
+ "note": "photo is rotated 90 deg CCW from readable orientation (upright = original rotated 90 CCW); points are fractions of the ORIGINAL image, listed clockwise in readable orientation from readable TL (= original TR). Top edge is crease where flat page leaves binding roll (roll excluded); one finger occludes bottom edge near upright x~0.51-0.54, edge interpolated there; white paper margins included. | StrA pass1: residual-warp bottom-side correction; body text lines bowed toward bottom edge (wave + finger). Replaced bottom side with straight line parallel to corner chord shifted 50 src px inward (up readable); bottom corners moved with it. Judged text med 5.33->1.21 px (calendar table graphic excluded)."
 }

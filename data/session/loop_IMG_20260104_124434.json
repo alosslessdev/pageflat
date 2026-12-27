@@ -1,24 +1,24 @@
 {
  "points": [
   [
-   0.976,
-   0.083
+   0.9760000000000001,
+   0.08300000000000002
   ],
   [
-   0.97481,
-   0.11847
+   0.9748099999999998,
+   0.11847000000000003
   ],
   [
    0.97522,
-   0.16277
+   0.16277000000000003
   ],
   [
    0.97501,
-   0.19822
+   0.19822000000000004
   ],
   [
-   0.97536,
-   0.26025
+   0.9753599999999999,
+   0.26025000000000004
   ],
   [
    0.97573,
@@ -26,151 +26,151 @@
   ],
   [
    0.97713,
-   0.48176
+   0.48176000000000013
   ],
   [
-   0.97822,
+   0.9782200000000002,
    0.52606
   ],
   [
-   0.97849,
-   0.56004
+   0.9784900000000001,
+   0.5600400000000001
   ],
   [
    0.97929,
-   0.58812
+   0.5881200000000001
   ],
   [
    0.98023,
    0.63241
   ],
   [
-   0.98225,
-   0.70009
+   0.9822500000000002,
+   0.7000900000000002
   ],
   [
    0.98261,
    0.7121
   ],
   [
-   0.98439,
-   0.77408
+   0.9843899999999999,
+   0.7740800000000001
   ],
   [
-   0.985,
-   0.81839
+   0.9850000000000001,
+   0.8183899999999998
   ],
   [
-   0.98562,
-   0.84007
+   0.9856199999999999,
+   0.8400700000000001
   ],
   [
-   0.98562,
-   0.86256
+   0.9856199999999999,
+   0.8625600000000001
   ],
   [
-   0.98627,
-   0.90686
+   0.9862700000000001,
+   0.9068600000000002
   ],
   [
-   0.98628,
+   0.9862800000000002,
    0.9298
   ],
   [
-   0.979,
-   0.967
+   0.9789999999999998,
+   0.9670000000000003
   ],
   [
-   0.94,
-   0.9693
+   0.9399999999999998,
+   0.9692999999999999
   ],
   [
    0.78,
    0.9586
   ],
   [
-   0.56,
-   0.9538
+   0.5600000000000002,
+   0.9538000000000002
   ],
   [
-   0.32,
-   0.9576
+   0.32000000000000006,
+   0.9576000000000002
   ],
   [
-   0.16,
-   0.9634
+   0.16000000000000006,
+   0.9634000000000001
   ],
   [
-   0.1273,
-   0.9606
+   0.13162521533923233,
+   0.9605739652781539
   ],
   [
-   0.1254,
-   0.8998
+   0.13422521533923232,
+   0.8681639652781538
   ],
   [
-   0.125,
-   0.8202
+   0.1368252153392323,
+   0.7757539652781539
   ],
   [
-   0.129,
-   0.7202
+   0.1394252153392323,
+   0.6833439652781538
   ],
   [
-   0.1417,
-   0.5702
+   0.1420252153392323,
+   0.5909339652781537
   ],
   [
-   0.1428,
-   0.4899
+   0.14462521533923228,
+   0.4985239652781538
   ],
   [
-   0.1367,
-   0.3998
+   0.14722521533923238,
+   0.40611396527815374
   ],
   [
-   0.1345,
-   0.3
+   0.14982521533923238,
+   0.31370396527815364
   ],
   [
-   0.1371,
-   0.2001
+   0.15242521533923237,
+   0.2212939652781537
   ],
   [
-   0.1479,
-   0.1101
+   0.15502521533923236,
+   0.12888396527815366
   ],
   [
-   0.1533,
-   0.0365
+   0.15762521533923235,
+   0.03647396527815372
   ],
   [
-   0.2198,
-   0.0497
+   0.21980000000000005,
+   0.04970000000000001
   ],
   [
-   0.2999,
+   0.29990000000000006,
    0.0617
   ],
   [
-   0.4799,
-   0.0771
+   0.4799000000000001,
+   0.07710000000000002
   ],
   [
-   0.58,
-   0.0847
+   0.5800000000000001,
+   0.08470000000000001
   ],
   [
    0.73,
-   0.0904
+   0.09040000000000001
   ],
   [
    0.8601,
-   0.0857
+   0.08570000000000001
   ],
   [
-   0.94,
-   0.0786
+   0.9399999999999998,
+   0.07860000000000002
   ]
  ],
  "corners": [
@@ -182,7 +182,7 @@
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 4,
  "density_note": "dense along bowed left edge (23-29) and wavy bottom edge (13-21 incl finger occlusion at 16-17); sparse on right edge; top edge follows binding roll crease, TR curl and BL corner extra points",
- "note": "readable orientation is photo rotated 90deg CCW; points are original-image fractions in readable clockwise order from readable top-left (= original top-right). Top edge is the crease at the base of the rolled-over calendar binding (roll excluded); T-junction with roll curl at top-right. Bottom edge wave and BL corner captured; finger tip occludes bottom edge near u=0.53 (readable), interpolated between pts 16-17. Stack/backing band below bottom edge excluded. | FixB3b: rolled-binding shadow: per-segment pull 14-22 px onto white margin just inside crease (corners untouched)"
+ "note": "readable orientation is photo rotated 90deg CCW; points are original-image fractions in readable clockwise order from readable top-left (= original top-right). Top edge is the crease at the base of the rolled-over calendar binding (roll excluded); T-junction with roll curl at top-right. Bottom edge wave and BL corner captured; finger tip occludes bottom edge near u=0.53 (readable), interpolated between pts 16-17. Stack/backing band below bottom edge excluded. | FixB3b: rolled-binding shadow: per-segment pull 14-22 px onto white margin just inside crease (corners untouched) | StrA pass1: residual-warp bottom-side correction; body lines bowed at bottom edge (bottom-edge wave/finger). Replaced bottom side with straight line parallel to corner chord shifted 40 src px inward (up readable); bottom corners moved with it. Judged text med 7.19->1.04 px, border paper only."
 }
