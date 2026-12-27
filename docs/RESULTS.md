@@ -3357,3 +3357,11 @@ removed). 124612 NOT closed: boundary-only cannot straighten the ~16 px body bow
 cutting ~290 px of printed calendar (true bottom curl); a soft interior curve with
 lam 0.05 / boundary-projected stations distorted the calendar and was reverted per
 acceptance; retry authorised with StrB's 225048 recipe (traced body line, lam 1e-3).
+
+124612 closed at 1.31 px (body lines 0.85-1.44, were 15.9-16.9) with StrB's recipe: 70-point
+traced interior curve, lam 1e-3, aniso 1.25 / area 1.33 (above the 1.15/1.2 guideline, driven
+by the real 494 px bottom curl; smooth, no vortex; calendar complete, weak 0). Straightness
+wave closed 10/10 (seven fixed, three evidenced probe-artifact closures).
+Repo hygiene: soft_loop_warp/interior_curve support in loop_warp.py had been dropped from
+HEAD by a swept working-tree edit; StrA restored it from 495d079 - required for 225048 and
+124612 reproducibility. Guard: future commits of loop_warp.py must keep both symbols.
