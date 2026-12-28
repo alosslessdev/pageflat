@@ -1,120 +1,160 @@
 {
  "points": [
   [
-   0.792,
-   0.826
+   0.792051,
+   0.831099
   ],
   [
-   0.65,
-   0.832
+   0.762385,
+   0.836938
   ],
   [
-   0.5,
-   0.84
+   0.732143,
+   0.841263
   ],
   [
-   0.35,
-   0.844
+   0.69038,
+   0.847535
   ],
   [
-   0.22,
-   0.846
+   0.567972,
+   0.850995
   ],
   [
-   0.15,
-   0.846
+   0.423963,
+   0.854239
   ],
   [
-   0.112,
-   0.846
+   0.279954,
+   0.856401
   ],
   [
-   0.112,
-   0.78
+   0.143145,
+   0.857266
   ],
   [
-   0.114,
-   0.65
+   0.115783,
+   0.85705
   ],
   [
-   0.116,
+   0.115783,
+   0.805363
+  ],
+  [
+   0.115783,
+   0.767517
+  ],
+  [
+   0.121256,
+   0.718858
+  ],
+  [
+   0.121112,
+   0.653979
+  ],
+  [
+   0.12212,
+   0.567474
+  ],
+  [
+   0.121544,
+   0.480969
+  ],
+  [
+   0.123992,
+   0.394464
+  ],
+  [
+   0.12428,
+   0.329585
+  ],
+  [
+   0.12428,
+   0.305796
+  ],
+  [
+   0.105415,
+   0.299308
+  ],
+  [
+   0.105415,
+   0.24308
+  ],
+  [
+   0.105415,
+   0.19442
+  ],
+  [
+   0.106423,
+   0.187933
+  ],
+  [
+   0.150346,
+   0.187716
+  ],
+  [
+   0.22235,
+   0.1875
+  ],
+  [
+   0.337558,
+   0.188581
+  ],
+  [
+   0.452765,
+   0.1875
+  ],
+  [
+   0.567972,
+   0.188581
+  ],
+  [
+   0.68318,
+   0.192907
+  ],
+  [
+   0.769585,
+   0.193988
+  ],
+  [
+   0.794067,
+   0.19442
+  ],
+  [
+   0.794931,
+   0.240052
+  ],
+  [
+   0.795939,
+   0.270004
+  ],
+  [
+   0.78197,
+   0.350022
+  ],
+  [
+   0.783986,
    0.5
   ],
   [
-   0.116,
-   0.35
+   0.790035,
+   0.649978
   ],
   [
-   0.108,
-   0.26
-  ],
-  [
-   0.107,
-   0.2
-  ],
-  [
-   0.108,
-   0.176
-  ],
-  [
-   0.2,
-   0.176
-  ],
-  [
-   0.35,
-   0.176
-  ],
-  [
-   0.5,
-   0.176
-  ],
-  [
-   0.65,
-   0.18
-  ],
-  [
-   0.76,
-   0.184
-  ],
-  [
-   0.794,
-   0.188
-  ],
-  [
-   0.795,
-   0.24
-  ],
-  [
-   0.796,
-   0.27
-  ],
-  [
-   0.782,
-   0.35
-  ],
-  [
-   0.784,
-   0.5
-  ],
-  [
-   0.79,
-   0.65
-  ],
-  [
-   0.794,
-   0.76
+   0.794067,
+   0.759948
   ]
  ],
  "corners": [
   0,
-  6,
-  13,
-  19
+  8,
+  21,
+  29
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 6,
  "density_note": "readable = photo rotated 180deg. Dense at bottom-right corner and bottom edge (12-19); moderate on left edge bow (19-25); sparse on top edge and right edge",
- "note": "single poster (LAMINA No. 7 EL TRANSPORTE Parte II, DIA DIA) lying on top of a fanned stack of other posters; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: the No. 6 EL TRANSPORTE Parte I poster peeking above the top edge (its yellow DIA box and title above v~0.145) and the stack copies peeking right and at bottom-right are excluded. Top edge is the overlap line under the No.6 poster at v~0.148-0.160; right edge ~0.884-0.896; bottom edge 0.818-0.831; left edge ~0.198-0.218. No gutter/spread (single page on stack)."
+ "note": "single poster (LAMINA No. 7 EL TRANSPORTE Parte II, DIA DIA) lying on top of a fanned stack of other posters; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: the No. 6 EL TRANSPORTE Parte I poster peeking above the top edge (its yellow DIA box and title above v~0.145) and the stack copies peeking right and at bottom-right are excluded. Top edge is the overlap line under the No.6 poster at v~0.148-0.160; right edge ~0.884-0.896; bottom edge 0.818-0.831; left edge ~0.198-0.218. No gutter/spread (single page on stack). | FX4A: FX4A retraced right and bottom onto the paper edge (~14-20px inside): right x 6070-6096 inside article paper edge (6115@2500, 6095@4000, 6088@5600, 6085@6200), stepping out to BLACKBERRY footer banner right edge x 6225 for y>6480; bottom y 7450-7514 inside yellow footer bottom edge (7470@1600..7530@5400); top and left (not flagged) kept, TR pulled x to 6100. | FX4A: FX4A retraced top/right/bottom: top raised from the cutting line onto the poster paper top edge (paper edge 1400@1400 to 1305@6250, loop y 1322-1413) so the DIA banner top is no longer cut; right x 6070-6096 inside paper edge (~55 sheet px/100src in from old, stack strip excluded) stepping out to BLACKBERRY footer banner right edge x 6212 for y>6480; bottom y 7450-7514 inside yellow footer bottom; left unchanged; TL/TR adjusted. | FX4A: FX4A retraced top/right/bottom: top follows curved paper edge (TL 1442,1548 under copy yellow; rises 1650,1508 -> 2150,1410 -> 3000,1378 -> 6000,1320) so DIA banner top no longer cut; right x 6096-6140 inside paper edge, kept at 6140 over the full-bleed yellow separator line end (y~2000-2150), stepping out to BLACKBERRY footer banner right edge x 6212 for y>6480; bottom y 7450-7514 inside yellow footer bottom; left unchanged."
 }

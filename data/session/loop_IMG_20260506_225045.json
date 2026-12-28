@@ -1,72 +1,88 @@
 {
  "points": [
   [
-   0.88308,
-   0.865
+   0.8831,
+   0.862
   ],
   [
-   0.79999,
-   0.865
+   0.8,
+   0.862
   ],
   [
-   0.71995,
+   0.72,
+   0.863
+  ],
+  [
+   0.64,
    0.866
   ],
   [
-   0.64004,
-   0.887
-  ],
-  [
-   0.56003,
-   0.88
+   0.56,
+   0.8706
   ],
   [
    0.509,
-   0.8785
+   0.8712
   ],
   [
-   0.48003,
-   0.8775
+   0.48,
+   0.8735
   ],
   [
    0.22,
-   0.8755
+   0.874
   ],
   [
-   0.14992,
-   0.878
+   0.1499,
+   0.875
   ],
   [
    0.136,
-   0.878
+   0.875
   ],
   [
-   0.12609,
-   0.79998
+   0.143,
+   0.8
   ],
   [
-   0.13515,
-   0.70028
+   0.145,
+   0.79
   ],
   [
-   0.13342,
-   0.60002
+   0.147,
+   0.7
   ],
   [
-   0.13854,
-   0.40004
+   0.146,
+   0.64
   ],
   [
-   0.13671,
-   0.29993
+   0.145,
+   0.6
   ],
   [
-   0.13844,
-   0.24414
+   0.143,
+   0.56
   ],
   [
-   0.149446,
-   0.223603
+   0.142,
+   0.4
+  ],
+  [
+   0.14,
+   0.34
+  ],
+  [
+   0.139,
+   0.3
+  ],
+  [
+   0.14,
+   0.244
+  ],
+  [
+   0.14482,
+   0.23358
   ],
   [
    0.219857,
@@ -75,6 +91,10 @@
   [
    0.500013,
    0.22039
+  ],
+  [
+   0.5054,
+   0.2201
   ],
   [
    0.560043,
@@ -93,37 +113,41 @@
    0.218407
   ],
   [
-   0.88415,
+   0.8801,
    0.29973
   ],
   [
-   0.888,
+   0.884,
    0.52
   ],
   [
-   0.89495,
+   0.891,
    0.63991
   ],
   [
-   0.89011,
+   0.8861,
    0.76
   ],
   [
-   0.901697,
+   0.8977,
    0.841347
+  ],
+  [
+   0.89522,
+   0.84485
   ]
  ],
  "corners": [
-  0,
+  33,
   9,
-  16,
-  22
+  20,
+  27
  ],
  "pivot": {
-  "x": 0.50002,
-  "y": 0.21895,
+  "x": 0.500013,
+  "y": 0.22039,
   "at": [
-   18
+   22
   ]
  },
  "gradients": {
@@ -132,7 +156,7 @@
   "left": 26.5,
   "right": 16.2
  },
- "passes": 6,
+ "passes": 7,
  "density_note": "one point on each side of the gutter at x 0.50, both landing on the existing chord, so the boundary is unchanged and only the resolution at the hinge goes up; the two straight sides keep their sparse sampling.",
- "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 01 header), readable bottom = image top (white bevel against the table at y 0.21). Readable right = image left, where the white neighbour sheet 'EL REC' lies under the target; the loop stays on the target's own edge and the thin light strip it leaves at the readable-right of the frame is the target's white margin in shadow, not the neighbour. Gutter at x 0.50. QA: readable top edge (image bottom) moved from y~0.89-0.905 onto the target paper edge at y~0.865-0.888, removing the stacked duplicate DIA DIA sliver and table band; bottom-left corner tightened to x 0.136 to drop the white undercopy sliver. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | FixB3: pulled bottom 10px inward onto yellow footer paper (was dark shadow clamp band)"
+ "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 01 header), readable bottom = image top (yellow footer on table). Readable right = image left: retraced the right side 10-19 inward onto the poster interior (x 0.137->0.143-0.147) to drop the white/grey curled edge + EL REC sliver and the 15px clamped rim at y 0.10-0.35; corner 20 moved onto the paper edge at (0.1448,0.2336). Split/crease: the crease slants from u~0.496 at the readable top edge to u~0.515 at the readable bottom edge because Coons top/bottom parameterisation: added vertex 33 on the bottom-right corner bevel as new tl corner (adds 0.021 arc to the top edge) and moved br corner 20 along the top-left bevel (adds 0.011 arc to the bottom edge), flattening the crease to u~0.510-0.511; pivot moved to the true crease apex vertex 22 (0.5000,0.2204) -> fold ~0.5105. Loop sits inside the paper; no printed content near the cropped dark-blue right margin."
 }

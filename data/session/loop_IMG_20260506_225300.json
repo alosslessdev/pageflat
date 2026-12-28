@@ -1,40 +1,52 @@
 {
  "points": [
   [
-   0.82733,
-   0.12349
+   0.827333,
+   0.123486
   ],
   [
-   0.82098,
-   0.22789
+   0.823589,
+   0.227941
   ],
   [
-   0.821,
-   0.34673
+   0.816964,
+   0.346778
   ],
   [
-   0.82102,
-   0.46556
+   0.814228,
+   0.465506
   ],
   [
-   0.82017,
-   0.52607
+   0.8089,
+   0.52606
   ],
   [
-   0.82104,
-   0.5844
+   0.812212,
+   0.589317
   ],
   [
-   0.82106,
-   0.70324
+   0.807892,
+   0.702855
   ],
   [
-   0.82108,
-   0.82208
+   0.807892,
+   0.810986
   ],
   [
-   0.8211,
-   0.94092
+   0.806452,
+   0.859645
+  ],
+  [
+   0.80674,
+   0.87154
+  ],
+  [
+   0.817684,
+   0.873919
+  ],
+  [
+   0.818836,
+   0.94096
   ],
   [
    0.734,
@@ -77,20 +89,32 @@
    0.59407
   ],
   [
-   0.20377,
-   0.47718
+   0.207949,
+   0.477184
   ],
   [
-   0.21115,
-   0.36039
+   0.211118,
+   0.360402
   ],
   [
-   0.21109,
-   0.24353
+   0.213422,
+   0.243512
   ],
   [
-   0.21241,
-   0.10813
+   0.215438,
+   0.129758
+  ],
+  [
+   0.21875,
+   0.120567
+  ],
+  [
+   0.224942,
+   0.115701
+  ],
+  [
+   0.235311,
+   0.112457
   ],
   [
    0.2981,
@@ -119,9 +143,9 @@
  ],
  "corners": [
   0,
-  8,
-  15,
-  22
+  11,
+  18,
+  25
  ],
  "gradients": {
   "top": 9.1,
@@ -130,10 +154,10 @@
   "right": 9.2
  },
  "passes": 10,
- "note": "90-degree CCW readable orientation. Image top and left edges are clean and score 19/15; readable top (image right) and readable right (image bottom) face the light wooden table. Image bottom edge is a white paper -> dark shadow step that only lines up over part of the width; best straight placement reached ~39 but the sheet edge itself is soft where it curls.",
+ "note": "90-degree CCW readable orientation. Image top and left edges are clean and score 19/15; readable top (image right) and readable right (image bottom) face the light wooden table. Image bottom edge is a white paper -> dark shadow step that only lines up over part of the width; best straight placement reached ~39 but the sheet edge itself is soft where it curls. | FX6: p1 top clamp band was a crossing of the straight top chord with the slanted paper top edge (paper edge slopes y 1197@x1400 to 1317@x4865; loop sat 30-65px outside at right half): retraced p1 top side along paper edge +10px inside (3 pts moved). p2 top foreign upside-down banner strip (source y1235-1310, x5300-8020): retraced p2 top side onto page top edge below banners (y~1315) with step up to page edge y~1258 right of banner end x8020; pivot moved to new gutter apex (4865,1327). p1 bottom replicated dark band: p1 bottom side points 19-21 pulled up onto shadow margin (paper edge +15-20px inside); bottom-left corner foreign black wedge: BL corner moved from (1000,5469) to paper rounded-corner interior (1200,5448) with 3 corner-curve points replacing the chord outside paper. | FX6: retrace2 p2 top: loop had been at y~1243 through the banner strip; banner bottom measured per flat column runs y1295@x5450 -> y1326@x6400-7600 -> y1336@x7950 (source); moved p2 top side onto/below banner bottom (y1304-1344, +6-8px into page) with step up to page top edge y1266 right of banner end x8020, TR corner y1258.; retrace2b: banner right edge measured to x8070, step moved 8018->8060/8082.",
  "pivot": {
-  "x": 0.82017,
-  "y": 0.52607,
+  "x": 0.8089,
+  "y": 0.52606,
   "at": [
    4
   ]

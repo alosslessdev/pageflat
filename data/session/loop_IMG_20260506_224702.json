@@ -1,132 +1,184 @@
 {
  "points": [
   [
-   0.83,
-   0.872
+   0.784274,
+   0.843858
   ],
   [
-   0.72,
-   0.877
+   0.720046,
+   0.84667
   ],
   [
-   0.6,
-   0.875
+   0.599942,
+   0.844723
   ],
   [
    0.5,
-   0.871
+   0.840722
   ],
   [
-   0.35,
-   0.871
+   0.349942,
+   0.840722
   ],
   [
-   0.2,
-   0.874
+   0.200029,
+   0.84375
   ],
   [
-   0.142,
-   0.874
+   0.141705,
+   0.841912
   ],
   [
-   0.142,
-   0.857
+   0.141705,
+   0.77833
   ],
   [
-   0.122,
-   0.856
+   0.145161,
+   0.718858
   ],
   [
-   0.122,
-   0.82
+   0.145449,
+   0.653979
   ],
   [
-   0.121,
-   0.65
+   0.149194,
+   0.567474
   ],
   [
-   0.118,
-   0.5
+   0.149194,
+   0.480969
   ],
   [
-   0.117,
-   0.35
+   0.15265,
+   0.394464
   ],
   [
-   0.119,
-   0.26
+   0.15265,
+   0.331747
   ],
   [
-   0.116,
-   0.182
+   0.15265,
+   0.314446
   ],
   [
-   0.142,
-   0.179
+   0.129464,
+   0.303633
   ],
   [
-   0.142,
-   0.154
+   0.127304,
+   0.264706
   ],
   [
-   0.2,
-   0.158
+   0.127304,
+   0.232266
   ],
   [
-   0.35,
-   0.18
+   0.130184,
+   0.205234
   ],
   [
-   0.55,
-   0.192
+   0.130904,
+   0.189014
   ],
   [
-   0.75,
-   0.195
+   0.150346,
+   0.186851
   ],
   [
-   0.8,
-   0.197
+   0.22235,
+   0.192258
   ],
   [
-   0.81,
-   0.198
+   0.337558,
+   0.195502
   ],
   [
-   0.815,
-   0.21
+   0.452765,
+   0.198746
   ],
   [
-   0.842,
-   0.25
+   0.567972,
+   0.198746
   ],
   [
-   0.865,
-   0.3
+   0.68318,
+   0.200908
   ],
   [
-   0.848,
-   0.4
+   0.783986,
+   0.207396
   ],
   [
-   0.83,
-   0.55
+   0.8115,
+   0.2028
   ],
   [
-   0.828,
-   0.78
+   0.8122,
+   0.216
+  ],
+  [
+   0.846,
+   0.2195
+  ],
+  [
+   0.8465,
+   0.228
+  ],
+  [
+   0.864919,
+   0.2285
+  ],
+  [
+   0.864919,
+   0.24308
+  ],
+  [
+   0.864919,
+   0.275519
+  ],
+  [
+   0.864919,
+   0.316609
+  ],
+  [
+   0.793500,
+   0.323097
+  ],
+  [
+   0.791300,
+   0.394464
+  ],
+  [
+   0.788000,
+   0.480969
+  ],
+  [
+   0.785200,
+   0.567474
+  ],
+  [
+   0.783300,
+   0.653979
+  ],
+  [
+   0.78413,
+   0.729671
+  ],
+  [
+   0.78485,
+   0.805363
   ]
  ],
  "corners": [
   0,
   6,
-  16,
-  22
+  19,
+  31
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 6,
  "density_note": "readable = photo rotated 180deg. Dense at bottom-right corner and bottom edge slope (12-19), bottom-left bevel where stack sheet covers the yellow corner (19-23); sparse on top edge and right edge",
- "note": "single poster (LAMINA No. 8 LA PUBLICIDAD Parte I, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking left, right (stepped edges u~0.88-0.93 at top-right), top and below the poster bottom margin (copy yellow/white layers) are excluded; bottom-left corner follows the diagonal bevel where a stack sheet covers the blank yellow corner. Top edge ~0.123-0.129; right edge ~0.875-0.883; bottom edge slopes 0.802 at left to 0.861 at right. No gutter/spread (single page on stack)."
+ "note": "single poster (LAMINA No. 8 LA PUBLICIDAD Parte I, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking left, right (stepped edges u~0.88-0.93 at top-right), top and below the poster bottom margin (copy yellow/white layers) are excluded; bottom-left corner follows the diagonal bevel where a stack sheet covers the blank yellow corner. Top edge ~0.123-0.129; right edge ~0.875-0.883; bottom edge slopes 0.802 at left to 0.861 at right. No gutter/spread (single page on stack). | FX4A: FX4A retraced all four sides: top edge pulled in ~280src (old stack/bag line y~1140-1193 -> y 1418-1473, ~120 sheet px inside bag band, still 120-190px above DIA banner/EVOLUCION print); right edge x 5884-5936 inside paper edge (edge 5955@1800..5888@6200; stack copies to 6390 excluded), stepping out to footer banner x 6040-6060 for y>6440; bottom edge y 7290-7520 inside yellow footer banner bottom (under-copy page/table below excluded, incl. bottom-right wedge); left edge x 938-1499 inside paper edge (1480@1800..1400@6200) with step left to footer banner x 938 below y~6320; adjacent VISITANOS copy yellow excluded. | FX4A: FX4A retraced all four sides: top edge y 1418-1473 (~120 sheet px inside the old bag/stack line, 50-190px above DIA banner/EVOLUCION print); right edge x 5884-5960 inside paper edge, kept at 5960 over the full-bleed yellow separator line (y~2050-2110) so its end is not cut, stepping out to footer banner x 6040-6060 for y>6440; bottom edge y 7290-7520 inside yellow footer banner bottom (under-copy page/table below excluded, incl. bottom-right wedge); left edge x 938-1499 inside paper edge with step left to footer banner x 938 below y~6320; adjacent VISITANOS copy yellow excluded. | R2B: BL corner trimmed around the gray tape patch on the yellow corner (scans: yellow top edge v=0.190 for u<=0.780, gray left edge u=0.781, yellow top v=0.199-0.202 for u 0.782-0.812, second step u=0.813 to v=0.2137-0.2177 (u 0.814-0.846), third step u=0.847 to v=0.2255, yellow right edge u=0.869): replaced old idx27 (0.8639,0.2117) with (0.8115,0.2028),(0.8122,0.2160),(0.8460,0.2195),(0.8465,0.2280),(0.8649,0.2285); BL corner index now 31. Also pulled the readable-left-edge (orig right paper edge) mid-body points inside: src scan shows cool paper ends at u~0.795 (v 0.32-0.35), 0.793 (v 0.38-0.40), 0.790 (v 0.48-0.52), 0.788 (v 0.56-0.60), 0.786 (v 0.65) with a dark edge/shadow line just beyond; old points sat on that edge line (replicated band); new (0.7935,0.3231),(0.7913,0.3945),(0.7880,0.4810),(0.7852,0.5675),(0.7833,0.6540)."
 }

@@ -29,35 +29,35 @@
    0.2005
   ],
   [
-   0.841,
+   0.8359,
    0.285
   ],
   [
-   0.848,
+   0.8461,
    0.36
   ],
   [
-   0.86,
+   0.8566,
    0.44
   ],
   [
-   0.872,
+   0.8667,
    0.52
   ],
   [
-   0.878,
+   0.8763,
    0.6
   ],
   [
-   0.889,
+   0.8855,
    0.68
   ],
   [
-   0.899,
+   0.8949,
    0.76
   ],
   [
-   0.902,
+   0.904,
    0.841
   ],
   [
@@ -146,5 +146,5 @@
  },
  "passes": 5,
  "density_note": "four points added around the gutter x 0.477: one on the top edge and three inside the bulge of the lower margin (0.515/0.4896/0.477/0.445), which is where the lower edge's slope breaks from -0.16 to -0.25 and back to -0.06; 30 points total, the contract maximum.",
- "note": "Upright in the photo. Readable top = image top (green MEDIO AMBIENTE header), readable bottom = image bottom (yellow footer). The lower margin BULGES at the gutter: the edge runs 0.895 @x0.61, dips through 0.907 @x0.477 and 0.911 @x0.445 before flattening to 0.937 @x0.25, so three points now sit inside that bulge and one on the top edge at the same x. Two handle groups remain stacked at the readable-bottom-left of the frame - a copy under the target whose own edge the loop cannot reach without cutting the target's newspaper. QA fix: pivot moved from loop vertex 22 (u~0.477, left of gutter) to the actual gutter fold at the bottom edge u~0.520 (new vertex 20); corners adjusted. QA: readable bottom edge (image bottom) moved off the stacked copy/table onto the target paper edge (y~0.879 at x0.13 rising to ~0.91 at the gutter bulge, ~0.886 at x0.61, ~0.842 at x0.90), removing the duplicate @DiaDiaPa/www strip and table band; readable top edge (image top) moved down onto the paper edge (y~0.254 at x0.12 to ~0.2005 corner) removing the background strip; right edge moved inward to the measured paper edge x~0.827-0.902 removing the dark table sliver; pivot at gutter apex y0.899. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
+ "note": "Upright in the photo. Readable top = image top (green MEDIO AMBIENTE header), readable bottom = image bottom (yellow footer). The lower margin BULGES at the gutter: the edge runs 0.895 @x0.61, dips through 0.907 @x0.477 and 0.911 @x0.445 before flattening to 0.937 @x0.25, so three points now sit inside that bulge and one on the top edge at the same x. Two handle groups remain stacked at the readable-bottom-left of the frame - a copy under the target whose own edge the loop cannot reach without cutting the target's newspaper. QA fix: pivot moved from loop vertex 22 (u~0.477, left of gutter) to the actual gutter fold at the bottom edge u~0.520 (new vertex 20); corners adjusted. QA: readable bottom edge (image bottom) moved off the stacked copy/table onto the target paper edge (y~0.879 at x0.13 rising to ~0.91 at the gutter bulge, ~0.886 at x0.61, ~0.842 at x0.90), removing the duplicate @DiaDiaPa/www strip and table band; readable top edge (image top) moved down onto the paper edge (y~0.254 at x0.12 to ~0.2005 corner) removing the background strip; right edge moved inward to the measured paper edge x~0.827-0.902 removing the dark table sliver; pivot at gutter apex y0.899. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | FX5: readable-right side (image right, pts 7-14) retraced onto the true paper edge minus ~14 sx inside (edge measured 0.8368@y0.28 -> 0.9048@y0.82; loop was 0-50 sx outside into the dark striped background, and 45 sx inside at the br corner)."
 }

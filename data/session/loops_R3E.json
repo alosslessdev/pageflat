@@ -1,0 +1,54 @@
+{
+ "IMG_20260506_225343": {
+  "stem": "IMG_20260506_225343",
+  "outcome": "fixed",
+  "changes": [
+   "p2 bottom edge pts14-18 moved out to measured paper left edge+8px (x 0.219-0.235) - footer script/Garantia shield/37 complete",
+   "p2 right edge pts9-14 retraced onto paper bottom edge-25px (y 0.9315-0.9385) - corner print cut removed, replicated band reduced",
+   "pivot x 0.2382->0.2269 on paper edge; split 0.4915"
+  ],
+  "verify": {
+   "defect": "footer script complete; shield/37 complete; full page content intact",
+   "residual": "fixed ~15px replicated strip still visible at 1:1 on right edge (coons 96-step grid last cell; minimal at 50% view)",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_225346": {
+  "stem": "IMG_20260506_225346",
+  "outcome": "fixed",
+  "changes": [
+   "p2 top-left corner point5 moved from wad (0.846,0.553) to page white-margin corner (0.849,0.580)"
+  ],
+  "verify": {
+   "defect": "curled stack wad + curved fibre gone from p2 top-left; garland/white margin clean",
+   "residual": "tiny ~20px beige smudge at extreme top-left corner pixel",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_225326": {
+  "stem": "IMG_20260506_225326",
+  "outcome": "fixed",
+  "changes": [
+   "p1 top-left corner pt0 moved inside paper (0.796,0.1075)",
+   "p1 top edge pts0-2 on measured right paper edge-14px (x 0.796-0.809)",
+   "left edge pts25-28 pulled 35px inside top paper edge (y 0.1175-0.1225)"
+  ],
+  "verify": {
+   "defect": "dark foreign corner/top band removed; full p1 page (Westinghouse/Parker/RAENCO footer) complete; top-left corner white paper",
+   "residual": "none observed",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_225048": {
+  "stem": "IMG_20260506_225048",
+  "outcome": "improved_with_residual",
+  "changes": [
+   "pivot moved along top edge 0.4804->0.4838 (fold 0.5018->0.4972, split 1506->1491.5, 14px left) onto left edge of white gutter crease at fold-crossing text rows"
+  ],
+  "verify": {
+   "defect": "p2 left edge now starts with complete F of FILTRACION (p2 reads FILTRACION, ntos de agua, s del suelo y, n barrancos); p1 right edge ends at EROSION POR IN with no partial T/ba glyph sliver beyond crease",
+   "residual": "crease is slanted 1491-1530 in source so vertical split cannot match it over full height: lower half (photo rows y>0.55) p2 carries ~26-32px of p1 water sliver (was 12-18px); fold-crossing paragraph lines whose leading letters are printed left of the crease (ntos/s/n) remain without those letters on p2 by geometry",
+   "no_print_cut": "p1 EROSION POR IN / mueven particula / excava complete up to crease; p2 FILTRACION + photo complete"
+  }
+ }
+}

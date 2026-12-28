@@ -50,35 +50,35 @@
   ],
   [
    0.106,
-   0.21
+   0.21355
   ],
   [
    0.108,
-   0.206
+   0.21352
   ],
   [
    0.18,
-   0.202
+   0.21252
   ],
   [
    0.32,
-   0.2005
+   0.21078
   ],
   [
    0.46,
-   0.199
+   0.2093
   ],
   [
    0.6,
-   0.195
+   0.20808
   ],
   [
    0.72,
-   0.191
+   0.20725
   ],
   [
    0.748,
-   0.191
+   0.20709
   ],
   [
    0.751,
@@ -124,5 +124,5 @@
  "pages": 1,
  "passes": 5,
  "density_note": "dense at the seam step on the header-strip left edge, the rounded top corners/lip, the curled top edge (photo top) and the stepped bottom-left; sparse on straight top/left/right runs",
- "note": "Photo rotated 180 (readable upright after 180 rotation); points in original-image fractions, listed clockwise in readable orientation from readable top-left (photo bottom-right). Single DIA a DIA / SENACYT lamina (LAMINA No. 15, Las Telecomunicaciones Parte I) on a fanned stack of copies. Loop traces the top sheet outer paper edge only: the QR/header flap protrudes left at the seam (step at photo x~0.10-0.116, y~0.335); the readable top margin is folded back over the masthead (pale bleed-through strip) so the loop ends at the fold crease (photo y~0.843-0.845); the readable bottom follows the curled lip edge of the Feria footer band. Stack copies peeking below/right (including the yellow strip at photo x~0.82-0.89, y~0.22-0.36) and the table are excluded. QA: bottom edge moved up inside the cream margin (old loop ran into black table), right edge moved left inside paper edge (avoid shadow/wood), left lower kept clear of stack copy. | repaired: idx 2 moved from readable (7805,3125) to paper edge (8253,3123) where paper meets wood table | StrB pass1: p2 was on the pale folded-back margin peak (0.5503,0.8924) - a tent in the readable-top boundary that skewed the whole interior (median 9.46 -> 1.87). Pulled p2 onto the fold crease (0.44,0.8439; strong fold-edge gradient within 40 px); top boundary is the straight crease."
+ "note": "Photo rotated 180 (readable upright after 180 rotation); points in original-image fractions, listed clockwise in readable orientation from readable top-left (photo bottom-right). Single DIA a DIA / SENACYT lamina (LAMINA No. 15, Las Telecomunicaciones Parte I) on a fanned stack of copies. Loop traces the top sheet outer paper edge only: the QR/header flap protrudes left at the seam (step at photo x~0.10-0.116, y~0.335); the readable top margin is folded back over the masthead (pale bleed-through strip) so the loop ends at the fold crease (photo y~0.843-0.845); the readable bottom follows the curled lip edge of the Feria footer band. Stack copies peeking below/right (including the yellow strip at photo x~0.82-0.89, y~0.22-0.36) and the table are excluded. QA: bottom edge moved up inside the cream margin (old loop ran into black table), right edge moved left inside paper edge (avoid shadow/wood), left lower kept clear of stack copy. | repaired: idx 2 moved from readable (7805,3125) to paper edge (8253,3123) where paper meets wood table | StrB pass1: p2 was on the pale folded-back margin peak (0.5503,0.8924) - a tent in the readable-top boundary that skewed the whole interior (median 9.46 -> 1.87). Pulled p2 onto the fold crease (0.44,0.8439; strong fold-edge gradient within 40 px); top boundary is the straight crease. | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip)"
 }

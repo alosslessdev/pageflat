@@ -53,35 +53,35 @@
    0.816
   ],
   [
-   0.209,
+   0.211207,
    0.814
   ],
   [
-   0.204,
+   0.206207,
    0.77
   ],
   [
-   0.201,
+   0.203207,
    0.7
   ],
   [
-   0.195,
+   0.197207,
    0.63
   ],
   [
-   0.189,
+   0.191207,
    0.55
   ],
   [
-   0.183,
+   0.185207,
    0.47
   ],
   [
-   0.179,
+   0.181207,
    0.4
   ],
   [
-   0.18,
+   0.182207,
    0.373
   ],
   [
@@ -115,5 +115,5 @@
  "pivot": null,
  "pages": 1,
  "passes": 2,
- "note": "single page; readable = photo rotated 90 CCW; pass 2 tightened corners"
+ "note": "single page; readable = photo rotated 90 CCW; pass 2 tightened corners | FX7: pull-in:bottom 10 output px (dx=0.00221 x_orig) on bottom-side points [13, 14, 15, 16, 17, 18, 19, 20] to drop the 12-15 px coloured clamp streak band into clean white margin."
 }

@@ -25,8 +25,32 @@
    0.4984
   ],
   [
-   0.729,
-   0.517
+   0.71313,
+   0.5066
+  ],
+  [
+   0.7163,
+   0.5093
+  ],
+  [
+   0.7199,
+   0.51308
+  ],
+  [
+   0.72379,
+   0.51741
+  ],
+  [
+   0.72753,
+   0.52228
+  ],
+  [
+   0.73128,
+   0.52768
+  ],
+  [
+   0.73315,
+   0.53255
   ],
   [
    0.743,
@@ -41,8 +65,8 @@
    0.78
   ],
   [
-   0.75052,
-   0.88291
+   0.75504,
+   0.87781
   ],
   [
    0.68024,
@@ -81,8 +105,12 @@
    0.54992
   ],
   [
-   0.21271,
-   0.49
+   0.20933,
+   0.52499
+  ],
+  [
+   0.2127,
+   0.49005
   ],
   [
    0.20844,
@@ -119,9 +147,9 @@
  ],
  "corners": [
   0,
-  10,
-  15,
-  23
+  16,
+  21,
+  30
  ],
  "gradients": {
   "top": 90.6,
@@ -131,13 +159,12 @@
  },
  "passes": 6,
  "density_note": "Dense points through gutter apexes and bends (corners/torn notches), sparse on straight runs; loop follows outer edge as one boundary including gutter interior.",
- "note": "booklet spread (pages 3|4) at ~40deg in photo; copy of same sheet offset up-left; mouse overlaps the right edge between y=0.20-0.50 so that stretch was interpolated along the visible shadow; readable orientation = photo right side up. QA: inset all four sides (~0.004 readable) to remove the wood-table bands, added a point in the top fold V notch to exclude the wood showing at the fold apex, updated pivot loop indices after insertion and re-warped.",
+ "note": "booklet spread (pages 3|4) at ~40deg in photo; copy of same sheet offset up-left; mouse overlaps the right edge between y=0.20-0.50 so that stretch was interpolated along the visible shadow; readable orientation = photo right side up. QA: inset all four sides (~0.004 readable) to remove the wood-table bands, added a point in the top fold V notch to exclude the wood showing at the fold apex, updated pivot loop indices after insertion and re-warped. | FX1: top notch retraced along the paper edge (7 pts through crease apex + right-page rounded corner; old p6 sat 40 px out in wood), TR corner moved inside the rounded corner, pivot moved along bottom edge to fold u=0.493 (was 0.4498; p1 lost gutter print, p2 had 144 px opposite-page sliver) | FX1: top boundary retraced through the fold V-notch and right-page rounded corner (7 pts replacing the wood-crossing p6); TR corner pulled inside the rounded corner; pivot vertex added on the bottom edge at the true gutter (fold u=0.493, was 0.4498)",
  "pivot": {
-  "x": 0.21271,
-  "y": 0.49,
+  "x": 0.20933,
+  "y": 0.52499,
   "at": [
-   20,
-   6
+   26
   ]
  }
 }

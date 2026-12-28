@@ -1,136 +1,124 @@
 {
  "points": [
   [
-   0.76555,
-   0.85673
+   0.767,
+   0.8485
   ],
   [
-   0.70478,
-   0.85781
+   0.7,
+   0.8495
   ],
   [
-   0.63998,
-   0.85813
+   0.6,
+   0.851
   ],
   [
-   0.56797,
-   0.85835
+   0.45,
+   0.8517
   ],
   [
-   0.49597,
-   0.85889
+   0.3,
+   0.8522
   ],
   [
-   0.42396,
-   0.85943
+   0.17,
+   0.8523
   ],
   [
-   0.35196,
-   0.85943
+   0.143,
+   0.8525
   ],
   [
-   0.27995,
-   0.85965
+   0.141,
+   0.73
   ],
   [
-   0.20795,
-   0.85965
+   0.142,
+   0.6
   ],
   [
-   0.142568,
-   0.85888
+   0.142,
+   0.513
   ],
   [
-   0.141268,
-   0.729669
+   0.144,
+   0.427
   ],
   [
-   0.142278,
-   0.599913
+   0.145,
+   0.351
   ],
   [
-   0.141988,
-   0.513418
+   0.146,
+   0.286
   ],
   [
-   0.143718,
-   0.426921
+   0.145,
+   0.24774
   ],
   [
-   0.145448,
-   0.351223
+   0.22,
+   0.24988
   ],
   [
-   0.145598,
-   0.286324
+   0.32,
+   0.25236
   ],
   [
-   0.144676,
-   0.233763
+   0.44,
+   0.25475
   ],
   [
-   0.219941,
-   0.23551
+   0.56,
+   0.25651
   ],
   [
-   0.319943,
-   0.238321
+   0.68,
+   0.25763
   ],
   [
-   0.439962,
-   0.240916
+   0.76,
+   0.25802
   ],
   [
-   0.559967,
-   0.242322
+   0.778,
+   0.25807
   ],
   [
-   0.67997,
-   0.244375
+   0.779,
+   0.3
   ],
   [
-   0.759972,
-   0.244918
+   0.794,
+   0.33
   ],
   [
-   0.778289,
-   0.245566
+   0.795,
+   0.365
   ],
   [
-   0.77895,
-   0.29996
+   0.776,
+   0.42
   ],
   [
-   0.79407,
-   0.33002
-  ],
-  [
-   0.79493,
-   0.36505
-  ],
-  [
-   0.77607,
-   0.41998
-  ],
-  [
-   0.77002,
-   0.60002
+   0.77,
+   0.6
   ],
   [
    0.768,
-   0.77995
+   0.78
   ]
  ],
  "corners": [
   0,
-  9,
-  16,
-  23
+  6,
+  13,
+  20
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
  "passes": 5,
  "density_note": "dense along the top edge where the front poster cuts the fanned copy print (0-9), right seam, bottom-right corner, bottom edge; sparse on left edge",
- "note": "QA fix 2: photo rotated 180 (readable=rotated). Single DIA DIA poster (LAMINA No. 24 EL TELEVISOR Parte I) on a fanned stack of copies. Readable bottom edge (points 16-23, original top edge) retraced onto the slanted paper edge y=2150@x0.143 to y=2259@x0.778 (previously y~2242 cut ~80px of margin at one end and included black background at the other); readable right seam (points 9-16) and left edge kept (loop sits on the shadow line). Points original-image fractions, clockwise from readable top-left. | FixB3: pulled right and bottom sides 12px inward onto paper (was shadow/table clamp band)"
+ "note": "QA fix 2: photo rotated 180 (readable=rotated). Single DIA DIA poster (LAMINA No. 24 EL TELEVISOR Parte I) on a fanned stack of copies. Readable bottom edge (points 16-23, original top edge) retraced onto the slanted paper edge y=2150@x0.143 to y=2259@x0.778 (previously y~2242 cut ~80px of margin at one end and included black background at the other); readable right seam (points 9-16) and left edge kept (loop sits on the shadow line). Points original-image fractions, clockwise from readable top-left. | FixB3: pulled right and bottom sides 12px inward onto paper (was shadow/table clamp band) | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip); retraced readable top onto poster yellow header paper edge (removed pale under-copy strip)"
 }

@@ -46,27 +46,27 @@
   ],
   [
    0.1422,
-   0.186
+   0.19881
   ],
   [
    0.25,
-   0.1855
+   0.19857
   ],
   [
    0.4,
-   0.1855
+   0.19848
   ],
   [
    0.55,
-   0.1855
+   0.19867
   ],
   [
    0.7,
-   0.1855
+   0.19914
   ],
   [
    0.819,
-   0.1855
+   0.19972
   ],
   [
    0.819,
@@ -108,5 +108,5 @@
  "pages": 1,
  "passes": 2,
  "density_note": "dense at top-right corner/fan cut, right-edge keystone and BL transition; sparse along straight top/bottom runs",
- "note": "photo rotated 180 (upside down); single DIA a DIA / SENACYT leaflet (Lamina No. 20) on a fanned stack of copies; loop follows the top sheet's trapezoid/keystone paper edge inside the beige border, cutting inside the white bottom panel blank edge at lower-left to exclude the yellow copy sheet; points mapped from upright to original image fractions | repaired: idx 3 moved from readable (7676,4166) to paper edge (7915,4169)"
+ "note": "photo rotated 180 (upside down); single DIA a DIA / SENACYT leaflet (Lamina No. 20) on a fanned stack of copies; loop follows the top sheet's trapezoid/keystone paper edge inside the beige border, cutting inside the white bottom panel blank edge at lower-left to exclude the yellow copy sheet; points mapped from upright to original image fractions | repaired: idx 3 moved from readable (7676,4166) to paper edge (7915,4169) | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip)"
 }

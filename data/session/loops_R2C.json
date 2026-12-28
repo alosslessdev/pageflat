@@ -1,0 +1,54 @@
+{
+ "IMG_20260506_225045": {
+  "stem": "IMG_20260506_225045",
+  "outcome": "fixed",
+  "changes": [
+   "right side 10-19 moved inward to x 0.143-0.147; corner 20 to (0.1448,0.2336)",
+   "added vertex 33 (0.89522,0.84485) on tl corner bevel and set corners [33,9,20,27], flattening the crease from u 0.496-0.515 to u 0.509-0.516",
+   "pivot moved to true crease apex vertex 22 (0.5000,0.2204), fold now 0.5105"
+  ],
+  "verify": {
+   "p1_right_split": "crease off split: -7px top, -2..+5px mid, -6px bottom (one y~0.34 detection +17px) vs -31px top/+10px before",
+   "p2_right_edge": "white EL REC blob/green wedge removed; grey/olive rim reduced: edge-inner diff at y0.15-0.35 14-24 (was 22-51); clean dark blue/green sampled at edge",
+   "no_print_cut": "sheet overview: pages complete, footer LA INFORMACION intact, no table/EL REC",
+   "sheet_size": "3000x1923 (corner bevels reassigned to top/bottom edges; uniform ~2% scale)"
+  }
+ },
+ "IMG_20260506_225048": {
+  "stem": "IMG_20260506_225048",
+  "outcome": "improved_with_residual",
+  "changes": [
+   "right side 10-12 moved inward to x 0.122/0.120/0.116 (p2 outer blank margin >100px remains)",
+   "bl corner 22 moved 0.0105 along bottom edge to (0.8213,0.2004)",
+   "pivot moved 1.3px along top edge to (0.4804,0.8739), fold 0.5018"
+  ],
+  "verify": {
+   "word_glyphs": "p2 left edge now starts with full T of INFILTRACI\u00d3N and full ba of barrancos; p1 carries no T/ba",
+   "split": "crease bow remains \u00b112px off split (rows y0.14-0.19: -12px; y0.30: 0; y0.41: +8px; y0.82: +15px) vs original 8-24px sliver; vertical split cannot match the curved source crease (source crease bows 0.013 in x at y0.727) without cutting print or the neighbour sheet",
+   "no_print_cut": "sheet 3000x2014; pages complete, footer intact"
+  }
+ },
+ "IMG_20260506_225057": {
+  "stem": "IMG_20260506_225057",
+  "outcome": "fixed",
+  "changes": [
+   "bottom-left corner vertex 32 moved from (0.129,0.896) to (0.150,0.896), inside the measured paper edge (paper starts x 0.131@y0.885, 0.139@0.892, 0.149@0.898, 0.155@0.903)"
+  ],
+  "verify": {
+   "wood_wedge": "gone: p1 bottom-left shows paper white + yellow footer only, no wood/table; torn corner edge is paper",
+   "rest": "left edge glyphs, bottom-right fine print and p2 untouched and clean; sheet 3000x2193"
+  }
+ },
+ "IMG_20260506_225112": {
+  "stem": "IMG_20260506_225112",
+  "outcome": "loop_updated_warp_not_completed",
+  "changes": [
+   "right side 8-11 moved inward 0.007 (x 0.130-0.132 -> 0.137-0.139), point 12 +0.0035 on the blank p2 right margin; pivot kept at vertex 21 (fold ~0.5065)"
+  ],
+  "verify": {
+   "status": "UNVERIFIED re-warp: loop_warp process was killed (exit 143) at ~12s; loop_out/IMG_20260506_225112_* is still the previous render (3000x1886, split 1520, crease dark-line off split -21..-12px upper-mid, -3..+9px lower)",
+   "expected": "in-memory coons prediction: upper-mid crease u 0.4998-0.5028 lifted ~+0.004 to 0.503-0.507 vs split 0.5065 (~10px max residual), removing the p2 leading column LA SE/DE MA fragments from p1; right margin 1268px blank, no print cut",
+   "action_needed": "re-run loop_warp for 225112 and verify"
+  }
+ }
+}

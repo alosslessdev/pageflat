@@ -1,48 +1,36 @@
 {
  "points": [
   [
-   0.7805,
-   0.841
+   0.7775,
+   0.8313
   ],
   [
    0.7,
-   0.841
+   0.8312
   ],
   [
    0.55,
-   0.841
+   0.8297
   ],
   [
    0.4,
-   0.841
+   0.8282
   ],
   [
-   0.3,
-   0.8405
+   0.28,
+   0.8264
   ],
   [
-   0.22,
-   0.8385
+   0.21,
+   0.8254
   ],
   [
-   0.2,
-   0.8375
+   0.188,
+   0.8248
   ],
   [
-   0.194,
-   0.8335
-  ],
-  [
-   0.187,
-   0.8215
-  ],
-  [
-   0.18,
-   0.819
-  ],
-  [
-   0.175,
-   0.808
+   0.173,
+   0.8237
   ],
   [
    0.174,
@@ -58,55 +46,55 @@
   ],
   [
    0.171,
-   0.2055
+   0.2194
   ],
   [
    0.2,
-   0.204
+   0.22063
   ],
   [
    0.32,
-   0.205
+   0.22357
   ],
   [
    0.45,
-   0.207
+   0.22286
   ],
   [
    0.6,
-   0.2075
+   0.217
   ],
   [
    0.74,
-   0.2075
+   0.20667
   ],
   [
    0.793,
-   0.207
+   0.20153
   ],
   [
-   0.7885,
+   0.788,
    0.34
   ],
   [
-   0.7845,
+   0.784,
    0.45
   ],
   [
-   0.7795,
+   0.779,
    0.7
   ]
  ],
  "corners": [
   0,
-  10,
-  14,
-  20
+  7,
+  11,
+  17
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
  "passes": 3,
  "density_note": "dense on the rounded top-right corner; sparse on the near-straight top, right, bottom and slanted left edges",
- "note": "Photo rotated 180 relative to readable (readable = original rotated 180 degrees; text upright only after 180 rotation). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single top-most complete flyer page (pivot null): DIA DIA 'Evolucion Tecnologica / La Cocina Parte I' flyer on a fanned stack of identical copies; copies sticking out top-right, right and bottom excluded; adjacent open-magazine page and plastic sheet to the left excluded (left edge at readable u~0.21); rounded top-right corner traced. Verified upright, paper only on all sides and corners."
+ "note": "Photo rotated 180 relative to readable (readable = original rotated 180 degrees; text upright only after 180 rotation). Points are original-image fractions listed clockwise in the readable frame from the readable top-left; corners [tl,tr,br,bl] index into that list. Single top-most complete flyer page (pivot null): DIA DIA 'Evolucion Tecnologica / La Cocina Parte I' flyer on a fanned stack of identical copies; copies sticking out top-right, right and bottom excluded; adjacent open-magazine page and plastic sheet to the left excluded (left edge at readable u~0.21); rounded top-right corner traced. Verified upright, paper only on all sides and corners. | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip); retraced readable top onto poster paper edge (removed pale under-copy strip)"
 }

@@ -5,133 +5,125 @@
    0.8052
   ],
   [
-   0.67984,
-   0.81455
+   0.68156,
+   0.81449
   ],
   [
-   0.4799,
-   0.8264
+   0.47924,
+   0.81239
   ],
   [
-   0.38004,
-   0.83402
+   0.37844,
+   0.81984
   ],
   [
-   0.27999,
-   0.83356
+   0.27745,
+   0.81935
   ],
   [
-   0.18003,
-   0.83894
+   0.17655,
+   0.8242
   ],
   [
-   0.11508,
-   0.83873
+   0.12602,
+   0.82472
   ],
   [
-   0.10228,
-   0.7997
+   0.12375,
+   0.77397
   ],
   [
-   0.09811,
-   0.7399
+   0.13105,
+   0.68353
   ],
   [
-   0.10512,
-   0.66009
+   0.13452,
+   0.50237
   ],
   [
-   0.10622,
-   0.5
+   0.14178,
+   0.41191
   ],
   [
-   0.11288,
-   0.42016
+   0.13906,
+   0.24186
   ],
   [
-   0.10727,
-   0.26987
+   0.14043,
+   0.2332
   ],
   [
-   0.11858,
-   0.21059
+   0.14353,
+   0.22955
   ],
   [
-   0.135,
-   0.198
+   0.16444,
+   0.2095
   ],
   [
-   0.155,
-   0.1705
+   0.18444,
+   0.20492
   ],
   [
-   0.175,
-   0.149
+   0.23577,
+   0.21023
   ],
   [
-   0.195,
-   0.1456
+   0.29739,
+   0.21969
   ],
   [
-   0.245,
-   0.1525
+   0.34438,
+   0.21468
   ],
   [
-   0.305,
-   0.163
+   0.50022,
+   0.16594
   ],
   [
-   0.35,
-   0.16679
+   0.65154,
+   0.17631
   ],
   [
-   0.50001,
-   0.16578
-  ],
-  [
-   0.65,
-   0.1765
-  ],
-  [
-   0.77998,
-   0.17106
+   0.78267,
+   0.17119
   ],
   [
    0.851,
    0.1744
   ],
   [
-   0.8561,
-   0.26
+   0.85598,
+   0.25797
   ],
   [
-   0.8655,
-   0.4202
+   0.86546,
+   0.41958
   ],
   [
-   0.8702,
-   0.4999
+   0.87021,
+   0.49999
   ],
   [
-   0.8796,
-   0.6602
+   0.87969,
+   0.66171
   ],
   [
-   0.8873,
-   0.7904
+   0.88737,
+   0.79306
   ]
  ],
  "corners": [
   0,
-  7,
-  13,
-  24
+  6,
+  12,
+  22
  ],
  "pivot": {
-  "x": 0.50001,
-  "y": 0.14378,
+  "x": 0.50022,
+  "y": 0.16594,
   "at": [
-   21
+   19
   ]
  },
  "density_note": "five points through the curl of the readable-bottom edge between x 0.116 and 0.35 (measured topmost paper .210@.12, .165@.14, .149@.155, .127@.175, .124@.195, .131@.245, .141@.305) - the old single chord both cut the curl and left background above it; two points at the gutter apex x 0.50; straight runs keep two.",
@@ -142,5 +134,5 @@
   "right": 21.2
  },
  "passes": 6,
- "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 12 header, y 0.81-0.84), readable bottom = image top. Readable left = image right, readable right = image left. Thick stack: the whole readable-bottom side sits on copies, so it was moved 0.022 lower than round 1 and the duplicate DIA-a-DIA band that reached the frame edge is gone from the rectified sheet; the gutter apex at x 0.50 is the pivot. Left/right sides unchanged (copies touch them there). | FixB3: left side pulled onto top poster paper edge (u_edge~0.1174+0.0589*(v-0.31), 11px inside): removes dark shadow/under-copy fan strip, most at readable-BL corner where under-copy protruded ~150px"
+ "note": "Photo rotated 180. Readable top = image bottom (green MEDIO AMBIENTE POSTER 12 header, y 0.81-0.84), readable bottom = image top. Readable left = image right, readable right = image left. Thick stack: the whole readable-bottom side sits on copies, so it was moved 0.022 lower than round 1 and the duplicate DIA-a-DIA band that reached the frame edge is gone from the rectified sheet; the gutter apex at x 0.50 is the pivot. Left/right sides unchanged (copies touch them there). | FixB3: left side pulled onto top poster paper edge (u_edge~0.1174+0.0589*(v-0.31), 11px inside): removes dark shadow/under-copy fan strip, most at readable-BL corner where under-copy protruded ~150px | FX4B: pulled side(s) inward onto top-sheet paper edge per QA flat defects."
 }

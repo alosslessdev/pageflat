@@ -1,132 +1,188 @@
 {
  "points": [
   [
-   0.82503,
-   0.89641
+   0.776786,
+   0.875433
   ],
   [
-   0.71184,
-   0.87619
+   0.711982,
+   0.875216
   ],
   [
-   0.56783,
-   0.87381
+   0.639977,
+   0.874567
   ],
   [
-   0.42382,
-   0.87143
+   0.567972,
+   0.873702
+  ],
+  [
+   0.495968,
+   0.872621
+  ],
+  [
+   0.423963,
+   0.87154
+  ],
+  [
+   0.351959,
+   0.870458
+  ],
+  [
+   0.279954,
+   0.867863
+  ],
+  [
+   0.207949,
+   0.866133
+  ],
+  [
+   0.164747,
+   0.865052
+  ],
+  [
+   0.135945,
+   0.864619
+  ],
+  [
+   0.137673,
+   0.848616
+  ],
+  [
+   0.146601,
+   0.718858
+  ],
+  [
+   0.150346,
+   0.653979
+  ],
+  [
+   0.157546,
+   0.567474
+  ],
+  [
+   0.164747,
+   0.480969
+  ],
+  [
+   0.171947,
+   0.394464
+  ],
+  [
+   0.176267,
+   0.349048
+  ],
+  [
+   0.177419,
+   0.324178
+  ],
+  [
+   0.138105,
+   0.319853
+  ],
+  [
+   0.138105,
+   0.264706
+  ],
+  [
+   0.138105,
+   0.223616
+  ],
+  [
+   0.138825,
+   0.206315
+  ],
+  [
+   0.207805,
+   0.21064
   ],
   [
    0.27981,
-   0.86905
+   0.216479
   ],
   [
-   0.179,
-   0.86721
-  ],
-  [
-   0.125,
-   0.86646
-  ],
-  [
-   0.13004,
-   0.82688
-  ],
-  [
-   0.14372,
-   0.72956
-  ],
-  [
-   0.14804,
-   0.6755
-  ],
-  [
-   0.1502,
-   0.62143
-  ],
-  [
-   0.15596,
-   0.56737
-  ],
-  [
-   0.161,
-   0.5133
-  ],
-  [
-   0.16676,
-   0.45923
-  ],
-  [
-   0.1718,
-   0.40517
-  ],
-  [
-   0.17252,
-   0.3511
-  ],
-  [
-   0.1754,
-   0.20837
-  ],
-  [
-   0.20781,
-   0.21161
-  ],
-  [
-   0.27981,
-   0.21648
-  ],
-  [
-   0.42382,
+   0.423819,
    0.22513
   ],
   [
-   0.56783,
+   0.567828,
    0.23378
   ],
   [
-   0.71184,
-   0.24243
+   0.711838,
+   0.242431
   ],
   [
-   0.82704,
-   0.24838
+   0.836000,
+   0.249500
   ],
   [
-   0.84433,
-   0.25108
+   0.836500,
+   0.257500
   ],
   [
-   0.84029,
-   0.38354
+   0.855600,
+   0.258000
   ],
   [
-   0.83828,
-   0.47005
+   0.855559,
+   0.297145
   ],
   [
-   0.83353,
-   0.55655
+   0.855559,
+   0.364187
   ],
   [
-   0.83122,
-   0.64306
+   0.798387,
+   0.365268
   ],
   [
-   0.82488,
-   0.78363
+   0.797811,
+   0.394464
+  ],
+  [
+   0.791619,
+   0.480969
+  ],
+  [
+   0.787298,
+   0.567474
+  ],
+  [
+   0.783698,
+   0.653979
+  ],
+  [
+   0.78053,
+   0.718858
+  ],
+  [
+   0.778226,
+   0.783737
+  ],
+  [
+   0.777362,
+   0.816176
+  ],
+  [
+   0.777074,
+   0.837803
+  ],
+  [
+   0.77693,
+   0.859429
   ]
  ],
  "corners": [
   0,
-  6,
-  16,
-  23
+  10,
+  22,
+  30
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 4,
+ "passes": 6,
  "density_note": "single page; sparse along left edge (23-28) and bottom edge (16-23); dense along right edge (6-16) following its inward bow and the bottom-right corner, and top edge/corners (0-6)",
- "note": "single physical sheet (L\u00c1MINA No. 11 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: right edge placed at the top sheet cool-surface edge (warm/shadowed copy-beneath strip excluded; loop trimmed ~100-130px left after pass 2 showed copy sliver); top edge is the subtle step line below the sticking-up copy; bottom edge at yellow banner bottom; bottom-right corner where right edge meets bottom edge; pivot null. | repaired: idx0 moved from readable (8121,1236) to paper edge (8290,1215)"
+ "note": "single physical sheet (L\u00c1MINA No. 11 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: right edge placed at the top sheet cool-surface edge (warm/shadowed copy-beneath strip excluded; loop trimmed ~100-130px left after pass 2 showed copy sliver); top edge is the subtle step line below the sticking-up copy; bottom edge at yellow banner bottom; bottom-right corner where right edge meets bottom edge; pivot null. | repaired: idx0 moved from readable (8121,1236) to paper edge (8290,1215) | FX4A: FX4A retraced top/left/right onto the poster paper edge (~12px inside): top y 1152-1252 following the bag/paper edge line (1138@x1600 to 1240@x6000), TL moved from bag corner (1215,958) to poster TL (1550,1152); right x 5712-6000 with step out to the bottom DIA banner x 5985 for y>6250; left x 1003-1550 with banner left edge x 1003 for y 5880-6915 and step at banner top y~5875; left top kept 2-10px left of yellow banner edge; bottom edge (ytd good) kept except BR/BL corners extended to banner corners (5980,7340),(1005,6915). | R2B: BL corner trimmed around the gray tape patch on the yellow corner (gray spans orig u 0.837-0.859, v 0.247-0.256; yellow top step at u=0.837 to v=0.255, yellow right edge u=0.859): added (0.8360,0.2495),(0.8365,0.2575),(0.8556,0.2580); BL corner index now 30."
 }

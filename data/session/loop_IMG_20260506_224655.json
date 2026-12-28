@@ -1,144 +1,192 @@
 {
  "points": [
   [
-   0.786,
-   0.85878
+   0.747696,
+   0.85651
   ],
   [
-   0.74064,
-   0.85889
+   0.726382,
+   0.85705
   ],
   [
-   0.68304,
-   0.86019
+   0.68318,
+   0.858672
   ],
   [
-   0.667915,
-   0.903114
+   0.596774,
+   0.861916
   ],
   [
-   0.49611,
-   0.8976
+   0.495968,
+   0.863538
   ],
   [
-   0.36622,
-   0.8657
+   0.38076,
+   0.864079
   ],
   [
-   0.25101,
-   0.8644
+   0.308756,
+   0.863538
   ],
   [
-   0.1934,
-   0.86365
+   0.236751,
+   0.86224
   ],
   [
-   0.10585,
-   0.86311
+   0.179147,
+   0.861916
   ],
   [
-   0.11132,
-   0.762
+   0.135945,
+   0.861375
   ],
   [
-   0.11478,
-   0.6755
+   0.105415,
+   0.860294
   ],
   [
-   0.11737,
-   0.61062
+   0.107143,
+   0.805363
   ],
   [
-   0.12025,
-   0.54574
+   0.110743,
+   0.762111
   ],
   [
-   0.12342,
-   0.48086
+   0.113767,
+   0.718858
   ],
   [
-   0.12644,
-   0.43761
+   0.1178,
+   0.653979
   ],
   [
-   0.12961,
-   0.37273
+   0.1214,
+   0.567474
   ],
   [
-   0.13234,
-   0.31866
+   0.125288,
+   0.480969
   ],
   [
-   0.13494,
-   0.2646
+   0.13148,
+   0.394464
   ],
   [
-   0.13724,
-   0.21183
+   0.135081,
+   0.334991
   ],
   [
-   0.1934,
-   0.21529
+   0.107431,
+   0.327422
   ],
   [
-   0.48142,
-   0.22675
+   0.106423,
+   0.264706
   ],
   [
-   0.62543,
-   0.23259
+   0.120824,
+   0.22686
   ],
   [
-   0.74064,
-   0.23713
+   0.122264,
+   0.216587
   ],
   [
-   0.77,
-   0.24
+   0.193548,
+   0.21875
   ],
   [
-   0.802,
-   0.264
+   0.279954,
+   0.221994
   ],
   [
-   0.844,
-   0.275
+   0.423963,
+   0.227941
   ],
   [
-   0.83569,
-   0.34029
+   0.567972,
+   0.233131
   ],
   [
-   0.82733,
-   0.42679
+   0.711982,
+   0.238754
   ],
   [
-   0.81898,
-   0.5133
+   0.770017,
+   0.241782
   ],
   [
-   0.81034,
-   0.59981
+   0.7762,
+   0.2428
   ],
   [
-   0.79839,
-   0.72956
+   0.7765,
+   0.2622
   ],
   [
-   0.80948,
-   0.81715
+   0.801987,
+   0.263949
+  ],
+  [
+   0.8445,
+   0.2765
+  ],
+  [
+   0.850518,
+   0.28417
+  ],
+  [
+   0.850518,
+   0.328503
+  ],
+  [
+   0.750144,
+   0.329044
+  ],
+  [
+   0.748272,
+   0.340398
+  ],
+  [
+   0.747984,
+   0.405277
+  ],
+  [
+   0.745824,
+   0.480969
+  ],
+  [
+   0.745824,
+   0.567474
+  ],
+  [
+   0.745104,
+   0.675606
+  ],
+  [
+   0.746544,
+   0.772924
+  ],
+  [
+   0.748704,
+   0.79455
+  ],
+  [
+   0.749136,
+   0.837803
   ]
  ],
  "corners": [
   0,
-  8,
-  18,
-  25
+  10,
+  22,
+  32
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 6,
  "density_note": "single page; sparse on bottom edge (18-23) and left edge (23-29); dense along right edge bow (8-18), top edge/corner (0-8), bottom-right corner (16-19)",
- "note": "single physical sheet (L\u00c1MINA No. 10 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: loop follows the top sheet; top edge is the subtle step line below the sticking-up copy; right edge at the top-sheet cool-surface/margin boundary (warm copy-beneath strip excluded); bottom edge inside the yellow banner bottom (grey/white stack strips beneath excluded); left edge at the top-sheet edge line (copy yellow sliver at lower left excluded); pivot null. | repaired: idx4 -> right paper edge (8301,3499), idx31 -> top paper edge (7557,1323) | Repaired idx3: moved onto the real paper edge at readable (8352,2306) - white margin ends at the wood table edge."
+ "note": "single physical sheet (L\u00c1MINA No. 10 D\u00cdA D\u00cdA newspaper page, 1 page); photo is rotated 180 deg from readable orientation (upright = original rotated 180), points are fractions of ORIGINAL image, clockwise from readable TL (= original bottom-right). Fanned copies of the same newspaper stick out above/left/right beneath the top sheet: loop follows the top sheet; top edge is the subtle step line below the sticking-up copy; right edge at the top-sheet cool-surface/margin boundary (warm copy-beneath strip excluded); bottom edge inside the yellow banner bottom (grey/white stack strips beneath excluded); left edge at the top-sheet edge line (copy yellow sliver at lower left excluded); pivot null. | repaired: idx4 -> right paper edge (8301,3499), idx31 -> top paper edge (7557,1323) | Repaired idx3: moved onto the real paper edge at readable (8352,2306) - white margin ends at the wood table edge. | FX4A: FX4A retraced all four sides (~12-20px inside paper): top replaced stack excursion (points 3-4 at y~900) with poster top edge y 1257-1327, TL moved from stack to (1474,1327); right x 6006-6212 inside paper edge (6300 line at top, 6168@2600, 6140@3200, 6115@4000, 6045@5600) stepping out to bottom banner x~6200 for y>6185; bottom y 7012-7245 inside yellow-banner bottom edge (stack excluded); left x 1038-1476 inside paper edge (1462@1500, 1375@5500) with step left to bottom banner x 1038 for y>6190; kept intentional diagonal cut at bottom-left under-copy yellow (1083,6705)-(1597,7012). | FX4A: FX4A retraced all four sides (~12-18px inside paper): top edge y 1257-1327 from poster TL (1752,1327) to TR (6212,1292), stack excursion removed; left article edge x 1742-1770 (paper edge line at ~1755 confirmed in source zooms; fanned under-copy/cream board excluded), keeping 20px left of yellow DIA banner/stripe (x~1765) at y 1390-2100; step left along bottom banner top (y~6185) to banner left edge x 1038; right x 6006-6212 inside article edge stepping out to banner x~6200; bottom y 7012-7245 inside yellow BLACKBERRY banner bottom (stack excluded); kept intentional diagonal cut at bottom-left under-copy yellow. | R2B: BL corner wedge (white/gray tape over yellow corner, orig u 0.778-0.851, v 0.237-0.272) trimmed by inserting (0.7762,0.2428),(0.7765,0.2622) between former idx28/29: row/column scans put the yellow vertical edge at u=0.7780 (v 0.240-0.258) and the yellow top step at v=0.2607 (u 0.779-0.833), second step v=0.272 at u>=0.835; BL corner moved to (0.8445,0.2765), corner index now 32."
 }

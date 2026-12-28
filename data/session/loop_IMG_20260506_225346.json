@@ -2,7 +2,7 @@
  "points": [
   [
    0.798,
-   0.156
+   0.1582
   ],
   [
    0.8,
@@ -17,12 +17,12 @@
    0.46
   ],
   [
-   0.799,
-   0.55
+   0.806,
+   0.548
   ],
   [
-   0.8485,
-   0.5699
+   0.849,
+   0.58
   ],
   [
    0.848,
@@ -41,35 +41,35 @@
    0.93905
   ],
   [
-   0.83205,
-   0.93883
+   0.832,
+   0.9366
   ],
   [
-   0.68149,
-   0.94407
+   0.6815,
+   0.9419
   ],
   [
-   0.50025,
-   0.9504
+   0.5002,
+   0.9482
   ],
   [
-   0.34823,
-   0.95569
+   0.3482,
+   0.9535
   ],
   [
-   0.25221,
-   0.95901
+   0.2522,
+   0.9568
   ],
   [
-   0.23376,
-   0.96051
+   0.2385,
+   0.9583
   ],
   [
    0.235,
    0.9
   ],
   [
-   0.23,
+   0.2325,
    0.8
   ],
   [
@@ -77,19 +77,19 @@
    0.7
   ],
   [
-   0.217,
+   0.2195,
    0.6
   ],
   [
-   0.219,
-   0.52
+   0.2245,
+   0.557
   ],
   [
-   0.219,
+   0.221,
    0.4
   ],
   [
-   0.217,
+   0.2175,
    0.28
   ],
   [
@@ -97,32 +97,32 @@
    0.2
   ],
   [
-   0.214,
-   0.153
+   0.2155,
+   0.157
   ],
   [
    0.3,
-   0.155
+   0.1572
   ],
   [
    0.45,
-   0.153
+   0.1552
   ],
   [
    0.6,
-   0.149
+   0.1512
   ],
   [
    0.74,
-   0.146
+   0.1482
   ],
   [
    0.793,
-   0.148
+   0.1502
   ],
   [
    0.793,
-   0.156
+   0.1582
   ]
  ],
  "corners": [
@@ -134,13 +134,13 @@
  "order": "readable",
  "pages": 2,
  "pivot": {
-  "x": 0.8485,
-  "y": 0.5699,
+  "x": 0.2245,
+  "y": 0.557,
   "at": [
-   5
+   20
   ]
  },
- "passes": 4,
+ "passes": 5,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled edge at the bottom and the bottom-right corner; sparse along the straight top, left and bottom runs",
- "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699). FixB4 border pull (src px): right=[351, 306, 153, 147, 200]. | FixB3b: further 8 px pull on right side (taper near corners, corners untouched)"
+ "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699). FixB4 border pull (src px): right=[351, 306, 153, 147, 200]. | FixB3b: further 8 px pull on right side (taper near corners, corners untouched) | FX6C: pivot moved to true gutter at bottom (point20, u=0.557) so split sits at the fold; top step corner point5 moved to right-page top-left; right/left/bottom edges pulled in 8px (replicated bands). | R3E: p2 top-left corner point5 moved from wad (0.846,0.553) to page white-margin corner (0.849,0.580); removes curled stack wad + fibre from p2 top-left."
 }

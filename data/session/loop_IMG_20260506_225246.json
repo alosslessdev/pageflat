@@ -42,23 +42,59 @@
   ],
   [
    0.8563,
-   0.951
+   0.9505
   ],
   [
-   0.75651,
-   0.94425
+   0.8,
+   0.9496
   ],
   [
-   0.49859,
-   0.94338
+   0.7565,
+   0.949
   ],
   [
-   0.29225,
-   0.9437
+   0.7,
+   0.9492
   ],
   [
-   0.18647,
-   0.94595
+   0.65,
+   0.9495
+  ],
+  [
+   0.6,
+   0.9493
+  ],
+  [
+   0.55,
+   0.949
+  ],
+  [
+   0.4986,
+   0.9481
+  ],
+  [
+   0.45,
+   0.9472
+  ],
+  [
+   0.4,
+   0.9468
+  ],
+  [
+   0.35,
+   0.9479
+  ],
+  [
+   0.2923,
+   0.9489
+  ],
+  [
+   0.24,
+   0.948
+  ],
+  [
+   0.1865,
+   0.9475
   ],
   [
    0.18566,
@@ -116,19 +152,19 @@
  "corners": [
   0,
   10,
-  14,
-  23
+  23,
+  32
  ],
  "order": "readable",
  "pivot": {
   "x": 0.18346,
   "y": 0.49803,
   "at": [
-   19
+   28
   ]
  },
  "pages": 2,
  "passes": 3,
  "density_note": "readable = photo rotated 90deg CCW. Dense at top gutter step (3-6), bottom gutter V apex and shoulders (17-21), bottom-left corner; sparse on right edge and left edge; TR corner extra point",
- "note": "open catalog two-page spread (left RAENCO/LG page 8, right Pioneer page 9) on a stack of copies; readable = photo rotated 90deg CCW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: a white curled sheet/copy behind peeking above the left page top edge (u~0.35-0.53, v<0.167) is excluded; the exposed wood wedge at the top gutter ends above the right page top-left corner (0.530,0.125); stack edges at right/bottom excluded. Gutter vertical in readable orientation at u~0.50; pivot is the bottom-edge V apex (0.498,0.821) where the two pages bottom edges run away; top boundary steps at the gutter (left page top v~0.167, right page top v~0.125). QA: trimmed top copy/upside-down banner above right page, left/right stack strips, bottom corner shadow while keeping tree 9 complete; re-warped and checked."
+ "note": "open catalog two-page spread (left RAENCO/LG page 8, right Pioneer page 9) on a stack of copies; readable = photo rotated 90deg CCW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: a white curled sheet/copy behind peeking above the left page top edge (u~0.35-0.53, v<0.167) is excluded; the exposed wood wedge at the top gutter ends above the right page top-left corner (0.530,0.125); stack edges at right/bottom excluded. Gutter vertical in readable orientation at u~0.50; pivot is the bottom-edge V apex (0.498,0.821) where the two pages bottom edges run away; top boundary steps at the gutter (left page top v~0.167, right page top v~0.125). QA: trimmed top copy/upside-down banner above right page, left/right stack strips, bottom corner shadow while keeping tree 9 complete; re-warped and checked. | FX5: readable-right side (image bottom edge, pts 10..14) retraced onto the paper edge minus ~7 sx (edge y 0.948-0.951 measured; old loop was 30-55 sx inside, producing a ~18 out-px replicated grey margin band at the right frame edge in the 0.50-0.63 range); corners re-indexed."
 }

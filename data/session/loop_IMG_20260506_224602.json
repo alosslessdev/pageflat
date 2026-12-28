@@ -37,64 +37,64 @@
    0.85856
   ],
   [
-   0.137818,
-   0.846647
+   0.13782,
+   0.84665
   ],
   [
-   0.136728,
+   0.13673,
    0.80002
   ],
   [
-   0.140228,
-   0.730018
+   0.14023,
+   0.73002
   ],
   [
-   0.139728,
-   0.640013
+   0.13973,
+   0.64001
   ],
   [
-   0.143228,
+   0.14323,
    0.50003
   ],
   [
-   0.147228,
-   0.400003
+   0.14723,
+   0.4
   ],
   [
-   0.143727,
-   0.319948
+   0.14373,
+   0.31995
   ],
   [
-   0.139728,
-   0.26
+   0.13973,
+   0.25459
   ],
   [
-   0.143711,
-   0.244376
+   0.14371,
+   0.25456
   ],
   [
-   0.200051,
-   0.244162
+   0.20005,
+   0.2541
   ],
   [
-   0.300077,
-   0.242162
+   0.30008,
+   0.25299
   ],
   [
-   0.400046,
-   0.240162
+   0.40005,
+   0.25154
   ],
   [
-   0.550013,
-   0.239163
+   0.55001,
+   0.24871
   ],
   [
    0.7,
-   0.239163
+   0.24508
   ],
   [
    0.772,
-   0.255
+   0.24306
   ],
   [
    0.791,
@@ -128,5 +128,5 @@
  "pages": 1,
  "passes": 7,
  "density_note": "readable = photo rotated 180deg. Dense at rounded top-right corner (5-9), right edge bow (9-17), bottom-right corner and bottom edge (17-23); sparse on straight top edge and left edge",
- "note": "QA fix: readable top-right corner (original bottom-left, points 6-9) clipped inward to the solid paper body (y 7830-7940) so the curled/torn corner's wood table and shadow gaps (x 975-1175, y 7870-8150) are excluded; readable bottom edge / right seam kept. single DIA DIA poster (LAMINA No. 23 LA RADIO Parte II) on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking above the top edge and out at the bottom-right (copy yellow/white strip below the poster bottom margin, v~0.757-0.775) and the stack band left of the poster are excluded. Top edge ~0.105-0.119 with rounded/stepped top-right corner (u~0.82-0.866); right edge ~0.855-0.867; bottom edge ~0.758-0.763; bottom-left (0.162,0.763). No gutter/spread (single page). | FixB3: pulled right and bottom sides 12px inward onto paper (was dark shadow/table clamp band) | FixB3: bottom pulled 8px more (20px total) to clear remaining shadow in outer clamp band | FixB3: additionally moved left side onto the top poster left paper edge (u_readable~0.209): the old loop ran on the under-copy/stack band ~300px outside the poster; needed so the bottom-left clamp band samples poster paper and no stack/clip is admitted | FixB3: trimmed BL corner point to (u=.228,v=.745) inside plain yellow/white margin to exclude the stack clip still at the sheet corner"
+ "note": "QA fix: readable top-right corner (original bottom-left, points 6-9) clipped inward to the solid paper body (y 7830-7940) so the curled/torn corner's wood table and shadow gaps (x 975-1175, y 7870-8150) are excluded; readable bottom edge / right seam kept. single DIA DIA poster (LAMINA No. 23 LA RADIO Parte II) on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking above the top edge and out at the bottom-right (copy yellow/white strip below the poster bottom margin, v~0.757-0.775) and the stack band left of the poster are excluded. Top edge ~0.105-0.119 with rounded/stepped top-right corner (u~0.82-0.866); right edge ~0.855-0.867; bottom edge ~0.758-0.763; bottom-left (0.162,0.763). No gutter/spread (single page). | FixB3: pulled right and bottom sides 12px inward onto paper (was dark shadow/table clamp band) | FixB3: bottom pulled 8px more (20px total) to clear remaining shadow in outer clamp band | FixB3: additionally moved left side onto the top poster left paper edge (u_readable~0.209): the old loop ran on the under-copy/stack band ~300px outside the poster; needed so the bottom-left clamp band samples poster paper and no stack/clip is admitted | FixB3: trimmed BL corner point to (u=.228,v=.745) inside plain yellow/white margin to exclude the stack clip still at the sheet corner | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip)"
 }

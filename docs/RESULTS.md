@@ -3396,3 +3396,30 @@ Chamfer distance to the verified loops, 10-stem suite, source px:
 
 Next: prompt routing (catalog/magazine/flyer vs document), multi-candidate
 selection, then SAM3 proposals as pass 0 feeding the QA (even) / fix (odd) loop.
+
+## Flat-page QA and edge-repair wave (2026-12-27/28)
+
+The 151 delivered flat pages were audited page-by-page by QA subagents in 8 slices
+(report-only), with defect markups rendered to `work/flat_qa/<page>_annot.jpg`.
+Result: 37 clean, 114 defect pages, 208 defects (foreign 103, replicated 62, split 31,
+cut 8, gutter-warp 3, warp 1).
+
+Odd-iteration fix agents (separate from the QA annotators, minimax M3.1 Flash, ~200
+requests per agent) applied the loop edits in 3 rounds; QA then re-verified every
+defect page. Final status across the 114 defect pages: **93 done, 18 partial, 3
+not_done**. All 100 loop mirrors are in sync with `data/session/`.
+
+Remaining 21 pages (18 partial + 3 not_done):
+- 5 fingertip source occlusions (124421, 124434, 124452, 124522, 124541; fix none)
+- 1 vertical-rule interior bow needing a vertical-curve constraint (202334_p1)
+- 1 documented full-bleed exception (225624_p1)
+- 14 with residual 10-25 px edge bands / corners: 122517_p2, 224123_p1, 224416_p1,
+  224427_p1, 224449_p1, 224725_p1, 225057_p1, 225311_p2, 225326_p1/p2, 225334_p2,
+  225343_p2, 225346_p1/p2 (225346_p2 also has a small curled-paper wad at top-left).
+
+Root-cause experiment rejected: `coons_grid` upsamples a 96x96 map with cv2.resize,
+which replicates the boundary ~15.6 px at every edge and compresses the map ~0.5%.
+An exact-resolution Coons map was implemented and tested; it removed the replication
+(with row0 != row10) but shifted every calibrated loop and worsened measured edge
+bands on three residual stems, so it was reverted. Existing loops were tuned for the
+current mapping.

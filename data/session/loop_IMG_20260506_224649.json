@@ -1,135 +1,163 @@
 {
  "points": [
   [
-   0.814,
-   0.8985
+   0.759793,
+   0.86862
   ],
   [
-   0.7,
-   0.8972
+   0.711982,
+   0.871324
   ],
   [
-   0.57,
-   0.8954
+   0.639977,
+   0.873486
   ],
   [
-   0.43,
-   0.9013
+   0.567972,
+   0.872946
   ],
   [
-   0.3,
-   0.9058
+   0.495968,
+   0.872946
   ],
   [
-   0.18,
-   0.9093
+   0.423963,
+   0.874027
   ],
   [
-   0.15,
-   0.9116
+   0.351959,
+   0.874567
   ],
   [
-   0.143,
-   0.9095
+   0.279954,
+   0.874027
   ],
   [
-   0.142,
-   0.893
+   0.22235,
+   0.871864
   ],
   [
-   0.128,
-   0.8915
+   0.179147,
+   0.869702
   ],
   [
-   0.117,
-   0.8795
+   0.130184,
+   0.866998
   ],
   [
-   0.1125,
-   0.8635
+   0.132632,
+   0.82699
   ],
   [
-   0.114,
-   0.75
+   0.136377,
+   0.752163
   ],
   [
-   0.123,
-   0.6
+   0.139833,
+   0.679282
   ],
   [
-   0.133,
-   0.44
+   0.143577,
+   0.604239
   ],
   [
-   0.142,
-   0.28
+   0.147033,
+   0.531683
   ],
   [
-   0.146,
-   0.201
+   0.151066,
+   0.459343
   ],
   [
-   0.25,
-   0.2083
+   0.157978,
+   0.384516
   ],
   [
-   0.4,
-   0.219
+   0.157978,
+   0.339857
   ],
   [
-   0.55,
-   0.23
+   0.139833,
+   0.336613
   ],
   [
-   0.7,
-   0.2408
+   0.139833,
+   0.286332
   ],
   [
-   0.8,
-   0.248
+   0.139833,
+   0.228482
   ],
   [
-   0.848,
-   0.255
+   0.164747,
+   0.229563
   ],
   [
-   0.845,
-   0.3
+   0.351959,
+   0.237673
   ],
   [
-   0.841,
-   0.38
+   0.567972,
+   0.246324
   ],
   [
-   0.836,
-   0.48
+   0.755184,
+   0.253893
   ],
   [
-   0.828,
-   0.56
+   0.789747,
+   0.255515
   ],
   [
-   0.822,
-   0.68
+   0.790755,
+   0.286332
   ],
   [
-   0.819,
-   0.76
+   0.790755,
+   0.360943
   ],
   [
-   0.8155,
-   0.86
+   0.770305,
+   0.363646
+  ],
+  [
+   0.770305,
+   0.405277
+  ],
+  [
+   0.766705,
+   0.459343
+  ],
+  [
+   0.763105,
+   0.567474
+  ],
+  [
+   0.760945,
+   0.675606
+  ],
+  [
+   0.758785,
+   0.751298
+  ],
+  [
+   0.759505,
+   0.783737
+  ],
+  [
+   0.760657,
+   0.837803
   ]
  ],
  "corners": [
   0,
-  11,
-  16,
-  22
+  10,
+  21,
+  25
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 2,
- "note": "single physical sheet (LAMINA No. 12 newspaper pull-out, 1 page); readable = photo rotated 180deg; photo is upside-down in the ORIGINAL frame, points are fractions of ORIGINAL image, clockwise from readable TL (= orig bottom-right). Pass2 (hidden-margin class repair): previous loop followed the printed-area boundary on left/right/bottom and lost the beige margin band. Re-placed on the paper's own edge, then trimmed ~0.0025-0.004 inside the edge-shadow so the frame contains clean paper only. EXTRAPOLATION GEOMETRY: (1) LEFT edge hidden under the blown-out bag above v~0.61; visible straight segment = the poster's own yellow bottom-banner left edge at v 0.62-0.72 (u 0.1586->0.1535, du/dv=-0.051); extrapolated up and intersected with the visible top-edge line (fit u 0.25-0.43, v=0.0998+0.0113(u-0.25)) -> TL=(0.1863,0.0990); the same line \u2229 bottom edge line -> BL=(0.1515,0.7520). (2) RIGHT edge = shadow gap vs the stack copies, visible straight v 0.18-0.78 (u 0.889->0.859), moved 0.0035 inward; TR from the curled top-right step (fold edge at u~0.857, flap top v~0.107) -> TR=(0.8875,0.1365); BR = right line \u2229 bottom -> (0.8540,0.7990). TOP = paper/wood edge (u 0.25-0.85, bow 0.100->0.102->0.086), hidden under bag left of 0.25, extrapolated. BOTTOM = poster margin above stack strip: v=0.7485+0.0723(u-0.152). Dense points at the curled top-right step and corners."
+ "passes": 3,
+ "note": "single physical sheet (LAMINA No. 12 newspaper pull-out, 1 page); readable = photo rotated 180deg; photo is upside-down in the ORIGINAL frame, points are fractions of ORIGINAL image, clockwise from readable TL (= orig bottom-right). Pass2 (hidden-margin class repair): previous loop followed the printed-area boundary on left/right/bottom and lost the beige margin band. Re-placed on the paper's own edge, then trimmed ~0.0025-0.004 inside the edge-shadow so the frame contains clean paper only. EXTRAPOLATION GEOMETRY: (1) LEFT edge hidden under the blown-out bag above v~0.61; visible straight segment = the poster's own yellow bottom-banner left edge at v 0.62-0.72 (u 0.1586->0.1535, du/dv=-0.051); extrapolated up and intersected with the visible top-edge line (fit u 0.25-0.43, v=0.0998+0.0113(u-0.25)) -> TL=(0.1863,0.0990); the same line \u2229 bottom edge line -> BL=(0.1515,0.7520). (2) RIGHT edge = shadow gap vs the stack copies, visible straight v 0.18-0.78 (u 0.889->0.859), moved 0.0035 inward; TR from the curled top-right step (fold edge at u~0.857, flap top v~0.107) -> TR=(0.8875,0.1365); BR = right line \u2229 bottom -> (0.8540,0.7990). TOP = paper/wood edge (u 0.25-0.85, bow 0.100->0.102->0.086), hidden under bag left of 0.25, extrapolated. BOTTOM = poster margin above stack strip: v=0.7485+0.0723(u-0.152). Dense points at the curled top-right step and corners. | FX4A: FX4A retraced all four sides onto the poster paper edge (~15px inside): top y 1145-1215 (bag/stack excluded), right x 5847-6040 (article) stepping out to the FERIA banner x 5973 for y>6120, bottom y 6885-7135 (stack below footer excluded), left x 1453-1675 stepping left to the banner x 1453 for y>5890; TR zigzag around stack corner replaced by the poster corner (6040,1230)."
 }

@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.14718,
-   0.91993
+   0.14862,
+   0.91847
   ],
   [
    0.14789,
@@ -61,32 +61,32 @@
    0.03264
   ],
   [
-   0.807949,
-   0.035639
+   0.80795,
+   0.03564
   ],
   [
-   0.833549,
-   0.460104
+   0.83139,
+   0.46012
   ],
   [
-   0.832248,
-   0.500075
+   0.83009,
+   0.50016
   ],
   [
-   0.835848,
-   0.520001
+   0.83369,
+   0.5201
   ],
   [
-   0.832748,
-   0.799942
+   0.83059,
+   0.79989
   ],
   [
-   0.824648,
-   0.91996
+   0.82265,
+   0.92015
   ],
   [
-   0.830682,
-   0.934382
+   0.83068,
+   0.93438
   ],
   [
    0.75002,
@@ -97,16 +97,40 @@
    0.9286
   ],
   [
-   0.47504,
-   0.9306
+   0.48963,
+   0.92831
   ],
   [
-   0.37502,
-   0.9253
+   0.45219,
+   0.92766
   ],
   [
-   0.20003,
-   0.9259
+   0.42483,
+   0.92615
+  ],
+  [
+   0.39603,
+   0.92463
+  ],
+  [
+   0.36002,
+   0.9242
+  ],
+  [
+   0.32402,
+   0.92312
+  ],
+  [
+   0.25922,
+   0.92312
+  ],
+  [
+   0.19009,
+   0.92204
+  ],
+  [
+   0.15697,
+   0.92096
   ]
  ],
  "corners": [
@@ -117,7 +141,7 @@
  ],
  "pages": 2,
  "order": "readable",
- "note": "IMG_20260506_224210: readable = original rotated 90 CW (text rotated 90 CCW in image). Spread, 2 pages, gutter vertical in readable at u~0.50; pivot is top-edge fold apex. Dense points on top edge around gutter bend, on TL corner notch, and along bottom curl; bottom edge follows shadowed paper rim to the table line. order readable.",
+ "note": "IMG_20260506_224210: readable = original rotated 90 CW (text rotated 90 CCW in image). Spread, 2 pages, gutter vertical in readable at u~0.50; pivot is top-edge fold apex. Dense points on top edge around gutter bend, on TL corner notch, and along bottom curl; bottom edge follows shadowed paper rim to the table line. order readable. | FX1: left side upper half retraced onto the top flyer green border edge (9 pts replacing the 3 stack-side points 40-100 src px outside; TL corner moved onto the green corner); bottom side pulled in 15 src px (taper 150) clearing the dark rim line and replicated band",
  "pivot": {
   "x": 0.15188,
   "y": 0.50226,

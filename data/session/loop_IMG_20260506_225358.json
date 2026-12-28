@@ -21,6 +21,10 @@
    0.51509
   ],
   [
+   0.79286,
+   0.52267
+  ],
+  [
    0.79507,
    0.53366
   ],
@@ -123,19 +127,19 @@
  ],
  "corners": [
   0,
-  10,
-  16,
-  25
+  11,
+  17,
+  26
  ],
  "pivot": {
-  "x": 0.79709,
-  "y": 0.53309,
+  "x": 0.79286,
+  "y": 0.52267,
   "at": [
    5
   ]
  },
  "passes": 5,
  "density_note": "Top edge: sparse on the left page's straight run, then points either side of the gutter where the right page's top steps up (~0.213 -> ~0.175); bottom edge densified at the gutter step (left ~0.79, right ~0.785 -> 0.772); corners kept on the rounded paper corners.",
- "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bg] index into that list. Spread: left RAENCO/RALI bicycles page | right 'VENTANAS / PERSIANAS' page; gutter at readable x~0.50 with the top-edge apex on the photo right side. QA re-trace: readable right (photo bottom) moved inward ~150-330px from the under-copy strip to the top sheet edge; readable bottom (photo left) moved onto the paper edge (was ~40-70px outside in black); readable left (photo top) re-traced to the sloped paper edge (loop was outside in black on the left half and inside the margin on the right half); readable top (photo right) placed on the paper edge and fold step. FixB4 border pull (src px): top=15, left=15.",
+ "note": "Photo rotated 90 CCW relative to readable. Points in original-image fractions listed clockwise in the readable frame from readable top-left; corners [tl,tr,br,bg] index into that list. Spread: left RAENCO/RALI bicycles page | right 'VENTANAS / PERSIANAS' page; gutter at readable x~0.50 with the top-edge apex on the photo right side. QA re-trace: readable right (photo bottom) moved inward ~150-330px from the under-copy strip to the top sheet edge; readable bottom (photo left) moved onto the paper edge (was ~40-70px outside in black); readable left (photo top) re-traced to the sloped paper edge (loop was outside in black on the left half and inside the margin on the right half); readable top (photo right) placed on the paper edge and fold step. FixB4 border pull (src px): top=15, left=15. | FX7: added collinear top-step point idx5 at arc ~0.504 (0.79286,0.52267) and moved pivot there, so split lands on the fold (~x=1511) instead of 1554 (0.518); no more p2 sliver in p1 / clipped p2 left column.",
  "order": "readable"
 }

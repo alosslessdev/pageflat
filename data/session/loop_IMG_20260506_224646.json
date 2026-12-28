@@ -1,132 +1,176 @@
 {
  "points": [
   [
-   0.841,
-   0.866
+   0.796947,
+   0.850995
   ],
   [
-   0.74,
-   0.868
+   0.740783,
+   0.853157
   ],
   [
-   0.602535,
-   0.887111
+   0.68318,
+   0.853157
   ],
   [
-   0.45997,
-   0.89208
+   0.625576,
+   0.855861
   ],
   [
-   0.32,
-   0.879
+   0.567972,
+   0.857158
   ],
   [
-   0.2,
-   0.878
+   0.510369,
+   0.858564
   ],
   [
-   0.164,
-   0.873
+   0.452765,
+   0.860186
   ],
   [
-   0.163,
-   0.7
+   0.395161,
+   0.861267
   ],
   [
-   0.163,
-   0.5
+   0.337558,
+   0.861267
   ],
   [
-   0.163,
-   0.34
+   0.279954,
+   0.858564
   ],
   [
-   0.164,
-   0.24
+   0.22235,
+   0.855861
   ],
   [
-   0.165,
-   0.221
+   0.170507,
+   0.851319
   ],
   [
-   0.25,
-   0.2195
+   0.172667,
+   0.729671
   ],
   [
-   0.35,
-   0.2215
+   0.174107,
+   0.567474
   ],
   [
-   0.45,
-   0.2245
+   0.175547,
+   0.459343
   ],
   [
-   0.55,
-   0.2265
+   0.176987,
+   0.345804
   ],
   [
-   0.65,
-   0.2285
+   0.176987,
+   0.340398
   ],
   [
-   0.75,
-   0.2305
+   0.163738,
+   0.340398
   ],
   [
-   0.807,
-   0.2315
+   0.163594,
+   0.286332
   ],
   [
-   0.809,
-   0.27
+   0.163594,
+   0.232266
   ],
   [
-   0.811,
-   0.34
+   0.163594,
+   0.226644
   ],
   [
-   0.813,
-   0.36
+   0.207949,
+   0.227184
   ],
   [
-   0.816,
-   0.386
+   0.279954,
+   0.227509
   ],
   [
-   0.858,
-   0.392
+   0.366359,
+   0.229347
   ],
   [
-   0.858,
-   0.46
+   0.452765,
+   0.230428
   ],
   [
-   0.854,
-   0.56
+   0.539171,
+   0.233348
   ],
   [
-   0.85,
-   0.66
+   0.625576,
+   0.234753
   ],
   [
-   0.846,
-   0.78
+   0.711982,
+   0.235727
   ],
   [
-   0.842,
-   0.84
+   0.783986,
+   0.238322
+  ],
+  [
+   0.812356,
+   0.238862
+  ],
+  [
+   0.812788,
+   0.286332
+  ],
+  [
+   0.812788,
+   0.340398
+  ],
+  [
+   0.787154,
+   0.340398
+  ],
+  [
+   0.787298,
+   0.464208
+  ],
+  [
+   0.788738,
+   0.536548
+  ],
+  [
+   0.790467,
+   0.611051
+  ],
+  [
+   0.790899,
+   0.683607
+  ],
+  [
+   0.793779,
+   0.75638
+  ],
+  [
+   0.796083,
+   0.79455
+  ],
+  [
+   0.796083,
+   0.832396
   ]
  ],
  "corners": [
   0,
-  6,
   11,
-  18
+  20,
+  29
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 4,
+ "passes": 6,
  "density_note": "dense at the stepped rounded top-left corner and lip, the QR/body seam step on the right (yellow tab exclusion), the stepped bottom-left and the curled lip edge; sparse on straight top/left/bottom runs",
- "note": "Photo rotated 180 (readable upright after 180 rotation); points in original-image fractions, listed clockwise in readable orientation from readable top-left (photo bottom-right). Single DIA a DIA / SENACYT lamina (LAMINA No. 13, La Reproduccion de la Musica Grabada Parte II) on a fanned stack of copies. Loop traces the top sheet outer paper edge: wide cream margin on readable left (photo right, x~0.79-0.858), narrow margin on readable right (photo left); header flap right edge at x~0.811 steps out to the body edge at y~0.386 (cuts inside to exclude the yellow neighbour tab at photo x~0.815-0.88, y~0.30-0.38); bottom (photo top) follows the curled lip edge; stack copies and table excluded. QA: right edge moved inside cream border (excludes dark edge sliver), bottom edge raised above page bottom edge inside cream border (old loop included stack sheet strips and black table), BL corner fixed. | repaired: idx3 moved onto the paper/wood edge at readable (8272,3745) | Repaired idx2: moved onto the real paper edge at readable (8204,2760) - white margin ends at the wood table edge."
+ "note": "Photo rotated 180 (readable upright after 180 rotation); points in original-image fractions, listed clockwise in readable orientation from readable top-left (photo bottom-right). Single DIA a DIA / SENACYT lamina (LAMINA No. 13, La Reproduccion de la Musica Grabada Parte II) on a fanned stack of copies. Loop traces the top sheet outer paper edge: wide cream margin on readable left (photo right, x~0.79-0.858), narrow margin on readable right (photo left); header flap right edge at x~0.811 steps out to the body edge at y~0.386 (cuts inside to exclude the yellow neighbour tab at photo x~0.815-0.88, y~0.30-0.38); bottom (photo top) follows the curled lip edge; stack copies and table excluded. QA: right edge moved inside cream border (excludes dark edge sliver), bottom edge raised above page bottom edge inside cream border (old loop included stack sheet strips and black table), BL corner fixed. | repaired: idx3 moved onto the paper/wood edge at readable (8272,3745) | Repaired idx2: moved onto the real paper edge at readable (8204,2760) - white margin ends at the wood table edge. | FX4A: FX4A retraced all four sides off the cream/board under-copy and stack onto the poster paper edge (+~15px inside): top follows the bag/stack boundary arch (y 1265-1370), right moves to x 5715-5760 (article) stepping out at the ad block (y>6100, x 5807), bottom to y 7039-7152, left to x 1402-1478, stepping left at the ad block (y>6100, x 1300); top-left inside 16px of yellow banner left edge. | FX4A: FX4A retraced all four sides off the cream/board under-copy and stack onto the poster paper edge (~10-15px inside): top follows the bag/stack boundary arch (y 1283-1378), right moves to x 5715-5760 (article) stepping out at the ad block (y>6100, x 5807), bottom to y 7039-7152, left to x 1416-1478 stepping left at the ad block (y>6100, x 1300); left top kept 6px left of yellow banner edge x=1422 to avoid cutting it."
 }

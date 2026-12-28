@@ -1,0 +1,21 @@
+{
+ "IMG_20260506_224716_p1": {
+  "stem": "IMG_20260506_224716",
+  "status": "fixed-partial",
+  "changes": "Replaced top edge under-copy arch/notch (old pts 1-11 reaching under-copy top-right corner at readable v~0.086 and white tab) with top-sheet overlap edge at readable v~0.139-0.141 (8 pts); corners now [0,7,14,22].",
+  "verification": "Re-warped sheet 2290x3000. Top white under-copy band + twig/wood top-right notch removed; EVOLUCI\u00d3N TECNOL\u00d3GICA, DIA a DIA, twig logo intact, no print cut, no new defect. Residual: transparent plastic bag wash with diagonal edge crosses top-left margin over printed DIA banner (source pixels under film; unavoidable without cutting banner print).",
+  "unresolved": "Top-left plastic bag overlay over printed DIA banner (bag edge crosses banner); recommend leave loop as-is / accept as physical overlay."
+ },
+ "IMG_20260506_224725_p1": {
+  "stem": "IMG_20260506_224725",
+  "status": "fixed",
+  "changes": "Right edge readable pts 6,7 pulled inward 0.015/0.016 (0.8848->0.869, 0.8831->0.867) to cut upper-right under-copy strip; pts 11,12,13 pulled in 0.022/0.028/0.007 to cut lower-right under-copy wedge; bottom edge pts 13-18 raised 0.008 readable (~24 sheet px) to cut gray band.",
+  "verification": "Re-warped sheet 2362x3000. Right under-copy/table strips and bottom gray band removed; full view clean, EVOLUCI\u00d3N/DIA DIA header, Parte III green dot, photo block, footer all intact, no print cut, no new defect."
+ },
+ "IMG_20260506_225029_p1": {
+  "stem": "IMG_20260506_225029",
+  "status": "fixed",
+  "changes": "Left edge readable pts 0,23-33 pulled inward 0.005 then 0.004 in original y (total readable x_r +0.009, ~35 sheet px) to remove residual ~18px left boundary-replication/under-copy strip.",
+  "verification": "Re-warped sheet 3000x1977. Left edge strip gone (paper/print to edge, clean white margin); full-sheet view confirms diagram, TRA text, header and footer intact, no print cut, no new defect. Top full-bleed thin smear remains the documented exception."
+ }
+}

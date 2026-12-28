@@ -17,23 +17,23 @@
    0.45514
   ],
   [
-   0.84501,
-   0.51148
+   0.84717,
+   0.515
   ],
   [
-   0.84649,
+   0.8435,
    0.57473
   ],
   [
-   0.84677,
+   0.8438,
    0.69431
   ],
   [
-   0.84577,
+   0.8428,
    0.8139
   ],
   [
-   0.84385,
+   0.8408,
    0.9324
   ],
   [
@@ -130,10 +130,10 @@
   "right": 59.0
  },
  "passes": 9,
- "note": "90-degree CCW readable orientation. Three sides on crisp paper edges (image left/top/bottom). Readable top (image right edge) is white paper against the light wood table: a ~100 px soft ramp, gradient median ~8 at every offset searched, so it cannot reach 15. Loop otherwise follows the paper edge including the slight curl at the bottom corners. FixB4 border pull (src px): top=15, left=15, right=12.",
+ "note": "90-degree CCW readable orientation. Three sides on crisp paper edges (image left/top/bottom). Readable top (image right edge) is white paper against the light wood table: a ~100 px soft ramp, gradient median ~8 at every offset searched, so it cannot reach 15. Loop otherwise follows the paper edge including the slight curl at the bottom corners. FixB4 border pull (src px): top=15, left=15, right=12. | FX5: p2 readable-top edge (image right, pts 5-8) pulled in 0.003 x (~8 out px) onto clean paper, dropping the beige edge-shading replicated band (QA p2 top 0.35-1.0). p2 readable-left (gutter) already clean in the current split (0.4958). | FX5b: pivot vertex 4 moved 0.0035 y along the readable-top edge so split 0.4958 -> ~0.500, dropping the 10-12 sx tan fold-gap band from p2 readable-left edge (gutter).",
  "pivot": {
   "x": 0.84717,
-  "y": 0.51147,
+  "y": 0.515,
   "at": [
    4
   ]

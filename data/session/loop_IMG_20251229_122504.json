@@ -25,6 +25,10 @@
    0.4936
   ],
   [
+   0.8867,
+   0.5057
+  ],
+  [
    0.8872,
    0.5166
   ],
@@ -127,9 +131,9 @@
  ],
  "corners": [
   0,
-  11,
-  15,
-  25
+  12,
+  16,
+  26
  ],
  "gradients": {
   "top": 47.6,
@@ -141,10 +145,12 @@
  "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
  "note": "Photo rotated 90 CCW (readable up = +x); corners in readable order. The sheet lies on copies of the same paper, so the left page's outer edge is only a soft shadow on white backing; the loop follows that rim. The top edge steps ~180 px at the fold (right half of the sheet is bent up), so it has a step of points there. The bottom frame side sits on the printed gold border at the page foot. The visible gutter of the sheet is at ~0.48 of the width, matching the given fold. Thin (<0.7 %) shadow rim at the left/right frame sides. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y (to the printed gold border bottom, removing the ~12-15px background strip below it), trimmed right edge ~0.002 and rounded the BR corner / top corners.",
  "pivot": {
-  "x": 0.890875,
-  "y": 0.470478,
+  "x": 0.8867,
+  "y": 0.5057,
   "at": [
-   4
+   6
   ]
- }
+ },
+ "order": "readable",
+ "pages": 2
 }

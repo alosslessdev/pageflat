@@ -50,31 +50,31 @@
   ],
   [
    0.1258,
-   0.1845
+   0.18354
   ],
   [
    0.2,
-   0.1847
+   0.18612
   ],
   [
    0.32,
-   0.1912
+   0.19071
   ],
   [
    0.44,
-   0.1967
+   0.19581
   ],
   [
    0.56,
-   0.2017
+   0.20142
   ],
   [
    0.68,
-   0.2082
+   0.20754
   ],
   [
    0.7792,
-   0.2135
+   0.21299
   ],
   [
    0.7788,
@@ -112,5 +112,5 @@
  "pages": 1,
  "passes": 6,
  "density_note": "dense at corners, the right/left fold steps of the bottom banner panel, and the readable top edge; sparse on straight runs",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (LAMINA N 18 LA COMPUTADORA Parte I) on a fanned stack of cream copies. Loop now traces the TOP SHEET printed paper edge (not the stack silhouette): readable-top edge on the subtle highlight line y=0.824-0.829 (previous idx0-2 were on the stack bottom/bag at y=0.851-0.860); readable-right edge on the page/print edge (previous was 70-90 sheet px out on the cream stack band); readable-bottom edge on the banner panel edge y=0.183-0.213 (previous was on the stack outer edge, ~65-70 sheet px foreign band); readable-left edge follows the yellow border rule / print edge x=0.750-0.769 (previous ran on copies at x=0.78-0.796). Bottom banner panel is folded and overhangs: right flap edge x=0.125 at y=0.184-0.294 vs main edge x=0.141 at y=0.30; left flap edge x=0.779 at y=0.214-0.323 vs main edge x=0.758 at y=0.328. Loop sits ~10-15 src px (5-8 sheet px) inside the paper on every side so mask replication paints paper colour at the frame. QA final render 2315x3000: line_straightness 27 lines median 2.34 px, worst genuine line 4.01 px; worst 39.86 px is the stylised display lettering 'CIENTIFICA DEL INGENIO 2012' (accent/shadow height variation), verified straight at native zoom. Outer rows/cols paper colour: top L212/b137/s24, bottom L144/b127/s16, left L184/b137/s32, right L157/b129/s17. No stack/table bands, all print complete."
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (LAMINA N 18 LA COMPUTADORA Parte I) on a fanned stack of cream copies. Loop now traces the TOP SHEET printed paper edge (not the stack silhouette): readable-top edge on the subtle highlight line y=0.824-0.829 (previous idx0-2 were on the stack bottom/bag at y=0.851-0.860); readable-right edge on the page/print edge (previous was 70-90 sheet px out on the cream stack band); readable-bottom edge on the banner panel edge y=0.183-0.213 (previous was on the stack outer edge, ~65-70 sheet px foreign band); readable-left edge follows the yellow border rule / print edge x=0.750-0.769 (previous ran on copies at x=0.78-0.796). Bottom banner panel is folded and overhangs: right flap edge x=0.125 at y=0.184-0.294 vs main edge x=0.141 at y=0.30; left flap edge x=0.779 at y=0.214-0.323 vs main edge x=0.758 at y=0.328. Loop sits ~10-15 src px (5-8 sheet px) inside the paper on every side so mask replication paints paper colour at the frame. QA final render 2315x3000: line_straightness 27 lines median 2.34 px, worst genuine line 4.01 px; worst 39.86 px is the stylised display lettering 'CIENTIFICA DEL INGENIO 2012' (accent/shadow height variation), verified straight at native zoom. Outer rows/cols paper colour: top L212/b137/s24, bottom L144/b127/s16, left L184/b137/s32, right L157/b129/s17. No stack/table bands, all print complete. | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip)"
 }

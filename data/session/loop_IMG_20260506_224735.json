@@ -1,116 +1,116 @@
 {
  "points": [
   [
-   0.804016,
-   0.821959
+   0.76327,
+   0.78861
   ],
   [
-   0.7056,
-   0.8173
+   0.70651,
+   0.78598
   ],
   [
-   0.6048,
-   0.8164
+   0.60523,
+   0.78489
   ],
   [
-   0.475161,
-   0.818755
+   0.47496,
+   0.78688
   ],
   [
-   0.345477,
-   0.815465
+   0.34465,
+   0.78362
   ],
   [
-   0.216,
-   0.809
+   0.21452,
+   0.77745
   ],
   [
-   0.1159,
-   0.8079
+   0.14439,
+   0.7766
   ],
   [
-   0.1169,
-   0.7677
+   0.14453,
+   0.77041
   ],
   [
-   0.1201,
-   0.6488
+   0.14766,
+   0.65064
   ],
   [
-   0.123,
-   0.5407
+   0.15066,
+   0.54175
   ],
   [
-   0.1257,
-   0.4325
+   0.15348,
+   0.43276
   ],
   [
-   0.1286,
-   0.3244
+   0.15649,
+   0.32388
   ],
   [
-   0.1315,
-   0.2163
+   0.15949,
+   0.21499
   ],
   [
-   0.1336,
-   0.1337
+   0.16094,
+   0.15963
   ],
   [
-   0.216,
-   0.136
+   0.21319,
+   0.16105
   ],
   [
-   0.3312,
-   0.1374
+   0.32922,
+   0.16263
   ],
   [
-   0.4464,
-   0.1398
+   0.44526,
+   0.16509
   ],
   [
-   0.5616,
-   0.142
+   0.56129,
+   0.16724
   ],
   [
-   0.6768,
-   0.1449
+   0.67733,
+   0.17006
   ],
   [
-   0.7776,
-   0.1488
+   0.77887,
+   0.17391
   ],
   [
-   0.8276,
-   0.1504
+   0.78661,
+   0.17417
   ],
   [
-   0.8246,
-   0.2163
+   0.78489,
+   0.21281
   ],
   [
-   0.8206,
-   0.3028
+   0.78096,
+   0.29992
   ],
   [
-   0.8165,
-   0.3893
+   0.77694,
+   0.38704
   ],
   [
-   0.8124,
-   0.4758
+   0.77291,
+   0.47415
   ],
   [
-   0.8083,
-   0.5623
+   0.7689,
+   0.56127
   ],
   [
-   0.8043,
-   0.6488
+   0.76497,
+   0.64838
   ],
   [
-   0.8003,
-   0.7353
+   0.76122,
+   0.7355
   ]
  ],
  "corners": [
@@ -124,5 +124,5 @@
  "pages": 1,
  "passes": 6,
  "density_note": "dense at four corners and along the curved/slanted photo edges; sparse on straight runs",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 1 LA IMPRENTA Parte II) on top of a stack of offset copies; copies fan out to photo right/bottom. Refined pass 5: all four edges placed on the tilted top-sheet outer paper edge, inset slightly from the shadow/bevel so no under-copy, table or background sliver is included. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 1 LA IMPRENTA Parte II) on top of a stack of offset copies; copies fan out to photo right/bottom. Refined pass 5: all four edges placed on the tilted top-sheet outer paper edge, inset slightly from the shadow/bevel so no under-copy, table or background sliver is included. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | FX4B: pulled side(s) inward onto top-sheet paper edge per QA flat defects."
 }

@@ -1,139 +1,119 @@
 {
  "points": [
   [
-   0.776,
-   0.8931
+   0.7805,
+   0.8629
   ],
   [
    0.67,
-   0.8927
+   0.861
   ],
   [
    0.55,
-   0.8923
+   0.86
   ],
   [
    0.43,
-   0.8914
+   0.8595
   ],
   [
-   0.35,
-   0.8976
+   0.32,
+   0.8592
   ],
   [
-   0.27,
-   0.9043
+   0.22,
+   0.8592
   ],
   [
-   0.19,
-   0.9103
-  ],
-  [
-   0.15,
-   0.9148
-  ],
-  [
-   0.131,
-   0.915
-  ],
-  [
-   0.13,
-   0.887
-  ],
-  [
-   0.082,
-   0.885
-  ],
-  [
-   0.081,
-   0.863
+   0.14,
+   0.8592
   ],
   [
    0.0716,
    0.859
   ],
   [
-   0.073,
+   0.073013,
    0.75
   ],
   [
-   0.075,
-   0.65
+   0.075029,
+   0.649978
   ],
   [
-   0.077,
-   0.55
+   0.077045,
+   0.549957
   ],
   [
-   0.079,
-   0.45
+   0.079061,
+   0.450043
   ],
   [
-   0.0817,
-   0.32
+   0.081653,
+   0.319961
   ],
   [
-   0.084,
-   0.2
+   0.083957,
+   0.200043
   ],
   [
-   0.0847,
-   0.1487
+   0.084677,
+   0.159278
   ],
   [
-   0.2,
-   0.151
+   0.200029,
+   0.159818
   ],
   [
-   0.35,
-   0.1535
+   0.349942,
+   0.166306
   ],
   [
    0.5,
-   0.1565
+   0.168253
   ],
   [
-   0.65,
-   0.1595
+   0.650058,
+   0.169334
   ],
   [
-   0.74,
-   0.1615
+   0.740063,
+   0.171497
   ],
   [
-   0.78,
-   0.1655
+   0.779954,
+   0.177336
   ],
   [
-   0.7805,
-   0.165
+   0.78053,
+   0.176903
   ],
   [
-   0.7828,
-   0.1655
+   0.782834,
+   0.177336
   ],
   [
-   0.7817,
-   0.2801
+   0.781682,
+   0.280061
   ],
   [
-   0.7801,
-   0.4501
+   0.780098,
+   0.450151
   ],
   [
-   0.7784,
-   0.6301
+   0.781106,
+   0.630082
   ]
  ],
  "corners": [
   0,
-  12,
-  19,
-  27
+  7,
+  14,
+  22
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 4,
- "note": "single poster (LAMINA No. 7 EL TRANSPORTE Parte II) on a fanned stack of copies; readable = photo rotated 180deg; points are fractions of ORIGINAL image, clockwise from readable TL. Pass2 (hidden-margin class repair): previous loop followed the printed-area boundary on the right and bottom (losing right/bottom margin), ran 0.005 outside the paper on the left, and sat above the paper's top edge at the bag-hidden left part (included a stack-copy yellow strip). EXTRAPOLATION GEOMETRY: (1) LEFT edge hidden under the blown-out bag at v 0.20-0.36; visible segments on BOTH sides: above = the poster's own yellow top-banner left extension at v 0.17-0.20 (u~0.165-0.167), below = the visible straight shadow edge v 0.37-0.66 (u 0.167->0.1542, du/dv=-0.044); fitted line ~vertical at u=0.166 up to the top edge, TL = left line ∩ extrapolated top-edge line (u 0.33-0.57 flat v~0.105) -> TL=(0.166,0.104); left line ∩ bottom edge -> BL=(0.146,0.838) at the curved bottom-left corner (paper edge 0.147,0.830 after trim). (2) RIGHT paper edge = shadow seam vs the stack copies, visible v 0.14-0.80 (u 0.928->0.917); top-right folded corner traced as the visible step: top edge to (0.869,0.083), notch down to (0.870,0.113), right to (0.918,0.115), down to (0.919,0.137), right to TR=(0.928,0.141) at the outer end of the folded-corner step; the title area just below the folded top-right corner stays slightly bent (physical crease in the paper), median line wobble 2.45 px; BR = right line ∩ bottom -> (0.9153,0.8513). TOP = paper/wood edge visible u 0.33-0.59 (flat 0.105) bending up to 0.083 at 0.85; bag-hidden left of 0.33 extrapolated. BOTTOM = poster margin edge above stack strip, visible straight v=0.840+0.0198(u-0.24), rounded up at the BL corner. Frame trimmed ~0.0025-0.003 inside the edge shadow. | FixB3: left side moved onto top poster paper edge (u_edge~0.2236-0.0093*v, ~10px inside): removes the wide under-copy fan sliver (yellow top-left tab + yellow banner band bottom-left + grey stack steps) ~380-490px pull; idx26 moved to avoid self-crossing, BL corner set on paper edge"
+ "passes": 7,
+ "note": "single poster (LAMINA No. 7 EL TRANSPORTE Parte II) on a fanned stack of copies; readable = photo rotated 180deg; points are fractions of ORIGINAL image, clockwise from readable TL. Pass2 (hidden-margin class repair): previous loop followed the printed-area boundary on the right and bottom (losing right/bottom margin), ran 0.005 outside the paper on the left, and sat above the paper's top edge at the bag-hidden left part (included a stack-copy yellow strip). EXTRAPOLATION GEOMETRY: (1) LEFT edge hidden under the blown-out bag at v 0.20-0.36; visible segments on BOTH sides: above = the poster's own yellow top-banner left extension at v 0.17-0.20 (u~0.165-0.167), below = the visible straight shadow edge v 0.37-0.66 (u 0.167->0.1542, du/dv=-0.044); fitted line ~vertical at u=0.166 up to the top edge, TL = left line \u2229 extrapolated top-edge line (u 0.33-0.57 flat v~0.105) -> TL=(0.166,0.104); left line \u2229 bottom edge -> BL=(0.146,0.838) at the curved bottom-left corner (paper edge 0.147,0.830 after trim). (2) RIGHT paper edge = shadow seam vs the stack copies, visible v 0.14-0.80 (u 0.928->0.917); top-right folded corner traced as the visible step: top edge to (0.869,0.083), notch down to (0.870,0.113), right to (0.918,0.115), down to (0.919,0.137), right to TR=(0.928,0.141) at the outer end of the folded-corner step; the title area just below the folded top-right corner stays slightly bent (physical crease in the paper), median line wobble 2.45 px; BR = right line \u2229 bottom -> (0.9153,0.8513). TOP = paper/wood edge visible u 0.33-0.59 (flat 0.105) bending up to 0.083 at 0.85; bag-hidden left of 0.33 extrapolated. BOTTOM = poster margin edge above stack strip, visible straight v=0.840+0.0198(u-0.24), rounded up at the BL corner. Frame trimmed ~0.0025-0.003 inside the edge shadow. | FixB3: left side moved onto top poster paper edge (u_edge~0.2236-0.0093*v, ~10px inside): removes the wide under-copy fan sliver (yellow top-left tab + yellow banner band bottom-left + grey stack steps) ~380-490px pull; idx26 moved to avoid self-crossing, BL corner set on paper edge | FX4A: FX4A retraced top-left (bag overhang corner excluded: TL moved to paper edge y1262, p1 1223, p2 1122; p3-8 already inside paper) and bottom (loop y 7608-7775, pulled up from the grey margin/stack below the yellow BLACKBERRY footer to ~10px inside the footer yellow bottom edge). | FX4A: FX4A retraced top-left (bag overhang corner excluded: TL moved to paper edge y1262, p1 1223, p2 1122; p3-8 already inside paper) and bottom (loop y 7608-7775, pulled up from the grey margin/stack below the yellow BLACKBERRY footer to ~10px inside the footer yellow bottom edge). | FX4A: FX4A retraced top-left (bag overhang corner excluded: TL moved to paper edge y1262, p1 1223, p2 1122; p3-8 already inside paper) and bottom (loop y 7608-7775, pulled up from the grey margin/stack below the yellow BLACKBERRY footer to ~10px inside the footer yellow bottom edge). | R3F: top edge moved off the peeking under-copy strip (twig/wood top-right notch pts 9-12 removed) onto top-sheet overlap edge at readable v~0.139-0.141; top-left transparent-bag wash crossing the DIA banner remains (bag lies over print; cannot crop)."
 }

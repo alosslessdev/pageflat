@@ -1,135 +1,183 @@
 {
  "points": [
   [
-   0.7732,
-   0.8908
+   0.763105,
+   0.868188
   ],
   [
-   0.71,
-   0.8886
+   0.711982,
+   0.867647
   ],
   [
-   0.63,
-   0.8854
+   0.625576,
+   0.866782
   ],
   [
-   0.55,
-   0.8826
+   0.539171,
+   0.865809
   ],
   [
-   0.47,
-   0.8836
+   0.452765,
+   0.864944
   ],
   [
-   0.39,
-   0.8848
+   0.366359,
+   0.863971
   ],
   [
-   0.31,
-   0.8858
+   0.279954,
+   0.863106
   ],
   [
-   0.23,
-   0.886
+   0.193548,
+   0.862132
   ],
   [
-   0.15,
-   0.886
+   0.135945,
+   0.861484
   ],
   [
-   0.112,
-   0.886
+   0.1178,
+   0.86051
   ],
   [
-   0.113,
-   0.75
+   0.11924,
+   0.82699
   ],
   [
-   0.1145,
-   0.65
+   0.11924,
+   0.768599
   ],
   [
-   0.1156,
-   0.55
+   0.127016,
+   0.675606
   ],
   [
-   0.1169,
-   0.45
+   0.132488,
+   0.567474
   ],
   [
-   0.1192,
-   0.28
+   0.139401,
+   0.459343
   ],
   [
-   0.12,
-   0.17
+   0.143433,
+   0.372837
   ],
   [
-   0.2,
-   0.1778
+   0.145161,
+   0.339317
   ],
   [
-   0.3,
-   0.1877
+   0.116503,
+   0.315528
   ],
   [
-   0.4,
-   0.1977
+   0.116503,
+   0.253893
   ],
   [
-   0.5,
-   0.2076
+   0.116503,
+   0.21064
   ],
   [
-   0.6,
-   0.2175
+   0.119384,
+   0.206315
   ],
   [
-   0.7,
-   0.2274
+   0.150346,
+   0.205234
   ],
   [
-   0.78,
-   0.2355
+   0.22235,
+   0.209018
   ],
   [
-   0.8423,
-   0.2414
+   0.337558,
+   0.213343
   ],
   [
-   0.8385,
-   0.28
+   0.452765,
+   0.216587
   ],
   [
-   0.8303,
-   0.36
+   0.567972,
+   0.221994
   ],
   [
-   0.818,
-   0.48
+   0.68318,
+   0.22686
   ],
   [
-   0.808,
-   0.58
+   0.769585,
+   0.232266
   ],
   [
-   0.7988,
-   0.68
+   0.783800,
+   0.232200
   ],
   [
-   0.7875,
-   0.78
+   0.784300,
+   0.257800
+  ],
+  [
+   0.815000,
+   0.259500
+  ],
+  [
+   0.815500,
+   0.270000
+  ],
+  [
+   0.829349,
+   0.270000
+  ],
+  [
+   0.829349,
+   0.286332
+  ],
+  [
+   0.829349,
+   0.338235
+  ],
+  [
+   0.780818,
+   0.339533
+  ],
+  [
+   0.781106,
+   0.372837
+  ],
+  [
+   0.777506,
+   0.480969
+  ],
+  [
+   0.77405,
+   0.567474
+  ],
+  [
+   0.770017,
+   0.675606
+  ],
+  [
+   0.765697,
+   0.762111
+  ],
+  [
+   0.764113,
+   0.837803
   ]
  ],
  "corners": [
   0,
   9,
-  15,
-  23
+  20,
+  32
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 2,
- "note": "single poster (LAMINA No. 9 LA PUBLICIDAD Parte II) on a fanned stack of copies; readable = photo rotated 180deg; points are fractions of ORIGINAL image, clockwise from readable TL. Pass2 (hidden-margin class repair): the left paper edge was hidden under the blown-out bag and the previous loop mixed a bag/stack sliver (upper) with margin (middle) and cut the poster's own yellow bottom-left banner corner; right edge verified on the stack-copy boundary, bottom edge was ~0.01-0.03 inside the paper on the right. EXTRAPOLATION GEOMETRY: (1) LEFT edge fitted to the visible straight left edge of the poster's own yellow bottom banner, v 0.64-0.72 (u 0.1698->0.1616, du/dv=-0.1025); extrapolated up, intersected with the visible top-edge line near the TL (u 0.19-0.45, v=0.1054+0.0365(u-0.19)) -> TL=(0.2241,0.1067); the same left line \u2229 bottom edge line -> BL=(0.1572,0.7620). (2) BOTTOM = poster margin edge above stack strip, visible straight u 0.20-0.86 (v 0.766->0.830, v=0.766+0.099(u-0.20)); BR = bottom \u2229 right edge (stack-copy boundary, unchanged) -> (0.8809,0.8337). TOP = wood/paper edge visible u 0.29-0.89 (bow 0.109->0.1149->0.1115), bag-hidden left of 0.29 extrapolated. RIGHT = boundary vs the stack copies' margins (0.887-0.880), retains the poster's full beige right margin. Frame trimmed ~0.0025 inside the top/bottom edge shadow."
+ "passes": 6,
+ "note": "single poster (LAMINA No. 9 LA PUBLICIDAD Parte II) on a fanned stack of copies; readable = photo rotated 180deg; points are fractions of ORIGINAL image, clockwise from readable TL. Pass2 (hidden-margin class repair): the left paper edge was hidden under the blown-out bag and the previous loop mixed a bag/stack sliver (upper) with margin (middle) and cut the poster's own yellow bottom-left banner corner; right edge verified on the stack-copy boundary, bottom edge was ~0.01-0.03 inside the paper on the right. EXTRAPOLATION GEOMETRY: (1) LEFT edge fitted to the visible straight left edge of the poster's own yellow bottom banner, v 0.64-0.72 (u 0.1698->0.1616, du/dv=-0.1025); extrapolated up, intersected with the visible top-edge line near the TL (u 0.19-0.45, v=0.1054+0.0365(u-0.19)) -> TL=(0.2241,0.1067); the same left line \u2229 bottom edge line -> BL=(0.1572,0.7620). (2) BOTTOM = poster margin edge above stack strip, visible straight u 0.20-0.86 (v 0.766->0.830, v=0.766+0.099(u-0.20)); BR = bottom \u2229 right edge (stack-copy boundary, unchanged) -> (0.8809,0.8337). TOP = wood/paper edge visible u 0.29-0.89 (bow 0.109->0.1149->0.1115), bag-hidden left of 0.29 extrapolated. RIGHT = boundary vs the stack copies' margins (0.887-0.880), retains the poster's full beige right margin. Frame trimmed ~0.0025 inside the top/bottom edge shadow. | FX4A: FX4A retraced all four sides (~14-20px inside paper): top line (1645,1219)-(6126,1290) removes bag/stack band (paper edge y~1205-1264); right x 5936-6126 inside article edge (6140@1300 to 5962@5800) stepping out to footer banner x 6135 for y>6330; bottom slanted edge y 7040-7350 inside yellow footer bottom (under-copy/table below excluded); left article edge x 1520-1638 (1621@1480 to 1500@5000) stepping left along banner top y~6105 to banner left edge x 1185; adjacent yellow sliver at lower-left excluded. | FX4A: FX4A retraced all four sides (~14-20px inside paper): top line (1645,1219)-(6126,1290) removes bag/stack band; right x 5936-6106 inside article edge, kept at 6104 over the full-bleed yellow separator line (y~2000-2110) to avoid cutting it, stepping out to footer banner x 6135 for y>6330; bottom slanted edge y 7040-7350 inside yellow footer bottom; left article edge x 1520-1638 stepping left along banner top y~6105 to banner left edge x 1185; adjacent yellow sliver at lower-left excluded. | FX4A: FX4A retraced all four sides (~14-20px inside paper): top line (1645,1219)-(6126,1290) removes bag/stack band; right x 5936-6106 inside article edge, kept at 6104 over the full-bleed yellow separator line (y~2000-2110) to avoid cutting it, stepping out to footer banner x 6135 for y>6330; bottom slanted edge y 7040-7350 inside yellow footer bottom; left article edge x 1520-1638 stepping left along banner top y~6105 to banner left edge x 1185; adjacent yellow sliver at lower-left excluded. | R2B: BL corner trimmed around the gray tape patch on the yellow corner (scans: yellow top edge v=0.2305 for u<=0.784, gray left edge u=0.7855, yellow top v=0.2553-0.2574 for u 0.786-0.816, second step at u=0.819 to v=0.2675, yellow right edge u=0.839): inserted (0.7838,0.2322),(0.7843,0.2578),(0.8150,0.2595),(0.8155,0.2700); BL corner moved from (0.8286,0.2388) to (0.8293,0.2700); BL corner index now 32."
 }

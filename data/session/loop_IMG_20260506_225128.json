@@ -17,6 +17,10 @@
    0.87301
   ],
   [
+   0.487,
+   0.8748
+  ],
+  [
    0.46671,
    0.87649
   ],
@@ -127,9 +131,9 @@
  ],
  "corners": [
   0,
-  8,
-  15,
-  22
+  9,
+  16,
+  23
  ],
  "gradients": {
   "top": 10.8,
@@ -138,10 +142,10 @@
   "right": 59.8
  },
  "passes": 11,
- "note": "180-degree readable orientation. Top/left/right sit on the yellow band's crisp edge; the readable top edge (image bottom) is green band against a light wooden table: almost no luminance step, barely chroma, so that side cannot exceed ~11 with the gradient metric even when placed exactly on the paper edge (verified with offset sweeps). | FixB3: pulled left, bottom and right sides 12px inward onto paper/yellow band (was dark shadow clamp band) | FixB3b: further 7 px pull on left side (taper near corners, corners untouched)",
+ "note": "180-degree readable orientation. Top/left/right sit on the yellow band's crisp edge; the readable top edge (image bottom) is green band against a light wooden table: almost no luminance step, barely chroma, so that side cannot exceed ~11 with the gradient metric even when placed exactly on the paper edge (verified with offset sweeps). | FixB3: pulled left, bottom and right sides 12px inward onto paper/yellow band (was dark shadow clamp band) | FixB3b: further 7 px pull on left side (taper near corners, corners untouched) | FX5: new pivot vertex 4 inserted on the readable-top edge at the true gutter crease apex (0.487,0.8748; the fold crease meets the green edge there, old pivot 0.4667 was 190 sx left of it); split 0.5283 -> ~0.502 to land on the crease; corners re-indexed.",
  "pivot": {
-  "x": 0.46671,
-  "y": 0.87649,
+  "x": 0.487,
+  "y": 0.8748,
   "at": [
    4
   ]

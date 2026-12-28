@@ -46,31 +46,31 @@
   ],
   [
    0.153,
-   0.1905
+   0.21966
   ],
   [
    0.24,
-   0.1935
+   0.2191
   ],
   [
    0.36,
-   0.198
+   0.21886
   ],
   [
    0.48,
-   0.202
+   0.21926
   ],
   [
    0.6,
-   0.204
+   0.2203
   ],
   [
    0.72,
-   0.206
+   0.22197
   ],
   [
    0.811,
-   0.2045
+   0.22366
   ],
   [
    0.815,
@@ -100,5 +100,5 @@
  "pages": 1,
  "passes": 6,
  "density_note": "dense at four corners; sparse/even along near-straight edges",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 17 LAS TELECOMUNICACIONES Parte III) on top of a fanned stack of copies; copies fan out above the top edge and below the bottom edge. Loop traces the top sheet outer paper edge. QA batch5: pulled right edge/TR corner in to the top lamina edge (removed table shadow + fanned copy wedge at top-right) and lower-left edge in to the lamina edge (removed yellow underlying-sheet sliver). | repaired: idx 2 moved from readable (8112,3472) to paper edge (8388,3475) where paper meets wood table"
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 17 LAS TELECOMUNICACIONES Parte III) on top of a fanned stack of copies; copies fan out above the top edge and below the bottom edge. Loop traces the top sheet outer paper edge. QA batch5: pulled right edge/TR corner in to the top lamina edge (removed table shadow + fanned copy wedge at top-right) and lower-left edge in to the lamina edge (removed yellow underlying-sheet sliver). | repaired: idx 2 moved from readable (8112,3472) to paper edge (8388,3475) where paper meets wood table | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip)"
 }

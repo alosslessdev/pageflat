@@ -1,8 +1,8 @@
 {
  "points": [
   [
-   0.81461,
-   0.1332
+   0.81464,
+   0.1353
   ],
   [
    0.8232,
@@ -25,7 +25,51 @@
    0.4952
   ],
   [
-   0.8503,
+   0.8355,
+   0.506
+  ],
+  [
+   0.8345,
+   0.513
+  ],
+  [
+   0.8336,
+   0.518
+  ],
+  [
+   0.8337,
+   0.522
+  ],
+  [
+   0.8355,
+   0.526
+  ],
+  [
+   0.83691,
+   0.5278
+  ],
+  [
+   0.8402,
+   0.532
+  ],
+  [
+   0.843,
+   0.54
+  ],
+  [
+   0.8455,
+   0.55
+  ],
+  [
+   0.8478,
+   0.56
+  ],
+  [
+   0.8498,
+   0.57
+  ],
+  [
+   0.8508,
    0.5775
   ],
   [
@@ -97,27 +141,27 @@
    0.23076
   ],
   [
-   0.13877,
-   0.14601
+   0.1389,
+   0.1481
   ],
   [
-   0.29212,
-   0.14082
+   0.29223,
+   0.14291
   ],
   [
-   0.46586,
-   0.13649
+   0.46592,
+   0.13859
   ],
   [
-   0.65006,
-   0.13461
+   0.6501,
+   0.13671
   ]
  ],
  "corners": [
   0,
-  10,
-  14,
-  24
+  21,
+  25,
+  35
  ],
  "gradients": {
   "top": 45.4,
@@ -129,10 +173,12 @@
  "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
  "note": "Rotated 90 CCW. The left side is on the boundary where the target sheet's white margin starts over a horoscope page of another copy (both are bright, so the edge was confirmed visually, not by intensity alone). The visible gutter of the sheet is at ~0.57 of the width, well right of the given fold 0.489 - the given fold looks like it still comes from the old lattice. 4 passes. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y off the background strip below the gold border, trimmed right edge ~0.0035 and rounded BR / top corners.",
  "pivot": {
-  "x": 0.83777,
-  "y": 0.49509,
+  "x": 0.83691,
+  "y": 0.5278,
   "at": [
-   5
+   11
   ]
- }
+ },
+ "order": "readable",
+ "pages": 2
 }

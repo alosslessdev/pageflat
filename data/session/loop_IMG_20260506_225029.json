@@ -2,7 +2,7 @@
  "points": [
   [
    0.11363,
-   0.91975
+   0.91075
   ],
   [
    0.10789,
@@ -34,47 +34,47 @@
   ],
   [
    0.13764,
-   0.09581
+   0.09881
   ],
   [
    0.16007,
-   0.0934
+   0.0964
   ],
   [
    0.34003,
-   0.0864
+   0.0894
   ],
   [
    0.37982,
-   0.08839
+   0.09139
   ],
   [
    0.40976,
-   0.09538
+   0.09838
   ],
   [
    0.44994,
-   0.1004
+   0.1034
   ],
   [
    0.51989,
-   0.1004
+   0.1034
   ],
   [
    0.59987,
-   0.11189
+   0.11489
   ],
   [
    0.6799,
-   0.1159
+   0.1189
   ],
   [
    0.76983,
-   0.12389
+   0.12689
   ],
   [
    0.80182,
-   0.12973
+   0.13273
   ],
   [
    0.8056,
@@ -94,31 +94,47 @@
   ],
   [
    0.80905,
-   0.89076
+   0.88176
   ],
   [
    0.65989,
-   0.8966
+   0.887
   ],
   [
    0.62939,
-   0.90474
+   0.8985
   ],
   [
    0.58441,
-   0.93273
+   0.905
   ],
   [
    0.55003,
-   0.9416
+   0.9005
+  ],
+  [
+   0.5,
+   0.8978
+  ],
+  [
+   0.43,
+   0.8995
+  ],
+  [
+   0.36,
+   0.902
+  ],
+  [
+   0.32,
+   0.903
   ],
   [
    0.28006,
-   0.9256
+   0.9025
   ],
   [
    0.20005,
-   0.9256
+   0.9025
   ]
  ],
  "corners": [
@@ -129,6 +145,6 @@
  ],
  "pages": 1,
  "order": "readable",
- "note": "IMG_20260506_225029: readable = original rotated 90 CW (text rotated 90 CCW in image). Single physical poster sheet (folded/creased, one printed sheet), pages 1, pivot null. Underlying poster copies excluded on all sides; top sheet outer edge traced (yellow/green header top, white body with left-edge photo strip, yellow footer bottom, right white edge). Dense points at top-right slope, right-edge bulge, bottom-edge slope, lower-left curled/stepped edge. order readable.",
+ "note": "IMG_20260506_225029: readable = original rotated 90 CW (text rotated 90 CCW in image). Single physical poster sheet (folded/creased, one printed sheet), pages 1, pivot null. Underlying poster copies excluded on all sides; top sheet outer edge traced (yellow/green header top, white body with left-edge photo strip, yellow footer bottom, right white edge). Dense points at top-right slope, right-edge bulge, bottom-edge slope, lower-left curled/stepped edge. order readable. | FX4B: left retraced onto top-sheet paper edge (under-copy strip removed, points added mid-body); right pulled 0.003 inside. | R3F: left edge pts 0,23-33 pulled inward 0.005 in original y (readable x_r +0.005 ~18-20 sheet px) to remove residual left boundary-replication/under-copy strip; no print cut. Second pull 0.004.",
  "pivot": null
 }

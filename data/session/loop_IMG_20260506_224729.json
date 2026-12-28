@@ -1,112 +1,112 @@
 {
  "points": [
   [
-   0.8165,
-   0.8099
+   0.79335,
+   0.7979
   ],
   [
-   0.547314,
-   0.823086
+   0.54777,
+   0.80958
   ],
   [
-   0.36,
-   0.8124
+   0.35899,
+   0.79915
   ],
   [
-   0.216,
-   0.8131
+   0.21387,
+   0.79982
   ],
   [
-   0.127,
-   0.8136
+   0.14959,
+   0.80016
   ],
   [
-   0.1269,
-   0.7894
+   0.14955,
+   0.7918
   ],
   [
-   0.1263,
-   0.7029
+   0.14895,
+   0.70467
   ],
   [
-   0.125,
-   0.5947
+   0.14768,
+   0.59567
   ],
   [
-   0.1236,
-   0.5082
+   0.14633,
+   0.50853
   ],
   [
-   0.1233,
-   0.4109
+   0.14607,
+   0.41052
   ],
   [
-   0.1236,
-   0.3136
+   0.14636,
+   0.31251
   ],
   [
-   0.1238,
-   0.2163
+   0.12376,
+   0.21423
   ],
   [
-   0.1224,
-   0.1368
+   0.12268,
+   0.15272
   ],
   [
-   0.2016,
-   0.1379
+   0.1998,
+   0.15375
   ],
   [
-   0.3456,
-   0.1391
+   0.34503,
+   0.15492
   ],
   [
-   0.4608,
-   0.1393
+   0.46121,
+   0.15529
   ],
   [
-   0.576,
-   0.1408
+   0.57738,
+   0.15682
   ],
   [
-   0.6768,
-   0.1423
+   0.67904,
+   0.15818
   ],
   [
-   0.7632,
-   0.1439
+   0.76618,
+   0.15966
   ],
   [
-   0.8125,
-   0.1449
+   0.81314,
+   0.16053
   ],
   [
-   0.8154,
-   0.2163
+   0.81532,
+   0.21421
   ],
   [
-   0.8174,
-   0.3136
+   0.79428,
+   0.31223
   ],
   [
-   0.8171,
-   0.4109
+   0.79401,
+   0.41054
   ],
   [
-   0.8157,
-   0.5082
+   0.79267,
+   0.50885
   ],
   [
-   0.8157,
-   0.6055
+   0.79272,
+   0.60716
   ],
   [
-   0.816,
-   0.692
+   0.79304,
+   0.69456
   ],
   [
-   0.816,
-   0.7785
+   0.79311,
+   0.78196
   ]
  ],
  "corners": [
@@ -120,5 +120,5 @@
  "pages": 1,
  "passes": 5,
  "density_note": "dense at four corners and along the curved left (photo) edge; sparse on straight trim edges",
- "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 2 EL CINE Parte II) on top of a stack of offset copies; copies fan out to photo left/bottom. Refined pass 5: photo-left edge moved from ~0.09-0.10 right to the top-sheet paper edge ~0.121-0.125 (removing under-copy and background wedge previously included); photo-right, photo-top and photo-bottom edges expanded to the true paper edge. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point)."
+ "note": "Photo rotated 180 (readable up = -y); points in original-image fractions, corners in readable clockwise order. Single printed lamina (L\u00c1MINA N\u00b0 2 EL CINE Parte II) on top of a stack of offset copies; copies fan out to photo left/bottom. Refined pass 5: photo-left edge moved from ~0.09-0.10 right to the top-sheet paper edge ~0.121-0.125 (removing under-copy and background wedge previously included); photo-right, photo-top and photo-bottom edges expanded to the true paper edge. | Suspect points moved onto the nearest real paper/material edge (strongest non-graphic gradient within 40 px of the point). | FX4B: pulled side(s) inward onto top-sheet paper edge per QA flat defects."
 }

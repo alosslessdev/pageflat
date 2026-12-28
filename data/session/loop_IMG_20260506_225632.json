@@ -2,7 +2,7 @@
  "points": [
   [
    0.8529,
-   0.0853
+   0.087532
   ],
   [
    0.856,
@@ -102,23 +102,23 @@
   ],
   [
    0.20401,
-   0.12239
+   0.124622
   ],
   [
    0.25032,
-   0.10928
+   0.111512
   ],
   [
    0.38015,
-   0.09729
+   0.099522
   ],
   [
    0.58016,
-   0.08816
+   0.090392
   ],
   [
    0.76002,
-   0.0813
+   0.083532
   ]
  ],
  "corners": [
@@ -137,5 +137,5 @@
  },
  "pages": 2,
  "passes": 2,
- "note": "spread; readable = photo rotated 90 CCW; pass 2 tightened corners and right edge FixB4 border pull (src px): left=12, bottom=10. | FixB3b: small 8 px pull on idx28 only (triangular over neighbours i29-i27, corners untouched)"
+ "note": "spread; readable = photo rotated 90 CCW; pass 2 tightened corners and right edge FixB4 border pull (src px): left=12, bottom=10. | FixB3b: small 8 px pull on idx28 only. | FX7: pull-in:left 8 output px (dy=0.00223 in y_orig) on left-side points 25,26,27,28,29,0 to drop the 17 px dark clamp rim of the curled full-bleed garland edge."
 }

@@ -17,8 +17,8 @@
    0.868
   ],
   [
-   0.478,
-   0.874
+   0.4838,
+   0.873563422818792
   ],
   [
    0.42011,
@@ -41,15 +41,15 @@
    0.874
   ],
   [
-   0.10499999999999998,
+   0.122,
    0.82
   ],
   [
-   0.10499999999999998,
+   0.12,
    0.72
   ],
   [
-   0.10499999999999998,
+   0.116,
    0.6
   ],
   [
@@ -89,8 +89,8 @@
    0.20030000000000003
   ],
   [
-   0.8318,
-   0.20040000000000002
+   0.8213000525753141,
+   0.20036677231827635
   ],
   [
    0.8344,
@@ -120,8 +120,8 @@
   22
  ],
  "pivot": {
-  "x": 0.478,
-  "y": 0.874,
+  "x": 0.4838,
+  "y": 0.87356,
   "at": [
    4
   ]
@@ -132,9 +132,9 @@
   "left": 15.2,
   "right": 27.6
  },
- "passes": 6,
+ "passes": 7,
  "density_note": "one point on each side of the gutter at x 0.478, where the readable-top edge changes slope hardest (-0.084 -> -0.128 -> -0.038 per unit x); straight runs unchanged.",
- "note": "Photo rotated 180, same LA BIOSFERA/erosion spread as 225045 shot closer. Readable top = image bottom, readable bottom = image top. The old bl corner sat 460 px inside the paper on the right-hand edge; it is moved onto the measured paper corner (0.843, 0.196). A sliver of the neighbouring page still shows at the readable-right of the frame: pulling that side further in costs the target's own margin, so the paper edge was kept. Gutter at x 0.478. QA: readable top edge (image bottom) raised from y~0.89-0.93 onto the target paper edge (green/yellow header edge y~0.862-0.883), removing the stacked yellow undercopy wedge; readable-right edge (image left) moved onto the target paper edge x~0.076-0.105 to drop the EL REC neighbour sheet; pivot moved to the gutter apex on the target top edge (0.478,0.874). | StrB pass1 boundary: left edge below readable y~0.66 was on wood/black (p23 x0.157 vs paper edge 0.165; BL corner p22 0.157,0.8035 vs corner 0.168,0.800) - pulled p22-p25 onto the yellow/white paper edge; bottom-right p15/p16 raised ~10-17 src px onto yellow edge; right edge p9-p15 pulled 0.004 inward (x 0.895) off the edge-shadow/neighbour sliver. | StrB boundary passes 1-2: left edge below readable y~0.66, BL corner, bottom-right p15/p16 and right edge 0.004 inward corrected onto paper (weak 0, min grad 22.1) - bow unchanged (median 5.16 -> 3.78 visual, lines still 5-6.4 rms), so the residual is the known interior bulge between boundary and gutter, not an edge error. StrB pass3 (interior curve): ONE soft interior constraint on the traced first body line \"Los paisajes que parecen tener...\" (70 pts, readable x 0.15-0.50, y~0.228), soft_loop_warp lam=1e-3 -> line_straightness 8 lines median 3.64 px (was 6.62), per-visual-line median 2.00 px, all left-page body lines 0.5-3.7 px; aniso 1.09 area 1.15 (surface smooth).",
+ "note": "Photo rotated 180, same LA BIOSFERA/erosion spread as 225045 shot closer. Readable top = image bottom, readable bottom = image top. The old bl corner sat 460 px inside the paper on the right-hand edge; it is moved onto the measured paper corner (0.843, 0.196). A sliver of the neighbouring page still shows at the readable-right of the frame: pulling that side further in costs the target's own margin, so the paper edge was kept. Gutter at x 0.478. QA: readable top edge (image bottom) raised from y~0.89-0.93 onto the target paper edge (green/yellow header edge y~0.862-0.883), removing the stacked yellow undercopy wedge; readable-right edge (image left) moved onto the target paper edge x~0.076-0.105 to drop the EL REC neighbour sheet; pivot moved to the gutter apex on the target top edge (0.478,0.874). | StrB pass1 boundary: left edge below readable y~0.66 was on wood/black (p23 x0.157 vs paper edge 0.165; BL corner p22 0.157,0.8035 vs corner 0.168,0.800) - pulled p22-p25 onto the yellow/white paper edge; bottom-right p15/p16 raised ~10-17 src px onto yellow edge; right edge p9-p15 pulled 0.004 inward (x 0.895) off the edge-shadow/neighbour sliver. | StrB boundary passes 1-2: left edge below readable y~0.66, BL corner, bottom-right p15/p16 and right edge 0.004 inward corrected onto paper (weak 0, min grad 22.1) - bow unchanged (median 5.16 -> 3.78 visual, lines still 5-6.4 rms), so the residual is the known interior bulge between boundary and gutter, not an edge error. StrB pass3 (interior curve): ONE soft interior constraint on the traced first body line \"Los paisajes que parecen tener...\" (70 pts, readable x 0.15-0.50, y~0.228), soft_loop_warp lam=1e-3 -> line_straightness 8 lines median 3.64 px (was 6.62), per-visual-line median 2.00 px, all left-page body lines 0.5-3.7 px; aniso 1.09 area 1.15 (surface smooth). | FX5: pivot vertex 4 moved onto the true white crease apex at the readable-top edge (0.4791,0.874) to re-split on the crease (split 0.5048 -> ~0.5030); crease in the Coons sheet slants 1491-1527, split centred on it. | R2: right side 10-12 pulled in 0.004-0.007 (x 0.105->0.109-0.112) to lift the upper crease u from 0.496-0.499 to 0.502-0.504 and to move p2's outer edge inward on its 161px blank margin; bl corner 22 moved 0.0105 along the bottom edge toward p21 (to x 0.8212, blank yellow margin) reducing the bottom crease u 0.509->0.502. Pivot kept at vertex 4 (0.4791,0.874), split fold 0.5035: crease now within ~11px of split, T/ba leading glyphs in upper half kept on p2. | R2b: right side 10-12 further inward to x 0.122/0.120/0.116 to lift the upper crease bow (p2 outer margin still >100px blank), pivot moved 1.3px along top edge to (0.4804,0.8739) -> fold 0.5018 so p2 starts at the T-bar of INFILTRACION. | R3E: pivot moved along top edge 0.4804->0.4838 (fold 0.5018->~0.4973, split 1506->~1492) to put split on left edge of white gutter crease at fold-crossing text rows (p2 gets full leading I of INFILTRACION / ba of barrancos; p1 ends at crease).",
  "interior_curve": [
   [
    0.8319636678200693,

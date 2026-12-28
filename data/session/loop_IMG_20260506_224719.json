@@ -1,124 +1,152 @@
 {
  "points": [
   [
-   0.83,
-   0.893
+   0.819988,
+   0.863214
   ],
   [
-   0.70899,
-   0.90301
+   0.708957,
+   0.865917
   ],
   [
-   0.5005,
-   0.89607
+   0.567972,
+   0.864836
   ],
   [
-   0.34418,
-   0.89143
+   0.452765,
+   0.864295
   ],
   [
-   0.2087,
-   0.89453
+   0.344182,
+   0.864836
   ],
   [
-   0.12756,
-   0.89535
+   0.208669,
+   0.864836
   ],
   [
-   0.12756,
-   0.89535
+   0.124424,
+   0.863214
   ],
   [
-   0.13094,
-   0.86244
+   0.123704,
+   0.82699
   ],
   [
-   0.13281,
-   0.78956
+   0.136233,
+   0.762111
   ],
   [
-   0.13221,
-   0.72698
+   0.133353,
+   0.675606
   ],
   [
-   0.12798,
-   0.62272
+   0.130472,
+   0.567474
   ],
   [
-   0.12161,
-   0.49764
+   0.124712,
+   0.459343
   ],
   [
-   0.11761,
-   0.37266
+   0.12356,
+   0.372837
   ],
   [
-   0.09419,
-   0.26849
+   0.122696,
+   0.334991
   ],
   [
-   0.09534,
-   0.18512
+   0.092742,
+   0.319853
   ],
   [
-   0.09596,
-   0.1777
+   0.092742,
+   0.264706
   ],
   [
-   0.13628,
-   0.17769
+   0.092742,
+   0.205234
   ],
   [
-   0.29271,
-   0.17769
+   0.093462,
+   0.203287
   ],
   [
-   0.44916,
-   0.1777
+   0.164747,
+   0.203287
   ],
   [
-   0.60559,
-   0.17782
+   0.279954,
+   0.198962
   ],
   [
-   0.76204,
-   0.17982
+   0.423963,
+   0.198962
   ],
   [
-   0.80201,
-   0.18018
+   0.567972,
+   0.198962
   ],
   [
-   0.80547,
-   0.26864
+   0.68318,
+   0.193555
   ],
   [
-   0.80835,
-   0.34199
+   0.798387,
+   0.193555
   ],
   [
-   0.81245,
-   0.44595
+   0.806308,
+   0.194204
   ],
   [
-   0.81858,
-   0.60228
+   0.80962,
+   0.264706
   ],
   [
-   0.82473,
-   0.75869
+   0.810196,
+   0.312284
+  ],
+  [
+   0.785714,
+   0.31769
+  ],
+  [
+   0.787154,
+   0.372837
+  ],
+  [
+   0.793059,
+   0.459343
+  ],
+  [
+   0.796659,
+   0.567474
+  ],
+  [
+   0.803859,
+   0.675606
+  ],
+  [
+   0.80818,
+   0.762111
+  ],
+  [
+   0.819268,
+   0.82699
   ]
  ],
  "corners": [
   0,
   6,
-  15,
-  21
+  17,
+  24
  ],
  "order": "readable",
  "pivot": null,
  "pages": 1,
- "passes": 3,
+ "passes": 5,
  "density_note": "readable = photo rotated 180deg. Dense at top-right corner and stack-edge dip (5-10), right edge slant and bottom-right corner (10-15); moderate bottom edge and bottom-left corner (15-21); sparse on left edge and top edge middle",
- "note": "single poster (LAMINA No. 6 EL TRANSPORTE Parte I, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking above-left (curled sheet), right at the top (u~0.89-0.92, v~0.11-0.21) and below the bottom margin (copy yellow/white layers v~0.823-0.85) are excluded. Top edge ~0.096-0.108; TR corner (0.893,0.102); right edge ~0.884-0.912; bottom edge ~0.820-0.823; bottom-left (0.145,0.820), left edge ~0.140-0.170. No gutter/spread (single page on stack). QA: trimmed readable-left under-copy sliver (VI di NOTI), top wood/stack band, right stack strip and bottom shadow; re-warped and edge-checked."
+ "note": "single poster (LAMINA No. 6 EL TRANSPORTE Parte I, DIA DIA) lying on top of a fanned stack of copies; readable = original photo rotated 180deg (text upright in T). Points are original-image fractions listed clockwise in readable orientation from readable top-left. Loop traces the top-most poster only: stack copies peeking above-left (curled sheet), right at the top (u~0.89-0.92, v~0.11-0.21) and below the bottom margin (copy yellow/white layers v~0.823-0.85) are excluded. Top edge ~0.096-0.108; TR corner (0.893,0.102); right edge ~0.884-0.912; bottom edge ~0.820-0.823; bottom-left (0.145,0.820), left edge ~0.140-0.170. No gutter/spread (single page on stack). QA: trimmed readable-left under-copy sliver (VI di NOTI), top wood/stack band, right stack strip and bottom shadow; re-warped and edge-checked. | FX4A: FX4A retraced all four sides: top moved down to just above the printed header (yellow DIA ribbon top 1270-1340, EVOLUCION title top 1360-1390; loop y 1240-1265) removing the white bag/under-copy band above the header; left article edge x 1270-1478 inside the paper edge (cool-white start at 1320@2200 -> 1465@5800) with step out at the yellow footer banner top (~6325) to its left edge x 1318 (adjacent copy VI/dia/NOTI text excluded); right x 5998-6092 inside paper edge (6010@2200 -> 6098@5800) with step out to footer banner right edge x 6300 for y>6290; bottom y 7368-7458 inside yellow footer bottom edge (7420-7470). | FX4A: FX4A retraced all four sides: top moved down to just above the printed header (yellow DIA ribbon top 1270-1340, EVOLUCION title top 1360-1390; loop y 1240-1265) removing the white bag/under-copy band above the header; left article edge x 1270-1478 inside the paper edge (cool-white start at 1320@2200 -> 1465@5800) with step out at the yellow footer banner top (~6325) to its left edge x 1318 (adjacent copy VI/dia/NOTI text excluded); right x 5998-6092 inside paper edge (6010@2200 -> 6098@5800) with step out to footer banner right edge x 6300 for y>6290; bottom y 7368-7458 inside yellow footer bottom edge (7420-7470)."
 }

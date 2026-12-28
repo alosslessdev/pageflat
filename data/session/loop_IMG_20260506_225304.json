@@ -18,7 +18,7 @@
   ],
   [
    0.8201,
-   0.5344
+   0.5396
   ],
   [
    0.8205,
@@ -132,8 +132,8 @@
  "passes": 4,
  "note": "90-degree CCW readable orientation. Loop follows the sheet edge on all four sides; warp is upright, both pages complete, no stack edge inside. Built from the shared session quad plus edge snap/optimise (fewer visual passes than the other pages).",
  "pivot": {
-  "x": 0.82453,
-  "y": 0.53439,
+  "x": 0.8201,
+  "y": 0.5396,
   "at": [
    4
   ]

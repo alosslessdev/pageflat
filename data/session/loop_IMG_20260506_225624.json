@@ -137,5 +137,5 @@
  },
  "pages": 2,
  "passes": 4,
- "note": "spread; readable = photo rotated 90 CCW; pass 4 tightened corners FixB4 border pull (src px): left=15."
+ "note": "spread; readable = photo rotated 90 CCW; pass 4 tightened corners FixB4 border pull (src px): left=15. | FX7 QA8 defect (left replicated band ~16px, dRGB~26) adjudicated exception-full-bleed: tested reverting the 15 px left pull to the paper edge (pre-FixB4 coords) - it steeply worsens the clamp band (outer RGB 56,51,47 vs inner ~112,103,96, dRGB~55 vs 26 before) because the curled edge face is in black shadow; the FixB4 pull was also adjudicated on 2026-12-26 as keeping text straight (interior probe 0.52->0.48 px, revert rejected). Print is full-bleed to the paper edge so any loop on/inside the edge replicates printed edge colour; fix kept."
 }

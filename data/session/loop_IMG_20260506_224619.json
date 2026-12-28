@@ -46,27 +46,27 @@
   ],
   [
    0.1855,
-   0.164
+   0.1708
   ],
   [
    0.28,
-   0.161
+   0.17009
   ],
   [
    0.4,
-   0.161
+   0.16998
   ],
   [
    0.55,
-   0.1645
+   0.17105
   ],
   [
    0.7,
-   0.165
+   0.17349
   ],
   [
    0.833,
-   0.169
+   0.1768
   ],
   [
    0.836,
@@ -100,5 +100,5 @@
  "pages": 1,
  "passes": 3,
  "density_note": "dense at bottom-right stepped edge/curl cut and BL rounded corner; sparse along straight top/left runs",
- "note": "photo rotated 180 (upside down); single DIA a DIA / SENACYT leaflet (Lamina No. 19) on a fanned stack; loop traces the top sheet inside its beige margin, cutting inside the blank right-edge curl/white edge and excluding the yellow/white copies sticking out at left and right and the stacked sheet edges; points mapped from upright to original image fractions"
+ "note": "photo rotated 180 (upside down); single DIA a DIA / SENACYT leaflet (Lamina No. 19) on a fanned stack; loop traces the top sheet inside its beige margin, cutting inside the blank right-edge curl/white edge and excluding the yellow/white copies sticking out at left and right and the stacked sheet edges; points mapped from upright to original image fractions | FixFX3: retraced readable bottom edge onto true top-sheet paper edge (removed olive/under-copy stack strip)"
 }
