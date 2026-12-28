@@ -3365,3 +3365,34 @@ wave closed 10/10 (seven fixed, three evidenced probe-artifact closures).
 Repo hygiene: soft_loop_warp/interior_curve support in loop_warp.py had been dropped from
 HEAD by a swept working-tree edit; StrA restored it from 495d079 - required for 225048 and
 124612 reproducibility. Guard: future commits of loop_warp.py must keep both symbols.
+
+## Pass-0 prompting segmentation: RMBG-3.0 excluded, SAM3 measured (2026-12-27)
+
+Rule applied: only promptable segmentation models. RMBG-3.0 is not promptable by
+concept — its model card fixes the instruction ("Use exactly this text for every
+image ... a changed or missing instruction gives a coloured picture instead of a
+matte"), so it cannot be told what to segment; its 25.5 GB weights / 32 GB VRAM
+requirement also exceeds this box (6 GB VRAM, 19 GB RAM). Dropped.
+
+SAM3 (facebook/sam3, 848M params, 3.45 GB checkpoint, text/box/point prompts) runs
+on the 6 GB GPU after one workaround for an upstream dtype bug in
+`sam3/perflib/fused.py` (it forces bfloat16 MLP inside a float32 model). The
+workaround is embedded in `scripts/session/sam3_firstpass.py` and `sam3_variants.py`.
+
+Chamfer distance to the verified loops, 10-stem suite, source px:
+- median top-score mask: `catalog` 44.6, `magazine` 44.0, `open book` 50.3,
+  `magazine page` 328, `page` 328, `sheet of paper` 543.
+- The right instance is usually among the returned masks even when the top-scored
+  one is wrong: median of the best returned mask is 44-100 px across prompts
+  (e.g. 122456 best 48.9 vs top 1446.9; 224412 best 32.8 vs top 334.3;
+  224716 best 77.3 vs top 910).
+- Per-stem best prompt: 225606 `flyer` 18.8, 202756 `magazine` 27.8,
+  224412 `catalog` 35.4, 225339 `catalog` 36.1, 225048 `catalog` 40.9,
+  124421 `magazine page` 45.4, 122456 `top page` 50.9; hard remaining:
+  224625 170.5, 224633 207.0, 224716 229.7 (all `catalog`/`brochure`).
+- Box prompt from Otsu prior did not improve top-score; best-of-returned stayed
+  59-93 px. Shape-valid selection (solidity>=0.85, area 8-85%, non-full-frame)
+  fixed 122456 from 1447 -> 53.5 px but not the remaining hard stems yet.
+
+Next: prompt routing (catalog/magazine/flyer vs document), multi-candidate
+selection, then SAM3 proposals as pass 0 feeding the QA (even) / fix (odd) loop.
