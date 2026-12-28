@@ -49,6 +49,9 @@ def main():
         im = cv2.imread(src)
         h, w = im.shape[:2]
         ov = im.copy()
+        items = items.get('defects', []) if isinstance(items, dict) else items
+        if not items:
+            continue
         for d in items:
             col = COLORS.get(d['class'], (0, 255, 0))
             if 'bbox' in d:
