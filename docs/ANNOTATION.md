@@ -251,3 +251,20 @@ Tools: `scripts/session/developable_check.py` (per-loop sag-match rms) and
   developable prediction agree within 2 src px.
 - A double pivot / kink near the gutter shows as a localised spike of one side's sag against
   the opposite side's; smooth or re-place the offending points onto the predicted profile.
+
+## Alternating iteration protocol (user-directed, 2026-12-27)
+
+Odd and even iterations are done by DIFFERENT agents, so no agent grades its own work:
+
+- **Odd iteration — annotator/fixer.** Traces or repairs the loop from the previous even
+  iteration's defect annotations; owns loop JSON, mirrors, batch files, re-renders.
+- **Even iteration — error annotator (QA).** Inspects the delivered page visually, records
+  every defect with coordinates and a fix verb in `work/qa_flat_N.json`; NEVER touches the
+  loop. Markup images are rendered centrally from those JSONs by
+  `scripts/session/annotate_defects.py` into `work/flat_qa/`.
+- The even agent then VERIFIES the odd agent's post-fix renders and judges done-or-not;
+  another round starts only if it says not done.
+
+Mechanical priors (`scripts/session/flat_sweep.py`: per-side band class, replicated-band
+fraction, line wobble) are zoom hints for the even agent, never verdicts — shadowed margins
+over-flag as foreign and decorative print over-flags wobble.
