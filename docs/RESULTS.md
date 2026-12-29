@@ -3423,3 +3423,23 @@ An exact-resolution Coons map was implemented and tested; it removed the replica
 (with row0 != row10) but shifted every calibrated loop and worsened measured edge
 bands on three residual stems, so it was reverted. Existing loops were tuned for the
 current mapping.
+
+## Round 4: residual edge fixes, vertical interior curve, SAM2 prompt test (2026-12-28/29)
+
+- Final QA ledger across the 114 defect pages: **97 done, 15 partial, 2 not_done**.
+- 202334's bowed vertical gutter rule fixed with a new vertical-rule interior
+  constraint: `soft_loop_warp(..., mode='vertical', line_coord=...)` maps traced
+  rule points to a constant output u. `loop_warp.py` now reads
+  `interior_curve_mode` (`horizontal`|`vertical`) and optional
+  `interior_line_coord`. Result on 202334_p1: rule ptp 48 -> 7.3 px, linear
+  residual max 23.2 -> 3.87 px, body-text median 1.53 -> 1.50 px, no print cut.
+- Prompted SAM: SAM3 text prompts had been measured; SAM2.1 (hiera-base-plus,
+  geometric prompts only) was now measured on the same 10 stems. Median top-score
+  chamfer: box 848 px, grid 222, grid+bg 599, box+grid 426; only 202756 reaches
+  SAM3's 36 px level. Geometric prompts alone are not competitive with SAM3's
+  semantic text prompts for pass 0.
+- Round-4 residual fixes improved 225725, 225334_p2, 225343_p2, 225346_p2
+  (wad), and 202334; two round-4 changes (225343 right edge, 225057 left edge)
+  caused print cuts on the sibling page and were reverted to the pre-round-4
+  verified loops. Remaining 17 pages: 5 fingertip source occlusions, 1 full-bleed
+  exception, and 11 with small (10-25 px) residual edge bands/corners.

@@ -45,91 +45,91 @@
    0.076
   ],
   [
-   0.77765,
+   0.7764,
    0.07915
   ],
   [
-   0.783485,
+   0.780985,
    0.084336
   ],
   [
-   0.786895,
+   0.784395,
    0.09209
   ],
   [
-   0.790329,
+   0.787829,
    0.099861
   ],
   [
-   0.794172,
+   0.791672,
    0.111015
   ],
   [
-   0.797822,
+   0.795322,
    0.119157
   ],
   [
-   0.80211,
+   0.79961,
    0.125929
   ],
   [
-   0.806195,
+   0.803695,
    0.133304
   ],
   [
-   0.81043,
+   0.80793,
    0.140715
   ],
   [
-   0.815193,
+   0.812693,
    0.150797
   ],
   [
-   0.817317,
+   0.814817,
    0.167938
   ],
   [
-   0.820878,
+   0.818378,
    0.17852
   ],
   [
-   0.821576,
+   0.819076,
    0.19952
   ],
   [
-   0.818881,
+   0.816381,
    0.210107
   ],
   [
-   0.822567,
+   0.820067,
    0.240652
   ],
   [
-   0.826537,
+   0.824037,
    0.260432
   ],
   [
-   0.827132,
+   0.824632,
    0.284622
   ],
   [
-   0.820337,
+   0.817837,
    0.329563
   ],
   [
-   0.819813,
+   0.817313,
    0.355189
   ],
   [
-   0.823315,
+   0.820815,
    0.395255
   ],
   [
-   0.827316,
+   0.824816,
    0.480241
   ],
   [
-   0.829766,
+   0.828516,
    0.499414
   ],
   [
@@ -160,5 +160,5 @@
  "pages": 1,
  "passes": 4,
  "density_note": "dense along bottom-edge undulation and BR curled-corner fold; sparse on straight top/left/right runs",
- "note": "photo rotated 90deg CCW (readable upright after 90 CW); single white newspaper page on top of a magazine; BR corner curled/lifted, loop follows the flat curved edge and trims the blank folded tip to avoid the table gap QA: trimmed right edge ~0.006 readable X (wood strip along the right edge), top ~0.003 and bottom ~0.003 readable Y, rounded TR and BR corners. | FX1: BR curled corner retraced onto the flat gray newsprint (13 pts replacing the 6 pts that crossed the bright curled flap / layered curl edge and printed the octagon rings + magazine-like corner); bottom points 17..24 pulled in 12 src px (taper at BL and at the retraced corner) to clear the bright rim replicated band | R2A: bottom side pulled a further 40 src px inward (was 12 px off the edge rim; boundary row still carried dark specks that replicated as vertical streaks); taper 0->40 over first 12% from BR, full 40 to BL."
+ "note": "photo rotated 90deg CCW (readable upright after 90 CW); single white newspaper page on top of a magazine; BR corner curled/lifted, loop follows the flat curved edge and trims the blank folded tip to avoid the table gap QA: trimmed right edge ~0.006 readable X (wood strip along the right edge), top ~0.003 and bottom ~0.003 readable Y, rounded TR and BR corners. | FX1: BR curled corner retraced onto the flat gray newsprint (13 pts replacing the 6 pts that crossed the bright curled flap / layered curl edge and printed the octagon rings + magazine-like corner); bottom points 17..24 pulled in 12 src px (taper at BL and at the retraced corner) to clear the bright rim replicated band | R2A: bottom side pulled a further 40 src px inward (was 12 px off the edge rim; boundary row still carried dark specks that replicated as vertical streaks); taper 0->40 over first 12% from BR, full 40 to BL. | R4P: bottom side pts 11-32 pulled another ~8-17 src px inward (x -0.00125 corners, -0.0025 interior); boundary now sits in smoother margin paper, no print cut; remaining 14 px flat band is the inherent coons clamp replicate."
 }

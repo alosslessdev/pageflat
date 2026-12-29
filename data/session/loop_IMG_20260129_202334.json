@@ -176,7 +176,72 @@
   ]
  },
  "pages": 2,
- "passes": 4,
+ "passes": 5,
  "density_note": "dense on the left edge's S-wave (pts 27-38), the top edge's gentle bow, and the bottom edge curve; sparse on the straight right run",
- "note": "photo rotated 90 deg CCW (readable upright after 90 CCW); opened manual spread (both pages as one sheet), loop traces outer paper edge; plastic sleeve and table excluded; points stored in original-image fractions, listed clockwise from the readable top-left QA fix: it is a flat two-page opened manual spread, not single; split moved to the gutter crease (u~0.522 in the readable sheet) via inserted top-edge boundary pivot at loop index 5; pages 2."
+ "note": "photo rotated 90 deg CCW (readable upright after 90 CCW); opened manual spread (both pages as one sheet), loop traces outer paper edge; plastic sleeve and table excluded; points stored in original-image fractions, listed clockwise from the readable top-left QA fix: it is a flat two-page opened manual spread, not single; split moved to the gutter crease (u~0.522 in the readable sheet) via inserted top-edge boundary pivot at loop index 5; pages 2. R4V pass: added vertical interior_curve along the p1 printed orange box border (right border near gutter, source rotated 90 CCW so the rule runs along source x from ~0.74 to ~0.117, y~0.433-0.492; 33 traced stations from p1 y 368-2914 mapped back through the coons map and refined on the orange stroke). interior_curve_mode=vertical, interior_lam=1e-3; soft_loop_warp uses median of top-edge-projected pu as the straight output column, and that projection is biased ~+0.023 near the folded gutter, so the 28-entry list holds the 15 full-span stations at the 15 evenly sampled indices (idx=round(linspace(0,27,15))) and fills the other 13 entries with the top-of-rule point to set the target column u_line=0.5069 (x~1189, ~38 px left of the fold at 1226.5). Straightens the rule from ptp 48 px / max resid 23 px to ptp ~6 px / max resid ~3 px without moving it across the split. Vertical interior curve explicit target u=0.5069 (interior_line_coord).",
+ "interior_curve": [
+  [
+   0.7395,
+   0.43274
+  ],
+  [
+   0.68277,
+   0.43879
+  ],
+  [
+   0.61391,
+   0.446
+  ],
+  [
+   0.58024,
+   0.44952
+  ],
+  [
+   0.52642,
+   0.45543
+  ],
+  [
+   0.49297,
+   0.4609
+  ],
+  [
+   0.4227,
+   0.46551
+  ],
+  [
+   0.38868,
+   0.46811
+  ],
+  [
+   0.35472,
+   0.47118
+  ],
+  [
+   0.30388,
+   0.47567
+  ],
+  [
+   0.27013,
+   0.47854
+  ],
+  [
+   0.23613,
+   0.48178
+  ],
+  [
+   0.20238,
+   0.4848
+  ],
+  [
+   0.15149,
+   0.48928
+  ],
+  [
+   0.11742,
+   0.49236
+  ]
+ ],
+ "interior_curve_mode": "vertical",
+ "interior_lam": 0.001,
+ "interior_line_coord": 0.5069
 }

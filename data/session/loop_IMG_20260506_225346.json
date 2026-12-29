@@ -21,24 +21,24 @@
    0.548
   ],
   [
-   0.849,
+   0.833,
    0.58
   ],
   [
-   0.848,
+   0.8335,
    0.66
   ],
   [
-   0.848,
+   0.8335,
    0.78
   ],
   [
-   0.849,
-   0.88
+   0.832,
+   0.928
   ],
   [
-   0.85061,
-   0.93905
+   0.8355,
+   0.9372
   ],
   [
    0.832,
@@ -81,23 +81,23 @@
    0.6
   ],
   [
-   0.2245,
+   0.2248,
    0.557
   ],
   [
-   0.221,
+   0.2217,
    0.4
   ],
   [
-   0.2175,
+   0.2187,
    0.28
   ],
   [
-   0.215,
+   0.2162,
    0.2
   ],
   [
-   0.2155,
+   0.2165,
    0.157
   ],
   [
@@ -134,13 +134,13 @@
  "order": "readable",
  "pages": 2,
  "pivot": {
-  "x": 0.2245,
+  "x": 0.2248,
   "y": 0.557,
   "at": [
    20
   ]
  },
- "passes": 5,
+ "passes": 6,
  "density_note": "dense at the gutter apex step on the readable top edge, the rounded top-left corner, the curled edge at the bottom and the bottom-right corner; sparse along the straight top, left and bottom runs",
- "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699). FixB4 border pull (src px): right=[351, 306, 153, 147, 200]. | FixB3b: further 8 px pull on right side (taper near corners, corners untouched) | FX6C: pivot moved to true gutter at bottom (point20, u=0.557) so split sits at the fold; top step corner point5 moved to right-page top-left; right/left/bottom edges pulled in 8px (replicated bands). | R3E: p2 top-left corner point5 moved from wad (0.846,0.553) to page white-margin corner (0.849,0.580); removes curled stack wad + fibre from p2 top-left."
+ "note": "Point 3 sat ~57px inside the flat white top margin; moved onto the sheet's top edge at readable (4254,1332). Pivot (index 5) sat on the wooden table ~135px left of the right page's rounded top-left corner, dragging a band of table above the gutter into the sheet; moved onto that paper corner at readable (5270,1052) = orig frac (0.8485,0.5699). FixB4 border pull (src px): right=[351, 306, 153, 147, 200]. | FixB3b: further 8 px pull on right side (taper near corners, corners untouched) | FX6C: pivot moved to true gutter at bottom (point20, u=0.557) so split sits at the fold; top step corner point5 moved to right-page top-left; right/left/bottom edges pulled in 8px (replicated bands). | R3E: p2 top-left corner point5 moved from wad (0.846,0.553) to page white-margin corner (0.849,0.580); removes curled stack wad + fibre from p2 top-left. | R4R2: p1 bottom band: pts 20-24 retraced inward to x 0.2165(y0.157),0.2162(0.20),0.2187(0.28),0.2217(0.40),0.2248(0.557) (measured paper edge +12px, keeps shadow bevel out of clamp rows). p2 top-left wad + fibre: pt5 moved (0.849,0.58)->(0.833,0.58), pt6/7 x 0.8335 at y 0.66/0.78, pt8 (0.8320,0.928) dips inside the curved hair (hair runs (0.846,0.872)->(0.831,0.917); print edge x 0.822-0.831), corner pt9 moved (0.8506,0.939)->(0.8355,0.9372); top side now 6-35px outside print, hair and wad excluded."
 }

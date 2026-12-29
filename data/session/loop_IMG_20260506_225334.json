@@ -38,31 +38,95 @@
   ],
   [
    0.8339,
-   0.9651
+   0.9573
   ],
   [
-   0.7777,
-   0.9645
+   0.815,
+   0.9573
+  ],
+  [
+   0.795,
+   0.9573
+  ],
+  [
+   0.7875,
+   0.9575
+  ],
+  [
+   0.781,
+   0.9622
+  ],
+  [
+   0.78,
+   0.9638
+  ],
+  [
+   0.75,
+   0.9644
+  ],
+  [
+   0.72,
+   0.9642
+  ],
+  [
+   0.69,
+   0.9648
   ],
   [
    0.6624,
-   0.9645
+   0.9643
+  ],
+  [
+   0.63,
+   0.9643
+  ],
+  [
+   0.6,
+   0.9648
   ],
   [
    0.5616,
+   0.9674
+  ],
+  [
+   0.54,
+   0.964
+  ],
+  [
+   0.51,
+   0.964
+  ],
+  [
+   0.48,
    0.9645
   ],
   [
    0.4464,
-   0.9662
+   0.9645
   ],
   [
-   0.3091,
-   0.9715
+   0.42,
+   0.9648
+  ],
+  [
+   0.39,
+   0.965
+  ],
+  [
+   0.36,
+   0.966
+  ],
+  [
+   0.315,
+   0.969
+  ],
+  [
+   0.28,
+   0.9695
   ],
   [
    0.24335,
-   0.9719
+   0.971
   ],
   [
    0.24179,
@@ -124,19 +188,19 @@
  "corners": [
   0,
   9,
-  15,
-  26
+  31,
+  42
  ],
  "order": "readable",
  "pivot": {
   "x": 0.22999,
   "y": 0.56083,
   "at": [
-   20
+   36
   ]
  },
  "pages": 2,
  "passes": 3,
  "density_note": "readable = photo rotated 90deg CCW. Dense at top gutter diagonal fold and right page top-left corner (4-6), bottom-right corner (14-16), bottom gutter step/pivot (19-22); sparse on top/left/right edges",
- "note": "open catalog two-page spread (left RAENCO/SAMSUNG page 32, right RAENCO/REC page 33) on a stack of copies; readable = photo rotated 90deg CCW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: wood table wedge at top gutter excluded; the copy behind peeking to the right of the front page right seam (u~0.985-0.998) excluded by tracing the front page edge at u~0.983-0.985. Left page top edge ~0.174-0.180, right page top edge ~0.135-0.139, right edge ~0.982-0.985, bottom edge left 0.775 to right 0.765, gutter fold slants from right page top-left corner (0.597,0.135) down-left to (0.558,0.172) then gutter ~0.558-0.560 down to bottom step (left page corner 0.557,0.772; right page corner 0.560,0.776). Pivot is the bottom-edge gutter step apex (0.560,0.776). QA: trimmed top label/copy sliver above right page, right under-copy stack strip and left stack edge; re-warped and checked. | FX6: p2 right clamp band (curved sheet edge/under-page sampled outside paper edge): pulled right side inward 22 src px (8.7 flat px) onto paper/print edge. | R2D: right side (source bottom edge) retraced 12-15px inside top-sheet paper edge and outside the printed watercolor/garland edge (y 8920-8988) instead of y~8890 which cut the corner print; removes p2 right grey/dark band."
+ "note": "open catalog two-page spread (left RAENCO/SAMSUNG page 32, right RAENCO/REC page 33) on a stack of copies; readable = photo rotated 90deg CCW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: wood table wedge at top gutter excluded; the copy behind peeking to the right of the front page right seam (u~0.985-0.998) excluded by tracing the front page edge at u~0.983-0.985. Left page top edge ~0.174-0.180, right page top edge ~0.135-0.139, right edge ~0.982-0.985, bottom edge left 0.775 to right 0.765, gutter fold slants from right page top-left corner (0.597,0.135) down-left to (0.558,0.172) then gutter ~0.558-0.560 down to bottom step (left page corner 0.557,0.772; right page corner 0.560,0.776). Pivot is the bottom-edge gutter step apex (0.560,0.776). QA: trimmed top label/copy sliver above right page, right under-copy stack strip and left stack edge; re-warped and checked. | FX6: p2 right clamp band (curved sheet edge/under-page sampled outside paper edge): pulled right side inward 22 src px (8.7 flat px) onto paper/print edge. | R2D: right side (source bottom edge) retraced 12-15px inside top-sheet paper edge and outside the printed watercolor/garland edge (y 8920-8988) instead of y~8890 which cut the corner print; removes p2 right grey/dark band. | R4R: p2 right edge (image bottom, pts 9-31) retraced into the clean white/print band ~10px inside the measured top-sheet outer edge: corner-curl print edge y~0.9587-0.9590 at x 0.788-0.834 -> boundary y 0.9573 (was 0.965 in green under-sheet); white margin/ripple: boundary y 0.9643-0.9650 at x 0.36-0.75 (sat inside the glossy ripple lines, edge 0.966-0.970), y 0.9674 at x 0.56 (bright white between ripple and edge 0.9685); red footer print y 0.969-0.971 at x 0.24-0.315; 16 pts added; removes full-height grey/brown band; blue snowflake and footer kept."
 }

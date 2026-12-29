@@ -33,6 +33,22 @@
    0.46475
   ],
   [
+   0.13464862,
+   0.46345156
+  ],
+  [
+   0.13968894,
+   0.46280277
+  ],
+  [
+   0.14141705,
+   0.46172145
+  ],
+  [
+   0.13824885,
+   0.4608564
+  ],
+  [
    0.12989631,
    0.45955882
   ],
@@ -143,20 +159,20 @@
  ],
  "corners": [
   0,
-  15,
   19,
-  32
+  23,
+  36
  ],
  "order": "readable",
  "pivot": {
   "x": 0.77250135,
   "y": 0.46885686,
   "at": [
-   26
+   30
   ]
  },
  "pages": 2,
  "passes": 3,
  "density_note": "readable = photo rotated 90deg CW. Dense at top-edge wave and top gutter V-dip (pts 3-6), V apex and shoulder at bottom gutter (18-23), bottom-right lift and bottom wave (14-18), bottom-left corner; sparse on right edge and left edge middle",
- "note": "open catalog two-page spread (left NISATO page, right mabe page) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the right edge (red/white/yellow strip at R u~0.925-0.95) and bottom-right is excluded; top edge is the page border edge (no binding roll). Gutter is vertical in readable orientation at R u~0.54; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 5). Right edge pulled ~0.002 inside the outer red border to exclude the under-copy peeking along it. QA: tightened right groove, left/bottom shadow strips; re-warped and checked."
+ "note": "open catalog two-page spread (left NISATO page, right mabe page) lying on a stack of copies; readable = photo rotated 90deg CW. Points are original-image fractions listed clockwise in readable orientation from readable top-left. Outer paper edge of the top-most spread only: under-copy peeking along the right edge (red/white/yellow strip at R u~0.925-0.95) and bottom-right is excluded; top edge is the page border edge (no binding roll). Gutter is vertical in readable orientation at R u~0.54; pivot is the bottom-edge V apex where the two pages bottom edges run away; top edge has matching V dip (pt 5). Right edge pulled ~0.002 inside the outer red border to exclude the under-copy peeking along it. QA: tightened right groove, left/bottom shadow strips; re-warped and checked. | R4P: top-side gutter V notch retraced deeper: inserted 4 pts at src (935,4286),(970,4280),(982,4270),(960,4262) between old pt7 and pt8 (corners 15/19/32 -> 19/23/36, pivot.at 26 -> 30); loop top at fold now maps src (980,4271) white margin; beige/table corner wedge gone from p1 top-right, green header clean beveled corner, p2 red header intact."
 }

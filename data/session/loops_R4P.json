@@ -1,0 +1,64 @@
+{
+ "IMG_20251229_122517": {
+  "stem": "IMG_20251229_122517",
+  "outcome": "improved",
+  "changes": [
+   "p2 right side (loop right pts 19-31) pulled ~10-20 src px inward (y -0.0011 at corners, -0.0022 interior)"
+  ],
+  "verify": {
+   "defect": "right-edge clamp band boundary moved off the paper edge line into clean sky/margin; page 17, footer and all text/photo complete",
+   "residual": "inherent 16 px coons_grid boundary replicate remains (faint horizontal streaks in grainy sky at 4x zoom)",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_224123": {
+  "stem": "IMG_20260506_224123",
+  "outcome": "improved_with_residual",
+  "changes": [
+   "bottom side (loop bottom pts 11-32, orig right edge) pulled ~8-17 src px inward (x -0.00125 at corners, -0.0025 interior)"
+  ],
+  "verify": {
+   "defect": "boundary moved into smoother paper margin, dark speck streaks reduced; newspaper page body/footer intact, no print cut",
+   "residual": "inherent 14 px coons_grid boundary replicate flat band remains on mottled margin (hp_std 6.3 comparable to clean pages)",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_224416": {
+  "stem": "IMG_20260506_224416",
+  "outcome": "fixed",
+  "changes": [
+   "top-side gutter V notch retraced deeper: inserted 4 pts at src (935,4286),(970,4280),(982,4270),(960,4262) between old pt7 and pt8",
+   "corners [0,15,19,32] -> [0,19,23,36]; pivot.at 26 -> 30; fold 0.5185"
+  ],
+  "verify": {
+   "defect": "beige/table corner wedge gone from p1 top-right frame corner; loop top at fold now maps src (980,4271) white margin; green header clean beveled end, p2 red header/pink-orange blocks intact",
+   "residual": "p2 top-left keeps thin pre-existing crease sliver along gutter cut",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_224427": {
+  "stem": "IMG_20260506_224427",
+  "outcome": "fixed",
+  "changes": [
+   "top-side gutter V notch retraced deeper: inserted 4 pts at src (1015,4045),(1085,4035),(1120,4026),(1105,4014) between old pt7 and pt8",
+   "corners [0,18,24,36] -> [0,22,28,40]; pivot.at 30 -> 34; fold 0.5462"
+  ],
+  "verify": {
+   "defect": "beige/tan corner wedge gone from p1 top-right frame corner; loop top at fold now maps src (1111,4019) pink-white margin; green header clean beveled end, FRIGIDAIRE title/products/footer 64 intact",
+   "residual": "p2 top-left keeps thin pre-existing crease sliver along gutter cut",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_224449": {
+  "stem": "IMG_20260506_224449",
+  "outcome": "improved",
+  "changes": [
+   "left side (loop left pts 26-0, orig bottom edge) pulled ~14-28 src px inward (y -0.0015 corners, -0.0030 interior)"
+  ],
+  "verify": {
+   "defect": "dark/shaded outer rim removed: frame left edge now samples the bright green printed border at top (RGB 54-81,128-160,73-94) and clean photo/paper at mid/bottom; whole p1 (headers, product panels, K55, 89.95 footer) intact",
+   "residual": "inherent 15.6 px coons_grid boundary replicate remains (horizontal streaks at 2x zoom)",
+   "no_print_cut": true
+  }
+ }
+}

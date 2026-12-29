@@ -78,55 +78,55 @@
   ],
   [
    0.898618,
-   0.932202
+   0.931102
   ],
   [
    0.864055,
-   0.93058
+   0.92838
   ],
   [
    0.828053,
-   0.930471
+   0.928271
   ],
   [
    0.756048,
-   0.92939
+   0.92719
   ],
   [
    0.684044,
-   0.928093
+   0.925893
   ],
   [
    0.612039,
-   0.927011
+   0.924811
   ],
   [
    0.540035,
-   0.926362
+   0.924162
   ],
   [
    0.46803,
-   0.926471
+   0.924271
   ],
   [
    0.396025,
-   0.924092
+   0.921892
   ],
   [
    0.324021,
-   0.920848
+   0.918648
   ],
   [
    0.252016,
-   0.918253
+   0.916053
   ],
   [
    0.187212,
-   0.917279
+   0.915079
   ],
   [
    0.178859,
-   0.916522
+   0.915422
   ],
   [
    0.16901,
@@ -195,7 +195,7 @@
  },
  "passes": 6,
  "density_note": "Added dense midpoints around the fold on the two long (readable top/bottom) edges to avoid chording; straight runs kept sparse.",
- "note": "Rotated 90 CCW. Traced with a coherent-edge DP (smoothed along each side to reject print) plus corner intersection of adjacent sides, then checked side by side. Left/right sides sit on the page's outer cut edge, the right one ~100 px outside on the sheet's own shadow (thin 1 % rim). The visible gutter is at ~0.52 of the width, a few % right of the given fold 0.486. 4 passes. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y off the background strip below the gold border, trimmed right edge ~0.003 and rounded BR / top corners. | R2A: readable right side (outer cut edge) retraced outward onto the paper edge ~10-15 px inside (was 50-80 px inside, cutting photo/margin and putting the 16 px clamp band mid-photo); corners 19/23 moved to the paper corners; pivot index unchanged. | R2A pass2: right side moved 9 src px further inside the paper cut edge (off the bright edge rim) to land the clamp-band boundary on clean photo/margin.",
+ "note": "Rotated 90 CCW. Traced with a coherent-edge DP (smoothed along each side to reject print) plus corner intersection of adjacent sides, then checked side by side. Left/right sides sit on the page's outer cut edge, the right one ~100 px outside on the sheet's own shadow (thin 1 % rim). The visible gutter is at ~0.52 of the width, a few % right of the given fold 0.486. 4 passes. R0: densified near gutter. QA: pulled bottom edge ~0.005 readable Y off the background strip below the gold border, trimmed right edge ~0.003 and rounded BR / top corners. | R2A: readable right side (outer cut edge) retraced outward onto the paper edge ~10-15 px inside (was 50-80 px inside, cutting photo/margin and putting the 16 px clamp band mid-photo); corners 19/23 moved to the paper corners; pivot index unchanged. | R2A pass2: right side moved 9 src px further inside the paper cut edge (off the bright edge rim) to land the clamp-band boundary on clean photo/margin. | R4P: right side pts 19-31 pulled ~10-20 src px further inward (y -0.0011/-0.0022), boundary now samples clean sky/margin away from the edge line; band reduced, page 17/text/photo intact.",
  "pivot": {
   "x": 0.8682,
   "y": 0.5161,

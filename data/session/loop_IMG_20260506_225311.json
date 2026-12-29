@@ -34,35 +34,35 @@
   ],
   [
    0.8244,
-   0.9384
+   0.9369
   ],
   [
    0.7378,
-   0.9392
+   0.9377
   ],
   [
    0.6521,
-   0.9404
+   0.9389
   ],
   [
    0.5664,
-   0.9411
+   0.9396
   ],
   [
    0.4806,
-   0.9403
+   0.9388
   ],
   [
    0.3949,
-   0.9416
+   0.9401
   ],
   [
    0.3092,
-   0.943
+   0.9415
   ],
   [
    0.2272,
-   0.943
+   0.9415
   ],
   [
    0.2237,
@@ -130,7 +130,7 @@
   "right": 70.3
  },
  "passes": 4,
- "note": "90-degree CCW readable orientation. All four sides on the paper edge; warp upright and complete. Built from the shared session quad plus edge snap/optimise (fewer visual passes than the other pages). | R2D: right side (source bottom edge) retraced 15px inside true paper edge (y 8677-8721) so boundary line lies inside paper/print not edge gradient; removes p2 right grey/olive band.",
+ "note": "90-degree CCW readable orientation. All four sides on the paper edge; warp upright and complete. Built from the shared session quad plus edge snap/optimise (fewer visual passes than the other pages). | R2D: right side (source bottom edge) retraced 15px inside true paper edge (y 8677-8721) so boundary line lies inside paper/print not edge gradient; removes p2 right grey/olive band. | R4Q: right side (source bottom edge) pulled inward y-0.0015 (~10 src px, ~3 output px) so boundary samples clean paper margin instead of edge shadow/grey-olive strip.",
  "pivot": {
   "x": 0.8252,
   "y": 0.5154,

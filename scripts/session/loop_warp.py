@@ -74,13 +74,17 @@ def mask_outside(im, poly):
     return out
 
 
-def soft_loop_warp(img, poly, corners, probe_px, max_side=3000, lam_scale=1e-3):
+def soft_loop_warp(img, poly, corners, probe_px, max_side=3000, lam_scale=1e-3,
+                   mode='horizontal', line_coord=None):
     """Loop boundary (hard) + one soft interior curve on a smooth thin-plate base.
 
     Mirrors scripts/session/soft_curve.py for the 225048 bulge class: the loop boundary
     is satisfied exactly (weight 1e4), while a traced printed line is pulled to a straight
     output row at its boundary-projected v with weight 1 (soft, regularised TPS), so the
     surface stays smooth instead of forming a hard knot.
+
+    mode='horizontal': the traced line is mapped to a constant v (straight output row).
+    mode='vertical':   the traced line is mapped to a constant u (straight output column).
     """
     sides = sides_from_loop(poly, corners)
     top = np.asarray(sides['top'], float)
@@ -141,11 +145,18 @@ def soft_loop_warp(img, poly, corners, probe_px, max_side=3000, lam_scale=1e-3):
     Bu = on_poly(bot_p, tb, pu)
     den = np.maximum(((Bu - Tu) ** 2).sum(1), 1e-9)
     pv = ((probe - Tu) * (Bu - Tu)).sum(1) / den
-    v_line = float(np.median(pv))
     k = min(15, len(probe))
     idx = np.linspace(0, len(probe) - 1, k).round().astype(int)
-    for i in idx:
-        P.append((float(pu[i]), v_line)); Q.append(probe[i]); W.append(1.0)
+    if mode == 'vertical':
+        u_line = float(line_coord) if line_coord is not None else float(np.median(pu))
+        for i in idx:
+            P.append((u_line, float(pv[i]))); Q.append(probe[i]); W.append(1.0)
+        line_coord = u_line
+    else:
+        v_line = float(line_coord) if line_coord is not None else float(np.median(pv))
+        for i in idx:
+            P.append((float(pu[i]), v_line)); Q.append(probe[i]); W.append(1.0)
+        line_coord = v_line
     P = np.asarray(P, float); Q = np.asarray(Q, float); W = np.asarray(W, float)
     _, keep = np.unique(np.round(P, 9), axis=0, return_index=True)
     keep = np.sort(keep)
@@ -188,7 +199,7 @@ def soft_loop_warp(img, poly, corners, probe_px, max_side=3000, lam_scale=1e-3):
     s2 = np.where(s1 > 0, det / np.maximum(s1, 1e-12), 0)
     aniso = float(np.percentile(np.where(s2 > 0, s1 / np.maximum(s2, 1e-12), np.inf), 95))
     area = float(np.percentile(det, 95) / max(np.percentile(det, 5), 1e-12))
-    print(f"soft interior curve: v={v_line:.4f} lam={lam_scale:g} aniso {aniso:.2f} area {area:.2f}", flush=True)
+    print(f"soft interior curve ({mode}): coord={line_coord:.4f} lam={lam_scale:g} aniso {aniso:.2f} area {area:.2f}", flush=True)
     return cv2.remap(img, mx, my, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 
 
@@ -245,8 +256,11 @@ def main():
                 pass
     if d.get('interior_curve'):
         probe_px = np.asarray(d['interior_curve'], float) * np.array([w, h])
+        ic_mode = str(d.get('interior_curve_mode') or 'horizontal')
+        lc = d.get('interior_line_coord')
         sheet = soft_loop_warp(src, poly, d['corners'], probe_px, max_side=3000,
-                               lam_scale=float(d.get('interior_lam', 1e-3)))
+                               lam_scale=float(d.get('interior_lam', 1e-3)), mode=ic_mode,
+                               line_coord=(float(lc) if lc is not None else None))
     else:
         sheet = dewarp_by_edges(src, sides, max_side=3000)
     l, r = split_spread(sheet, fold)

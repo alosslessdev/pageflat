@@ -1,0 +1,46 @@
+{
+ "IMG_20260506_225334_p2": {
+  "stem": "IMG_20260506_225334",
+  "outcome": "fixed",
+  "changes": [
+   "p2 right edge (readable right = image bottom, loop right side now pts 9-31, 16 pts added, corners [0,9,31,42], pivot.at 36): retraced into clean white/print band ~10 src px inside measured top-sheet edge",
+   "corner-curl/blue-snowflake print edge y~0.9587-0.9590 at x 0.788-0.834 -> boundary y 0.9573 (was 0.9651 in green under-sheet)",
+   "white margin: boundary y 0.9643-0.9650 at x 0.36-0.75 (inside glossy ripple lines, edge 0.966-0.970), y 0.9674 at x 0.56 (bright white between ripple and edge 0.9685)",
+   "red footer print corner: boundary y 0.969-0.971 at x 0.24-0.315"
+  ],
+  "verify": {
+   "notes": "Re-warped from original (mask); p2 right edge reads clean paper/print to edge: full-height grey/brown streak band gone, blue snowflake corner and red footer ('alegria y paz', 33 tree) complete, no print cut; residual only ~15px inherent coons clamp replicating paper/print colour (not visible at 1:1), plus a ~15-row small edge silhouette where corner curl meets white margin.",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_225343_p2": {
+  "stem": "IMG_20260506_225343",
+  "outcome": "fixed-partial",
+  "changes": [
+   "p2 right edge (readable right = image bottom, loop right side now pts 9-24, 10 pts added, corners [0,9,24,33], pivot.at 28): pulled inward ~8 flat px onto clean paper",
+   "white margin y 0.9298-0.9320 at x 0.45-0.72 (paper edge 0.933-0.939), y 0.9324-0.9326 at x 0.72-0.82 (just inside print edge 0.9330-0.9335 beside garland/fruit), y 0.9335-0.938 at x 0.27-0.37; corners 9/14 kept"
+  ],
+  "verify": {
+   "notes": "Re-warped from original (mask); right-edge grey/tan band reduced (boundary now on clean white margin/print, clamp colour matches page), footer script/37 complete, garland/fruit print intact, no print cut; residual ~15px inherent coons clamp band with faint horizontal streaks (brightness/row-noise of replicated boundary column) remains at native zoom; not eliminated because coons_grid clamps last ~16 cols.",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_225346_p1": {
+  "stem": "IMG_20260506_225346",
+  "outcome": "unresolved",
+  "changes": [],
+  "verify": {
+   "notes": "UNRESOLVED (budget): ~10px grey/olive bottom band on p1 (readable bottom = image left edge, loop pts 20-24) diagnosed but loop not edited/re-warped in R4R; existing loop unchanged from R3E. Measured: current boundary x 0.215-0.2245 samples dark/grey (RGB 70-140 at y 0.2-0.43, i.e. 3-20 src px left of paper edge on table/shadow). True paper edge x(y): 0.214@0.18, 0.215@0.22, 0.217@0.28, 0.218@0.34, 0.220@0.40, 0.2205@0.46, 0.222@0.52, 0.223@0.55. Proposed next-round fix: retrace pts 20-24 to x = paper edge + 12px (~0.2145,0.215,0.217,0.218,0.220,0.2205,0.2225,0.224 with y unchanged).",
+   "no_print_cut": true
+  }
+ },
+ "IMG_20260506_225346_p2": {
+  "stem": "IMG_20260506_225346",
+  "outcome": "unresolved",
+  "changes": [],
+  "verify": {
+   "notes": "UNRESOLVED (budget): measured source precisely; loop not edited/re-warped in R4R. Findings: p2 top edge (image right edge) paper edge at x~0.850-0.852 for y 0.58-0.94; print/yellow-border edge at x 0.822(y0.58)-0.827(y0.62-0.88)-0.830(y0.92)-0.833(y0.94); curled corner wad/table lies right of white arc (0.821,0.540)->(0.848,0.580) at x 0.82-0.86, y 0.535-0.580; curved fibre is a thin grey hair on white top margin from (0.846,0.868) to (0.8325,0.925). Proposed next-round fix: replace segment pt4(0.806,0.548)->pt5(0.849,0.58) with straight route inside white to (0.833,0.58), set top side x~0.8335 for y 0.58-0.90, dip to x~0.8320 at y 0.915-0.928 (excludes fibre, 6-13px outside print edge), return x~0.8355 to corner pt9 near (0.8355,0.9372); keeps print uncut and removes wad+fibre.",
+   "no_print_cut": true
+  }
+ }
+}
