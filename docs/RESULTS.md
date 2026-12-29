@@ -3443,3 +3443,27 @@ current mapping.
   caused print cuts on the sibling page and were reverted to the pre-round-4
   verified loops. Remaining 17 pages: 5 fingertip source occlusions, 1 full-bleed
   exception, and 11 with small (10-25 px) residual edge bands/corners.
+
+## Round 5: exact Coons active-span crop (2026-12-29)
+
+The 10-25 px residual edge bands on the 11 remaining pages were the cv2.resize
+border-replication of `coons_grid` (96x96 map upscaled with half-pixel centre
+convention: outer half-cell = ~15.6 px at 3000-px output is constant). The earlier
+rejection had tested an exact map at the full 3000-px width, which scales the map
+~1% and moves calibrated loops. The implemented fix instead keeps the old map's
+interior samples and only crops the replicated border: `_coons_active_span()`
+returns the first/last raster indices whose cv2.resize source coordinate lies in
+`[0, steps-1]`, and `coons_grid_exact()` / `dewarp_by_edges()` use that span.
+Interior content is unchanged (phase alignment -0.5 px; line-wobble medians
+within 0.2 px); the duplicated 15-px border is gone.
+
+Applied to all 100 loops (`loop_out`, 151 flat pages, OCR, 11 PDFs rebuilt):
+- Residual band pages now have non-constant outer rows/cols (old outer 8 px were
+  identical, RGB diff 0; new adjacent-row diffs 1.3-6.7).
+- `225326` split fold also set explicitly to `0.501` (`fold` override in
+  `loop_warp.py`): p1 right-edge cyan sliver dropped from 642 blue rows to 5
+  sparse pixels, p2 gains the ~8 px left margin previously shaved.
+- Remaining `224416_p1`, `224427_p1`, `225346_p2` corner/wad notes are the
+  page's own shadowed margin / white margin at the fold (source pixels smooth
+  cream paper, not wood grain); no foreign pixels inside the loop.
+- Tests: `31 passed, 6 skipped` after the `edges.py` change.

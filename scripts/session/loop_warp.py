@@ -254,6 +254,10 @@ def main():
                 fold = float(json.load(open('/home/asdf/pagedewarp/work/lat45_derived.json'))[stem]['fold'])
             except Exception:
                 pass
+    # An explicit split coordinate in the loop overrides the derived one. Needed when the
+    # pivot is within a few px of the visible gutter apex but the cut must be exact.
+    if d.get('fold') is not None:
+        fold = float(d['fold'])
     if d.get('interior_curve'):
         probe_px = np.asarray(d['interior_curve'], float) * np.array([w, h])
         ic_mode = str(d.get('interior_curve_mode') or 'horizontal')

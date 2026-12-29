@@ -94,6 +94,36 @@ def coons_grid(sides: dict[str, np.ndarray], out_w: int, out_h: int,
     return map_x, map_y
 
 
+def _coons_active_span(n: int, steps: int = 96) -> tuple[int, int]:
+    """The part of a cv2.resize'd Coons map that is not boundary replication.
+
+    `coons_grid` resizes a `steps`-node map with cv2.resize, whose half-pixel centre
+    convention clamps the outer half-cell to the first/last map row and column. At
+    output width 3000 with steps=96 that is ~15.6 px on every edge: a strip of
+    streak-like replicated paper-edge colour. The valid span is where the resize
+    source coordinate lies in [0, steps-1].
+    """
+    x0 = int(np.ceil(0.5 * n / steps - 0.5))
+    x1 = int(np.floor((steps - 0.5) * n / steps - 0.5)) + 1
+    x0 = max(0, min(n - 1, x0))
+    x1 = max(x0 + 1, min(n, x1))
+    return x0, x1
+
+
+def coons_grid_exact(sides: dict[str, np.ndarray], out_w: int, out_h: int,
+                     steps: int = 96) -> tuple[np.ndarray, np.ndarray]:
+    """`coons_grid` with the boundary-replication strips cropped from the map.
+
+    The crop keeps every pixel of the real Coons interior unchanged, so loops
+    calibrated against the old raster stay calibrated; it only drops the outer
+    half-cell that sampled a single boundary row/column.
+    """
+    mx, my = coons_grid(sides, out_w, out_h, steps)
+    x0, x1 = _coons_active_span(out_w, steps)
+    y0, y1 = _coons_active_span(out_h, steps)
+    return mx[y0:y1, x0:x1], my[y0:y1, x0:x1]
+
+
 def dewarp_by_edges(img: np.ndarray, sides: dict[str, np.ndarray],
                     max_side: int = 3200) -> np.ndarray:
     """Dewarp `img` so the four annotated boundary curves become the rectangle's edge."""
@@ -110,7 +140,7 @@ def dewarp_by_edges(img: np.ndarray, sides: dict[str, np.ndarray],
     out_w = max(64, int(round(width * scale)))
     out_h = max(64, int(round(height * scale)))
 
-    map_x, map_y = coons_grid(sides, out_w, out_h)
+    map_x, map_y = coons_grid_exact(sides, out_w, out_h)
     return cv2.remap(img, map_x, map_y, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 
 
